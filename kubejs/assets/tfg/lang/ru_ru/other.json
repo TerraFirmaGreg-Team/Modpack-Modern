@@ -102,6 +102,8 @@
     "tfg.clientmessage.welcome.1": "§oДобро пожаловать в §l§dTerraFirma§7Greg§r§o!",
     "tfg.clientmessage.welcome.2": "§oПереходи на наш %1$s§o за Вики, а также оффлайн-версиями %2$s§o, %3$s§o и %4$s",
     "tfg.clientmessage.welcome.3": "Нажми, чтобы открыть ссылку в браузере",
+    "tfg.clientmessage.welcome.essentials.1": "§cПожалуйста, удалите §~Essentials§c и используйте другой мод, такой как %1$s§c. §~Essentials§c часто вызывает проблемы, например как остановка цикла дня и ночи, и изменяет некоторые правила игры, что может вызвать проблемы.",
+    "tfg.clientmessage.welcome.essentials.2": "§cПосле удаления §~Essentials§c, вы можете исправить цикл дня и ночи данной командой: §e/gamerule doDaylightCycle true",
     "tfg.clientmessage.link.website": "§oсайт",
     "tfg.clientmessage.link.field_guide": "§oПолевого руководства",
     "tfg.clientmessage.link.recipe_book": "§oКниги рецептов",
