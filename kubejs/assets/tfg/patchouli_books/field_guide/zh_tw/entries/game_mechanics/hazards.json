@@ -125,7 +125,7 @@
 			"title": "刺激物",
 			"item": "gtceu:chromite_dust",
 			"anchor": "irritants",
-			"text": "$(thing)刺激$()是吸入$(thing)甲酸銨$()或皮膚接觸$(thing)鉻鐵礦粉$()所引起。短暫接觸只會導致虛弱，但放著不管太久，就會開始$(item)隨機造成傷害$()。$(br)$(l:game_mechanics/hazards#mask)口罩$()可防止吸入，$(l:game_mechanics/hazards#gloves)手套$()可防止皮膚直接接觸。$(br)$(l:game_mechanics/hazards#hazmat)防護服$()兩者皆可防護。"
+			"text": "$(thing)刺激$()是吸入$(thing)甲酸銨$()或皮膚接觸$(thing)鉻鐵粉$()所引起。短暫接觸只會導致虛弱，但放著不管太久，就會開始$(item)隨機造成傷害$()。$(br)$(l:game_mechanics/hazards#mask)口罩$()可防止吸入，$(l:game_mechanics/hazards#gloves)手套$()可防止皮膚直接接觸。$(br)$(l:game_mechanics/hazards#hazmat)防護服$()兩者皆可防護。"
 		},
 		{
 			"type": "patchouli:spotlight",
