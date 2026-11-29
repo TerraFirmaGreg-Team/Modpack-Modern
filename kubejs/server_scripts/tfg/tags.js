@@ -352,6 +352,8 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:water_boiler', 'minecraft:water')
 	event.add('tfg:water_boiler_t2', 'gtceu:distilled_water')
 
+	event.add('tfg:steam_hatch_fluids', ['gtceu:radioactive_steam', 'gtceu:irradiated_steam', 'gtceu:dense_steam', 'tfg:warm_water', 'gtceu:distilled_water'])
+
 	event.add('tfc:any_water', 'tfg:semiheavy_ammoniacal_water')
 	event.add('tfc:hydrating', 'tfg:semiheavy_ammoniacal_water')
 	event.add('tfc:drinkables', 'tfg:semiheavy_ammoniacal_water')
