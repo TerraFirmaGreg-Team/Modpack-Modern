@@ -123,8 +123,24 @@ function registerTFGOverworldBlockTags(event) {
 	event.add('firmalife:butterfly_grass_mutants', 'tfc:plant/timothy_grass')
 	event.add('firmalife:butterfly_grass_mutants', 'tfg:plant/red_oat_grass')
 
-	event.add('tfg:unposter_growable', '#beneath:mushrooms')
-	event.add('tfg:unposter_growable', '#minecraft:flowers')
+	const plantTags = ['#tfc:plants', '#tfg:plants/beneath', '#tfg:moon_plants', '#tfg:mars_plants'];
+	plantTags.forEach(tag => {
+		const plants = Ingredient.of(tag).itemIds.toArray().map(String);
+		plants.forEach(plant => {
+			if (plant == 'tfg:plant/barnacles' || plant == 'tfg:plant/mussels' || plant == 'tfg:plant/starfish')
+				return;
+
+			var block = Block.getBlock(plant).defaultBlockState();
+			if (block.is('tfc:crops')) return;
+			if (block.is('tfc:wild_crops')) return;
+			if (block.is('tfc:berry_bushes')) return;
+			if (block.is('tfc:wild_fruits')) return;
+			if (block.is('tfc:krummholz')) return;
+			if (block.is('tfg:is_anemone')) return;
+
+			event.add('tfg:unposter_growable', plant);
+		})
+	})
 
 	event.add('tfc:kaolin_clay_replaceable', '#tfc:mud');
 
