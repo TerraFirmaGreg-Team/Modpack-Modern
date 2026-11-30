@@ -247,7 +247,7 @@ function registerTFGNuclearRecipes(event) {
 		.outputFluids(Fluid.of('gtceu:dense_steam', 160))
 		.outputFluids(Fluid.of('gtceu:formamide', 1))
 		.perTick(false)
-		.duration(20)
+		.duration(20*2)
 		.circuit(1)
 		.dimension('ad_astra:mars')
 
@@ -257,7 +257,7 @@ function registerTFGNuclearRecipes(event) {
 		.inputFluids(Fluid.of('gtceu:radioactive_steam', 160))
 		.outputFluids(Fluid.of('gtceu:dense_steam', 160))
 		.perTick(false)
-		.duration(20)
+		.duration(20*2)
 		.circuit(2)
 		.dimension('ad_astra:mars')
 
@@ -267,7 +267,7 @@ function registerTFGNuclearRecipes(event) {
 		.inputFluids(Fluid.of('gtceu:irradiated_steam', 320))
 		.outputFluids(Fluid.of('gtceu:dense_steam', 640))
 		.perTick(false)
-		.duration(20)
+		.duration(20*2)
 		.dimension('ad_astra:mars')
 
 	// Heat Exchanger for Energy
