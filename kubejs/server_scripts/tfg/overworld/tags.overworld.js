@@ -71,10 +71,12 @@ function registerTFGOverworldItemTags(event) {
 	event.add('minecraft:flowers', 'tfg:plant/ramunda')
 	event.add('minecraft:flowers', 'tfg:plant/yellow_saxifrage')
 
-	event.add('tfg:unposter_growable', ["#tfc:plants",
+	event.add('tfg:unposter_growable', [
+		"#tfc:plants",
         "#tfg:plants/beneath",
         "#tfg:moon_plants",
-        "#tfg:mars_plants"]);
+        "#tfg:mars_plants"
+	]);
 }
 
 function registerTFGOverworldBlockTags(event) {
@@ -128,10 +130,12 @@ function registerTFGOverworldBlockTags(event) {
 	event.add('firmalife:butterfly_grass_mutants', 'tfc:plant/timothy_grass')
 	event.add('firmalife:butterfly_grass_mutants', 'tfg:plant/red_oat_grass')
 
-	event.add('tfg:unposter_growable', ["#tfc:plants",
+	event.add('tfg:unposter_growable', [
+		"#tfc:plants",
         "#tfg:plants/beneath",
         "#tfg:moon_plants",
-        "#tfg:mars_plants"]);
+        "#tfg:mars_plants"
+	]);
 	event.add('tfg:unposter_blacklist', [
 		"#tfc:crops",
 		"#tfc:wild_crops",
