@@ -70,6 +70,11 @@ function registerTFGOverworldItemTags(event) {
 	event.add('minecraft:flowers', 'tfg:plant/ramirezella')
 	event.add('minecraft:flowers', 'tfg:plant/ramunda')
 	event.add('minecraft:flowers', 'tfg:plant/yellow_saxifrage')
+
+	event.add('tfg:unposter_growable', ["#tfc:plants",
+        "#tfg:plants/beneath",
+        "#tfg:moon_plants",
+        "#tfg:mars_plants"]);
 }
 
 function registerTFGOverworldBlockTags(event) {
@@ -123,24 +128,30 @@ function registerTFGOverworldBlockTags(event) {
 	event.add('firmalife:butterfly_grass_mutants', 'tfc:plant/timothy_grass')
 	event.add('firmalife:butterfly_grass_mutants', 'tfg:plant/red_oat_grass')
 
-	const plantTags = ['#tfc:plants', '#tfg:plants/beneath', '#tfg:moon_plants', '#tfg:mars_plants'];
-	plantTags.forEach(tag => {
-		const plants = Ingredient.of(tag).itemIds.toArray().map(String);
-		plants.forEach(plant => {
-			if (plant == 'tfg:plant/barnacles' || plant == 'tfg:plant/mussels' || plant == 'tfg:plant/starfish')
-				return;
-
-			var block = Block.getBlock(plant).defaultBlockState();
-			if (block.is('tfc:crops')) return;
-			if (block.is('tfc:wild_crops')) return;
-			if (block.is('tfc:berry_bushes')) return;
-			if (block.is('tfc:wild_fruits')) return;
-			if (block.is('tfc:krummholz')) return;
-			if (block.is('tfg:is_anemone')) return;
-
-			event.add('tfg:unposter_growable', plant);
-		})
-	})
+	event.add('tfg:unposter_growable', ["#tfc:plants",
+        "#tfg:plants/beneath",
+        "#tfg:moon_plants",
+        "#tfg:mars_plants"]);
+	event.add('tfg:unposter_blacklist', [
+		"#tfc:crops",
+		"#tfc:wild_crops",
+		"#tfc:berry_bushes",
+		"#tfc:wild_fruits",
+		"#tfg:is_anemone",
+		"tfg:plant/barnacles",
+        "tfg:plant/mussels",
+        "tfg:plant/starfish",
+        "tfc:plant/saguaro",
+        "tfc:plant/saguaro_fruit",
+		"firmalife:plant/basil",
+		"firmalife:plant/bay_laurel",
+		"firmalife:plant/cardamom",
+		"firmalife:plant/cilantro",
+		"firmalife:plant/cumin",
+		"firmalife:plant/oregano",
+		"firmalife:plant/pimento",
+		"firmalife:plant/vanilla",
+	]);
 
 	event.add('tfc:kaolin_clay_replaceable', '#tfc:mud');
 
