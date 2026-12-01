@@ -99,7 +99,7 @@
         },
         {
             "type": "patchouli:spotlight",
-            "item": "tfc:ceramic/ingot_mold{tank:{\"Amount\":100,\"FluidName\":\"gtceu:copper\"}}",
+            "item": "tfc:ceramic/ingot_mold{tank:{\"Amount\":144,\"FluidName\":\"gtceu:copper\"}}",
             "title": "Casting",
             "link_recipes": false,
             "text": "You will very likely run into scenarios where you produce tiny amounts of excess melted metal. It is recommended to pour it into an ingot mold and save for the next time you need to cast that metal. Trying to produce perfect 144mB ratios of alloys is not feasible or worth the effort until you reach steam-age processing."
