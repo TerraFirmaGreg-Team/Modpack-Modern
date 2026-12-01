@@ -5,6 +5,7 @@
 - Added braced wood girders and struts (#5369) @blackheart612
 - Added alloy smelter recipes for black bronze and bismuth bronze @Pyritie
 - Added a new EMI tab for the unposter (#5407) @Pyritie
+- Added a new EMI tab for the field guide @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
