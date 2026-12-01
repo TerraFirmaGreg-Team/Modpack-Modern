@@ -258,5 +258,10 @@
 			]
 		}
 	],
-	"read_by_default": true
+	"read_by_default": true,
+	"extra_recipe_mappings": {
+		"tfg:sniffer_wool": 6,
+		"tfg:wraptor_wool": 8,
+		"tfg:glacian_wool": 10
+	}
 }
