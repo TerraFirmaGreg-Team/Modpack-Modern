@@ -792,7 +792,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "AdvancedCoreInfo-forge-1.20.1-1.5.0.jar",
+                    "file_name": "AdvancedCoreInfo-forge-1.20.1-1.6.0.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -801,16 +801,16 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9208/458/AdvancedCoreInfo-forge-1.20.1-1.5.0.jar",
-                    "id": "9208458",
+                    "url": "https://edge.forgecdn.net/files/9817/90/AdvancedCoreInfo-forge-1.20.1-1.6.0.jar",
+                    "id": "9817090",
                     "parent_id": "1661923",
                     "hashes": {
-                        "sha1": "e5f2fc98333fe203b06ee089f9afe351c2667dab",
-                        "md5": "54617a4f720080acce2efad14b1a00ee"
+                        "sha1": "de52d91e78d17ca443170f3d454bb7710e835099",
+                        "md5": "3e8353c14d8303ac8c38e2992f76b094"
                     },
                     "required_dependencies": [],
-                    "size": 259912,
-                    "date_published": "2026-10-16T16:31:45.060Z"
+                    "size": 263939,
+                    "date_published": "2026-11-25T20:55:37.637Z"
                 }
             ]
         },
@@ -832,7 +832,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "AdvancedLootInfo-forge-1.20.1-2.5.0.jar",
+                    "file_name": "AdvancedLootInfo-forge-1.20.1-2.6.0.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -841,18 +841,18 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9208/463/AdvancedLootInfo-forge-1.20.1-2.5.0.jar",
-                    "id": "9208463",
+                    "url": "https://edge.forgecdn.net/files/9817/93/AdvancedLootInfo-forge-1.20.1-2.6.0.jar",
+                    "id": "9817093",
                     "parent_id": "1205426",
                     "hashes": {
-                        "sha1": "0d090579cfd1385e17823ddd4fac1829e9116706",
-                        "md5": "15aad8ef1453eb0923b526db10e9f4ab"
+                        "sha1": "bda582ac4ed71569e2f3c914c538b97ab5b31e47",
+                        "md5": "aaba0f28c065205ef6d32a16f717b67d"
                     },
                     "required_dependencies": [
                         "1661923"
                     ],
-                    "size": 677750,
-                    "date_published": "2026-10-16T16:31:53.360Z"
+                    "size": 710420,
+                    "date_published": "2026-11-25T20:55:45.223Z"
                 }
             ]
         },
@@ -2280,7 +2280,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cc_utf8_compat-1.1.0-beta.1.jar",
+                    "file_name": "cc_utf8_compat-1.1.1-beta.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2288,16 +2288,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9483/415/cc_utf8_compat-1.1.0-beta.1.jar",
-                    "id": "9483415",
+                    "url": "https://edge.forgecdn.net/files/9812/237/cc_utf8_compat-1.1.1-beta.1.jar",
+                    "id": "9812237",
                     "parent_id": "1581366",
                     "hashes": {
-                        "sha1": "ab13ddbb9beaca991cbc19f1671eccdf4238f29b",
-                        "md5": "5c048973d0fa198f4d5d8db9aa1e5251"
+                        "sha1": "0d76890d23f39ff45ebd9d58a38e065a88b5f1dd",
+                        "md5": "515f30d60f64326024f3e841ec3f9b0d"
                     },
                     "required_dependencies": [],
-                    "size": 91710,
-                    "date_published": "2026-11-06T23:34:51.373Z"
+                    "size": 91707,
+                    "date_published": "2026-11-25T16:41:22.277Z"
                 }
             ]
         },
@@ -2317,7 +2317,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cc-tweaked-1.20.1-forge-1.121.0.jar",
+                    "file_name": "cc-tweaked-1.20.1-forge-1.122.0.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2325,16 +2325,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/Qm9iIIEY/cc-tweaked-1.20.1-forge-1.121.0.jar",
-                    "id": "Qm9iIIEY",
+                    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/YFHKowXT/cc-tweaked-1.20.1-forge-1.122.0.jar",
+                    "id": "YFHKowXT",
                     "parent_id": "gu7yAYhd",
                     "hashes": {
-                        "sha512": "6ebe4c1e8e6165cb97f071a5a54acd942c234ae62d36330369fdae4bf720a93e99b84e833385f0f103e8fb03425ed20c9f9122411f0008e8ac9efa24b719522d",
-                        "sha1": "739e77a2b60d727d8dcf7874188edf683683329d"
+                        "sha512": "83912db6dc3041fde888757fdc6512942bef14c6afe7bcee1e5dba150552891dece466421d771c7d4d80f8ccdb592c88ce27bd0ed23f00e22eee3cc167c72706",
+                        "sha1": "eacd932578b1a482c23fc8bcc04c0140029f88b8"
                     },
                     "required_dependencies": [],
-                    "size": 3178213,
-                    "date_published": "2026-11-03T21:05:12.091480Z"
+                    "size": 3190132,
+                    "date_published": "2026-11-19T16:57:44.264079Z"
                 }
             ]
         },
@@ -4481,7 +4481,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "create_connected-1.2.3-mc1.20.1-all.jar",
+                    "file_name": "create_connected-1.2.4-mc1.20.1-all.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4490,22 +4490,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/6gnvaVkN/create_connected-1.2.3-mc1.20.1-all.jar",
-                    "id": "6gnvaVkN",
+                    "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar",
+                    "id": "WVKJEmNH",
                     "parent_id": "Vg5TIO6d",
                     "hashes": {
-                        "sha512": "eed01b0d7c96b023bf838208819f52d57606089ce6c1f0e824b212bb53b4e00e35d7d3c7066f125e541799b64c0766b526045ced59bb0dbdce9a7075ab3bdfce",
-                        "sha1": "98b4a41c452476496713df16ce4d52fc9f476508"
+                        "sha512": "81ff2aec14b0d1d988789e259504c378049efaf8ed1b68d2e5eb8cbd6c89456de6ada5a56fc25a363689b13c7d6ea72f976167b201b3288aabedef2e97e39a95",
+                        "sha1": "d3146ba73db1f28517e0f4eaf6cc277662322336"
                     },
                     "required_dependencies": [
                         "LNytGWDc"
                     ],
-                    "size": 6791072,
-                    "date_published": "2026-06-21T03:10:18.478531Z"
+                    "size": 6791080,
+                    "date_published": "2026-11-28T13:32:03.635681Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "create_connected-1.2.3-mc1.20.1-all.jar",
+                    "file_name": "create_connected-1.2.4-mc1.20.1-all.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -4514,18 +4514,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8290/615/create_connected-1.2.3-mc1.20.1-all.jar",
-                    "id": "8290615",
+                    "url": "https://edge.forgecdn.net/files/9869/508/create_connected-1.2.4-mc1.20.1-all.jar",
+                    "id": "9869508",
                     "parent_id": "947914",
                     "hashes": {
-                        "sha1": "98b4a41c452476496713df16ce4d52fc9f476508",
-                        "md5": "2f0ef6fcdf142102c0f2963361a94624"
+                        "sha1": "063c79dae9a12be3e6f1b5abee6e8b625b8b0f0d",
+                        "md5": "666ca4b8cd9119c0b81ef4c446f96dd1"
                     },
                     "required_dependencies": [
                         "328085"
                     ],
-                    "size": 6791072,
-                    "date_published": "2026-06-21T03:10:19.903Z"
+                    "size": 6791083,
+                    "date_published": "2026-11-28T13:45:50.103Z"
                 }
             ]
         },
@@ -8039,33 +8039,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "fowlplay-1.2.3+1.20.1-forge.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8578/733/fowlplay-1.2.3+1.20.1-forge.jar",
-                    "id": "8578733",
-                    "parent_id": "1246320",
-                    "hashes": {
-                        "sha1": "dcafd69f5199b73078213fff06786b08c5307a43",
-                        "md5": "9e33c161f4214777be83b98e5ec5a545"
-                    },
-                    "required_dependencies": [
-                        "419699",
-                        "661293",
-                        "667299"
-                    ],
-                    "size": 3299170,
-                    "date_published": "2026-08-04T22:13:37.913Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "fowlplay-1.2.3+1.20.1-forge.jar",
+                    "file_name": "fowlplay-1.2.4+1.20.1-forge.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8073,20 +8048,45 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/WpXfePbg/versions/R0J5mu1D/fowlplay-1.2.3+1.20.1-forge.jar",
-                    "id": "R0J5mu1D",
+                    "url": "https://cdn.modrinth.com/data/WpXfePbg/versions/IPhUUVmH/fowlplay-1.2.4+1.20.1-forge.jar",
+                    "id": "IPhUUVmH",
                     "parent_id": "WpXfePbg",
                     "hashes": {
-                        "sha512": "dfb5b1f2cfc7412e0e4c36e5e7802fb1730d97123d0f4337951217a071ed72cccc3fcf73172a8ef0dcc35254c5bcf61cd27e92ef036a146dcee3149b566b3498",
-                        "sha1": "dcafd69f5199b73078213fff06786b08c5307a43"
+                        "sha512": "33fd71fcee740b05dbc7c2a697ef286ea883f39bf1c1300b787f5b34598d85d6dfa5ef6aa7c77881f5ed4129af60b2aac99e84726e7cddf25acd015c2480d5f6",
+                        "sha1": "e6167e2e3e2ee01542ef3f1bac52561b0b7aa3f4"
                     },
                     "required_dependencies": [
-                        "1eAoo2KR",
                         "PuyPazRT",
+                        "1eAoo2KR",
                         "lhGA9TYQ"
                     ],
-                    "size": 3299170,
-                    "date_published": "2026-08-04T22:13:38.152843Z"
+                    "size": 3297468,
+                    "date_published": "2026-11-24T19:29:33.661689Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "fowlplay-1.2.4-1.20.1-forge.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9797/328/fowlplay-1.2.4-1.20.1-forge.jar",
+                    "id": "9797328",
+                    "parent_id": "1246320",
+                    "hashes": {
+                        "sha1": "e6167e2e3e2ee01542ef3f1bac52561b0b7aa3f4",
+                        "md5": "28a22d220cdbfa7095e62c04c23b7ddc"
+                    },
+                    "required_dependencies": [
+                        "667299",
+                        "661293",
+                        "419699"
+                    ],
+                    "size": 3297468,
+                    "date_published": "2026-11-24T19:29:32.913Z"
                 }
             ]
         },
@@ -9833,7 +9833,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "iris_shader_folder-1.4.3-forge.jar",
+                    "file_name": "iris_shader_folder-1.4.4-forge.jar",
                     "mc_versions": [
                         "1.16",
                         "1.16.1",
@@ -9863,22 +9863,22 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yv6sGJzN/versions/BZqieWsQ/iris_shader_folder-1.4.3-forge.jar",
-                    "id": "BZqieWsQ",
+                    "url": "https://cdn.modrinth.com/data/yv6sGJzN/versions/rlxSyUiw/iris_shader_folder-1.4.4-forge.jar",
+                    "id": "rlxSyUiw",
                     "parent_id": "yv6sGJzN",
                     "hashes": {
-                        "sha512": "825ac98c1d32a5897995f558c752b98e6a12c78cd0549cd5eec77083865686831443c18009d9db7aeb89cb3298c4fa4fdd463b4a47929f328d118959ff3efc71",
-                        "sha1": "3f5e51fa29f3c06670f4435ec7afa7a509a07c43"
+                        "sha512": "e8dda376433744e88ff3e367386456fbef6036845f75a0bc44851d1ed5b31febb9d1c277e55b56fc89efe2fce0d266f2dd67bf5ec4a7386002ecff06a6303ac4",
+                        "sha1": "7774a3dc4224ba554da9f2a9a7b54dc720c6be8a"
                     },
                     "required_dependencies": [
                         "GchcoXML"
                     ],
-                    "size": 216136,
-                    "date_published": "2026-10-15T18:03:20.121650Z"
+                    "size": 850146,
+                    "date_published": "2026-11-27T12:13:00.566715Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "iris_shader_folder-1.4.3-forge.jar",
+                    "file_name": "iris_shader_folder-1.4.4-forge.jar",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.5",
@@ -9892,18 +9892,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9195/479/iris_shader_folder-1.4.3-forge.jar",
-                    "id": "9195479",
+                    "url": "https://edge.forgecdn.net/files/9846/98/iris_shader_folder-1.4.4-forge.jar",
+                    "id": "9846098",
                     "parent_id": "1351246",
                     "hashes": {
-                        "sha1": "3f5e51fa29f3c06670f4435ec7afa7a509a07c43",
-                        "md5": "8fc4955b19d80345f1ce2be288e1d305"
+                        "sha1": "7774a3dc4224ba554da9f2a9a7b54dc720c6be8a",
+                        "md5": "c23b8d627fbe3bd3805bc5223d49ffe2"
                     },
                     "required_dependencies": [
                         "581495"
                     ],
-                    "size": 216136,
-                    "date_published": "2026-10-15T18:03:20.440Z"
+                    "size": 850146,
+                    "date_published": "2026-11-27T12:13:00.940Z"
                 }
             ]
         },
@@ -14711,7 +14711,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.41.2500.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -14720,20 +14720,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/L8fVW8QC/sophisticatedcore-1.20.1-1.5.41.2500.jar",
-                    "id": "L8fVW8QC",
+                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/XmhNqSlD/sophisticatedcore-1.20.1-1.5.42.2509.jar",
+                    "id": "XmhNqSlD",
                     "parent_id": "nmoqTijg",
                     "hashes": {
-                        "sha512": "254ce92416660d62189abdff74a7d758a00a844b7728c24951b7ff8d48b284fb0e29613e1e82b15799e14ba7d2faf12ff8f6764d791e6086293e3ee81a6d4984",
-                        "sha1": "c55b727cfcc64781fb5a9ba82b6e2d96c3e61cc5"
+                        "sha512": "cb24fc04bd6294c27e07881b0882944efaf10b7f1dd7f71dd235cb5fd8416e874d4234dec73c0bfe1578c41da1393d60af88d2b8997127784eed26d5a3fe9486",
+                        "sha1": "6edc8208e2b888d5b77e1782bf2fe63d5001f36c"
                     },
                     "required_dependencies": [],
-                    "size": 1786223,
-                    "date_published": "2026-11-25T08:19:29.067139Z"
+                    "size": 1786642,
+                    "date_published": "2026-11-29T13:09:47.196200Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.41.2500.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.42.2509.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -14742,16 +14742,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9806/985/sophisticatedcore-1.20.1-1.5.41.2500.jar",
-                    "id": "9806985",
+                    "url": "https://edge.forgecdn.net/files/9893/429/sophisticatedcore-1.20.1-1.5.42.2509.jar",
+                    "id": "9893429",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6",
-                        "md5": "33c2a0745c24476c398b0a0a5339f228"
+                        "sha1": "9e7eff323116c0fe976f929a0397a7836cb50120",
+                        "md5": "f997f044e7725702e708b80d1fcd2d54"
                     },
                     "required_dependencies": [],
-                    "size": 1786223,
-                    "date_published": "2026-11-25T08:16:36.953Z"
+                    "size": 1786642,
+                    "date_published": "2026-11-29T13:08:07.370Z"
                 }
             ]
         },

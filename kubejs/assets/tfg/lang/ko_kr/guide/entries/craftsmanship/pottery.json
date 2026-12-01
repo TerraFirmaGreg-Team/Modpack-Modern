@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.text": "$(thing)점토$()는 굉장히 유용한 균형 잡힌 재료로, 도자기를 만드는 데 쓰일 수 있습니다. 점토를 처음으로 찾는 것은 쉬운 일이 아닐 수 있습니다. 점토는 일반적으로 잔디에 가려져 있지만, 다음의 장소에서 주로 발견됩니다. $(l:the_world/climate#rainfall)연 강수량$()이 175mm 이상인 곳에서는 점토를 어디서나 찾을 수 있지만, 보통 특정 $(thing)식물이$() 점토의 위치를 나타냅니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "§l점토 표지 식물",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.3.text": "$(thing)개고사리$(), $(thing)칸나$(), $(thing)미역취$(), $(thing)팜파스풀$(), $(thing)러시안세이지$(), 그리고 $(thing)물칸나$()는 모두 근처에 점토가 있다는 것을 의미할 수도 있습니다. 점토는 보통 강이나 호수, 연못 등 물 근처에서 발견됩니다.$(br2)돌멩이와 같이, 점토는 쳐서 새로운 아이템을 만들 수 있습니다. 점토를 치기 위해서는 5개의 점토가 필요합니다. 돌멩이와는 달리, 만약 실수한다면 창을 닫았다 열어서 다시 처음으로 돌아갈 수 있습니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.vessel.title": "§l작은 항아리",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.jug.title": "§l주전자",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold.title": "§l금형"
+}

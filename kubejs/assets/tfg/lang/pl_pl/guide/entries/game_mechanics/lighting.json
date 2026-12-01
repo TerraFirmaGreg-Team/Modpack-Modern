@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.name": "Źródła światła",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.index.text": "$(li)$(bold)$(l:game_mechanics/lighting#torches)Pochodnie$()$(li)$(bold)$(l:game_mechanics/lighting#candles)Świece$()$(li)$(bold)$(l:game_mechanics/lighting#jack_o_lanterns)Latarnie dyniowe$()$(li)$(bold)$(l:game_mechanics/lighting#lamps)Lampy$()$(li)$(bold)$(l:game_mechanics/lighting#portable_light)Przenośne oświetlenie$()$(li)$(bold)$(l:game_mechanics/lighting#permanent_light)Stałe oświetlenie$()",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.intro.title": "Wprowadzenie",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.torches.title": "Pochodnie",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.3.text": "Możesz rzucić pochodnie na stertę pni lub $(l:craftsmanship/pit_kiln)piece ziemne$(), aby je podpalić.",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.candles.title": "Świece",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.5.text": "Świece mogą być $(thing)zabarwione$() na wszystkie 16 kolorów!",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.jack_o_lanterns.title": "Latarnie dyniowe",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.7.text": "Do wyboru jest wiele ciekawych wzorów latarni dyniowych!",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.lamps.title": "Lampy",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.9.text": "Lampy można zawieszać pod blokami. Szczególnie dobrze nadają się do tego $(thing)łańcuchy$() i $(thing)rury$().",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.portable_light.title": "Przenośne oświetlenie",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.permanent_light.title": "Stałe oświetlenie",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.relations.title": "Czytaj dalej"
+}

@@ -1,0 +1,21 @@
+{
+    "guide.tfg.field_guide.entries.logistics.roads.pages.15.text": "$(thing)生コンクリート$()が完成したら、バケツで掬って$(thing)路盤$()の上に流し込むと、周囲のブロックにも広がっていきます。\nコンクリートは1日で固まりますが、それまでは動物やプレイヤーが上を歩いてしまわないよう注意が必要です。固まる前に踏まれると、足跡が残り表面がデコボコになってしまうため、速度ボーナスが得られなくなります。\nできてしまった足跡は、固まる前であれば$(thing)マトック$()で平らに整えることができます。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.control_joints.title": "目地",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.faux_sett_road.title": "舗石風の道",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.24.text": "コンクリートの道の施工とは異なり、アスファルト道路の舗設には収縮目地を必要とせず、ひび割れたり、硬化前に上を歩くことで足跡が付いたりなどもしません。$(br2)$(thing)ただし、熱いアスファルト$()を扱う際は注意してください――触れると火傷しますよ。安全のために耐火装備の着用を推奨します。なお、アスファルト道路を破壊すると、ブロックとしてではなく$(thing)アスファルトの瓦礫$() としてドロップします。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.tar_chunk.text": "アスファルトの原材料は石油です。$(thing)原油$()、$(thing)原料油$()、$(thing)重油$() などを$(thing)液体成型機$()で固化して$(thing)タール$()ブロックを作り、その後 $(thing)抽出機$()で$(thing)タールの塊$()に加工しましょう。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.asphalt_mix.text": "$(thing)ミキサー$()でタールの塊と$(thing)石の粉$()を混ぜることで、$(thing)アスファルト結合材$()を作成できます。なお、$(thing)ギルソナイトの粉$()を加えると、結合材の生産量が増加します。$(br)その後、結合材を砂、石の粉、そして$(thing)砕石路盤材$()と混ぜ合わせることで、液体状の$(thing)アスファルト混合物$()を作成できます。$(br)ドラムやタンクに保管しておくと、運搬や舗設などの管理がしやすいです。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.pouring_asphalt.title": "アスファルトの舗設",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.hot_asphalt.title": "熱いアスファルト",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.30.text": "$(thing)アスファルト道路$()は、$(thing)マトック$()または石切台を使用して、$(thing)アスファルト道路のハーフブロック$()および$(thing)アスファルト道路の階段$()にすることができます。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.road_marking_stencils.title": "路面標示ステンシル",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.removing_markings.title": "路面標示の消去",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.removing_markings.text": "路面標示を消したい場合は、アスファルト道路に$(thing)溶媒のスプレー缶$()を使用すると、その場所の標示を消去できます。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.title": "破壊と再生",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.text": "アスファルト道路、その階段とハーフブロック、もしくは熱いアスファルトを破壊すると、$(thing)アスファルトの瓦礫$()としてドロップします。瓦礫を$(thing)抽出機$()で処理すると、少量のアスファルト混合物を回収できます。",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "幅調整スライダー",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.variable_width_path.title": "道幅の変化",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.randomizer_button.title": "ランダムモード",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.random_material_path.title": "ランダムモードで舗装された道",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.relations.title": "関連項目"
+}

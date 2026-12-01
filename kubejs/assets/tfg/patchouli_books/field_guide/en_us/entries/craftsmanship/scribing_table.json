@@ -1,11 +1,11 @@
 {
-    "name": "Scribing Table",
+    "name": "guide.tfg.field_guide.entries.craftsmanship.scribing_table.name",
     "category": "tfg:craftsmanship",
     "icon": "tfc:wood/scribing_table/oak",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "The $(thing)Scribing Table$() is used to rename items. It requires $(thing)Black Dye$() to rename items, which can be supplied as the traditional dye item or as a bucket of dye fluid."
+            "text": "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.0.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -23,7 +23,7 @@
                 }
             },
             "name": "",
-            "text": "The scribing table.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.1.text",
             "enable_visualize": false
         },
         {
@@ -31,12 +31,12 @@
             "images": [
                 "tfc:textures/gui/book/gui/scribing.png"
             ],
-            "text": "The scribing screen takes text entry at the top, an input on the left, a dye in the center. The output is taken from the right slot.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.2.text",
             "border": false
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:craftsmanship/anvils",

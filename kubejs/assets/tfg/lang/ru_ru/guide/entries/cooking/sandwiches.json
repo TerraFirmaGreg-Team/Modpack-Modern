@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "Готовка бутерброда",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "$(thing) Бутерброды$() — это блюдо, позволяющее сочетать два предмета $(thing)$(n)$(t:Bread, Flat Bread, or Bread Slice)хлеба$() и три $(n)$(thing)$(t:tfc:#usable_in_sandwich)ингредиента для сэндвича$().$(br2)Ингредиенты для сэндвича не должны быть испорченными. Однако после приготовления сэндвич считается свежим, и его порча начинается так же, как у только что приготовленной еды.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "Бутерброд ",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "Сэндвичи — это блюда с изменяемым составом. Использованные ингредиенты определяют содержащиеся в них $(l:cooking/food_and_water#nutrients)Нутриенты $().$(br2) $(t:§70.8§r§l∑§r§7Ingredients §r+ §70.5§r§l∑§r§7Bread§r) Чтобы рассчитать пищевую ценность, сложи показатели питательности всех ингредиентов и умножь полученную сумму на 0,8. Для хлеба используется множитель 0,5$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "Бутерброд с джемом.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "Сэндвичи с джемом — это также блюда с изменяемым составом, для которых используется тот же расчёт пищевой ценности, что и для обычных сэндвичей.$(br)При создании сэндвича с джемом остаётся пустая банка.$(br2)Джем можно сочетать только с $(thing)приготовленными мясом и рыбой$() или $(thing)сыром$(), чтобы приготовить сэндвич с джемом.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "Читать далее"
+}

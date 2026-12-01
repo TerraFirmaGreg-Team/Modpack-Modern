@@ -1,10 +1,12 @@
 {
     "tfg.creative_tab.tfg": "TerraFirmaGreg",
+
     "tfg.disabled_portal": "Portal magic seems to be blocked by an unknown force, try reaching another dimension by going down or up",
 
     "curios.identifier.face": "Face",
 
     "gtceu.medical_condition.radioactive": "§4Radioactive",
+
     "symptom.tfg.glowing": "Glowing",
 
     "tfg.greate.uls_limit": "§432§r (§8ULS§r)",
@@ -12,6 +14,7 @@
     "tfg.greate.ms_limit": "§f512§r (§bMS§r)",
     "tfg.greate.hs_limit": "§f2048§r (§6HS§r)",
     "tfg.greate.es_limit": "§f8192§r (§5ES§r)",
+
     "tfg.greate.windmill_hint_1": "Windmills are affected by relative",
     "tfg.greate.windmill_hint_2": "elevation and the amount of empty",
     "tfg.greate.windmill_hint_3": "space around them.",
@@ -70,8 +73,6 @@
 
     "tfg.hangglider.disabled_dimension": "You can't use a hang glider here!",
 
-    "emi.category.tfg.artisan_table": "Artisan Table",
-
     "tfg.machine.food_refrigerator_power_usage": "§7Consumes§r %s EU/t §7while active to keep your food fresh.§r",
 
     "tfg.nuclear.average_heat.text": "Heat: From %s to %s",
@@ -102,20 +103,17 @@
     "tfg.multiblock.large_boiler.max_temperature": "Max Pressure: %sPU, Steam Production: %s/t",
     "tfg.multiblock.large_boiler.temperature.tooltip": "Scale with Steam output, 1 PU = 1 mB of Steam",
     "tfg.multiblock.large_boiler.mode": "Boiler Mode: ",
+
     "tfg.recipe_type.large_boiler": "Standard",
     "tfg.recipe_type.super_boiler": "Advanced",
-
-    "fluid.tag.tfg.water_boiler_t2": "Distilled Water",
 
     "tfg.multiblock.turbine.obstructed": "Your turbine is obstructed, check under and inside the chimney that there is nothing blocking it",
 
     "tfg.clientmessage.spatialioblocked.claimedchunks": "Spatial IO blocked: Region contains chunks claimed by another team",
-
     "tfg.clientmessage.nether_contraption_created": "§cThe Beneath is §~hot!§c Contraptions with Mechanical Drills will not mine ores below Y=%s.",
     "tfg.clientmessage.hot_planet_contraption_created": "§cThis planet is §~hot!§c Contraptions with Mechanical Drills will not mine ores here.",
     "tfg.clientmessage.nether_miner_placed": "§cThe Beneath is §~hot!§c Single-block miners will not work below Y=%s.",
     "tfg.clientmessage.hot_planet_miner_placed": "§cThis planet is §~hot!§c Single-block miners will not work here.",
-
     "tfg.clientmessage.welcome.1": "§oWelcome to §l§dTerraFirma§7Greg§r§o!",
     "tfg.clientmessage.welcome.2": "§oCheck out our %1$s§o for our Wiki, and offline versions of the %2$s§o %3$s§o and %4$s",
     "tfg.clientmessage.welcome.3": "Click to open the link in your browser",
@@ -154,14 +152,18 @@
     "tfg.machine.oxygen_distributor.status.chunk_unloaded": "Room unloaded",
     "tfg.machine.oxygen_distributor.find_leak": "Trace leak",
     "tfg.machine.oxygen_distributor.fill_suit": "Refill suit oxygen",
+
     "tfg.machine.unformed": "Machine not formed",
+
     "tfg.machine.heat_pump.status.blocked": "Exhaust trapped - the Exhaust Vent should be facing an open space",
     "tfg.machine.heat_pump.temperature": "Temperature (°C):",
     "tfg.machine.heat_pump.temperature.tooltip": "Target temperature",
+
     "tfg.machine.rotor_vent.no_rotor": "Missing Turbine Rotor in the Exhaust Vent",
     "tfg.multiblock.pattern.heat_pump.front_vent": "Front Vent: must open onto the sealed room to heat",
     "tfg.multiblock.pattern.heat_pump.back_vent": "Exhaust Rotor Holder: requires a Turbine Rotor and must open onto an unsealed space",
     "tfg.multiblock.pattern.rotor_vent": "Exhaust Rotor Holder: requires a Turbine Rotor",
+
     "tfg.machine.higgs_emitter.radius": "Radius: %s",
     "tfg.machine.higgs_emitter.gravity": "Gravity (m/s²):",
     "tfg.machine.higgs_emitter.gravity.tooltip": "Target gravity in m/s² (Earth = %s)",
@@ -188,7 +190,6 @@
     "tfg.recipe.me_assembler.budding_hint": "Faster with better Budding",
 
     "tfg.machine.budding_missing": "No Budding Certus detected",
-
     "tfg.machine.budding_charger.max": "Exquisite Buds Reached",
     "tfg.machine.budding_charger.progress": "Charge Progess: %s",
     "tfg.machine.budding_charger.tier_too_low": "You need to run a better recipe to continue to upgrade",
@@ -202,6 +203,7 @@
     "tfg.budding_tier.4": "Exquisite Budding Certus",
 
     "key.tfg.spray_can_menu": "Open Spray Can Menu",
+
     "key.categories.tfg": "TerraFirmaGreg",
 
     "behaviour.paintspray.chameleon.status.color": "§7Mode: §f%s",
@@ -218,7 +220,6 @@
     "tfg.wireless_charger.mode.0": "§eMode: Super Charged - Fast Charge §7(§f%s§7 block radius, 4A)",
     "tfg.wireless_charger.mode.1": "§eMode: Long Range - Slow Charge§7(§f%s§7 block radius, 1A)",
 
-    "tfg.field_guide.name": "Field Guide",
     "tfg.field_guide.read_me": "§8§oRead Me! ☺§r",
 
     "death.attack.tfg.hypoxia": "%1$s experienced hypoxia",

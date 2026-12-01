@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.intro.text": "すべてのアイテムには$(thing)大きさ⇲$()と$(thing)重さ⚖$()があります。アイテムの大きさと重量は、マウスカーソルを重ねると表示される$(thing)ツールチップ$()に情報があります。",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.size.title": "大きさ ⇲",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.text": "重量によってアイテムの最大スタックサイズが決まります。$(br)$(li)$(thing)とても軽い$(): 64$(li)$(thing)軽い$(): 32$(li)$(thing)普通$(): 16$(li)$(thing)重い$(): 4$(li)$(thing)とても重い$(): 1$(br2)ほとんどのアイテムは$(thing)とても軽い$()です。ブロックは主に$(thing)普通$()です。",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.title": "重さ ⚖",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.title": "重量超過",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.text": "$(thing)重量超過$()は、$(thing)巨大$()と$(thing)とても重い$()の両方のアイテムを運ぶときに発生します。$(thing)巨大で非常に重い$()アイテムを1つだけ運ぶと、疲れ果てて満腹度の減りが早くなります。2つ以上持ち歩くと$(thing)重量超過$()ステータス効果が発生し、動きが非常に遅くなります。",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.relations.title": "関連項目"
+}

@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.cooking.jam.name": "Wytwarzanie dżemu",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.index.text": "$(li)$(bold)$(l:cooking/jam#jarring_station)Stacja do napełniania słoików$()$(li)$(bold)$(l:cooking/jam#shelves)Półki na słoiki$()$(li)$(bold)$(l:cooking/jam#jarbnets)Szafki na słoiki$()",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.title": "Napełnianie słoików dżemem",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.title": "Automatyzacja dżemu",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.title": "Otwieranie słoików",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.text": "Aby użyć słoika w przepisach, najpierw otwórz go w stole rzemieślniczym. Wieczka nie można odzyskać. Zawartość otwartego słoika zachowuje świeżość tylko przez kilka dni!",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.title": "Półki na słoiki",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.title": "Szafki na słoiki",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.relations.title": "Czytaj dalej"
+}
