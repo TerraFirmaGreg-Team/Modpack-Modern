@@ -1,0 +1,6 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pit.text": "$(thing)숯 구덩이$()는 $(thing)숯$()을 얻기 위한 방법입니다. 숯 구덩이는 $(thing)원목 더미$()로 만들어집니다. 원목 더미를 설치하려면 $(thing)원목$()을 든 상태로 $(item)$(k:key.sneak)$() 키를 누르고 $(item)$(k:key.use)$()을 누르면 됩니다. 원목을 든 상태로 $(item)$(k:key.use)$()을 누르면 나무를 더 추가할 수 있으며 다른 아이템을 든 상태로 누르면 인터페이스를 열 수 있습니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.name": "원목 더미",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.text": "원목 더미를 설치하기 위해서는 바로 아래에 단단한 블록이 필요합니다. 이들은 또한 굉장히 잘 불탑니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.4.text": "숯 구덩이 제작 순서의 예시."
+}

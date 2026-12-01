@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_equipment.name": "火星裝備",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.0.text": "$(li)$(bold)近戰武器$()$(li2)$(l:mars/mars_equipment#nano_saber)奈米劍$()$(li)$(bold)$(l:mars/mars_equipment#ev_guns)槍械$()$(li2)$(l:mars/mars_equipment#cannon)肩射式野戰炮$()$(li2)$(l:mars/mars_equipment#rifles)進階步槍$()$(li2)$(l:mars/mars_equipment#grenades)榴彈發射器$()$(li2)$(l:mars/mars_equipment#shotguns)進階霰彈槍$()$(li2)$(l:mars/mars_equipment#pistols)進階手槍與衝鋒槍$()$(li)$(bold)護甲$()$(li2)$(l:mars/mars_equipment#space_suit)鎢鋼太空服$()$(li)$(bold)盾牌$()$(li2)$(l:mars/mars_equipment#reinforced_shield)強化盾牌$()$(li2)$(l:mars/mars_equipment#corrupted_shield)腐化盾牌$()$(li2)$(l:mars/mars_equipment#ricoshield)跳彈盾$()",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.nano_saber.text": "$(item)奈米劍$()是強大的近戰武器，在 $(5)EV$() 後期就能解鎖。只要按 $(item)$(k:key.sneak) + $(k:key.use)$() 就能啟動$(thing)嗡嗡嗡模式$()。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ev_guns.text": "$(item)賽特斯機械$()用來製作 $(5)EV$() 級槍械。許多這類武器使用的彈藥都需要賽特斯石英。月球上有大型的賽特斯石英礦脈，你也可以透過$(l:the_moon/moon_biomes#harvester)月球風化土$()建立無限供應。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.title": "肩射式野戰炮",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.text": "想扛著坦克炮到處走嗎？這把槍又慢又重，但威力驚人。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.title": "進階步槍",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.text": "如果不知道該選什麼，這些是性能均衡的好武器。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.title": "榴彈發射器",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.text": "如果你常常要同時對付一大群敵人，這可能就是你的救星。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.title": "進階霰彈槍",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.text": "非常適合轟炸近距離目標。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.title": "進階手槍與衝鋒槍",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.text": "想要射得快嗎？這些槍最適合你。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.title": "鎢鋼太空服",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.text": "有了這套新的太空服，太空中$(b)最冷$()和$(c)最熱$()的環境你都能撐過去！一踏上$(6)金星$()和$(5)水星$()，沒有它你就會立刻燒起來。$(br)額外好處是，它還提供更多護甲和氧氣容量！",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.reinforced_shield.text": "$(item)強化盾牌$()會對攻擊者造成反傷，就像原版 Minecraft 的荊棘附魔。它的製作材料可以從$(l:mars/mars_fauna#cruncher)巨嘴獸$()和$(l:mars/mars_fauna#eater)吞噬獸$()身上取得。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.corrupted_shield.text": "$(item)腐化盾牌$()會隨機傳送攻擊者，可以讓牠們遠離你……但也可能把牠們傳送到你背後。牙齒可以從火星地底的$(l:mars/mars_fauna#endermen)洞穴終界使者$()身上取得。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ricoshield.text": "$(item)跳彈盾$()會吸收一定量的傷害，然後釋放衝擊波，傷害附近的其他生物。$(item)動能核心$()是火星洞穴中$(l:mars/mars_fauna#quake)敵對魔像$()的稀有掉落物。",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.relations.title": "延伸閱讀"
+}

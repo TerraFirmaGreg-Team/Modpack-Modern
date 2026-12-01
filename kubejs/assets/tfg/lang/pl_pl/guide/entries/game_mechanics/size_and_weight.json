@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.name": "Rozmiar i waga",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.intro.text": "Każdy przedmiot ma $(thing)rozmiar ⇲$() i $(thing)wagę ⚖$(). Rozmiar i waga przedmiotu są widoczne w $(thing)podpowiedzi$(), która pojawia się po najechaniu na niego myszą.",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.size.title": "Rozmiar ⇲",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.title": "Waga ⚖",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.title": "Przeciążenie",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.relations.title": "Czytaj dalej"
+}

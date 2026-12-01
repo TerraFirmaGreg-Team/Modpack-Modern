@@ -1,0 +1,18 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.name": "Narzędzia budowlane",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.trowel.title": "Kielnia",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.title": "Dostosowywalne bloki",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.text": "$(tfg_short) zawiera kilka modów dodających bloki o konfigurowalnym wyglądzie, które pozwalają tworzyć niezwykle szczegółowe budowle.$(br2)",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.copycats.title": "Naśladowcy",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wands.title": "Różdżki konstrukcyjne",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wand_upgrades.title": "Ulepszenia różdżek",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wand_upgrades.text": "Są też ulepszenia różdżek, które dają jeszcze więcej funkcji.$(br2)Różdżki mają wytrzymałość, ale można je naprawiać $(item)zestawami naprawczymi$().",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.schematicannon.text": "$(item)Schematoarmata$() to automatyczna maszyna budowlana, która umieszcza bloki zgodnie z wybranym schematem. Możesz jej używać do przenoszenia budowli utworzonych w świecie w trybie kreatywnym albo do kopiowania i wklejania fragmentów swoich konstrukcji.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.terminals.title": "Terminale GregTech",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.gadgets.title": "Gadżety do budowania",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.gadgets.text": "Odblokowywane na poziomie $(5)EN$(), $(thing)gadżety do budowania$() to potężne narzędzia, które pozwalają wycinać, kopiować i wklejać budowle oraz wykonywać duże prace budowlane.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.another_book.title": "Kolejna książka",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.another_book.text": "Building Gadgets ma swój własny $(thing)poradnik$(). Możesz go stworzyć w ten sposób.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.relations.title": "Czytaj dalej"
+}

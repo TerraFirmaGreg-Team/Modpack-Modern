@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.logistics.roads.pages.index.title": "Каталог",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.15.text": "После того, как $(thing)Влажный бетон$() будет замешан, его можно собрать в ведро и поместить на $(thing)Основание покрытия$(), где он растечется по соседним блокам. Бетон затвердеет через день, и до его затвердевания необходимо следить за тем, чтобы никакие существа не ходили по влажному бетону, так как это создаст неровную поверхность, не дающую бонуса к скорости. Следы можно разгладить с помощью $(thing)Кайло$().",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.control_joints.title": "Контрольные соединения",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.faux_sett_road.title": "Фокс Сетт Роуд",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.24.text": "В отличие от бетонных дорог, асфальт не требует жёсткого контроля при заливке, он не покроется трещинами и повредится, если наступить на него до застывания. $(br2)Но будь осторожен при работе с $(thing)Горячим асфальтом$(), если ты наступишь на него, ты получишь урон. Поэтому носи защитное снаряжение при работе с ним. Важно, при ломании асфальта тебе выпадет $(thing)Кусок асфальта$() заместо полноценного блока дороги.",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.tar_chunk.text": "Основным сырьём для асфальта является нефть. Затвердейте $(thing)Нефть$(), $(thing)Лёгкую нефть$(), $(thing)Тяжёлую нефть$() и т.д. в $(thing)Жидкостном отвердителе$() для получения соответствующих $(thing)Смоляных$() блоков, затем обработайте их в $(thing)Экстракторе$(), чтобы получить $(thing)Кусок смолы$().",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.asphalt_mix.text": "Смешай кусок смолы и $(thing)Каменную пыль$() в $(thing)Миксере$() для создания $(thing)Асфальтного наполнителя$(). Добавь $(thing)Пыль гильсонита$() для увеличения количества наполнителя.$(br)Затем смешай наполнитель с песком, каменной пылью и $(thing)Дроблёным основанием покрытия$() для получения жидкой $(thing)Асфальтной смеси$().$(br)Храни её в резервуарах для быстрой транспортировки и заливки.",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.pouring_asphalt.title": "Заливаем асфальт",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.hot_asphalt.title": "Горячий асфальт",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.30.text": "$(thing)Асфальтная дорога$() может быть превращена в  $(thing)Плиту из асфальтной дороги$() и $(thing)Ступеньки из асфальтной дороги$(), для этого используй режимы обработки блоков$(thing)Кайлом$() или камнерез.",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.road_marking_stencils.title": "Трафареты для разметки",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.removing_markings.title": "Удаление разметки",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.removing_markings.text": "Используй $(thing)Аэрозоль (Растворитель)$() на асфальтной дороге для удаления разметки.",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.title": "Поломки и переработка",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.text": "При поломке любого вида из асфальта, вместо обычного блока, тебе выпадет $(thing)Асфальтовый щебень$().\nТы можешь переработать его в небольшое количество асфальтной смеси используя $(thing)Экстрактор$()",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "Ползунок регулировки ширины",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.variable_width_path.title": "Переменная ширина дороги",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.randomizer_button.title": "Кнопка случайного выбор",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.random_material_path.title": "Дорожка из случайных материалов",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.relations.title": "Читать далее"
+}

@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.name": "ノミ",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.0.text": "ノミは、ハーフブロックや階段など、他のブロックの装飾を作成するためのツールです。彫刻を始めるには、$(thing)ノミ$()と$(thing)ハンマー$()が必要です。ノミは金属を鋳造するか、$(l:craftsmanship/anvils)金床$()で鍛造して入手できます。彫刻を行うには右手にノミを、左手にハンマーを持ち、ワールド内のブロックをターゲットにします。",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.1.text": "視点を合わせたブロックが彫刻できる場合は、選択した$(thing)モード$()に基づいて、見ているブロックに$(c)赤い輪郭$()が表示されます。$(br2)ノミには3つのモードがあり、$(thing)ハーフブロック$()、$(thing)階段$()、$(thing)滑らかにする$()モードを$(item)$(k:tfc.key.cycle_chisel_mode)$()を使用して切り替えられます。現在選択しているモードがホットバーの横に表示されます。",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.2.text": "$(item)$(k:key.use)$()を押して、ブロックを赤で強調表示された形状に変換します。ハーフブロックを彫刻した場合、もう一つハーフブロックが飛び出て、それを回収することができます。プレイヤーとマウスの向きを変更すると、彫刻されたブロックの向きが変わります。彫刻されたブロックの方向は、自分でその方向に配置した場合と同じになります。",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.3.text": "$(bold)チュートリアル・スライドショー：$() $(thing)未加工の石灰岩$() ブロックで使用できる3つのチゼルモード。",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.4.text": "ノミは、大量の材料をすばやく作成するために、クラフトレシピでも使用できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.relations.title": "関連項目"
+}

@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.scribing_table.name": "书写桌",
+    "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.0.text": "$(thing)书写桌$()用于重命名物品。重命名需要消耗$(thing)黑色染料$()，既可以是传统的染料物品，也可以是一桶染料流体。",
+    "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.1.text": "书写桌",
+    "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.2.text": "在书写桌的上方输入文字，将要重命名的物品放在左侧，中间放置染料。右侧的格子就会输出物品。",
+    "guide.tfg.field_guide.entries.craftsmanship.scribing_table.pages.relations.title": "延伸阅读"
+}

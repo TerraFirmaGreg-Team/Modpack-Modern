@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "Tapping Trees",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "Some types of trees can be tapped for useful fluids. These trees can either produce sugary saps which can be concentrated into syrup and used as a sweetener, Latex which can be processed into rubber, or Pitch which can be processed into rosin, a wax substitute.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "Tapping a Maple Tree",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "Three things are required to tap a tree: the tree itself, a tree tap, which must forged from a Copper Ingot and placed in the middle of a trunk at least three blocks tall, and a barrel, which must be placed directly below the tap facing upward. If the conditions are right, your barrel will immediately begin to fill with sap.$(br2)$(o)$(3)At least three naturally grown logs are required for tapping.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "A valid tapping configuration used to extract Latex from Kapok",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "Tapping can be optimized by letting the sap flow directly into an open face of a fluid pipe.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "Let it flow!",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "Tree Tapping Tips",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)Unsuitable climate for tapping? Try placing your tree in a $(l:agriculture/greenhouse)Greenhouse!$() The controlled environment inside lets the tree tap produce sap no matter how cold it is outside.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "Further Reading"
+}

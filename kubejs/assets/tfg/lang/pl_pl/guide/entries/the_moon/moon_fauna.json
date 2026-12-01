@@ -1,0 +1,20 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.name": "Fauna Księżyca",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.extraterrestrial_fauna.title": "Fauna pozaziemska",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.2.text": "$(li)$(bold)Oswajalne$()$(li2)$(l:the_moon/moon_fauna#moon_rabbit)Królik księżycowy$()$(li2)$(l:the_moon/moon_fauna#birt)Ptok$()$(li2)$(l:the_moon/moon_fauna#certus_jellie)Certusowy żelek$()$(li)$(bold)Dzikie$()$(li2)$(l:the_moon/moon_fauna#limpet)Skałoczep$()$(li2)$(l:the_moon/moon_fauna#star_crawler)Gwiezdny pełzacz$()$(li2)$(l:the_moon/moon_fauna#endermen)Endermany$()$(li2)$(l:the_moon/moon_fauna#shulker)Shulker$()",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.moon_rabbit.name": "Królik księżycowy",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.moon_rabbit.text": "Oprócz swojego koloru, $(thing)Księżycowe króliki$() mają identyczne statystyki jak króliki ziemskie. Jedzą owoce refrenusu.",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.birt.name": "Ptok",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.birt.text": "Czy $(thing)ptoki$() są rodzajem ptaków? Składają jajka w gniazdach, są pasywne, chyba, że je zaatakowano i można je zjeść. Ich jajka mogą ogłuszyć wrogów, gdy w nich trafisz.",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.certus_jellie.name": "Certusowy żelek",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.certus_jellie.text": "$(thing)Certusowe$() $(l:agriculture/jellies)żelki$() pojawiają się na $(item)azurynowych$() biomach Księżyca. Wytwarzają $(thing)kryształy certusowego kwarcu$().",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.limpet.name": "Skałoczep",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.limpet.text": "$(thing)Skałoczepy$() to ślimaki, których muszle pokrywa ruda. Można ją wydobyć dowolnym narzędziem górniczym. Skałoczepy nie są agresywne i nadają się do zjedzenia.",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.star_crawler.name": "Gwiezdny pełzacz",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.star_crawler.text": "$(thing)Gwiezdne pełzacze$() to rodzaj rozgwiazdy. Są wrogie i mogą być zjedzone.",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.endermen.name": "Endermany",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.endermen.text": "Księżyc zamieszkują nowe gatunki $(thing)endermanów$(). Niektóre są neutralne, ale kilka z nich jest wrogich, więc uważaj!",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.9.text": "Najbardziej niebezpieczne $(thing)endermany$() można znaleźć w $(l:the_moon/moon_biomes#forest)refrenusowych$() biomach.",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.shulker.text": "$(thing)Shulkery$() można spotkać w pobliżu dużych meteorytów i opuszczonych baz księżycowych. Może czegoś strzegą...?",
+    "guide.tfg.field_guide.entries.the_moon.moon_fauna.pages.relations.title": "Czytaj dalej"
+}

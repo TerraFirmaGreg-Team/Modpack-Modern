@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "用水路",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)用水路$()は、$(thing)液体$()を移動させるために使用されるツールです。$(item)木製のバケツ$()では水源を運ぶことができませんが、$(thing)用水路$()を使えば液体を水平方向に任意の距離だけ目的地まで運ぶことができます。これらは、$(thing)淡水$()、$(thing)海水$()、$(thing)温泉水$()を含むあらゆる種類の水や、$(thing)溶岩$()の輸送に使用できます。$(br)普通の水が入った用水路は、$(l:agriculture/growing_crops#hydration)農地に水分を供給する$()ことができます。",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "$(thing)用水路$()を使用するには、単純に水平に接続し、一方の端を$(thing)水源$()または$(thing)落下$()水の近くに配置する必要があります。しばらく待つと、水が用水路網を通って流れ始め、もう一方の端から出ます。$(br2)$(bold)注意：$() 用水路が取り外されると、水の流れが止まります。$(thing)用水路$()は無限水源にはならないことに注意してください。水源ブロックまたは用水路が除去されると水は消えます。",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "用水路網",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "水や溶岩を運搬する用水路網の例",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "さらに読む"
+}

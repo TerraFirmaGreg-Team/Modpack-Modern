@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath.name": "Qu'est-ce que le Beneath ?",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.differences.text": "Il diffère de l'expérience usuelle du Nether de plusieurs manières :$(li)Vous y entrez $(l:beneath/beneath#entering)différemment$()$(li)L'eau ne s'y évapore pas instantanément$(li)Un lit y fonctionne comme dans l'Overworld$(li)Voyager dans le Beneath n'est pas plus rapide que dans l'Overworld$(br2)En échange, vous pouvez y trouver des ressources comme de la $(thing)Kaolin$(), du $(thing)Graphite$(), des $(thing)veines de minerais$() plus riches et plus exposées, en plus d'autres trésors.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.entering.title": "Entrer dans le Beneath",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.layers.text": "Comme une chaude brise océanique, ce biome est rempli de $(item)Halite$(). Cela en fait un très bon emplacement pour une base !",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.salt_caves.text": "Humide comme un marais. Une source sûre de bois, si vous pouvez éviter les $(thing)Crocodiles$().",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.muggy_bog.text": "Les recycleurs de la nature travaillent dur dans cette région humide pleine de pourriture.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.webbed_lair.text": "Sableux comme un petit désert, cette zone contient des $(thing)bassins de goudron$() pleins de pétrole.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.tar_pools.text": "Pas de Cubes de soufre ici, mais ce biome embué est un super endroit pour chercher de l'$(thing)eau de source$() pour se soigner.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.geothermal_springs.text": "Un biome difficile à traverser rempli de plantes qui affectent ceux qui marchent dessus. Prenez garde !",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.thorny_grove.text": "Chaude et pleine de verdure ! Les denses fougères cachent de la $(thing)Kaolin$() sous-jacente",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.ash_forest.text": "Une zone de $(thing)pyroxénite$() riche en minerais traversée par des rivières de lave."
+}

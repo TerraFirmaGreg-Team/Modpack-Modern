@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.name": "Indeks marsjańskich grzybów",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.text": "$(li)$(bold)Duże grzyby$()$(li2)$(l:mars/mars_tree_index#aeronos)Aeronosowe$()$(li2)$(l:mars/mars_tree_index#alphacene)Alfacenowe$()$(li2)$(l:mars/mars_tree_index#crimson)Szkarłatne$()$(li2)$(l:mars/mars_tree_index#glacian)Lodowcowe$()$(li2)$(l:mars/mars_tree_index#strophar)Strofarowe$()$(li2)$(l:mars/mars_tree_index#warped)Spaczone$()$(li)$(bold)$(l:mars/mars_tree_index#iodine)Jod$()",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.title": "Aeronosowe",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.text": "$(bold)Grzyby aeronosowe$()$(br)$(thing)Temperatura$(): -100°C i wyższa$(br)Pojawiają się częściej na wschodzie.$(br)$(thing)Czas wzrostu$(): 7 dni",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.title": "Alfacenowe",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.text": "$(bold)Grzyby alfacenowe$()$(br)$(thing)Temperatura$(): -85°C i wyższa$(br)Pojawiają się zarówno na wschodzie, jak i na zachodzie.$(br)$(thing)Czas wzrostu$(): 3 dni$(br2)Bloki grzybu alfacenowego można połączyć z $(l:mars/mars_crops#bulbkin)kawałkami bulwiaka$(), aby otrzymać $(item)pył jasnogłazu$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.title": "Szkarłatne",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.text": "$(bold)Grzyby szkarłatne$()$(br)$(thing)Temperatura$(): -109 — -13°C$(br)Pojawiają się częściej na wschodzie.$(br)$(thing)Czas wzrostu$(): 6 dni$(br2)$(bold)Wskazówka:$() \nChcesz się popisać? Możesz zbudować $(l:logistics/boats#canoe)kanoe$() ze szkarłatnych trzonów.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.title": "Lodowcowe",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.text": "$(bold)Grzyby lodowcowe$()$(br)$(thing)Temperatura$(): -107°C i niższa$(br)Pojawiają się zarówno na wschodzie, jak i na zachodzie.$(br)$(thing)Czas wzrostu$(): 9 dni",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.title": "Strofarowe",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.text": "$(bold)Grzyby strofarowe$()$(br)$(thing)Temperatura$(): -100°C i wyższa$(br)Pojawiają się częściej na zachodzie.$(br)$(thing)Czas wzrostu$(): 7 dni",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.title": "Spaczone",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.text": "$(bold)Grzyby spaczone$()$(br)$(thing)Temperatura$(): -109 — -13°C$(br)Pojawiają się częściej na zachodzie.$(br)$(thing)Czas wzrostu$(): 6 dni$(br2)$(bold)Wskazówka:$() Chcesz się popisać? Możesz zbudować $(l:logistics/boats#rowboat)łódź wiosłową$() lub $(l:logistics/boats#sloop)slup$() ze spaczonych trzonów.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.title": "Jod",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.relations.title": "Czytaj dalej"
+}
