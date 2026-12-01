@@ -5,7 +5,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 	
 	// LV
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginefranklin0335')
-		.itemInputs('#forge:rotors/cobalt_brass', '4x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '#tfg:rubber_belts')
+		.itemInputs('#forge:rotors/cobalt_brass', '2x mts:mtsofficialpack.sparkplug', '4x #forge:tiny_fluid_pipes/steel', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:mtsofficialpack.enginefranklin0335')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -14,7 +14,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginebristolmercury')
-		.itemInputs('#forge:rotors/cobalt_brass', '4x mts:mtsofficialpack.sparkplug', '9x #forge:tiny_fluid_pipes/steel', '2x #forge:frames/invar', 'gtceu:lv_fluid_regulator', '2x gtceu:lv_electric_piston', '8x #forge:foils/invar', '#tfg:rubber_belts')
+		.itemInputs('#forge:rotors/cobalt_brass', '2x mts:mtsofficialpack.sparkplug', '6x #forge:tiny_fluid_pipes/steel', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:mtsofficialpack.enginebristolmercury')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -23,7 +23,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_tuna')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '4x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_tuna')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -32,7 +32,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_mahogany')
-		.itemInputs('2x mts:mtsofficialpack.sparkplug', '4x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_mahogany')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -41,7 +41,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginequad')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '2x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_electric_pump', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_plates')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_plates')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:mtsofficialpack.enginequad')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -50,7 +50,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.bee_i3_engine')
-		.itemInputs('2x mts:mtsofficialpack.sparkplug', '4x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.bee_i3_engine')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -59,7 +59,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.enginepounderv8')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', '2x gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', '2x #forge:tiny_fluid_pipes/steel', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.enginepounderv8')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -68,7 +68,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.engineamci4')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', '2x gtceu:lv_electric_piston', '8x #forge:foils/wrought_iron', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', '2x #forge:tiny_fluid_pipes/steel', 'gtceu:lv_electric_piston', '8x #forge:foils/wrought_iron', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:mtsofficialpack.engineamci4')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -77,7 +77,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginedetroitdiesel')
-		.itemInputs('6x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', '2x gtceu:lv_electric_piston', '8x #forge:foils/wrought_iron', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', '2x #forge:tiny_fluid_pipes/steel', 'gtceu:lv_electric_piston', '8x #forge:foils/wrought_iron', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:mtsofficialpack.enginedetroitdiesel')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -86,7 +86,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_comet_i4')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '6x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_comet_i4')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -95,7 +95,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_royal_v8')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '6x #forge:tiny_fluid_pipes/steel', '#forge:frames/invar', 'gtceu:lv_fluid_regulator', '2x gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_royal_v8')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -105,7 +105,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 
 	// MV
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.engineallison250')
-		.itemInputs('2x #forge:rotors/magnalium', '8x mts:mtsofficialpack.sparkplug', '12x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '3x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings')
+		.itemInputs('2x #forge:rotors/magnalium', '8x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings')
 		.inputFluids(Fluid.of('gtceu:lubricant', 4000))
 		.itemOutputs('mts:mtsofficialpack.engineallison250')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -114,7 +114,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginelycomingo360')
-		.itemInputs('2x #forge:rotors/magnalium', '8x mts:mtsofficialpack.sparkplug', '12x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '3x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings')
+		.itemInputs('2x #forge:rotors/magnalium', '8x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings')
 		.inputFluids(Fluid.of('gtceu:lubricant', 4000))
 		.itemOutputs('mts:mtsofficialpack.enginelycomingo360')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -123,7 +123,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_barracuda')
-		.itemInputs('2x mts:mtsofficialpack.sparkplug', '6x #forge:tiny_fluid_pipes/aluminium', '#forge:frames/magnalium', 'gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', '4x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_barracuda')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -132,7 +132,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_highlander_v8')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('4x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_highlander_v8')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -149,7 +149,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.id('tfg:shapeless/unsnorkels_ur_engine')
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_granite')
-		.itemInputs('6x mts:mtsofficialpack.sparkplug', '12x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('6x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_granite')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -158,7 +158,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_turbo_hauler_v8')
-		.itemInputs('6x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('6x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_turbo_hauler_v8')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -167,7 +167,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_flatliner_h8')
-		.itemInputs('6x mts:mtsofficialpack.sparkplug', '12x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('6x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_flatliner_h8')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -176,7 +176,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_nebula_i6')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('4x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_nebula_i6')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -185,7 +185,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_sunbeam_v8')
-		.itemInputs('4x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/aluminium', '2x #forge:frames/magnalium', '2x gtceu:mv_fluid_regulator', '2x gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('4x mts:mtsofficialpack.sparkplug', '8x #forge:tiny_fluid_pipes/aluminium', 'gtceu:mv_electric_piston', '16x #forge:foils/magnalium', '16x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_sunbeam_v8')
 		.EUt(GTValues.VHA[GTValues.MV])
@@ -195,7 +195,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 
 	// HV
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginepw610f')
-		.itemInputs('4x #forge:rotors/chromium', '64x #forge:bolts/stainless_steel', '16x #forge:plates/rene_41', '20x #forge:tiny_fluid_pipes/stainless_steel', '4x #forge:frames/mo_50_re', '4x gtceu:hv_fluid_regulator', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings')
+		.itemInputs('4x #forge:rotors/chromium', '64x #forge:bolts/stainless_steel', '16x #forge:foils/rene_41', '10x #forge:tiny_fluid_pipes/stainless_steel', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 8000))
 		.itemOutputs('mts:mtsofficialpack.enginepw610f')
 		.EUt(GTValues.VHA[GTValues.HV])
@@ -204,7 +204,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginefordfe428')
-		.itemInputs('16x mts:mtsofficialpack.sparkplug', '16x #forge:tiny_fluid_pipes/stainless_steel', '2x #forge:frames/mo_50_re', '4x gtceu:hv_fluid_regulator', '4x gtceu:hv_electric_piston', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('16x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/stainless_steel', 'gtceu:hv_electric_piston', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 8000))
 		.itemOutputs('mts:mtsofficialpack.enginefordfe428')
 		.EUt(GTValues.VHA[GTValues.HV])
@@ -213,7 +213,7 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:mtsofficialpack.enginemercedesm102')
-		.itemInputs('16x mts:mtsofficialpack.sparkplug', '16x #forge:tiny_fluid_pipes/stainless_steel', '2x #forge:frames/mo_50_re', '4x gtceu:hv_fluid_regulator', '4x gtceu:hv_electric_piston', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('16x mts:mtsofficialpack.sparkplug', '10x #forge:tiny_fluid_pipes/stainless_steel', 'gtceu:hv_electric_piston', '32x #forge:foils/vanadium_steel', '32x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 8000))
 		.itemOutputs('mts:mtsofficialpack.enginemercedesm102')
 		.EUt(GTValues.VHA[GTValues.HV])

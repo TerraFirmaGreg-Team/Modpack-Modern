@@ -242,7 +242,7 @@ function registerImmersiveVehiclesPartsRecipes(event) {
 			.EUt(GTValues.VHA[GTValues.ULV])
 			.circuit(2)
 
-		if (seat.create !== 'white') {
+		if (seat.dye !== 'white') {
 			event.recipes.tfc.barrel_sealed(1000)
 				.inputs(`mts:mtsofficialpack.seatwhite`, Fluid.of(`tfc:${seat.dye}_dye`, 144))
 				.outputItem(`mts:mtsofficialpack.seat${seat.mts}`)

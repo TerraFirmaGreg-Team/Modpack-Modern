@@ -100,12 +100,11 @@ function registerImmersiveVehiclesToolsRecipes(event) {
 
 	event.shaped('mts:mts.jumperpack', [
 		'BAB',
-		'CDE',
+		'EDE',
 		'AAA'
 	], {
-		A: '#tfg:rubber_plates',
+		A: '#tfg:rubber_foils',
 		B: '#forge:plates/potin',
-		C: '#gtceu:circuits/lv',
 		D: 'mts:mts.jumpercable',
 		E: '#gtceu:batteries/lv'
 	}).id('mts:mts/jumperpack')

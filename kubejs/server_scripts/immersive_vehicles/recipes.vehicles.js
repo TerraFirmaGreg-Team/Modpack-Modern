@@ -103,7 +103,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'#forge:glass', '6x #forge:rods/steel', '2x gtceu:lv_sensor',
 				'create:controls', '4x #gtceu:batteries/lv', '14x #forge:plates/invar', 
-				'6x #forge:frames/invar', '2x gtceu:lv_machine_hull', '6x #forge:single_cables/tin',
+				'6x #forge:frames/invar', '6x #forge:single_cables/tin',
 				'gtceu:bronze_gearbox')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -127,7 +127,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'4x #forge:glass', '2x gtceu:lv_sensor', 'create:controls',
 				'6x #gtceu:batteries/lv', '16x #forge:plates/invar', '6x #forge:frames/invar',
-				'2x gtceu:lv_machine_hull', '10x #forge:double_plates/invar', '8x #forge:single_cables/tin',
+				'10x #forge:double_plates/invar', '8x #forge:single_cables/tin',
 				'2x gtceu:bronze_gearbox')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 14 * 144),
@@ -152,7 +152,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'4x gtceu:tempered_glass', '3x gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '8x #gtceu:batteries/mv', 
-				'8x #forge:frames/aluminium', '4x gtceu:mv_machine_hull', '16x #forge:single_cables/copper',
+				'8x #forge:frames/aluminium', '16x #forge:single_cables/copper',
 				'16x #forge:double_plates/magnalium', '16x #forge:double_plates/magnalium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 20 * 144),
@@ -179,7 +179,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'4x gtceu:tempered_glass', '2x gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '4x #gtceu:batteries/mv', 
-				'8x #forge:frames/aluminium', '2x gtceu:mv_machine_hull', '8x #forge:single_cables/copper',
+				'8x #forge:frames/aluminium', '8x #forge:single_cables/copper',
 				'16x #forge:plates/magnalium', '16x #forge:plates/magnalium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 12 * 144),
@@ -211,7 +211,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'4x gtceu:tempered_glass', 'gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '4x #gtceu:batteries/mv', 
-				'6x #forge:frames/aluminium', '2x gtceu:mv_machine_hull', '8x #forge:single_cables/copper',
+				'6x #forge:frames/aluminium', '8x #forge:single_cables/copper',
 				'16x #forge:plates/magnalium', '8x #forge:plates/magnalium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -243,7 +243,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'6x gtceu:tempered_glass', '2x gtceu:stainless_steel_gearbox', '4x gtceu:hv_sensor',
 				'4x gtceu:computer_monitor_cover', '2x create:controls', '6x #gtceu:batteries/hv', 
-				'6x #forge:frames/mo_50_re', '2x gtceu:hv_machine_hull', '12x #forge:single_cables/gold',
+				'6x #forge:frames/mo_50_re', '12x #forge:single_cables/gold',
 				'16x #forge:plates/rocket_alloy_t1', '2x #forge:plates/rocket_alloy_t1')
 			.inputFluids(
 				Fluid.of('tfg:woods_metal', 10 * 144),
@@ -270,7 +270,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'6x gtceu:tempered_glass', '2x gtceu:stainless_steel_turbine_casing', '4x gtceu:hv_sensor',
 				'4x gtceu:computer_monitor_cover', '4x #gtceu:circuits/hv', '6x #gtceu:batteries/hv', 
-				'6x #forge:frames/mo_50_re', '2x gtceu:hv_machine_hull', '12x #forge:single_cables/gold',
+				'6x #forge:frames/mo_50_re', '12x #forge:single_cables/gold',
 				'16x #forge:plates/rocket_alloy_t1', '11x #forge:plates/rocket_alloy_t1')
 			.inputFluids(
 				Fluid.of('tfg:woods_metal', 10 * 144),
@@ -411,13 +411,11 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	// #region Cars
 	
 	event.recipes.create.mechanical_crafting('mts:automotives.boilerbox', [
-		'        ',
-		' BJ JJA ',
-		'EHDDDIH ',
-		'EHLCGFHK',
-		'EHDDDIH ',
-		' BJ JJA ',
-		'        '
+		' BJ JJA',
+		'EHDDDIH',
+		'EHKCGFH',
+		'EHDDDIH',
+		' BJ JJA'
 	], {
 		A: 'create:flywheel',
 		B: 'mts:mtsofficialpack.wheelmedium',
@@ -429,8 +427,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		H: '#forge:shafts',
 		I: 'create:fluid_tank',
 		J: '#forge:plates/black_steel',
-		K: '#tfg:smokestacks',
-		L: 'create:precision_mechanism'
+		K: '#tfg:smokestacks'
 	}).id('mts:automotives.boilerbox');
 
 	event.recipes.gtceu.automotive_workshop('mts:automotives.boilerbox')
@@ -438,7 +435,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			'6x create:brass_casing', '2x create:flywheel', '2x mts:mtsofficialpack.wheelmedium',
 			'6x #forge:plates/black_steel', '#create:seats', '3x #forge:glass_panes', 
 			'steampowered:bronze_steam_engine', 'create:blaze_burner', '6x #forge:shafts',
-			'2x create:fluid_tank', '#tfg:smokestacks', 'create:precision_mechanism')
+			'2x create:fluid_tank', '#tfg:smokestacks')
 		.itemOutputs('mts:automotives.boilerbox')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(60 * 20)
@@ -460,7 +457,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.quad_${quad.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginequad', '4x mts:mtsofficialpack.wheelmedium', '6x #forge:rods/steel', 
-				'2x #gtceu:circuits/lv', 'create:precision_mechanism', '2x #gtceu:batteries/lv',
+				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
 				'4x #forge:plates/invar', '#forge:frames/invar', '2x mts:mtsofficialpack.headlight',
 				'4x #forge:springs/steel')
 			.inputFluids(
@@ -491,7 +488,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.silver_${silver.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.engine_mahogany', '2x mts:mtsofficialpack.wheellarge', '6x #forge:rods/steel', 
-				'2x #gtceu:circuits/lv', 'create:precision_mechanism', '2x #gtceu:batteries/lv',
+				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
 				'4x #forge:plates/invar', '#forge:frames/invar', '2x mts:mtsofficialpack.headlight', 
 				'2x #forge:springs/steel')
 			.inputFluids(
@@ -527,8 +524,8 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.brotchen_${brotchen.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.bee_i3_engine', '#create:valve_handles', '6x #forge:glass',
-				'2x #gtceu:circuits/lv', 'create:precision_mechanism', '2x #gtceu:batteries/lv',
-				'8x #forge:plates/invar', '2x #forge:frames/invar', 'gtceu:lv_machine_hull',
+				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
+				'8x #forge:plates/invar', '2x #forge:frames/invar',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 8 * 144),
@@ -558,8 +555,8 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.bullfrog_${bullfrog.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.enginepounderv8', '#create:valve_handles', '6x #forge:glass',
-				'2x #gtceu:circuits/lv', '2x create:precision_mechanism', '2x #gtceu:batteries/lv',
-				'10x #forge:plates/invar', '2x #forge:frames/invar', 'gtceu:lv_machine_hull',
+				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
+				'10x #forge:plates/invar', '2x #forge:frames/invar',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 8 * 144),
@@ -592,8 +589,8 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.scout_${scout.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.engineamci4', '#create:valve_handles', '6x #forge:glass',
-				'2x #gtceu:circuits/lv', '2x create:precision_mechanism', '2x #gtceu:batteries/lv',
-				'8x #forge:plates/invar', 'mts:mtsofficialpack.scoutbedpickup', 'gtceu:lv_machine_hull',
+				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
+				'8x #forge:plates/invar', 'mts:mtsofficialpack.scoutbedpickup',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 8 * 144),
@@ -622,8 +619,8 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.gmcbrig_${brigadier.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginedetroitdiesel', '#create:valve_handles', '6x #forge:glass',
-				'2x #gtceu:circuits/lv', '2x create:precision_mechanism', '4x #gtceu:batteries/lv',
-				'12x #forge:plates/invar', '4x #forge:frames/invar', '2x gtceu:lv_machine_hull',
+				'2x #gtceu:circuits/lv', '4x #gtceu:batteries/lv',
+				'12x #forge:plates/invar', '4x #forge:frames/invar',
 				'6x mts:mtsofficialpack.headlight', '6x #forge:springs/steel')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -664,7 +661,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:belroftmotors.enginepounderv8', '#create:valve_handles', '8x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '2x #gtceu:batteries/mv',
-				'16x #forge:plates/magnalium', '4x #forge:frames/aluminium', '2x gtceu:mv_machine_hull',
+				'16x #forge:plates/magnalium', '4x #forge:frames/aluminium',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/aluminium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -705,7 +702,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:belroftmotors.engine_highlander_v8', '#create:valve_handles', '8x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '2x #gtceu:batteries/mv',
-				'12x #forge:plates/magnalium', '4x #forge:frames/aluminium', '2x gtceu:mv_machine_hull',
+				'12x #forge:plates/magnalium', '4x #forge:frames/aluminium',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/aluminium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -747,7 +744,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:belroftmotors.engine_flatliner_h8', '#create:valve_handles', '10x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '6x mts:belroftmotors.convex_truck_wheel', '4x #gtceu:batteries/mv',
-				'16x #forge:plates/magnalium', '6x #forge:frames/aluminium', '2x gtceu:mv_machine_hull',
+				'16x #forge:plates/magnalium', '6x #forge:frames/aluminium',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/aluminium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 14 * 144),
@@ -784,7 +781,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:belroftmotors.engine_turbo_hauler_v8', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '4x #gtceu:batteries/mv',
-				'10x #forge:double_plates/magnalium', '8x #forge:frames/aluminium', '2x gtceu:mv_machine_hull',
+				'10x #forge:double_plates/magnalium', '8x #forge:frames/aluminium',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/aluminium')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 16 * 144),
@@ -801,7 +798,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.itemInputs(
 			'mts:mtsofficialpack.enginedetroitdiesel', '#create:valve_handles', '6x gtceu:tempered_glass',
 			'2x create:hose_pulley', '2x mts:mtsofficialpack.gunfireextinguisher', '4x #gtceu:batteries/mv',
-			'16x #forge:plates/magnalium', '6x #forge:frames/magnalium', '4x gtceu:mv_machine_hull',
+			'16x #forge:plates/magnalium', '6x #forge:frames/magnalium',
 			'10x mts:mtsofficialpack.headlight', '4x #forge:springs/aluminium', 'mts:mtsofficialpack.watercannon')
 		.inputFluids(
 			Fluid.of('gtceu:soldering_alloy', 10 * 144),
@@ -834,7 +831,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:mtsofficialpack.enginefordfe428', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/hv', '4x gtceu:computer_monitor_cover', '6x #gtceu:batteries/hv',
-				'16x #forge:plates/vanadium_steel', '4x #forge:frames/stainless_steel', '2x gtceu:hv_machine_hull',
+				'16x #forge:plates/vanadium_steel', '4x #forge:frames/stainless_steel',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/blue_steel')
 			.inputFluids(
 				Fluid.of('tfg:woods_metal', 8 * 144),
@@ -870,7 +867,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.itemInputs(
 				'mts:mtsofficialpack.enginemercedesm102', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/hv', '4x gtceu:computer_monitor_cover', '6x #gtceu:batteries/hv',
-				'16x #forge:plates/vanadium_steel', '4x #forge:frames/stainless_steel', '2x gtceu:hv_machine_hull',
+				'16x #forge:plates/vanadium_steel', '4x #forge:frames/stainless_steel',
 				'6x mts:mtsofficialpack.headlight', '4x #forge:springs/blue_steel')
 			.inputFluids(
 				Fluid.of('tfg:woods_metal', 8 * 144),

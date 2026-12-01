@@ -4,8 +4,10 @@ function registerImmersiveVehiclesItemTags(event) {
 	event.add('c:hidden_from_recipe_viewers', 'mts:mts.y2kbutton')
 
 	event.add('automotives:dashornaments', 'mts:mtsofficialpack.mirrorornament')
-	event.add('tfc:usable_on_tool_rack', 'mts:automotives.ratches')
+	event.add('tfc:usable_on_tool_rack', 'mts:automotives.ratchet')
 	event.add('tfc:usable_on_tool_rack', 'mts:mts.partscanner')
+	event.add('tfc:usable_on_tool_rack', 'mts:mts.key')
+	event.add('tfc:usable_on_tool_rack', 'mts:mts.paintgun')
 
 	// Taken from the old optional IV compat
 	event.add('mts:bell206', [
