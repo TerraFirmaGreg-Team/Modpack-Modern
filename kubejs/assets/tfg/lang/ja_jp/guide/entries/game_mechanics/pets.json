@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.pets.name": "ペット",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.wolf_variant_locations.strings.0.text": "品種",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.wolf_variant_locations.strings.8.text": "トチノキ",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.9.text": "コンコ？",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.relax.text": "$(thing)リラックス$()はペットの基本状態であり、この命令を出すとペットは通常の状態に戻ります。家にいる場合は敷地内を自由に歩き回りますが、外へ出ることはなく、1日に1回眠ります。家から離れすぎている場合は、その場をあてもなく歩き回ります。",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.home.text": "$(thing)ハウス$()は、ペットのホーム地点を設定します。これにより、ペットはリラックス中にその周辺エリアで過ごすようになります。この命令を出しても、現在行っている行動は中断されません。$(br2)$(thing)おすわり$()は、その場に座るようペットに指示します。ただし、動物にも自分の意思があるため、しばらくすると退屈して立ち上がってしまいます！",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.hunt.text": "$(thing)狩り$()を選ぶと、ペットはあなたについて来て、あなたが攻撃した相手や、あなたを攻撃した相手と戦ってくれます。ただし、ペットは自分で対処できる相手にしか攻撃しません（たとえば、猫やキツネはクマとの戦いを手伝うことはできません！）。$(br2)$(thing)追従$()は「狩り」とほぼ同じですが、ペットは戦闘に参加して自らを危険にさらすことはありません。",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.relations.title": "関連項目"
+}

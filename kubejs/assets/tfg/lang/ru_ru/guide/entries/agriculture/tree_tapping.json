@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "Подсочка деревьев",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "Из некоторых видов деревьев можно добывать полезные жидкости. Эти деревья могут давать либо сахаристые соки, которые можно сконцентрировать в сироп и использовать как подсластитель; либо латекс, который можно переработать в резину; либо cмолу, которую можно переработать в канифоль — заменитель воска.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "Подсочка клёна",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "Для подсочки деревьев нужны три вещи: само дерево, краник для подсочки, выкованный из медного слитка и установленный в середине ствола минимум 3 блока в высоту, а также бочка, которая должна быть расположена прямо под краником и смотреть вверх. Если все условия соблюдены, то твоя бочка сразу начнёт наполняться соком.$(br2)$(o)$(3)Для подсочки нужно минимум три естественно вырощеных бревна.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "Допустимая конфигурация, используемая для извлечения латекса из сейбы.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "Подсочка может быть оптимизирована, если позволить соку течь прямо в открытую трубу для жидкостей.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "Да будет сок!",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)В климате не выходит подсочка? Попробуй сажать деревья в $(l:agriculture/greenhouse)Теплице!$() Контролируемые климатические условия внутри неё позволят деревьям давать сок вне зависимости от того, как холодно снаружи.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "Читать далее"
+}

@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.name": "Moon Crops",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.title": "Chorus Fruit",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.text": "$(bold)Biomes$(): $(l:the_moon/moon_biomes#forest)Chorus Forest$(), $(l:the_moon/moon_biomes#thicket)Chorus Thicket$()$(br2)Chorus Plants grow in tall formations. Breaking the stem will yield nothing, while breaking the Flowers at the top will yield Chorus Fruits or a Flower.$(br)Chorus Fruits can be eaten for $(thing)Fruit$(), cooked and eaten as $(item)Popped Chorus Fruit$(), or can be distilled into $(thing)Nitrogen$().$(br)",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.1.text": "$(thing)Chorus Flowers$() can also be grown manually by planting them on any Gravel or Sand.",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.title": "Chorus Products",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.text": "Setting up a renewable source of $(item)Chorus Fruit$() is essential for longer-term moon survival. They are the only real source of $(item)Nitrogen$(), and can also be distilled into Biomass for $(item)Carbon$().",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.relations.title": "Further Reading"
+}

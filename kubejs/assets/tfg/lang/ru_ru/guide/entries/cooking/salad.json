@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.cooking.salad.name": "Приготовление Салата",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salad.text": "$(thing)Салаты$() — это блюда, которые готовятся в $(thing)миске$() из пяти $(thing)$(n)$(t:#tfc:usable_in_salad)ингредиентов$().$(br2)Салаты — одни из самых простых в приготовлении блюд, для них нужна только $(l:cooking/bowls)миска$(). Сначала возьмите $(thing)миску$() и нажмите $(item)$(k:key.use)$(), удерживая $(item)$(k:key.sneak)$(). Откроется экран для приготовления салата.$(br)Положите ингредиенты в верхние ячейки, а когда закончите, достаньте салат из нижней ячейки.",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.title": "Салаты",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.text": "Салаты — это динамичные блюда.  От используемых ингредиентов зависит, какой именно салат получится и сколько в нем будет $(l:cooking/food_and_water#nutrients)питательных веществ$().$(br2)$(t:§70.75§r§l∑§r§7Ingredients§r)Чтобы рассчитать пищевую ценность, сложите количество питательных веществ в каждом ингредиенте и умножьте на 0,75",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.relations.title": "Читать далее"
+}

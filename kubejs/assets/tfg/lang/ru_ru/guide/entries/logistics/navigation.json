@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.timepiece.text": "Как только вы создадите морской хронометр, возьмите его и нажмите $(item)$(k:key.use)$(), чтобы определить вашу долготу. Помните, что долгота измеряется в градусах восточной или западной долготы, то есть 0 градусов на нулевом меридиане и 360 градусов для идентичного климата.",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.sextant.text": "Как только вы создадите секстант, возьмите его и нажмите $(item)$(k:key.use)$(), чтобы определить вашу широту. Помните, что широта измеряется в градусах северной или южной широты, то есть 0 градусов на экваторе и 90 градусов северной или южной широты для полярных регионов.",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.barometer.text": "Как только вы создадите барометр, возьмите его и нажмите $(item)$(k:key.use)$(), чтобы определить вашу высоту. Помните, что высота измеряется как расстояние в метрах от уровня моря.",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.footnotes.title": "Примечание",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.relations.title": "Читать далее"
+}

@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.intro.text": "ガラス加工とは、砂を原料にしてガラスを作る工程です。まずは$(thing)ガラスバッチ$()を用意する必要があり、次の4種類があります：$(br)$(br)1. $(thing)シリカ$()：白い砂$(br)2. $(thing)赤鉄鉱$()：黄色・赤・桃色の砂$(br)3. $(thing)かんらん$()：緑・茶色の砂$(br)4. $(thing)火山$()：黒い砂",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.paddle.text": "$(thing)平らにする$()工程は、木材で作れる$(thing)木ごて$()を使って行います。",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glassworking_blocks.title": "ガラス精製用のブロック",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.coloring.title": "ガラスの染色",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.dyes.text": "$(li)$(bold)$(7)白色$()：シリカまたは赤鉄鉱ガラス + $(thing)ソーダ灰$()$(li)$(bold)$(0)黒色$()：任意のガラス + $(thing)黒鉛$()$(li)$(bold)$(8)灰色$()：任意のガラス + $(thing)黒鉛$() + $(thing)ソーダ灰$()$(li)$(bold)$(7)薄灰色$()：任意のガラス + $(thing)黒鉛$() + 2x $(thing)ソーダ灰$()$(li)$(bold)$(5)紫色$()：任意のガラス + $(thing)鉄$() + $(thing)銅$()$(li)$(bold)$(#964b00)茶色$()：任意のガラス + $(thing)ニッケル$()$(li)$(bold)$(3)青緑色$()：火山ガラス以外 + $(thing)銅$() + $(thing)サファイア$()$(li)$(bold)$(2)緑色$()：シリカまたは赤鉄鉱ガラス + $(thing)鉄$()",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.21.text": "$(li)$(bold)$(a)黄緑色$()：シリカまたは赤鉄鉱ガラス + $(thing)鉄$() + $(thing)ソーダ灰$()$(li)$(bold)$(b)水色$()：シリカガラス + $(thing)ラピスラズリ$()$(li)$(bold)$(1)青色$()：シリカガラス + $(thing)銅$()$(li)$(bold)$(4)赤色$()：シリカまたは赤鉄鉱ガラス + $(thing)スズ$()$(li)$(bold)$(6)黄色$()：シリカまたは赤鉄鉱ガラス + $(thing)銀$()$(li)$(bold)$(#ef8e38)橙色$()：シリカガラス + $(thing)黄鉄鉱$()$(li)$(bold)$(5)赤紫色$()：シリカまたは赤鉄鉱ガラス + $(thing)ルビー$()$(li)$(bold)$(d)桃色$()：シリカガラス + $(thing)金$()$(li)$(bold)$(0)遮光$()：シリカガラス以外 + $(thing)アメジスト$()",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.19.text": "シリカ",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.38.text": "赤鉄鉱",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.text": "ガラスの色には作成できる条件があります。「C」は透明なガラス、「T」は遮光ガラスを表しています。なお、それぞれの色は対応したガラスバッチでしか作れません。",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.title": "ガラス着色の可否表",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.legend.0.text": "クラフト可能",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.legend.1.text": "クラフト不可能",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.legend.2.text": "デフォルトの色",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.relations.title": "関連項目"
+}

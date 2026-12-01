@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.intro.text": "Cada item tem um $(thing)Tamanho ⇲$() e $(thing)Peso ⚖$(). O tamanho e o peso de um item são mostrados no $(thing)dica de ferramenta$(), que aparece quando você passa o mouse sobre ele com o mouse.",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.size.title": "Tamanho ⇲",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.text": "O peso determina o tamanho máximo da pilha dos itens.$(br)$(li)$(thing)Muito Leve$(): 64$(li)$(thing)Leve$(): 32$(li)$(thing)Média$(): 16$(li)$(thing)Pesada$(): 4$(li)$(thing)Muito pesado$(): 1$(br2)A maioria dos itens são $(thing)Muito Leve$() por padrão. Os blocos são geralmente $(thing)Média$().",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.title": "Peso ⚖",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.title": "Sobrecarregando",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.text": "$(thing)Sobrecarregando$() acontece quando você carrega itens que são ambos $(thing)Enorme$() e $(thing)Muito pesado$(). Carregando apenas um $(thing)Enorme, muito pesado$() O item faz com que você fique exausto, tornando sua comida mais rápida. Carregar dois ou mais dá a você o $(thing)Sobrecarregada$() Efeito de status, o que torna o movimento muito lento."
+}

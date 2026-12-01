@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.orbit.name": "Космічна станція",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.0.text": "Зберігаючи наведені нижче предмети у своєму інвентарі (або в інвентарі своєї ракети), ти зможеш побудувати $(item)космічну станцію$() на орбіті після запуску!$(br)$(li)43x алюмінієві каркаси$(li)24x скляних пластин$(li)4x пилу світлокаменю$(li)1x стартовий майданчик",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.1.text": "Там насправді не так уже й багато чим займатися, і вони цілком необов'язкові, але якщо тобі з якоїсь причини потрібен вимір-порожнеча або ти просто $(italic)дуже$() любиш стрибати з парашутом, це один із варіантів.$(br2)Обов'язково візьми щось, за що можна триматися, адже на орбітах $(thing)немає гравітації$().$(br2)$(bold)Порада:$() Для умов рецептів орбіти вважаються $(item)чистими кімнатами$().",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.name": "Космічна платформа",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.text": "Для посадки твоєї ракети буде побудована платформа.",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.zip_gun.text": "Пневмопістолет можна заправити будь-яким придатним для дихання $(l:the_moon/the_moon#gases)стисненим газом$(), щоб випускати повітря, відштовхуючи тебе в умовах низької гравітації. Він необхідний, якщо ти хочеш щось будувати на орбіті!",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.relations.title": "Докладніше"
+}

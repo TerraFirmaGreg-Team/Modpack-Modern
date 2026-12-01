@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.text": "$(thing)Глина$() - невероятно полезный и универсальный материал, который можно использовать для гончарного дела. Сначала его может быть сложно найти. Глина обычно скрыта травой, но чаще всего находится в двух местах. В районах с годовым $(l:the_world/climate#rainfall)осадками$() не менее 175 мм, глину можно найти повсюду, обычно это место отмечено наличием определённых $(thing)Растений$().",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "Индикаторы глины",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.3.text": "$(thing)Орляк$(), $(thing)канна$(), $(thing)золотарник$(), $(thing)пампасная трава$(), $(thing)перовския$() и $(thing)водная канна$() указывают на наличие глины поблизости. Глину также можно найти в небольших залежах рядом с источниками воды, такими как реки, озёра или пруды.$(br2)Глину можно использовать для лепки, чтобы сформировать новые предметы. Для лепки из глины требуется пять ее кусков в руке. В отличие от камней, если вы сделаете ошибку, вы можете просто закрыть интерфейс лепки, переформировать глину и попробовать снова.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.4.text": "Интерфейс высекания.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.vessel.title": "Маленький сосуд",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.jug.title": "Кувшин",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold.title": "Формы",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.text": "Список применений огнеупорной глины невелик, но все они важны. Огнеупорная глина - это усиленный вариант глины, обладающий лучшей теплостойкостью. Она используется для изготовления предметов, которые должны сильно нагреваться!",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.relations.title": "Читать далее"
+}

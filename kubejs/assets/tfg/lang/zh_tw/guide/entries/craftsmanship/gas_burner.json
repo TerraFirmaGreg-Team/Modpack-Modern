@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.name": "燃氣燃燒器",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.title": "燃氣燃燒器",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.text": "$(thing)燃氣燃燒器$()能燃燒$(thing)油$()、$(l:cooking/alcohol)酒精$()和$(thing)石油燃料$()等流體與氣體，產生$(l:game_mechanics/heating)熱量$()。$(br)與其他熱源不同，燃燒器的最高溫度可用$(l:craftsmanship/gas_burner#redstone)紅石$()設定，更精確地控制$(l:cooking/cooking_methods)烹飪$()和$(l:craftsmanship/crucible)熔煉$()。$(br)燃氣燃燒器不會因$(l:craftsmanship/charcoal_forge#bellows)風箱$()送風而升溫。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.name": "燃氣燃燒器",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.text": "$(thing)燃氣燃燒器$()的其中一面有儀表，會顯示它的最高溫度等級。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.title": "紅石控制",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.text": "這個裝置的許多功能可用$(bold)$(c)紅石$()控制：$(li)強度 $(3)15$() 的訊號會$(italic)點燃$()燃燒器。$(li)移除所有紅石訊號會$(italic)熄滅$()燃燒器。$(li)強度 $(3)3-14$() 的訊號可設定燃燒器的$(italic)最高溫度$()。$(li)比較器會輸出目前的$(italic)燃料量$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.title": "功能",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.text": "燃氣燃燒器可以用$(thing)流體管道$()自動供料，也可以手持流體容器按 $(item)$(k:key.use)$() 手動加入。$(br)介面中會顯示：$(li)熱量等級，以及標示所設最高溫度的指示條。$(li)火焰進度條，顯示剩餘時間，滑鼠移到上面時會顯示燃料燃燒溫度。$(li)燃料槽，以及桶子的輸入／輸出欄位。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.4.text": "燃燒器用途很多，任何能從底部供熱的裝置都適用，例如$(l:craftsmanship/crucible)坩堝$()、$(l:cooking/cooking_methods#grill)烤架$()、$(l:cooking/cooking_methods#pot)鍋子$()和$(l:cooking/cooking_methods#top_oven)烤爐$()，以及任何需要熱源的機械動力機器。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.5.text": "搭配坩堝的$(thing)燃氣燃燒器$()",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.6.text": "搭配烹飪器具的$(thing)燃氣燃燒器$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.7.text": "搭配機械裝置的$(thing)燃氣燃燒器$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.relations.title": "延伸閱讀"
+}

@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.name": "木炭作り",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pit.text": "$(thing)伏せ焼き$()は、$(thing)木炭$()を取得する方法です。伏せ焼き場は$(thing)丸太の山$()で作られます。丸太の山を配置するには、$(thing)丸太$()を持ったまま$(item)$(k:key.use)$()と$(item)$(k:key.sneak)$()を押します。さらに丸太を入れるには、丸太を持ったまま視点を入れたい丸太の山に合わせ$(item)$(k:key.use)$()を直接押すか、素手で$(item)$(k:key.use)$()を押してGUIを開いてください。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.name": "丸太の山",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.text": "丸太の山は非常に燃えやすいです。平らな面に設置できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.2.text": "伏せ焼きをするには、丸太の山を、燃えない固体ブロックで囲みます。生産される木炭の量は、丸太の山に含まれる丸太の量に比例します。燃焼を開始するには、丸太の山の一つに火をつけ、その後、それを覆ってください。うまくいけば、構造物から $(thing)煙$()のパーティクルが立ち上るのが見えるはずです。$(br)完全に断熱されていれば、伏せ焼き場はどんな大きさや形でも作ることができます。$(br)デフォルトでは、伏せ焼きの完了には $(t:15 分) ゲーム内で18時間$()かかります。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.3.text": "$(bold)チュートリアル・スライドショー：$() 2×2×2の伏せ焼き場を作る。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.4.text": "層状に作られる伏せ焼き場の一例。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pile.text": "伏せ焼き場の火が消え、煙が出なくなると、$(thing)炭の山$()が残ります。炭の山には、最大8層の$(thing)炭$()が含まれています。シャベルで掘ると、炭のアイテムを入手できます。炭の山には、$(item)$(k:key.use)$()で追加したり、配置したりすることができます。$(br2)$(bold)ヒント：$() 炭坑を丸石のような密度の高い素材で覆わないでください。完成した際に崩れて、炭が破壊されてしまう可能性があります。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven.title": "コークス炉",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven.text": "$(thing)コークス炉$()は、丸太を木炭に、石炭を$(item)コークス$()に自動的に変換し、その過程で$(thing)クレオソート$()を生成するマルチブロックです。この構造物は、初めて$(l:craftsmanship/bloomery)錬鉄$()を生産した時点で利用可能になり、できるだけ早く作成することをお勧めします。コークス炉は木炭の生産において作業効率を大幅に向上させるものであり、ゲームを進める上ではコークスとクレオソートの両方が必要となります。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.7.text": "原料の投入、製品の取り出し、および流体の排出を行うための、3つのハッチを備えたコークス炉の例。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven_tips.title": "コークス炉運用のヒント",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven_tips.text": "$(li)コークス炉には最大4つのハッチを設置でき、←\nコークス炉用レンガブロックの代わりに設置できます。$(li)コークス炉の中央は中空でなければなりません。$(li)コークス炉のインプットハッチ\nは、排出されるアイテムで詰まることがあります。これを防ぐには、インプットハッチに向かってアイテムパイプを設置し、流れの方向を設定してください。ホッパーやシュートを使えば、そのパイプにアイテムを搬入することができます。$(li)木箱は、チェストとは異なり、丸太を収納することができます。$(li)クレオソートはすべて保管しておきましょう！",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.relations.title": "関連項目"
+}

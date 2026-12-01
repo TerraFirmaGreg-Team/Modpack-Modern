@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath.name": "Was ist der Untergrund?",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.differences.text": "Es unterscheidet sich in einigen Punkten von der üblichen Nethererfahrung:$(li) Man betritt sie $(l:underath/underath#entering) anders $()$(li)Wasser verdampft nicht sofort$(li)Ein Bett funktioniert wie normal$(li)Reisen im Untergrund sind nicht schneller als an der Oberfläche.$(br2) Im Gegenzug können Ressourcenadern wie $(thing)Kaolin Clay$(), $(thing)Graphite$(), reicher und mehr aufgedeckte $(thing)Erzadern$(), sowie andere Schätze finden.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.entering.title": "Den Untergrund betreten",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.layers.text": "Wie eine warme Meeresbrise ist dieses Biom voll von $(item)Halite$(). Großartig für eine Basisposition!",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.salt_caves.text": "Feucht und Moor-ähnlich. Eine sichere Quelle für Holz, wenn du die $(thing)Krokodil$() vermeiden kannst.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.muggy_bog.text": "Die Recycler der Natur sind hier in der feuchten Region mit dem verfaulen beschäftigt.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.webbed_lair.text": "Sandig wie eine kleine Wüste enthält dieser Bereich klebrige $(thing)Tar Pits$() voll mit Öl.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.tar_pools.text": "Hier gibt es keine Schwefelwürfel, aber dieses Dampfbiom kann ein großartiger Ort sein, um $(thing)Spring Water$() zur Heilung zu finden.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.geothermal_springs.text": "Ein schwer zu durchquerendes Biom mit Pflanzen, die dich beeinflussen, wenn du auftrittst. Pass auf!",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.thorny_grove.text": "Heiß und grün! Die dichten Farne verstecken den zugrunde liegenden $(thing)Kaolin Clay$().",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.ash_forest.text": "Ein erzreicher $(thing)Pyroxenite$() Bereich durchquert mit Lavaflüssen."
+}

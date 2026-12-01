@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.orbit.name": "太空站",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.0.text": "只要把下列物品放在你的物品欄(或火箭的物品欄)中，發射後就能在軌道上建造一座$(item)太空站$()！$(br)$(li)43 個鋁框架$(li)24 片玻璃板$(li)4 個螢石粉$(li)1 個發射台",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.1.text": "上面其實沒什麼事可做，也完全可以不去。但如果你出於某種原因想要虛空維度，或$(italic)真的$()很愛高空跳傘，可以考慮。$(br2)記得帶點能抓住的東西，因為軌道上$(thing)沒有重力$()。$(br2)$(bold)小技巧：$()在配方條件中，軌道視同$(item)無塵室$()。",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.name": "太空平台",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.text": "會建好一座平台供火箭降落。",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.zip_gun.text": "壓縮槍可以填充任何可呼吸的$(l:the_moon/the_moon#gases)壓縮氣體$()來噴出空氣，在低重力環境中推動你移動。如果你想在軌道上建造任何東西，這是必備工具！",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.relations.title": "延伸閱讀"
+}

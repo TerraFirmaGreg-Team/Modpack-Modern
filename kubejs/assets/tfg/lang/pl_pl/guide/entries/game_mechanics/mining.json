@@ -1,0 +1,23 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.mining.name": "Górnictwo i zawały",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.intro.title": "Wprowadzenie",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.tools.title": "Narzędzia",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.collapses.title": "Zawały",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.gravity.title": "Grawitacja",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.supports.title": "Podpory",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.7.text": "$(bold)WSKAZÓWKA:$() Drewniane pionowe podpory można łączyć z poziomymi podporami wyższej jakości, np. betonowymi.",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_3d.title": "Obszar podparcia",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_3d.text": "Obszar zabezpieczany przez podporę jest wyśrodkowany względem poziomej belki. Pionowe podpory nie mają na niego wpływu.",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.block_range.title": "Zasięg sprawdzania",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.block_range.text": "Po wydobyciu każdy blok ma własny zakres sprawdzania zawałów, do 7×7×7, oznaczony czerwono-żółtym obszarem wokół kamienia.",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.pass_condition.title": "Bezpieczne wydobycie",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.pass_condition.text": "Podczas wydobywania zaznaczonego bloku nie może dojść do zawału, ponieważ cała wolna przestrzeń (żółty obszar) jest zabezpieczona przez podporę (zielony obszar).",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.fail_condition.title": "Ryzyko zawalenia",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.fail_condition.text": "Jednak gdy poza obszarem podparcia znajdują się niepodparte bloki, podczas wydobywania zaznaczonego bloku może dojść do zawału, mimo że sam ten blok jest podparty.",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.higher_tiers.title": "Wyższe poziomy",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_tips.title": "Wskazówki",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.explosives.title": "Materiały wybuchowe",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.processing.title": "Podstawowe przetwarzanie rudy",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.purifying.title": "Oczyszczanie pyłu",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.relations.title": "Czytaj dalej"
+}

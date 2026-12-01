@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.1.text": "Température (°C)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.2.text": "Précipitations (mm)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.basil.text": "Le $(thing)basilic$() pousse entre 12 et 25 °C, et entre 300 et 500 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.bay.text": "Le $(thing)laurier sauvage$() pousse entre 8 et 14 °C, et entre 25 et 225 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cardamom.text": "La $(thing)cardamome sauvage$() pousse entre 18 et 30 °C, et entre 350 et 550 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cilantro.text": "La $(thing)coriandre sauvage$() pousse entre 5 et 15 °C, et entre 0 et 150 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cumin.text": "Le $(thing)cumin sauvage$() pousse entre 6 et 20 °C, et entre 50 et 250 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.oregano.text": "L'$(thing)origan sauvage$() pousse entre 5 et 13 °C, et entre 50 et 150 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.pimento.text": "Le $(thing)piment sauvage$() pousse entre 15 et 30 °C, et entre 200 et 450 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.vanilla.text": "La $(thing)vanille sauvage$() pousse entre 18 et 30 °C, et entre 200 et 500 mm de précipitations.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.seed_ball.text": "Des $(item)Boules de graines$() peuvent être utilisées pour planter différents types d'herbes. Cela peut être utile après avoir nettoyé votre base pour construire. La recette de la boule de plantes nécessite du $(item)Compost$() et 4 $(thing)Graines$().",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.butterfly_grass.text": "Une herbe à papillon.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.34.text": "L'herbe à papillon poussera au fil du temps. Une fois mûre, elle a une chance de se propager aux blocs environnants ou de devenir quelque chose de nouveau. Les blocs d'herbe à papillon créés par un autre bloc ne se répandent pas.$(br)Une fois l'herbe à papillon transformée en une autre herbe, vous pouvez ramasser celle-ci avec des $(item)Cisailles$()."
+}

@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.panning.name": "淘金與溜槽",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.title": "淘金",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.text": "$(thing)淘金$()是在河流等水道中搜尋，以取得某些原生礦石礦粉的方法。$(br2)淘金需要$(t:#tfc:ore_deposits)$(6)礦床$()，分布在湖泊和河流底部的礫石區。$(br2)要開始淘金，需要一個$(item)空淘盤$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "黏土可以如上圖所示$(l:craftsmanship/pottery)塑形$()成淘盤。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.2.text": "淘盤$(thing)塑形$()後，需要$(l:game_mechanics/heating)燒製$()成$(thing)陶瓷淘盤$()。$(br2)接著要找到$(t:#tfc:ore_deposits)$(6)礦床$()，礦床的礦石有幾種：原生銅、原生銀、原生金和錫石。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "礦床範例",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "礫石中的礦床。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.4.text": "現在可以開始淘金了！$(br2)$(bold)1.$() 手持淘盤對礦床方塊按 $(item)$(k:key.use)$()。$(br2)$(bold)2.$() 站在水中手持淘盤，按住 $(item)$(k:key.use)$() 即開始淘金。$(br2)$(bold)3.$() 過一會兒，運氣好的話，物品欄中會出現一些礦粉。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "溜槽",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)溜槽$()能自動處理$(thing)礦床$()，產物與$(l:craftsmanship/panning#panning)淘金$()相同，機率還稍高一些。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.7.text": "溜槽放置後佔兩格。水必須從溜槽頂部流入、底部流出才能運作；看到水流過溜槽，就表示正在運作。流進溜槽的水必須是水流的最後一格，且溜槽底部下方必須有一格空方塊讓水流入。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "水流配置正確的溜槽。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.9.text": "使用時，把礦床物品丟進水流，讓水把它們沖進溜槽。物品會出現在溜槽上，一段時間後，處理過的產物有機率從底部吐出。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "裡面有礦床物品、正在運作的溜槽。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.text": "淘金和溜槽可能產出幾種產物：$(thing)礦粉$()、$(thing)小堆礦粉$()、$(thing)碎石$()和$(thing)寶石$()。$(br)在$(emi)中查看礦床，即可得知取得各種掉落物的機率。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "預期產物",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.relations.title": "延伸閱讀"
+}
