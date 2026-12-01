@@ -1694,6 +1694,7 @@
 		{
 			dependencies: ["3BE985DAF516E42D"]
 			description: ["{quests.transport.biplane.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			icon: "mts:automotives.biplane"
 			id: "3C452F4E743E06B2"
 			subtitle: "{quests.transport.biplane.subtitle}"
@@ -1723,6 +1724,7 @@
 		{
 			dependencies: ["3BE985DAF516E42D"]
 			description: ["{quests.transport.boilerbox.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			icon: "mts:automotives.boilerbox"
 			id: "12000ED8E9172390"
 			subtitle: "{quests.transport.boilerbox.subtitle}"
@@ -1774,6 +1776,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.pzl37b.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "4103264B6392FBFB"
 			subtitle: "{quests.transport.pzl37b.subtitle}"
 			tasks: [{
@@ -1795,6 +1798,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.pzlp11.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "55EED06539EF03FC"
 			subtitle: "{quests.transport.pzlp11.subtitle}"
 			tasks: [{
@@ -1816,6 +1820,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.trimotor.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "6409B86377BAB568"
 			subtitle: "{quests.transport.trimotor.subtitle}"
 			tasks: [{
@@ -1837,6 +1842,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.comanche.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "41C562B02DBD9FDA"
 			subtitle: "{quests.transport.comanche.subtitle}"
 			tasks: [{
@@ -1858,6 +1864,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.skyhawk.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "41D6C1D0DBE8A57E"
 			subtitle: "{quests.transport.skyhawk.subtitle}"
 			tasks: [{
@@ -1879,6 +1886,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.brotchen.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "228F05F040AD6EEA"
 			subtitle: "{quests.transport.brotchen.subtitle}"
 			tasks: [
@@ -1908,6 +1916,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.bullfrog.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "1F9033F99BE87B3C"
 			subtitle: "{quests.transport.bullfrog.subtitle}"
 			tasks: [{
@@ -1929,6 +1938,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.scout.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "1872CFB74565EFAE"
 			subtitle: "{quests.transport.scout.subtitle}"
 			tasks: [
@@ -1982,6 +1992,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.gmcbrig.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "1932CC4C464454A7"
 			subtitle: "{quests.transport.gmcbrig.subtitle}"
 			tasks: [
@@ -2023,6 +2034,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.fisker.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "26EC654768FAB9DA"
 			subtitle: "{quests.transport.fisker.subtitle}"
 			tasks: [
@@ -2058,6 +2070,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.quad.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "4AAD388D98AA6443"
 			subtitle: "{quests.transport.quad.subtitle}"
 			tasks: [{
@@ -2079,6 +2092,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.silver.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "20B0FA8A80AFDB2E"
 			subtitle: "{quests.transport.silver.subtitle}"
 			tasks: [{
@@ -2100,6 +2114,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.bell206.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "19798B9E0E1B1052"
 			subtitle: "{quests.transport.bell206.subtitle}"
 			tasks: [
@@ -2154,6 +2169,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.bell47g.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "73E82DC2500DC417"
 			subtitle: "{quests.transport.bell47g.subtitle}"
 			tasks: [
@@ -2202,6 +2218,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.corallum.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "6184F38C7F7F51D0"
 			subtitle: "{quests.transport.corallum.subtitle}"
 			tasks: [
@@ -2237,6 +2254,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.adventure.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "760CC436900B7FE5"
 			subtitle: "{quests.transport.adventure.subtitle}"
 			tasks: [
@@ -2272,6 +2290,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.keeper.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "209602057E3C7A42"
 			subtitle: "{quests.transport.keeper.subtitle}"
 			tasks: [
@@ -2319,6 +2338,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.paragon.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "7B608C8D0ED21E9F"
 			subtitle: "{quests.transport.paragon.subtitle}"
 			tasks: [{
@@ -2340,6 +2360,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.citadel.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "50086AEB63645287"
 			subtitle: "{quests.transport.citadel.subtitle}"
 			tasks: [
@@ -2401,6 +2422,7 @@
 		{
 			dependencies: ["258335BDE0B7E1E7"]
 			description: ["{quests.transport.fire_truck.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			icon: "mts:mtsofficialpack.firetruck"
 			id: "58F11110F0659190"
 			subtitle: "{quests.transport.fire_truck.subtitle}"
@@ -2423,6 +2445,7 @@
 		{
 			dependencies: ["02349F377C6B2475"]
 			description: ["{quests.transport.e500.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "031841EA4D914926"
 			subtitle: "{quests.transport.e500.subtitle}"
 			tasks: [{
@@ -2444,6 +2467,7 @@
 		{
 			dependencies: ["02349F377C6B2475"]
 			description: ["{quests.transport.vulcanair.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "4652B6FB10B34F6C"
 			subtitle: "{quests.transport.vulcanair.subtitle}"
 			tasks: [
@@ -2473,6 +2497,7 @@
 		{
 			dependencies: ["02349F377C6B2475"]
 			description: ["{quests.transport.starfish.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "48F3C4EF4EEB6C02"
 			subtitle: "{quests.transport.starfish.subtitle}"
 			tasks: [{
@@ -2494,6 +2519,7 @@
 		{
 			dependencies: ["02349F377C6B2475"]
 			description: ["{quests.transport.mustang.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "4A309335F188BE34"
 			subtitle: "{quests.transport.mustang.subtitle}"
 			tasks: [{
@@ -2515,6 +2541,7 @@
 		{
 			dependencies: ["02349F377C6B2475"]
 			description: ["{quests.transport.mercedes.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles"
 			id: "319EE508746310D8"
 			subtitle: "{quests.transport.mercedes.subtitle}"
 			tasks: [{

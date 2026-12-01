@@ -279,7 +279,7 @@ function registerImmersiveVehiclesPartsRecipes(event) {
 	indicators.forEach(i => {
 		event.stonecutting(i, '#mts:indicators')
 			.id(global.linuxUnfucker(`mts:stonecutting/${i}`))
-		event.stonecutting(Item.of(i).withCount(4), 'vintageimprovements:redstone_module')
+		event.stonecutting(Item.of(i).withCount(4), 'gtceu:redstone_plate')
 			.id(global.linuxUnfucker(`mts:stonecutting/${i}_redstone`))
 	})
 	// #endregion
