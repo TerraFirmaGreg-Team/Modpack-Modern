@@ -236,6 +236,8 @@
     "tfg.tooltip.recipe_condition.climate_rain": "Rainfall mm",
     "tfg.tooltip.recipe_condition.climate_temp": "Climate °C",
     "tfg.tooltip.recipe_condition.gravity": "Gravity m/s²",
+    "tfg.tooltip.recipe_condition.pressure": "Pressure kPa",
+    "tfg.tooltip.recipe_condition.temperature": "Temperature °C",
 
     "tfg.tooltip.recipe_condition.animal_present.any": "Requires any TFC animal ready to produce",
     "tfg.tooltip.recipe_condition.animal_present.dairy": "Requires a dairy animal ready to be milked",
