@@ -1,5 +1,81 @@
 "use strict";
 
+// #region Venus fire utility functions - if you want to add items go line 262
+const VENUS_FIRE_IMMUNE_TAG = 'tfg:venus_fire_immune'
+
+/**
+ * @param {Internal.TagEventJS} event
+ * @param {*} forms
+ */
+function addVenusFireImmuneForms(event, forms) {
+	if (!forms) return
+	for (let form of ['block', 'stair', 'slab', 'wall']) {
+		if (forms[form]) event.add(VENUS_FIRE_IMMUNE_TAG, forms[form])
+	}
+	addVenusFireImmuneForms(event, forms.mossy)
+	addVenusFireImmuneForms(event, forms.cracked)
+}
+
+/**
+ * @param {Internal.TagEventJS} event
+ * @param {String} rockId Key in global.BIG_ROCK_TABLE, e.g. 'basalt'
+ * @param {Boolean} buildingBlocks If true also adds crafted blocks: stairs, slabs, walls, bricks, polished, chiseled, pillars
+ */
+
+function addVenusFireImmuneRock(event, rockId, buildingBlocks) {
+	const rock = global.BIG_ROCK_TABLE[rockId]
+	if (!rock) {
+		console.warn(`[TFG] Venus Fire unknown rock '${rockId}'`)
+		return
+	}
+
+	for (let id of [rock.hardened, rock.gravel, rock.spike, rock.loose, rock.mossyLoose]) {
+		if (id) event.add(VENUS_FIRE_IMMUNE_TAG, id)
+	}
+	if (rock.raw && rock.raw.block) event.add(VENUS_FIRE_IMMUNE_TAG, rock.raw.block)
+	if (rock.cobble && rock.cobble.block) event.add(VENUS_FIRE_IMMUNE_TAG, rock.cobble.block)
+
+	if (!buildingBlocks) return
+
+	for (let type of ['raw', 'cobble', 'bricks', 'polished', 'chiseled']) {
+		addVenusFireImmuneForms(event, rock[type])
+	}
+	if (rock.stonecutting) {
+		for (let forms of rock.stonecutting) addVenusFireImmuneForms(event, forms)
+	}
+	if (rock.pillar) event.add(VENUS_FIRE_IMMUNE_TAG, rock.pillar)
+	if (rock.pillar2) event.add(VENUS_FIRE_IMMUNE_TAG, rock.pillar2)
+}
+
+/**
+ * @param {Internal.TagEventJS} event
+ * @param {String} materialId add GT material - line 274
+ */
+function addVenusFireImmuneMaterial(event, materialId) {
+	const material = TFGHelpers.getMaterial(materialId)
+	if (material == null) {
+		console.warn(`[TFG] Venus Fire unknown material '${materialId}'`)
+		return
+	}
+
+	const prefixes = [
+		TagPrefix.block,
+		TagPrefix.frameGt,
+		TFGTagPrefix.blockPlated,
+		TFGTagPrefix.stairPlated,
+		TFGTagPrefix.slabPlated,
+		TFGTagPrefix.bars,
+		TFGTagPrefix.trapdoor,
+		TFGTagPrefix.chain
+	]
+	for (let prefix of prefixes) {
+		let stack = ChemicalHelper.get(prefix, material, 1)
+		if (!stack.isEmpty()) event.add(VENUS_FIRE_IMMUNE_TAG, stack.id)
+	}
+}
+// #endregion
+
+
 function registerTFGVenusItemTags(event) {
 
 	// TODO: foods for bugs with tfg:venusian_arthropod_foods
@@ -144,6 +220,93 @@ function registerTFGVenusBlockTags(event) {
 	event.add('tfg:geyserite_geode_cannot_replace', 'betterend:sulphuric_rock')
 	event.add('tfg:geyserite_geode_cannot_replace', 'betterend:hydrothermal_vent')
 	event.add('tfg:geyserite_geode_cannot_replace', '#tfc:loose_rocks')
+
+	// Blocks that won't burn due to Venus Fire
+	
+	// Terrain
+
+	event.add('tfg:venus_fire_immune', '#ad_astra:venus_stone_replaceables')
+	event.add('tfg:venus_fire_immune', '#tfc:loose_rocks')
+	event.add('tfg:venus_fire_immune', '#forge:ores')
+	event.add('tfg:venus_fire_immune', '#forge:surface_rocks')
+	event.add('tfg:venus_fire_immune', '#forge:bud_indicators')
+	//event.add('tfg:venus_fire_immune', /^tfc:rock\/spike\//)
+	event.add('tfg:venus_fire_immune', 'tfg:venus_hornfels')
+	event.add('tfg:venus_fire_immune', 'ad_astra:venus_sand')
+	event.add('tfg:venus_fire_immune', 'ad_astra:venus_sandstone')
+	event.add('tfg:venus_fire_immune', 'ad_astra:venus_cobblestone')
+	event.add('tfg:venus_fire_immune', 'tfg:halite')
+	event.add('tfg:venus_fire_immune', 'tfg:huge_salt')
+	event.add('tfg:venus_fire_immune', 'tfc:groundcover/salt_lick')
+	event.add('tfg:venus_fire_immune', 'beneath:sulfur')
+	event.add('tfg:venus_fire_immune', 'tfg:rock/raw/geyserite')
+	event.add('tfg:venus_fire_immune', 'tfg:rock/spike/geyserite')
+	event.add('tfg:venus_fire_immune', 'tfg:rock/raw/stromatolite')
+	event.add('tfg:venus_fire_immune', 'tfg:rock/spike/stromatolite')
+	event.add('tfg:venus_fire_immune', 'tfg:big_volcano_smoke_emitter')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:crawling_lily')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:alien_cactus_flower')
+	event.add('tfg:venus_fire_immune', 'opposing_force:slug_eggs')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:big_alien_cactus')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:small_desert_cactus')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:thorn_flower')
+	event.add('tfg:venus_fire_immune', 'tfg:pile/volcanic_ash')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+	event.add('tfg:venus_fire_immune', '')
+
+	//#region Venus Fire
+
+	// Rocks - Venus only (Crafted+Natural) - Others (Only Natural)
+
+	// Common Rocks: Natural only - hardened, gravel, spike, loose and mossyLoose for raw and cobblestone
+	for (let rockId of ['andesite', 'basalt', 'blackstone', 'crackrack', 'dacite', 'deepslate', 'diorite', 'dripstone', 'gabbro', 'gneiss', 'granite', 'moon_deepslate', 'phyllite', 'quartzite', 'red_granite', 'rhyolite', 'schist', 'scorchia', 'scoria', 'slate', 'tuff']) {
+		addVenusFireImmuneRock(event, rockId, false)
+	}
+
+	// Venus rocks: Natural and Crafted - also adds bricks, polished and chiseled
+	for (let rockId of ['venus_stone', 'flavolite', 'sandy_jadestone', 'sulphuric_rock']) {
+		addVenusFireImmuneRock(event, rockId, true)
+	}
+
+	// Acid-resistant GregTech materials - Add a GTm material that will be immune to Venus fire in all its form hopefully
+
+	addVenusFireImmuneMaterial(event, 'gold')
+	addVenusFireImmuneMaterial(event, 'stainless_steel')
+
+	// Geysers and sources
+
+	event.add('tfg:venus_fire_immune', 'tfg:geyser_source')
+	event.add('tfg:venus_fire_immune', 'tfg:geyser_source_small')
+	event.add('tfg:venus_fire_immune', 'tfg:smoker_source')
+	event.add('tfg:venus_fire_immune', 'tfg:lava_source')
+	event.add('tfg:venus_fire_immune', 'betterend:hydrothermal_vent')
+	event.add('tfg:venus_fire_immune', 'betterend:sulphur_crystal')
+	event.add('tfg:venus_fire_immune', 'betterend:tube_worm')
+
+	event.add('tfg:venus_fire_immune', 'tfg:stromatolite_cluster_small')
+	event.add('tfg:venus_fire_immune', 'tfg:stromatolite_cluster_medium')
+	event.add('tfg:venus_fire_immune', 'tfg:tall_stromatolite')
+	event.add('tfg:venus_fire_immune', 'tfg:tall_stromatolite_cyanobacteria')
+
+	// Flora and decoration
+	event.add('tfg:venus_fire_immune', '#tfg:venus_plants')
+	event.add('tfg:venus_fire_immune', '#tfg:silk_moth_blocks')
+	event.add('tfg:venus_fire_immune', 'betterend:hydralux_sapling')
+	event.add('tfg:venus_fire_immune', 'betterend:shadow_plant')
+	event.add('tfg:venus_fire_immune', 'tfg:tall_fused_pillar')
+	event.add('tfg:venus_fire_immune', 'tfg:short_fused_pillar')
+	event.add('tfg:venus_fire_immune', 'tfg:ink_light')
+	event.add('tfg:venus_fire_immune', 'tfg:slurry_slime_mold')
+	event.add('tfg:venus_fire_immune', 'tfg:floating_fumarole_colony')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:alien_vines')
+	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:vines_tip')
+
+	//#endregion
 }
 
 function registerTFGVenusBiomeTags(event) {
