@@ -104,29 +104,19 @@ const registerExposureRecipes = (event) => {
 	// Creating the developer
 
 	// Pyrogallol
-	event.recipes.tfc.pot(['gtceu:small_saltpeter_dust'], Fluid.of('tfc:tannin', 500), 30 * 20, 450)
-		.itemOutput('tfg:pyrogallol_dust')
-		.id('tfg:pot/tannin_to_pyrogallol_saltpeter')
-
-	event.recipes.tfc.pot(['gtceu:small_soda_ash_dust'], Fluid.of('tfc:tannin', 500), 30 * 20, 450)
-		.itemOutput('tfg:pyrogallol_dust')
-		.id('tfg:pot/tannin_to_pyrogallol_soda_ash')
-
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'tannin_to_pyrogallol_saltpeter')
 		.itemInputs('gtceu:small_saltpeter_dust')
 		.fluidInputs('tfc:tannin 500')
 		.itemOutputs('tfg:pyrogallol_dust')
 		.duration(600)
-		.temperature(450)
-		.id('tfg:copper_pot/tannin_to_pyrogallol_saltpeter');
+		.temperature(450);
 
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'tannin_to_pyrogallol_soda_ash')
 		.itemInputs('gtceu:small_soda_ash_dust')
 		.fluidInputs('tfc:tannin 500')
 		.itemOutputs('tfg:pyrogallol_dust')
 		.duration(600)
-		.temperature(450)
-		.id('tfg:copper_pot/tannin_to_pyrogallol_soda_ash');
+		.temperature(450);
 
 	event.recipes.gtceu.chemical_reactor('tfg:tannin_to_pyrogallol_saltpeter')
 		.itemInputs('gtceu:small_saltpeter_dust')
@@ -143,9 +133,13 @@ const registerExposureRecipes = (event) => {
 		.EUt(7)
 
 	// Developer
-	event.recipes.tfc.pot(['#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes'], Fluid.of('tfc:lye', 1000), 30 * 20, 450)
-		.fluidOutput(Fluid.of('tfg:bw_photographic_developer', 1000))
-		.id('tfg:pot/bw_developer')
+
+	global.TFGPotRecipes(event, 'bw_developer')
+		.itemInputs('#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes')
+		.fluidInputs('tfc:lye 1000')
+		.fluidOutputs('tfg:bw_photographic_developer 1000')
+		.duration(600)
+		.temperature(450);
 
 	event.recipes.gtceu.mixer('tfg:bw_developer')
 		.itemInputs('#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes')

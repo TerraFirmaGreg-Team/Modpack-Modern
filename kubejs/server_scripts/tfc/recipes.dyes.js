@@ -114,7 +114,6 @@ function registerTFCDyeRecipes(event) {
 	global.MINECRAFT_DYE_NAMES.forEach(dye => {
 		// Replacing
 		event.replaceInput({id: `gtceu:chemical_bath/dye_terracotta_to_${dye}`}, 'minecraft:terracotta', '#minecraft:terracotta');
-		event.remove(`tfc:pot/${dye}_dye`);
 		event.remove({id: `gtceu:chemical_reactor/chemical_dye_${dye}`});
 		event.remove({id: `gtceu:large_chemical_reactor/chemical_dye_${dye}`});
 		event.remove({id: `tfc:crafting/ceramic/${dye}_unfired_vessel`});
@@ -146,49 +145,34 @@ function registerTFCDyeRecipes(event) {
 		.id(`tfg:shapeless/hammering_${dye}_dye`);
 
 		// Pot Dyes
-		for (let i = 1; i < 5; i++) {
-			let inputArray = Array(i).fill(`#forge:dyes/${dye}`);
 
-			event.recipes.tfc.pot(inputArray, Fluid.of('tfc:vinegar', 100 * i), 200, 200)
-				.fluidOutput(Fluid.of(`tfc:${dye}_dye`, 288 * i))
-				.id(`tfg:pot/${i}x_${dye}_dye_vinegar`);
-
-			event.recipes.tfc.pot(inputArray, Fluid.of('tfc:lye', 100 * i), 200, 200)
-				.fluidOutput(Fluid.of(`tfc:${dye}_dye`, 144 * i))
-				.id(`tfg:pot/${i}x_${dye}_dye_lye`);
-		};
-
-		event.recipes.tfg.copper_pot()
+		global.TFGPotRecipes(event, `${dye}_dye_ammonia`)
 			.itemInputs(`#forge:dyes/${dye}`)
 			.fluidInputs('gtceu:ammonia 25', '#tfg:clean_water 475')
 			.fluidOutputs(Fluid.of(`tfc:${dye}_dye`, 288 * 5))
 			.duration(100)
-			.temperature(200)
-			.id(`tfg:copper_pot/${dye}_dye_ammonia`);
+			.temperature(200);
 
-		event.recipes.tfg.copper_pot()
+		global.TFGPotRecipes(event, `${dye}_dye_acetic`)
 			.itemInputs(`#forge:dyes/${dye}`)
 			.fluidInputs('gtceu:acetic_acid 25', '#tfg:clean_water 475')
 			.fluidOutputs(Fluid.of(`tfc:${dye}_dye`, 288 * 5))
 			.duration(100)
-			.temperature(200)
-			.id(`tfg:copper_pot/${dye}_dye_acetic`);
+			.temperature(200);
 
-		event.recipes.tfg.copper_pot()
+		global.TFGPotRecipes(event, `${dye}_dye_vinegar`)
 			.itemInputs(`#forge:dyes/${dye}`)
 			.fluidInputs('tfc:vinegar 100')
 			.fluidOutputs(Fluid.of(`tfc:${dye}_dye`, 288))
 			.duration(100)
-			.temperature(200)
-			.id(`tfg:copper_pot/${dye}_dye_vinegar`);
+			.temperature(200);
 
-		event.recipes.tfg.copper_pot()
+		global.TFGPotRecipes(event, `${dye}_dye_lye`)
 			.itemInputs(`#forge:dyes/${dye}`)
 			.fluidInputs('tfc:lye 100')
 			.fluidOutputs(Fluid.of(`tfc:${dye}_dye`, 144))
 			.duration(100)
-			.temperature(200)
-			.id(`tfg:copper_pot/${dye}_dye_lye`);
+			.temperature(200);
 
 		// Chemical Reactor Dyes
 		event.recipes.gtceu.chemical_reactor(`tfg:chemical_dye_${dye}_ammonia`)

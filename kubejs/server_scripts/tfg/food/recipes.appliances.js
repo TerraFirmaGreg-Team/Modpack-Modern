@@ -218,4 +218,21 @@ function registerTFGAppliancesRecipes(event) {
 	TFGHelpers.registerMaterialInfo('tfg:fire_box_top_oven', [GTMaterials.Steel, 5.5, GTMaterials.Iron, 2, GTMaterials.get('tfg:refractory_clay'), 2]);
 
 //#endregion
+//#region Ceramic Pot
+
+	// Heating Ceramic Pot
+	event.recipes.tfc.heating('tfc:ceramic/unfired_pot', 1399)
+		.resultItem('tfg:ceramic_pot')
+		.id('tfg:heating/unfired_pot_to_ceramic_pot');
+
+	// Smelting Ceramic Pot
+	event.smelting(
+		'tfg:ceramic_pot',
+		'tfc:ceramic/unfired_pot'
+	).id('tfg:smelting/unfired_pot_to_ceramic_pot');
+
+	// Recycling
+	TFGHelpers.registerMaterialInfo('tfc:ceramic/unfired_pot', [GTMaterials.Clay, 5]);
+	TFGHelpers.registerMaterialInfo('tfg:ceramic_pot', [GTMaterials.Brick, 5]);
+//#endregion
 };

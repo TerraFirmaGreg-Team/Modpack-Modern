@@ -80,29 +80,19 @@ function registerTFGRubberRecipes(event) {
 		.id('tfg:vi/vacuumizing/latex_from_rubber_plants_sodium_hydroxide')
 
 	// Sticky resin
-	event.recipes.tfc.pot('tfc:powder/wood_ash', Fluid.of('tfg:latex', 1000), 1200, 300)
-		.itemOutput('gtceu:sticky_resin')
-		.id('tfg:pot/sticky_resin_from_latex')
-
-	event.recipes.tfc.pot('tfc:powder/wood_ash', Fluid.of('tfg:conifer_pitch', 1000), 1200, 300)
-		.itemOutput('gtceu:sticky_resin')
-		.id('tfg:pot/sticky_resin_from_conifer_pitch')
-		
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'latex_to_sticky_resin')
 		.itemInputs('tfc:powder/wood_ash')
 		.fluidInputs('tfg:latex 1000')
 		.itemOutputs('gtceu:sticky_resin')
 		.duration(200)
-		.temperature(100)
-		.id('tfg:copper_pot/latex_to_sticky_resin');
+		.temperature(100);
 		
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'conifer_pitch_to_sticky_resin')
 		.itemInputs('tfc:powder/wood_ash')
 		.fluidInputs('tfg:conifer_pitch 1000')
 		.itemOutputs('gtceu:sticky_resin')
 		.duration(200)
-		.temperature(100)
-		.id('tfg:copper_pot/conifer_pitch_to_sticky_resin');
+		.temperature(100);
 	
 	event.recipes.greate.mixing('gtceu:sticky_resin', [Fluid.of('tfg:latex', 1000), 'tfc:powder/wood_ash'])
 		.recipeTier(1)
@@ -135,17 +125,12 @@ function registerTFGRubberRecipes(event) {
 		.id('tfg:vi/vacuumizing/rubber')
 	
 	// Rubber Processing Line
-	event.recipes.tfc.pot('gtceu:small_sulfur_dust', Fluid.of('tfg:latex', 1000), 1200, 300)
-		.fluidOutput(Fluid.of('tfg:vulcanized_latex', 1000))
-		.id('tfg:pot/vulcanized_latex')
-
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'vulcanized_latex')
 		.itemInputs('gtceu:small_sulfur_dust')
 		.fluidInputs('tfg:latex 1000')
 		.fluidOutputs('tfg:vulcanized_latex 1000')
 		.duration(300)
-		.temperature(300)
-		.id('tfg:copper_pot/vulcanized_latex');
+		.temperature(300);
 
 	event.recipes.gtceu.chemical_reactor('tfg:latex_to_vulcanized_latex')
 		.duration(100)

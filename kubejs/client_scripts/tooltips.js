@@ -437,6 +437,10 @@ const registerTooltips = (event) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "6"))
 		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "1,000"))
 	})
+	event.addAdvanced(['tfg:ceramic_pot'], (item, advanced, text) => {
+		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "6"))
+		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "4,000"))
+	})
 	event.addAdvanced(['waterflasks:leather_flask','tfc:silica_glass_bottle'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "500"))
 	})

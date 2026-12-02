@@ -36,10 +36,6 @@ const registerFirmaLifeRecipes = (event) => {
 	event.remove({ id: 'firmalife:heating/metal/stainless_steel_block_slab' })
 	event.remove({ id: 'firmalife:heating/metal/stainless_steel_block_stairs' })
 
-	// Appliances
-	event.remove({ type: 'firmalife:mixing_bowl' });
-	event.remove({ type: 'firmalife:vat' });
-
 	global.TFC_DOUGHS.forEach(dough => {
 		event.remove({ id: `firmalife:crafting/${dough}_dough` })
 	})
