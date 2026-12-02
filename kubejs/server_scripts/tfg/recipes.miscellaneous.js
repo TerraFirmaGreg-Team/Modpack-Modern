@@ -264,7 +264,6 @@ function registerTFGMiscellaneousRecipes(event) {
 		A: '#tfg:burlap_fiber',
 		B: '#tfc:lumber'
 	}).id('tfg:shaped/girder/wood/rope_brace')
-	TFGHelpers.registerMaterialInfo('tfg:girder/wood/rope_brace',  [ GTMaterials.Wood, 0.125])
 	event.shaped('8x tfg:strut/wood/rope_brace', [
 		'BA ',
 		'ABA',
@@ -273,7 +272,6 @@ function registerTFGMiscellaneousRecipes(event) {
 		A: '#tfg:burlap_fiber',
 		B: '#tfc:lumber'
 	}).id('tfg:shaped/strut/wood_beam/rope_brace')
-	TFGHelpers.registerMaterialInfo('tfg:strut/wood/rope_brace',  [ GTMaterials.Wood, 0.125])
 	event.shaped('16x tfg:girder/wood/rope_brace', [
 		' BA',
 		' B ',
