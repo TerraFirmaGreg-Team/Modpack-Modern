@@ -33,10 +33,18 @@ const TFG_MICROBE_MEDIUM = {
 
 /** 
  * Some microbes have specific traits like needing extra input, having custom outputs or unusual conditions. This is where you add them.
+ * { replace: true, apply } replaces the category medium entirely
  */
-
 const TFG_MICROBE_MEDIUM_OVERRIDES = {
-	chlorobium: r => r.inputFluids(Fluid.of('gtceu:sulfuric_acid', 1000)),
+	// E.g. Chlorobium as a sulfur bacterium: low level light, required CO2 for photosynthesis, H2S as electron donor
+	chlorobium: {
+		replace: true,
+		apply: r => r
+			.addCondition(TFGConditions.lightLevel(4))
+			.inputFluids(Fluid.of('gtceu:carbon_dioxide', 100))
+			.inputFluids(Fluid.of('gtceu:hydrogen_sulfide', 100))
+			.chancedOutput('gtceu:sulfur_dust', 2500),
+	},
 }
 
 const TFG_MICROBE_ENVIRONMENT = {

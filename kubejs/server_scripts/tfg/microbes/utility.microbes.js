@@ -62,15 +62,19 @@ function applyTFGMicrobeEnvironment(recipe, microbe) {
 
 /**
  * Adds what the microbe eats
+ * An override with `replace: true` replaces the category medium instead of adding to it.
  * @param {Internal.GTRecipeSchema$GTRecipeJS} recipe
  * @param {TFGMicrobe} microbe
  */
-
 function applyTFGMicrobeMedium(recipe, microbe) {
-	const rule = TFG_MICROBE_MEDIUM[microbe.category]
-	if (rule) rule(recipe)
 	const override = TFG_MICROBE_MEDIUM_OVERRIDES[microbe.id]
-	if (override) override(recipe)
+	const replace = override !== undefined && typeof override !== 'function' && override.replace === true
+
+	if (!replace) {
+		const rule = TFG_MICROBE_MEDIUM[microbe.category]
+		if (rule) rule(recipe)
+	}
+	if (override) (typeof override === 'function' ? override : override.apply)(recipe)
 }
 
 /**
