@@ -223,7 +223,7 @@
 
     "quests.medium_voltage.mv_best_mv.title": "Best MV Circuits",
     "quests.medium_voltage.mv_best_mv.subtitle": "MV has peaked",
-    "quests.medium_voltage.mv_best_mv.desc": "&6The best MV Circuits&r! You will be making these for the remainder of the game.\n\nEventually (in &9IV&r), they will become even cheaper.",
+    "quests.medium_voltage.mv_best_mv.desc": "&6The best MV Circuits&r! You will be making these for the remainder of the game.\n\nEventually (in &1IV&r), they will become even cheaper.",
 
     "quests.medium_voltage.mv_second_hv.title": "More HV Circuits",
     "quests.medium_voltage.mv_second_hv.subtitle": "On that HV grind",
@@ -392,6 +392,8 @@
 
     "quests.medium_voltage.chameleon_spray.subtitle": "&[rainbow]The Power of the Rainbow",
     "quests.medium_voltage.chameleon_spray.desc.1": "The &6Chameleon Spray Can&r allows you to access every color from a single spray can, so you don't need to carry around a dozen of them. Simply fill it with &dPrismatic Paint&r and you will be able to color everything to your heart's content.\n\nNote that some things in &eTerraFirmaGreg&r can be colored that you wouldn't be able to color with regular spray cans. We'll let you have fun and experiment with what's possible.\n\nIt also comes with a nifty feature to apply different fonts to text, for example on signs.",
-    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3Lore:&r&o &6GregTech Modern Utilities&r&o also includes an infinite &6Spray Can&r&o that you will never need to refill. However, this reward is intended to come later in the modpack, so in the meantime the &6Chameleon Spraycan&r&o was implemented alongside the new text formatting by &bPhoenix&r&o themselves, so you can enjoy this powerful yet more reasonable spray can."
+    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3Lore:&r&o &6GregTech Modern Utilities&r&o also includes an infinite &6Spray Can&r&o that you will never need to refill. However, this reward is intended to come later in the modpack, so in the meantime the &6Chameleon Spraycan&r&o was implemented alongside the new text formatting by &bPhoenix&r&o themselves, so you can enjoy this powerful yet more reasonable spray can.",
 
+    "quests.medium_voltage.synthetic_leather.subtitle": "Also known as Leatherette and Pleather",
+    "quests.medium_voltage.synthetic_leather.desc": "PVC is a core component of &6artificial leather&r. While you might not be using leather any more, this is an option in case you need a whole load of it for whatever side projects you have, and you've already eaten all of your cows.\n\nThe easiest way to obtain the necessary chemical is via distilling Coal Tar into Naphthalene, then reacting it with Sulfuric Acid into Phthalic Acid.\n\n&l&3Lore:&r&o In real life, all PVC is actually hard and brittle, and you need a plasticizer (such as Diethylhexyl Phthalate) to make it bendable and useful.&r"
 }

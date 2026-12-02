@@ -603,6 +603,13 @@
             "text": "guide.tfg.field_guide.entries.logistics.boats.pages.52.text"
         },
         {
+            "type": "patchouli:spotlight",
+            "anchor": "vehicles",
+            "title": "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.title",
+            "item": "tag:mts:fisker,tag:mts:corallum,tag:mts:starfish",
+            "text": "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.text"
+        },
+        {
             "type": "patchouli:relations",
             "title": "guide.tfg.field_guide.entries.logistics.boats.pages.relations.title",
             "anchor": "relations",
@@ -612,7 +619,8 @@
                 "tfg:logistics/exploration_gear",
                 "tfg:logistics/navigation",
                 "tfg:the_world/earth_tree_index",
-                "tfg:logistics/trains"
+                "tfg:logistics/trains",
+                "tfg:logistics/vehicles"
             ]
         }
     ],

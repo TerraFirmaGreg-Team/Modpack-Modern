@@ -301,6 +301,48 @@ const registerSingleGroups = (event) => {
         'ad_astra:flags',
         'morered:colored_network_cables',
         'createdeco:shipping_containers',
+
+        // Fluids/buckets
+        'fluid:forge:liquid',
+        'fluid:forge:gaseous',
+        'fluid:forge:plasmatic',
+        'fluid:tfg:alcohols',
+
+        // Immersive Vehicles
+        'mts:bell206',
+        'mts:bell47g',
+        'mts:comanche',
+        'mts:e500',
+        'mts:fordmustang69',
+        'mts:gmcbrig',
+        'mts:merc230',
+        'mts:pzl37los',
+        'mts:pzlp11',
+        'mts:quad',
+        'mts:scout',
+        'mts:skyhawk',
+        'mts:trimotor',
+        'mts:vulcanair',
+        'mts:brigtrailers',
+        'mts:vehicle_seats',
+        'mts:vehicle_attachments',
+        'mts:road_props',
+        'mts:engine_big',
+        'mts:adventure',
+        'mts:bullfrog',
+        'mts:citadel',
+        'mts:corallum',
+        'mts:fisker',
+        'mts:dry_van',
+        'mts:tanker',
+        'mts:keeper',
+        'mts:brotchen',
+        'mts:paragon',
+        'mts:starfish',
+        'mts:silver',
+        'automotives:dashornaments',
+        'mts:indicators',
+        'mts:wheels'
     ]
 
     SINGLE_GROUPS_TO_REGISTER.forEach(x => {

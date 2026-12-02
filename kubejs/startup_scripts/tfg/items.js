@@ -101,4 +101,9 @@ const registerTFGItems = (event) => {
 		.texture('tfg:item/al_cr_y_hydroxide_cake')
 		.tag('forge:cake/al_cr_y_hydroxide')
 
+	// Polymers
+	
+	event.create('tfg:synthetic_leather')
+		.tag('forge:leather')
+		.tag('tfc:any_knapping')
 }
