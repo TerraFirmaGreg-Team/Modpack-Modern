@@ -198,20 +198,16 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 	global.FOOD_FRUIT.forEach(fruit => {
 
 		// Juice
-		event.recipes.tfc.advanced_shapeless_crafting(
-			TFC.itemStackProvider.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
-			(food) => food.hunger(4).decayModifier(1.5).water(15).quenching(3),
-			[(portion) => portion.nutrientModifier(1.1).saturationModifier(1.5)]
-		),
-			[
-				TFC.ingredient.notRotten(fruit.id),
-				TFC.ingredient.notRotten(fruit.id),
-				TFC.ingredient.notRotten(fruit.id),
-				'tfc:empty_jar',
-				'firmalife:cork',
-				'#forge:tools/mortars'
-			]
-		).id(`tfg:crafting/juice/${fruit.name}`);
+		event.recipes.tfg.copper_pot()
+			.itemInputs(`3x ${fruit.id}`, 'firmalife:cork')
+			.catalyst('tfc:empty_jar')
+			.itemOutputs( TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
+				(food) => food.hunger(4).decayModifier(1.5).water(15).quenching(3),
+				[(portion) => portion.nutrientModifier(1.1).saturationModifier(2.5)]
+			))
+			.attachment('press', x => x.circuit(2))
+			.duration(200)
+			.id(`tfg:copper_pot/juice/${fruit.name}`);
 
 		global.processorRecipe(event, `juice/${fruit.name}`, 60, GTValues.VA[GTValues.ULV], {
 			itemInputs: [`3x ${fruit.id}`, 'tfc:empty_jar', 'firmalife:cork'],
@@ -219,7 +215,7 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 			notConsumable: ['#firmalife:barrel_presses'],
 			itemOutputProvider: TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
 				(food) => food.hunger(4).decayModifier(1.5).water(15).quenching(3),
-				[(portion) => portion.nutrientModifier(1.1).saturationModifier(1.5)]
+				[(portion) => portion.nutrientModifier(1.1).saturationModifier(2.5)]
 			)
 		});
 

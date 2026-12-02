@@ -150,6 +150,88 @@ global.TFGPotRecipes = function(event, id) {
 	};
 };
 
+/**
+ * Proxy for generating Mixing Bowl recipes with both a spoon and a mixer attachment at the same time.
+ *
+ * Example:
+ * ```js
+ * global.TFGMixingBowlRecipes(event, 'sugar_water', 4)
+ * 	.itemInputs('#tfc:sweetener')
+ * 	.fluidInputs('#tfg:clean_water 2000')
+ * 	.fluidOutputs('firmalife:sugar_water 2000')
+ * 	.temperature(300)
+ * 	.duration(200);
+ * ```
+ *
+ * @param {Internal.RecipesEventJS} event
+ * @param {String} id String for the recipe ID. Omit the namespace.
+ * @param {Number|null} circuit Circuit number for the mixer attachment, can be null, defaults to null.
+ */
+global.TFGMixingBowlRecipes = function(event, id, circuit) {
+	let mixerCircuit = circuit != null ? circuit : null;
+
+	let spoonRecipe = event.recipes.tfg.mixing_bowl()
+		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/spoon`)
+		.tool('firmalife:spoon');
+
+	let mixerRecipe = event.recipes.tfg.mixing_bowl()
+		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/mixer`)
+		.attachment('mixer', x => {
+			if (mixerCircuit != null) {
+				x.circuit(circuit);
+			}
+		});
+
+	return {
+		itemInputs: function() {
+			spoonRecipe.itemInputs.apply(spoonRecipe, arguments);
+			mixerRecipe.itemInputs.apply(mixerRecipe, arguments);
+			return this;
+		},
+		itemOutputs: function() {
+			spoonRecipe.itemOutputs.apply(spoonRecipe, arguments);
+			mixerRecipe.itemOutputs.apply(mixerRecipe, arguments);
+			return this;
+		},
+		fluidInputs: function() {
+			if (arguments[0] != null) {
+				spoonRecipe.fluidInputs.apply(spoonRecipe, arguments);
+				mixerRecipe.fluidInputs.apply(mixerRecipe, arguments);
+			}
+			return this;
+		},
+		fluidOutputs: function() {
+			if (arguments[0] != null) {
+				spoonRecipe.fluidOutputs.apply(spoonRecipe, arguments);
+				mixerRecipe.fluidOutputs.apply(mixerRecipe, arguments);
+			}
+			return this;
+		},
+		itemOutputProvider: function(v) {
+			if (v != null) {
+				spoonRecipe.itemOutputProvider(v);
+				mixerRecipe.itemOutputProvider(v);
+			}
+			return this;
+		},
+		duration: function(v) {
+			spoonRecipe.duration(v);
+			mixerRecipe.duration(v);
+			return this;
+		},
+		temperature: function(v) {
+			spoonRecipe.temperature(v);
+			mixerRecipe.temperature(v);
+			return this;
+		},
+		catalyst: function(v) {
+			spoonRecipe.catalyst(v);
+			mixerRecipe.catalyst(v);
+			return this;
+		}
+	};
+};
+
 //#endregion
 //#region Jam Generator
 
