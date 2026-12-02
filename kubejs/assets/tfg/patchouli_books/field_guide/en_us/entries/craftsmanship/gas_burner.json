@@ -101,7 +101,7 @@
                     ],
                     "mapping": {
                         "X": "tfg:gas_burner[lit=true]",
-                        "Y": "firmalife:stovetop_pot"
+                        "Y": "tfg:ceramic_pot"
                     }
                 },
                 {

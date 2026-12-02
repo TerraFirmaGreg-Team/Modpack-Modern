@@ -657,7 +657,7 @@
 				"{image:tfg:textures/quests/firepit.png width:100 height:100 align:center}"
 			]
 			guide_page: "tfg:field_guide tfg:craftsmanship/firepit"
-			icon: "tfc:pot"
+			icon: "tfc:firepit"
 			id: "5301A38F7EA81140"
 			subtitle: "{quests.stone_age.firepit.subtitle}"
 			tasks: [
@@ -1342,7 +1342,16 @@
 			tasks: [
 				{
 					id: "38AD3CF566E22669"
-					item: "tfc:ceramic/pot"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfg:ceramic_pot"
+					}
 					type: "item"
 				}
 				{

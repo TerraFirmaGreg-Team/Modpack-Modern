@@ -77,7 +77,7 @@
             ]
           ],
           "mapping": {
-            "X": "tfc:firepit"
+            "X": "tfc:firepit[lit=true]"
           }
         },
         {
@@ -90,7 +90,7 @@
             ]
           ],
           "mapping": {
-            "X": "tfc:grill"
+            "X": "tfc:grill[lit=true]"
           }
         },
         {
@@ -103,7 +103,7 @@
             ]
           ],
           "mapping": {
-            "X": "tfc:pot"
+            "X": "tfg:ceramic_pot[lit=true,firepit=true]"
           }
         }
       ]
