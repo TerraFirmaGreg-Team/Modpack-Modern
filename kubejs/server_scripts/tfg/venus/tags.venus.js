@@ -1,6 +1,6 @@
 "use strict";
 
-// #region Venus fire
+// #region Venus fire utility functions - if you want to add items go line 262
 const VENUS_FIRE_IMMUNE_TAG = 'tfg:venus_fire_immune'
 
 /**
@@ -19,7 +19,7 @@ function addVenusFireImmuneForms(event, forms) {
 /**
  * @param {Internal.TagEventJS} event
  * @param {String} rockId Key in global.BIG_ROCK_TABLE, e.g. 'basalt'
- * @param {Boolean} buildingBlocks Also adds crafted blocks: stairs, slabs, walls, bricks, polished, chiseled, pillars
+ * @param {Boolean} buildingBlocks If true also adds crafted blocks: stairs, slabs, walls, bricks, polished, chiseled, pillars
  */
 
 function addVenusFireImmuneRock(event, rockId, buildingBlocks) {
@@ -49,7 +49,7 @@ function addVenusFireImmuneRock(event, rockId, buildingBlocks) {
 
 /**
  * @param {Internal.TagEventJS} event
- * @param {String} materialId e.g. 'gold', 'stainless_steel'
+ * @param {String} materialId add GT material - line 274
  */
 function addVenusFireImmuneMaterial(event, materialId) {
 	const material = TFGHelpers.getMaterial(materialId)
@@ -259,19 +259,21 @@ function registerTFGVenusBlockTags(event) {
 	event.add('tfg:venus_fire_immune', '')
 	event.add('tfg:venus_fire_immune', '')
 
+	//#region Venus Fire
+
 	// Rocks - Venus only (Crafted+Natural) - Others (Only Natural)
 
-	// Common Rocks: Natural only
+	// Common Rocks: Natural only - hardened, gravel, spike, loose and mossyLoose for raw and cobblestone
 	for (let rockId of ['andesite', 'basalt', 'blackstone', 'crackrack', 'dacite', 'deepslate', 'diorite', 'dripstone', 'gabbro', 'gneiss', 'granite', 'moon_deepslate', 'phyllite', 'quartzite', 'red_granite', 'rhyolite', 'schist', 'scorchia', 'scoria', 'slate', 'tuff']) {
 		addVenusFireImmuneRock(event, rockId, false)
 	}
 
-	// Venus rocks: Natural and Crafted
+	// Venus rocks: Natural and Crafted - also adds bricks, polished and chiseled
 	for (let rockId of ['venus_stone', 'flavolite', 'sandy_jadestone', 'sulphuric_rock']) {
 		addVenusFireImmuneRock(event, rockId, true)
 	}
 
-	// Acid-resistant GregTech materials
+	// Acid-resistant GregTech materials - Add a GTm material that will be immune to Venus fire in all its form hopefully
 
 	addVenusFireImmuneMaterial(event, 'gold')
 	addVenusFireImmuneMaterial(event, 'stainless_steel')
@@ -303,6 +305,8 @@ function registerTFGVenusBlockTags(event) {
 	event.add('tfg:venus_fire_immune', 'tfg:floating_fumarole_colony')
 	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:alien_vines')
 	event.add('tfg:venus_fire_immune', 'aliencraft_kepler:vines_tip')
+
+	//#endregion
 }
 
 function registerTFGVenusBiomeTags(event) {
