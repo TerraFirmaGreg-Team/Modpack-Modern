@@ -837,18 +837,26 @@
 			shape: "square"
 			size: 1.0d
 			subtitle: "{quests.medium_voltage.mv_pvc.subtitle}"
-			tasks: [{
-				id: "1EDAC09CA0F55A2B"
-				item: {
-					Count: 1
-					id: "ftbfiltersystem:smart_filter"
-					tag: {
-						"ftbfiltersystem:filter": "or(nbt(fuzzy:{fluid:{FluidName:\"gtceu:polyvinyl_chloride\"}})nbt(fuzzy:{Fluid:{FluidName:\"gtceu:polyvinyl_chloride\"}})item(gtceu:polyvinyl_chloride_bucket))"
+			tasks: [
+				{
+					id: "1EDAC09CA0F55A2B"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "or(nbt(fuzzy:{fluid:{FluidName:\"gtceu:polyvinyl_chloride\"}})nbt(fuzzy:{Fluid:{FluidName:\"gtceu:polyvinyl_chloride\"}})item(gtceu:polyvinyl_chloride_bucket))"
+						}
 					}
+					optional_task: true
+					title: "{material.gtceu.polyvinyl_chloride}"
+					type: "item"
 				}
-				title: "{material.gtceu.polyvinyl_chloride}"
-				type: "item"
-			}]
+				{
+					id: "6E31F068979B7453"
+					item: "gtceu:polyvinyl_chloride_plate"
+					type: "item"
+				}
+			]
 			title: "{quests.medium_voltage.mv_pvc.title}"
 			x: -10.0d
 			y: 15.5d
@@ -2235,6 +2243,21 @@
 			]
 			x: 0.0d
 			y: 5.0d
+		}
+		{
+			dependencies: ["40408FFD02134148"]
+			description: ["{quests.medium_voltage.synthetic_leather.desc}"]
+			id: "6AF49D6E4A4813BA"
+			optional: true
+			shape: "heart"
+			subtitle: "{quests.medium_voltage.synthetic_leather.subtitle}"
+			tasks: [{
+				id: "3397CF17549D76A8"
+				item: "tfg:synthetic_leather"
+				type: "item"
+			}]
+			x: -11.5d
+			y: 17.0d
 		}
 	]
 	subtitle: ["{quests.medium_voltage.subtitle}"]

@@ -1,7 +1,7 @@
 // priority: 0
 "use strict";
 
-function registerTFGBakeliteMaterials(event) {
+function registerTFGPolymerMaterials(event) {
 	event.create('tfg:bakelite')
 		.polymer()
 		.liquid(new GTFluidBuilder().temperature(430))
@@ -20,4 +20,10 @@ function registerTFGBakeliteMaterials(event) {
 		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
 		.components('1x phenol', '1x formaldehyde')
 		.color(0xFCD7A3)
+
+	event.create('tfg:diethylhexyl_phthalate')
+		.liquid(new GTFluidBuilder().temperature(293).attribute(GTFluidAttributes.ACID))
+		.color(0xebeace)
+		.components('24x carbon', '38x hydrogen', '4x oxygen')
+		.hazard(HazardProperty.HazardTrigger.ANY, GTMedicalConditions.IRRITANT)
 }
