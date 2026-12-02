@@ -8316,7 +8316,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "geckolib-forge-1.20.1-4.8.5.jar",
+                    "file_name": "geckolib-forge-1.20.1-4.8.6.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8324,20 +8324,20 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/dBtjgm8n/geckolib-forge-1.20.1-4.8.5.jar",
-                    "id": "dBtjgm8n",
+                    "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+                    "id": "l8N3pwg6",
                     "parent_id": "8BmcQJ2H",
                     "hashes": {
-                        "sha512": "e0cbb601fd50ed489ba64771e230abd0176916637ac3df6100b528381e2fef47e4b969b077b31420c5486ecc18d7a3436370db29b006d78ed9ea068604d0616f",
-                        "sha1": "a117dc87ce46a5ea0da0f549199d2e80e81a26fe"
+                        "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
+                        "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
                     },
                     "required_dependencies": [],
-                    "size": 1044857,
-                    "date_published": "2026-11-21T10:02:29.270884Z"
+                    "size": 1045192,
+                    "date_published": "2026-11-27T08:17:28.513784Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "geckolib-forge-1.20.1-4.8.5.jar",
+                    "file_name": "geckolib-forge-1.20.1-4.8.6.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8345,16 +8345,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9730/442/geckolib-forge-1.20.1-4.8.5.jar",
-                    "id": "9730442",
+                    "url": "https://edge.forgecdn.net/files/9842/853/geckolib-forge-1.20.1-4.8.6.jar",
+                    "id": "9842853",
                     "parent_id": "388172",
                     "hashes": {
-                        "sha1": "a117dc87ce46a5ea0da0f549199d2e80e81a26fe",
-                        "md5": "7a60c77fd7733b959ff5302b2c508519"
+                        "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89",
+                        "md5": "877dcd3bb3e750f285385249690a3e91"
                     },
                     "required_dependencies": [],
-                    "size": 1044857,
-                    "date_published": "2026-11-21T10:02:22.950Z"
+                    "size": 1045192,
+                    "date_published": "2026-11-27T08:17:22.390Z"
                 }
             ]
         },
@@ -12146,7 +12146,7 @@
         {
             "pakku_id": "6zOH2EVRZsNzOrZa",
             "pakku_links": [
-                "cKWnkCtgEdPaLZ1d"
+                "XdFWNo2ePlJ93Xr2"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -12211,69 +12211,6 @@
                     ],
                     "size": 21667,
                     "date_published": "2024-09-26T23:46:19.242894Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "cKWnkCtgEdPaLZ1d",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "curseforge": "octo-lib",
-                "modrinth": "octo-lib"
-            },
-            "name": {
-                "curseforge": "OctoLib",
-                "modrinth": "OctoLib"
-            },
-            "id": {
-                "curseforge": "916747",
-                "modrinth": "RH2KUdKJ"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6274/623/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                    "id": "6274623",
-                    "parent_id": "916747",
-                    "hashes": {
-                        "sha1": "9eab28baff36942e1c924489e34753df10f40208",
-                        "md5": "6b2fd012966b13a96ce4f68ae42eab8c"
-                    },
-                    "required_dependencies": [],
-                    "size": 424035,
-                    "date_published": "2025-03-07T11:54:51.647Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/HZ7KmyXp/OctoLib-FORGE-0.5.0.1+1.20.1.jar",
-                    "id": "HZ7KmyXp",
-                    "parent_id": "RH2KUdKJ",
-                    "hashes": {
-                        "sha512": "e0bbe3a999f3a8c32b7dc0fd5bae61f62915dc5be40ac97a777f0784cdfaaed74b74f48cd407b9a8abb081ff331fbd272c9d4e08125f48f091435c926468d5c6",
-                        "sha1": "9eab28baff36942e1c924489e34753df10f40208"
-                    },
-                    "required_dependencies": [
-                        "lhGA9TYQ"
-                    ],
-                    "size": 424035,
-                    "date_published": "2025-03-07T11:56:23.366463Z"
                 }
             ]
         },
@@ -13380,10 +13317,10 @@
             ]
         },
         {
-            "pakku_id": "kU85KsD1hhmyvbMs",
+            "pakku_id": "gUpUhKeTConPRg8X",
             "pakku_links": [
-                "ScveDDpCjKro99ki",
-                "UYwzsHbcjulcx9ZL"
+                "UYwzsHbcjulcx9ZL",
+                "ScveDDpCjKro99ki"
             ],
             "type": "MOD",
             "side": "CLIENT",
@@ -13400,30 +13337,6 @@
                 "modrinth": "N9WucjHL"
             },
             "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "remi-forge-1.20.1-4.9.0.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/N9WucjHL/versions/qrHM4UEG/remi-forge-1.20.1-4.9.0.jar",
-                    "id": "qrHM4UEG",
-                    "parent_id": "N9WucjHL",
-                    "hashes": {
-                        "sha512": "d4322ce1697e6fd57e349b6d94834ac1124d3589def081406ef2ef0ecf020040be5b76b0977ae0b01e396530d941e8d3393a69e13ec001f879abf86f1ad212ec",
-                        "sha1": "4bf75a87836e5611d18b9340a25306effe8ffc01"
-                    },
-                    "required_dependencies": [
-                        "fRiHVvU7",
-                        "1eAoo2KR"
-                    ],
-                    "size": 964684,
-                    "date_published": "2026-11-20T09:01:34.307630Z"
-                },
                 {
                     "type": "curseforge",
                     "file_name": "remi-forge-1.20.1-4.9.0.jar",
@@ -13447,6 +13360,30 @@
                     ],
                     "size": 964684,
                     "date_published": "2026-11-20T09:01:34.557Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "remi-forge-1.20.1-4.9.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/N9WucjHL/versions/qrHM4UEG/remi-forge-1.20.1-4.9.0.jar",
+                    "id": "qrHM4UEG",
+                    "parent_id": "N9WucjHL",
+                    "hashes": {
+                        "sha512": "d4322ce1697e6fd57e349b6d94834ac1124d3589def081406ef2ef0ecf020040be5b76b0977ae0b01e396530d941e8d3393a69e13ec001f879abf86f1ad212ec",
+                        "sha1": "4bf75a87836e5611d18b9340a25306effe8ffc01"
+                    },
+                    "required_dependencies": [
+                        "fRiHVvU7",
+                        "1eAoo2KR"
+                    ],
+                    "size": 964684,
+                    "date_published": "2026-11-20T09:01:34.307630Z"
                 }
             ]
         },
@@ -14087,6 +14024,74 @@
                     "required_dependencies": [],
                     "size": 227412,
                     "date_published": "2026-11-13T16:41:15.823Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "XdFWNo2ePlJ93Xr2",
+            "pakku_links": [
+                "x1EwQZ6H2kVKR3U3"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "shatterbyte-lib",
+                "modrinth": "shatterbyte-lib"
+            },
+            "name": {
+                "curseforge": "ShatterLib | OctoLib",
+                "modrinth": "ShatterLib | OctoLib"
+            },
+            "id": {
+                "curseforge": "916747",
+                "modrinth": "RH2KUdKJ"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "OctoLib-FORGE-0.5.0.2-1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9588/804/OctoLib-FORGE-0.5.0.2-1.20.1.jar",
+                    "id": "9588804",
+                    "parent_id": "916747",
+                    "hashes": {
+                        "sha1": "e963794076d2799db02eb91c4d61278ae8d4f179",
+                        "md5": "4bc1ff4b1fbb8e29737534a1675fdf6b"
+                    },
+                    "required_dependencies": [
+                        "419699"
+                    ],
+                    "size": 425388,
+                    "date_published": "2026-11-13T09:41:11.043Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+                    "id": "DIrIERJm",
+                    "parent_id": "RH2KUdKJ",
+                    "hashes": {
+                        "sha512": "fd60f9661bbfa532a87e9b1c40de44f2429a7ebed7e6ff4ccf680d0540ae78cf2bfa7c78910f8a36c9f6dcafb7a2fdab48c03e37397733cb3877034477248616",
+                        "sha1": "e963794076d2799db02eb91c4d61278ae8d4f179"
+                    },
+                    "required_dependencies": [
+                        "lhGA9TYQ"
+                    ],
+                    "size": 425388,
+                    "date_published": "2026-11-13T09:41:07.723760Z"
                 }
             ]
         },
