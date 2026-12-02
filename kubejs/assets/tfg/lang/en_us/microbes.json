@@ -1,0 +1,44 @@
+{
+
+    "tfg.microbe.category.photolithoautotroph": "Photolithoautotroph",
+    "tfg.microbe.category.photolithoheterotroph": "Photolithoheterotroph",
+    "tfg.microbe.category.photoorganoautotroph": "Photoorganoautotroph",
+    "tfg.microbe.category.photoorganoheterotroph": "Photoorganoheterotroph",
+    "tfg.microbe.category.chemolithoautotroph": "Chemolithoautotroph",
+    "tfg.microbe.category.chemolithoheterotroph": "Chemolithoheterotroph",
+    "tfg.microbe.category.chemoorganoautotroph": "Chemoorganoautotroph",
+    "tfg.microbe.category.chemoorganoheterotroph": "Chemoorganoheterotroph",
+
+    "tfg.microbe.trait.psychrophile": "Psychrophile",
+    "tfg.microbe.trait.mesophile": "Mesophile",
+    "tfg.microbe.trait.thermophile": "Thermophile",
+    "tfg.microbe.trait.hyperthermophile": "Hyperthermophile",
+    "tfg.microbe.trait.acidophile": "Acidophile",
+    "tfg.microbe.trait.neutrophile": "Neutrophile",
+    "tfg.microbe.trait.alkaliphile": "Alkaliphile",
+    "tfg.microbe.trait.obligate_aerobe": "Obligate Aerobe",
+    "tfg.microbe.trait.facultative": "Facultative",
+    "tfg.microbe.trait.microaerophile": "Microaerophile",
+    "tfg.microbe.trait.obligate_anaerobe": "Obligate Anaerobe",
+    "tfg.microbe.trait.small": "Small cells",
+    "tfg.microbe.trait.medium": "Medium cells",
+    "tfg.microbe.trait.large": "Large cells",
+    "tfg.microbe.trait.free_living": "Free-living",
+    "tfg.microbe.trait.colonial": "Colonial",
+    "tfg.microbe.trait.biofilm": "Biofilm",
+    "tfg.microbe.trait.filamentous": "Filamentous",
+    "tfg.microbe.trait.flagella": "Flagella",
+    "tfg.microbe.trait.pili": "Pili",
+    "tfg.microbe.trait.none": "Non-motile",
+
+    "tfg.microbe.resistance.streptomycin": "Resistant to streptomycin",
+    "tfg.microbe.resistance.penicillin": "Resistant to penicillin",
+    "tfg.microbe.resistance.tetracycline": "Resistant to tetracycline",
+    "tfg.microbe.resistance.copper": "Resistant to copper",
+    "tfg.microbe.resistance.arsenic": "Resistant to arsenic",
+    "tfg.microbe.resistance.mercury": "Resistant to mercury",
+    "tfg.microbe.resistance.silver": "Resistant to silver",
+
+    "tfg.microbe.modified_strain": "Modified strain"
+
+}

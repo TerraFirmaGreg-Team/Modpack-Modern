@@ -498,6 +498,16 @@
 	"material.tfg.inert_slag": "Inert Slag",
 	"material.tfg.garnet_residual_slag": "Garnet Residual Slag",
 	"material.tfg.enriched_cr_y_residue": "Enriched Chromium-Yttrium Residue",
-	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue"
+	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",
+
+	"material.tfg.arthrospira": "Arthrospira",
+	"material.tfg.chlorobium": "Chlorobium",
+	"material.tfg.heliobacterium": "Heliobacterium",
+	"material.tfg.sulfolobus": "Sulfolobus",
+	"material.tfg.acidithiobacillus_ferrooxidans": "Acidithiobacillus ferrooxidans",
+	"material.tfg.gallionella": "Gallionella",
+	"material.tfg.pyrococcus": "Pyrococcus",
+	"material.tfg.psychrobacter": "Psychrobacter",
+	"material.tfg.streptomyces": "Streptomyces"
 
 }

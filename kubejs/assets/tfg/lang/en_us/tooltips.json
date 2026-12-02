@@ -234,8 +234,11 @@
     "tfg.tooltip.recipe_condition.oxygenated.true": "§bIn Oxygenated Environment",
     "tfg.tooltip.recipe_condition.oxygenated.false": "§5In De-oxygenated Environment",
     "tfg.tooltip.recipe_condition.climate_rain": "Rainfall mm",
-    "tfg.tooltip.recipe_condition.climate_temp": "Climate °C",
+    "tfg.tooltip.recipe_condition.climate_temp": "Ambient Temp °C",
     "tfg.tooltip.recipe_condition.gravity": "Gravity m/s²",
+    "tfg.tooltip.recipe_condition.sky_access.true": "Needs Sky Access",
+    "tfg.tooltip.recipe_condition.sky_access.false": "Can't have Sky Access",
+    "tfg.tooltip.recipe_condition.light_level": "Light level >= %s",
 
     "tfg.tooltip.recipe_condition.animal_present.any": "Requires any TFC animal ready to produce",
     "tfg.tooltip.recipe_condition.animal_present.dairy": "Requires a dairy animal ready to be milked",
