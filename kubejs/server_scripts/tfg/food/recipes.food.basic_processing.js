@@ -180,9 +180,6 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 	});
 
 	// Eggs.
-	for (let i = 1; i <= 6; i++) {
-		event.remove({ id: `tfc:pot/boiled_egg_${i}` });
-	};
 	event.remove({ id: 'tfc:heating/cooked_egg' });
 	
 	global.processorRecipe(event, 'pickled_egg', 1000, 8, {

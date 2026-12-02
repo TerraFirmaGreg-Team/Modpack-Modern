@@ -87,7 +87,6 @@ function registerTFCItemTags(event) {
 		"species:harpoon",
 		"species:crankbow",
 		"tfg:trowel",
-		"tfc:ceramic/pot",
 		"minecraft:lead",
 		"gtceu:brick_wooden_form",
 		"firmalife:watering_can"

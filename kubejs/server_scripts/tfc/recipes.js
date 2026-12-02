@@ -196,12 +196,6 @@ const registerTFCRecipes = (event) => {
 
 	event.replaceInput({ mod: 'tfc' }, 'minecraft:sugar', '#tfg:sugars')
 
-	event.replaceInput(
-		{ type: 'tfc:pot_jam' },
-		'#tfg:sugars',
-		'#tfc:sweetener'
-	)
-
 	// jute net -> burlap net
 	event.replaceInput({ id: 'tfc:crafting/jute_net' }, 'tfc:jute_fiber', '#tfg:burlap_fiber')
 	event.replaceInput({ input: 'minecraft:slime_ball' }, 'minecraft:slime_ball', 'tfc:glue')
