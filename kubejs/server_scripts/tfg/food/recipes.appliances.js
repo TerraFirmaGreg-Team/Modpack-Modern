@@ -76,7 +76,7 @@ function registerTFGAppliancesRecipes(event) {
 //#region Skillet
 
 	// Welding
-	addMaterialWelding(event, 'tfg:skillet', '#forge:rods/iron', '#forge:double_plates/iron', GTMaterials.Iron, 2, 0, 'skillet', 2);
+	addMaterialWelding(event, 'tfg:skillet', '#forge:rods/iron', '#forge:double_plates/iron', GTMaterials.Iron, 2, 0, 'skillet', true, 2);
 	// Melting
 	addTFCMelting(event, 'tfg:skillet', GTMaterials.Iron, 144 * 2.5, 'skillet');
 	// Recycling
