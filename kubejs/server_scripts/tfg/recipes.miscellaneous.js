@@ -255,6 +255,40 @@ function registerTFGMiscellaneousRecipes(event) {
 		}
 	})
 
+	// Rope Braced
+	event.shaped('8x tfg:girder/wood/rope_brace', [
+		'ABA',
+		' B ',
+		'ABA'
+	], {
+		A: '#tfg:burlap_fiber',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/girder/wood/rope_brace')
+	event.shaped('8x tfg:strut/wood/rope_brace', [
+		'BA ',
+		'ABA',
+		' AB'
+	], {
+		A: '#tfg:burlap_fiber',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/strut/wood_beam/rope_brace')
+	event.shaped('16x tfg:girder/wood/rope_brace', [
+		' BA',
+		' B ',
+		' B '
+	], {
+		A: 'firmaciv:rope_coil',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/girder/wood/rope_brace_coil')
+	event.shaped('16x tfg:strut/wood/rope_brace', [
+		'BA ',
+		' B ',
+		'  B'
+	], {
+		A: 'firmaciv:rope_coil',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/strut/wood_beam/rope_brace_coil')
+
 	//#endregion
 		
 	// Silk thread
