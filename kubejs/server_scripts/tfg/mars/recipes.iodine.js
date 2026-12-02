@@ -40,12 +40,11 @@ function registerTFGMarsIodineRecipes(event) {
 		.duration(20 * 60)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'crimsene')
 		.itemInputs('tfg:dry_ice')
 		.fluidInputs('tfg:crimsene 200')
 		.itemOutputs('tfg:crimsene_gem')
-		.duration(300)
-		.id('tfg:copper_pot/crimsene');
+		.duration(300);
 
 	event.recipes.gtceu.autoclave('tfg:warpane')
 		.inputFluids(Fluid.of('tfg:warpane', 144), Fluid.of('gtceu:liquid_carbon_dioxide', 1000))
@@ -54,12 +53,11 @@ function registerTFGMarsIodineRecipes(event) {
 		.duration(20 * 60)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'warpane')
 		.itemInputs('tfg:dry_ice')
 		.fluidInputs('tfg:warpane 200')
 		.itemOutputs('tfg:warpane_gem')
-		.duration(300)
-		.id('tfg:copper_pot/warpane');
+		.duration(300);
 
 	event.recipes.gtceu.macerator('tfg:crimsene')
 		.itemInputs('#forge:gems/crimsene')

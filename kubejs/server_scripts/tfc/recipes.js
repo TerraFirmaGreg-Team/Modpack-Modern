@@ -122,21 +122,19 @@ const registerTFCRecipes = (event) => {
 	generateMixerRecipe(event, '#forge:dusts/sodium_hydroxide', "#tfg:clean_water 1000",
 		[], null, Fluid.of('tfc:lye', 1000), 100, 2, 64, 'lye_from_sodium_hydroxide')
 
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'lye_from_wood_ash')
 		.itemInputs('tfc:powder/wood_ash')
 		.fluidInputs('#tfg:clean_water 200')
 		.fluidOutputs('tfc:lye 200')
 		.duration(200)
-		.temperature(100)
-		.id('tfg:copper_pot/lye_from_wood_ash');
+		.temperature(100);
 
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'lye_from_sodium_hydroxide')
 		.itemInputs('#forge:dusts/sodium_hydroxide')
 		.fluidInputs('#tfg:clean_water 1000')
 		.fluidOutputs('tfc:lye 1000')
 		.duration(200)
-		.temperature(100)
-		.id('tfg:copper_pot/lye_from_sodium_hydroxide');
+		.temperature(100);
 
 	event.recipes.gtceu.distillery('lye_to_sodium_hydroxide')
 		.inputFluids('tfc:lye 1000')

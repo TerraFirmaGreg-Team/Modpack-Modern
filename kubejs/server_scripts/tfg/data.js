@@ -34,6 +34,7 @@ function registerTFGHeatData(event) {
 	event.itemHeat('tfg:fire_box_top_oven', 2.85, 924, 1232);
 	event.itemHeat('tfg:copper_pot', 2.85, 648, 864);
 	event.itemHeat('tfg:condenser', 2.85, 648, 864);
+	event.itemHeat('tfg:ceramic_pot', 1, null, null);
 
 	event.itemHeat('tfg:unfired_rod_mold', 1.0, null, null);
 	event.itemHeat('tfg:unfired_spindle_head_mold', 1.0, null, null);
@@ -88,6 +89,7 @@ function registerTFGItemSize(event) {
 	event.itemSize("tfg:decorative_vase/unfired", "normal", "medium", "decorative_vase/unfired");
 	event.itemSize('tfg:baking_dish_unfired', 'huge', 'heavy', 'baking_dish_unfired');
 	event.itemSize("#tfg:rope_ladders", "normal", "light", "rope_ladders");
+	event.itemSize('tfc:ceramic/unfired_pot', 'huge', 'heavy', 'unfired_pot');
 
 	event.itemSize("tfg:fishing_net/wood", "large", "medium", "wood_fishing_net");
 	event.itemSize("tfg:fishing_net/brass", "large", "medium", "brass_fishing_net");
