@@ -25,6 +25,7 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
+- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups and AE2
