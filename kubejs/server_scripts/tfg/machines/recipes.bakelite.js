@@ -248,7 +248,7 @@ function registerTFGBakeliteRecipes(event) {
 		.EUt(GTValues.VHA[GTValues.MV])
 
 	event.recipes.gtceu.chemical_bath('tfg:synthetic_leather')
-		.inputFluids('tfg:diethylhexyl_phthalate 100')
+		.inputFluids('tfg:diethylhexyl_phthalate 50')
 		.itemInputs('1x #forge:cloth', '1x #forge:foils/polyvinyl_chloride')
 		.itemOutputs('tfg:synthetic_leather')
 		.duration(20 * 5)

@@ -23,6 +23,7 @@ function registerTFGPolymerMaterials(event) {
 
 	event.create('tfg:diethylhexyl_phthalate')
 		.liquid(new GTFluidBuilder().temperature(293).attribute(GTFluidAttributes.ACID))
+		.formula("C6H4(CO2C8H17)2")
 		.color(0xebeace)
 		.components('24x carbon', '38x hydrogen', '4x oxygen')
 		.hazard(HazardProperty.HazardTrigger.ANY, GTMedicalConditions.IRRITANT)
