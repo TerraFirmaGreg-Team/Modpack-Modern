@@ -20,6 +20,7 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Added a new EMI tab for the unposter (#5407) @Pyritie
 - Added a new EMI tab for the field guide @Pyritie @Xikaro
 - Added synthetic leather @Pyritie
+- Added new ponders for the steam engine, bloomery, and blast furnace (#5309) @Muffin199
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
