@@ -70,6 +70,13 @@ function registerTFGOverworldItemTags(event) {
 	event.add('minecraft:flowers', 'tfg:plant/ramirezella')
 	event.add('minecraft:flowers', 'tfg:plant/ramunda')
 	event.add('minecraft:flowers', 'tfg:plant/yellow_saxifrage')
+
+	event.add('tfg:unposter_growable', [
+		"#tfc:plants",
+        "#tfg:plants/beneath",
+        "#tfg:moon_plants",
+        "#tfg:mars_plants"
+	]);
 }
 
 function registerTFGOverworldBlockTags(event) {
@@ -123,8 +130,32 @@ function registerTFGOverworldBlockTags(event) {
 	event.add('firmalife:butterfly_grass_mutants', 'tfc:plant/timothy_grass')
 	event.add('firmalife:butterfly_grass_mutants', 'tfg:plant/red_oat_grass')
 
-	event.add('tfg:unposter_growable', '#beneath:mushrooms')
-	event.add('tfg:unposter_growable', '#minecraft:flowers')
+	event.add('tfg:unposter_growable', [
+		"#tfc:plants",
+        "#tfg:plants/beneath",
+        "#tfg:moon_plants",
+        "#tfg:mars_plants"
+	]);
+	event.add('tfg:unposter_blacklist', [
+		"#tfc:crops",
+		"#tfc:wild_crops",
+		"#tfc:berry_bushes",
+		"#tfc:wild_fruits",
+		"#tfg:is_anemone",
+		"tfg:plant/barnacles",
+        "tfg:plant/mussels",
+        "tfg:plant/starfish",
+        "tfc:plant/saguaro",
+        "tfc:plant/saguaro_fruit",
+		"firmalife:plant/basil",
+		"firmalife:plant/bay_laurel",
+		"firmalife:plant/cardamom",
+		"firmalife:plant/cilantro",
+		"firmalife:plant/cumin",
+		"firmalife:plant/oregano",
+		"firmalife:plant/pimento",
+		"firmalife:plant/vanilla",
+	]);
 
 	event.add('tfc:kaolin_clay_replaceable', '#tfc:mud');
 
@@ -682,6 +713,9 @@ function registerTFGOverworldEntityTypeTags(event) {
 	event.add('tfg:ignores_cacti', 'tfg:dromedary_camel')
 	event.add('tfg:ignores_cacti', 'tfg:bactrian_camel')
 	event.add('tfg:ignores_cacti', 'tfg:rnr_plow')
+
+	event.add('tfc:camels', 'tfg:dromedary_camel')
+	event.add('tfc:camels', 'tfg:bactrian_camel')
 
 	event.add('tfc:amphibious_creatures', 'tfg:leopard_seal')
 	event.add('tfc:spawns_on_cold_blocks', 'tfg:leopard_seal')

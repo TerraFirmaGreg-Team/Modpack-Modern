@@ -5,12 +5,32 @@
 
 ## Unreleased
 ### Changes
+#### Immersive Vehicles
+Adds a vehicle mod, Immersive Vehicles, to gradually replace Immersive Aircraft. On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
+
+Both IV and IA will coexist for a little while (likely until a couple versions into 0.14) to allow time to transition from one to the other. All IA vehicles have crafting recipes to be converted into a corresponding IV vehicle, with the exception of the Airship. IV will be adding its own airship, at which point the IA one will get its own conversion recipe.
+
+After this period is over, IA will be converted into an optional mod, so if you really want to keep using it, you can do so.
+
+- All custom Immersive Aircraft upgrades have been deleted, and modified ones have been un-modified.
+- Re-added the transport quest chapter, with a total makeover to show all transport progression!
+- Added a vehicle field guide entry!
+- Added a new multiblock for crafting all of the vehicles, and the Ad Astra Rover and Rockets have been moved to it too @Redeix
+- Please send us any balancing feedback about the vehicles!
+#### Other Changes
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
 - Added braced wood girders and struts (#5369) @blackheart612
 - Added alloy smelter recipes for black bronze and bismuth bronze @Pyritie
+- Added a new EMI tab for the unposter (#5407) @Pyritie
+- Added a new EMI tab for the field guide @Pyritie @Xikaro
+- Added synthetic leather @Pyritie
+- Added new ponders for the steam engine, bloomery, and blast furnace (#5309) @Muffin199
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
+- Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
+- Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
+- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups and AE2

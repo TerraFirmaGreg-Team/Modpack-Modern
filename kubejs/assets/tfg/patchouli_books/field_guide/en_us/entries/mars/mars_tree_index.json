@@ -19,42 +19,42 @@
 			"title": "Aeronos",
 			"anchor": "aeronos",
 			"item": "ad_astra:aeronos_stem",
-			"text": "$(bold)Aeronos Mushroom$()$(br)$(thing)Temperature$(): -100Â°C and above$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 7"
+			"text": "$(bold)Aeronos Mushroom$()$(br)$(thing)Temperature$(): -100°C and above$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 7"
 		},
 		{
 			"type": "patchouli:spotlight",
 			"title": "Alphacene",
 			"anchor": "alphacene",
 			"item": "species:alphacene_mushroom_block",
-			"text": "$(bold)Alphacene Mushroom$()$(br)$(thing)Temperature$(): -85Â°C and above$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 3$(br2)Alphacene Mushroom Blocks can be combined with $(l:mars/mars_crops#bulbkin)Bulbkin Chunks$() to get $(item)Glowstone Dust$()."
+			"text": "$(bold)Alphacene Mushroom$()$(br)$(thing)Temperature$(): -85°C and above$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 3$(br2)Alphacene Mushroom Blocks can be combined with $(l:mars/mars_crops#bulbkin)Bulbkin Chunks$() to get $(item)Glowstone Dust$()."
 		},
 		{
 			"type": "patchouli:spotlight",
 			"title": "Crimson",
 			"anchor": "crimson",
 			"item": "tag:tfc:crimson_logs",
-			"text": "$(bold)Crimson Mushroom$()$(br)$(thing)Temperature$(): -109 â€” -13Â°C$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#canoe)canoe$() out of Crimson Stems."
+			"text": "$(bold)Crimson Mushroom$()$(br)$(thing)Temperature$(): -109 — -13°C$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#canoe)canoe$() out of Crimson Stems."
 		},
 		{
 			"type": "patchouli:spotlight",
 			"title": "Glacian",
 			"anchor": "glacian",
 			"item": "tag:ad_astra:glacian_logs",
-			"text": "$(bold)Glacian Mushroom$()$(br)$(thing)Temperature$(): -107Â°C and below$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 9"
+			"text": "$(bold)Glacian Mushroom$()$(br)$(thing)Temperature$(): -107°C and below$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 9"
 		},
 		{
 			"type": "patchouli:spotlight",
 			"title": "Strophar",
 			"anchor": "strophar",
 			"item": "ad_astra:strophar_stem",
-			"text": "$(bold)Strophar Mushroom$()$(br)$(thing)Temperature$(): -100Â°C and above$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 7"
+			"text": "$(bold)Strophar Mushroom$()$(br)$(thing)Temperature$(): -100°C and above$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 7"
 		},
 		{
 			"type": "patchouli:spotlight",
 			"title": "Warped",
 			"anchor": "warped",
 			"item": "tag:tfc:warped_logs",
-			"text": "$(bold)Warped Mushroom$()$(br)$(thing)Temperature$(): -109 â€” -13Â°C$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#rowboat)Rowboat$() or $(l:logistics/boats#sloop)Sloop$() out of Warped Stems."
+			"text": "$(bold)Warped Mushroom$()$(br)$(thing)Temperature$(): -109 — -13°C$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#rowboat)Rowboat$() or $(l:logistics/boats#sloop)Sloop$() out of Warped Stems."
 		},
 		{
 			"type": "patchouli:spotlight",

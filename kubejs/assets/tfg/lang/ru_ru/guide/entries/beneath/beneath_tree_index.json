@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Каталог деревьев Бездны",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "Несмотря на отсутствие солнечного света, в Бездне растут несколько видов деревьев, большинство из которых можно найти только здесь!$(br2)Деревья растут таким же образом, как и в мире но они требуют 12 светового уровня, который не обеспечивается естественным светом Бездны. Для решения этой проблемы вы можете использовать $(l:agriculture/aqueducts)Лавовые Акведуки$() или любой другой доступный источник света.",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Араукария",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)Араукария$()$(br)Находится только в биоме $(thing)Плетёное Логово$(). $(br)$(thing)Дней роста$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Бук",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)Бук$()$(br)Находится в биомах  $(thing)Терновая роща$() и $(thing)Пышная Лощина$(). $(br)$(thing)Дней роста$(): 6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "Гинкго",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)Гинкго$()$(br)Находится только в биоме $(thing)Пышная Лощина$(). $(br)$(thing)Дней роста$(): 7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Махое",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)Махое$()$(br)Находится только в биоме $(thing)Терновая роща$(). $(br)$(thing)Дней роста$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Мангровое дерево",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)Мангровое дерево$()$(br)Находится в биоме $(thing)Знойная трясина$(). $(br)$(thing)Дней роста$(): 7$(br2)Также можно найти$(l:the_world/earth_tree_index#mangrove)в верхнем мире$().",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Читать далее"
+}

@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "Для работы жернова необходим $(thing)Ручной камень$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "Наведите на верхнюю часть блока жернова и $(item)$(k:key.use)$(), чтобы поставить ручной камень.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text": "Используйте $(item)$(k:key.use)$() на верхней части ручного камня, чтобы добавить предметы.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text": "Используйте $(item)$(k:key.use)$() на ручке, чтобы вращать ручной камень.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text": "Продукция должна появиться на основании жернова. $(item)$(k:key.use)$() в любом месте основания, чтобы забрать её.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text": "$(l:mechanics/dye)Краситель$() можно получить из различных цветов.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text": "$(thing)Мука$() также доступна из жернова.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title": "Читать далее"
+}

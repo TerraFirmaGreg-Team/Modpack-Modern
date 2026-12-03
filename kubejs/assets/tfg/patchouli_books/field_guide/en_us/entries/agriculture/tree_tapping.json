@@ -1,28 +1,31 @@
 {
-	"name": "Tapping Trees",
-	"category": "tfg:agriculture",
-	"icon": "afc:tree_tap",
-	"pages": [
+    "name": "guide.tfg.field_guide.entries.agriculture.tree_tapping.name",
+    "category": "tfg:agriculture",
+    "icon": "afc:tree_tap",
+    "pages": [
         {
             "type": "patchouli:text",
-            "text": "Some types of trees can be tapped for useful fluids. These trees can either produce sugary saps which can be concentrated into syrup and used as a sweetener, Latex which can be processed into rubber, or Pitch which can be processed into rosin, a wax substitute."
+            "text": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text"
         },
         {
             "type": "patchouli:image",
-            "title": "Tapping a Maple Tree",
+            "title": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title",
+            "anchor": "tapping_a_maple_tree",
             "images": [
-            	"afc:textures/gui/book/maple_tapping.png"
+                "afc:textures/gui/book/maple_tapping.png"
             ],
             "border": true
         },
         {
             "type": "patchouli:text",
-            "text": "Three things are required to tap a tree: the tree itself, a tree tap, which must forged from a Copper Ingot and placed in the middle of a trunk at least three blocks tall, and a barrel, which must be placed directly below the tap facing upward. If the conditions are right, your barrel will immediately begin to fill with sap.$(br2)$(o)$(3)At least three naturally grown logs are required for tapping."
+            "text": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text"
         },
         {
             "type": "patchouli:image",
-            "images": ["tfg:textures/gui/field_guide/tree_tapping/tapping_kapok.png"],
-            "text": "A valid tapping configuration used to extract Latex from Kapok",
+            "images": [
+                "tfg:textures/gui/field_guide/tree_tapping/tapping_kapok.png"
+            ],
+            "text": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text",
             "border": true
         },
         {
@@ -31,8 +34,9 @@
             "texture_width": 1024,
             "height": 1024,
             "texture_height": 1024,
-            "text": "Tapping can be optimized by letting the sap flow directly into an open face of a fluid pipe.",
-            "title": "Let it flow!",
+            "text": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text",
+            "title": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title",
+            "anchor": "let_it_flow",
             "images": [
                 "tfg:textures/gui/field_guide/tree_tapping/tfg_tapping.png"
             ],
@@ -40,23 +44,23 @@
         },
         {
             "type": "patchouli:text",
-            "title": "Tree Tapping Tips",
+            "title": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title",
             "anchor": "tips",
-            "text": "$(li)Unsuitable climate for tapping? Try placing your tree in a $(l:agriculture/greenhouse)Greenhouse!$() The controlled environment inside lets the tree tap produce sap no matter how cold it is outside."
+            "text": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text"
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:the_world/earth_tree_index",
                 "tfg:cooking/cooking_methods"
             ]
         }
-	],
-	"read_by_default": true,
-	"sortnum": 3,
+    ],
+    "read_by_default": true,
+    "sortnum": 3,
     "extra_recipe_mappings": {
-      "afc:tree_tap": 0
+        "afc:tree_tap": 0
     }
 }

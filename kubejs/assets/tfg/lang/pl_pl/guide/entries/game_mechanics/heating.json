@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.heating.name": "Podgrzewanie przedmiotów",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.tongs.title": "Szczypce",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.4.text": "$(bold)Uwaga:$() Nawet ze szczypcami gorące lub zimne przedmioty w ekwipunku wpływają na twoją $(l:game_mechanics/player_temperature)temperaturę$().",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.metal_tong_parts.title": "Metalowe elementy szczypiec",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.cloth.title": "Alternatywy do tkaniny",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.cloth.text": "Możesz też zrobić $(item)rękawice$() i $(item)łapki do garnków$() ze $(l:agriculture/leather_making)skóry$() oraz $(l:agriculture/weaving)tkaniny$().",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.equipment.title": "Inne wyposażenie",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.equipment.text": "Na koniec, niektóre elementy wyposażenia mogą cię chronić, gdy masz przy sobie takie przedmioty. Na przykład $(item)napierśnik z niebieskiej stali$() chroni przed poparzeniem przez gorące przedmioty.",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.relations.title": "Czytaj dalej"
+}

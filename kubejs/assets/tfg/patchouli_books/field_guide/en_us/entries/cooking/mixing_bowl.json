@@ -1,5 +1,5 @@
 {
-    "name": "Mixing Bowl",
+    "name": "guide.tfg.field_guide.entries.cooking.mixing_bowl.name",
     "category": "tfg:cooking",
     "icon": "tfg:mixing_bowl",
     "pages": [
@@ -60,7 +60,7 @@
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/decay",

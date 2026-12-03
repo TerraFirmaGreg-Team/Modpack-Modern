@@ -33,6 +33,7 @@ ServerEvents.tags('item', event => {
 	registerFTBQuestsItemTags(event)
 	registerGreateItemTags(event)
 	registerGTCEUItemTags(event)
+	registerImmersiveVehiclesItemTags(event)
 	registerJelliesItemTags(event)
 	registerMacawsForTFCItemTags(event)
 	registerMinecraftItemTags(event)
@@ -76,6 +77,7 @@ ServerEvents.tags('block', event => {
 	registerFirmaLifeBlockTags(event)
 	registerFowlPlayBlockTags(event)
 	registerGTCEUBlockTags(event)
+	registerImmersiveVehiclesBlockTags(event)
 	registerGTCablesBlockTags(event)
 	registerMinecraftBlockTags(event)
 	registerRailWaysBlockTags(event)
@@ -139,6 +141,7 @@ ServerEvents.tags('entity_type', event => {
 	registerWoodStructEntityTags(event);
 	registerFowlPlayEntityTags(event)
 	registerJelliesEntityTags(event)
+	registerImmersiveVehiclesEntityTags(event)
 	registerOpposingForceEntityTags(event);
 	registerTFGEntityTypeTags(event)
 	registerWABEntityTypeTags(event)
@@ -169,10 +172,8 @@ TFCEvents.data(event => {
 	registerCreateDecoData(event);
 	registerTFCDataForFirmalife(event)
 	registerTFCDataForGTCEU(event)
-	registerTFCDataForImmersiveAircraft(event);
+	registerTFCDataForImmersiveVehicles(event);
 	registerTFCDataForMinecraft(event)
-	registerTFCDataForMTS(event)
-	registerTFCDataForMTSOCP(event)
 	registerTFCDataForSophisticatedBackpacks(event)
 	registerTFCDataForTACZ(event)
 	registerTFCDataForTFC(event)
@@ -282,6 +283,7 @@ ServerEvents.recipes(event => {
 	registerHandGliderRecipes(event)
 	registerHotOrNotRecipes(event)
 	registerImmersiveAircraftRecipes(event)
+	registerImmersiveVehiclesRecipes(event)
 	registerJelliesRecipes(event)
 	registerMatterManipulatorRecipes(event)
 	registerMacawsForTFCRecipes(event)
@@ -291,8 +293,6 @@ ServerEvents.recipes(event => {
 	registerMinecraftRecipes(event)
 	registerModernMarkingRecipes(event)
 	registerMoreRedRecipes(event)
-	registerMTSRecipes(event)
-	registerMTSOCPRecipes(event)
 	registerOpposingForceRecipes(event)
 	registerPrimitiveCreaturesRecipes(event)
 	registerRailWaysRecipes(event)

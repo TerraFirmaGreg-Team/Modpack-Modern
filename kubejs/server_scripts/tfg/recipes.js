@@ -54,6 +54,7 @@ const registerTFGRecipes = (event) => {
 	registerTFGDyeRecipes(event)
 	registerTFGArtisanTableRecipes(event)
 	registerTFGKineticRecipes(event)
+	registerTFGPlantRecipes(event)
 
 	registerTFGHVMaterialRecipes(event)
 	registerTFGMoSiBRecipes(event)

@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_equipment.name": "Marsjańskie wyposażenie",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.nano_saber.text": "$(item)Nano-szabla$() to potężna broń biała, którą odblokujesz pod koniec $(5)EN$(). Użyj $(item)$(k:key.sneak) + $(k:key.use)$(), aby włączyć $(thing)tryb bzzzzz$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.title": "Ręczne działo polowe",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.text": "Chcesz chodzić z armatą czołgową? Ta broń jest powolna i ciężka, ale ma ogromną siłę.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.title": "Zaawansowane karabiny",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.text": "To uniwersalna broń dla niezdecydowanych.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.title": "Granatnik",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.text": "Jeśli przyjdzie ci walczyć z dużą grupą przeciwników naraz, to może być coś dla ciebie.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.title": "Zaawansowane strzelby",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.text": "Świetna do niszczenia celów z bliska.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.title": "Zaawansowane pistolety i SMG",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.text": "Chcesz strzelać szybko? Ta broń będzie idealna.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.title": "Skafander kosmiczny ze stali wolframowej",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.relations.title": "Czytaj dalej"
+}

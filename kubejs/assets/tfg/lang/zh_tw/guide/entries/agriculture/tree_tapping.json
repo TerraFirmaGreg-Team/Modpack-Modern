@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "採集樹液",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "某些樹木可以採集有用的汁液：含糖的樹液可濃縮成糖漿當甜味劑，乳膠可加工成橡膠，松脂則可加工成蠟的替代品松香。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "採集楓樹樹液",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "採集樹液需要三樣東西：樹木本身；用銅錠鍛造的樹液採集器，需安裝在至少三格高的樹幹中段；以及開口朝上、放在採集器正下方的大桶。條件正確時，大桶會立即開始裝入樹液。$(br2)$(o)$(3)採集樹液至少需要三格自然生長的原木。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "從木棉樹採集乳膠的有效配置",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "讓樹液直接流入流體管道的開放面，可以讓採集更有效率。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "讓它流吧！",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "樹液採集小技巧",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)氣候不適合採集樹液嗎？試著把樹種在$(l:agriculture/greenhouse)溫室裡！$()溫室內的受控環境讓樹液提取器不論外面多冷都能產出樹液。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "延伸閱讀"
+}

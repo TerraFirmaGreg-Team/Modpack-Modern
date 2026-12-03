@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.name": "Строительные материалы",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.index.title": "Каталог",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.4.text": "Их можно разместить на земле в сухом месте, и через день они затвердеют в $(thing)Саманные кирпичи$().",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.wattle_and_daub.title": "Дом из грязи и палок",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.7.text": "Требуется четыре палки, чтобы $(thing)заплести$() обрешётку.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.8.text": "В любое время палки можно добавить по каждой диагонали, а также сверху и снизу. Возьмите в руку одну $(thing)Палку$() и нажмите $(item)$(k:key.use)$(), чтобы добавить её. Изменяйте часть обрешётки, к которой добавляете палку, выбирая соответствующую часть грани блока.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.9.text": "Добавление палок к обрешётке.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.10.text": "Использование $(thing)Глиняно-соломенной смеси на $(thing)Заплетённой обрешётке$() создаёт твёрдый блок.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.advanced_materials.title": "Продвинутые материалы",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.alabaster.title": "Алебастр",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.bricks_and_mortar.title": "Кирпичи и строительный раствор",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.17.text": "Также можно создавать другие декоративные каменные блоки, такие как $(thing)потрескавшиеся кирпичи$() и $(thing)резной камень$(). $(thing)Замшелые$() каменные блоки можно получить, разместив булыжник или кирпичи под водой рядом с уже замшелыми кирпичами или булыжником. Мох начнет распространяться на соседние блоки.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.relations.title": "Читать далее"
+}

@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.name": "Matériaux de construction",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.4.text": "Ces briques doivent être placées au sol dans un endroit sec, et durciront au bout d'un jour en $(thing)Briques de terre crue$().",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.wattle_and_daub.title": "Torchis",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.7.text": "Quatre bâtons sont nécessaires pour $(thing)tresser$() le torchis.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.8.text": "Des bâtons peuvent être ajoutés à tout moment sur les diagonales, ainsi qu'au-dessus et en dessous. Tenez simplement un $(thing)bâton$() dans votre main et $(item)$(k:key.use)$() pour ajouter le bâton. Changez à quelle partie du torchis vous ajoutez le bâton en sélectionnant une différente partie de la face.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.9.text": "Ajout de bâtons au torchis.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.10.text": "Ajouter de l'$(thing)enduit de torchis$() à du $(thing)torchis tressé$() crée un bloc solide.",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.advanced_materials.title": "Matériaux avancés",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.alabaster.title": "Albâtre",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.bricks_and_mortar.title": "Briques et mortier",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.17.text": "On peut aussi créer d'autres blocs de décoration, comme les $(thing)Briques craquelées$() et la $(thing)Pierre sculptée$(). Des blocs de pierre $(thing)moussus$() peuvent aussi être créés en plaçant des pierres ou des briques sous l'eau, près de pierres ou briques moussues existantes. La mousse va alors se propager aux blocs proches."
+}

@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "棒と石",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "$(tfg)で最初に入手できるのは棒、小枝、火打石、小石です。これらはほぼすべての気候で地面に落ちています。$(item)$(k:key.use)$()か壊すことで拾えます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "例",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "小石や棒の生成の例です。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knapping.text": "棒は地面に落ちている棒や小枝を拾い集めるほか、木の葉を素手で壊すことでも入手できます。石と棒が揃ったら、$(thing)ナッピング$()を始めましょう。ナッピングとは石同士を打ち付けて目的の形に加工する作業です。行うには石を2つ以上手に持ち、空中を右クリックすると$(thing)ナッピングGUI$()が開きます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "加工GUI。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.4.text": "ナッピングでは、狙った形になるようにマスを削っていきます。例えば右に表示された形に合わせて$(item)$(k:key.attack)$()で削ればナイフの刃が作れます。$(br2)クラフトと同様で、目的の形状に位置の関係はなく、一部のレシピでは1度に複数個作れるものもあります。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "いくつかの異なる種類の岩石から作られたナイフの刃。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "火打石の手加工",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.text": "火打石は、石のナッピングで作れるアイテムの多くと同じものを製作できるほか、矢じりのような独自のアイテムも作ることができます。火打石製のアイテムは、ステータスの面で石製のアイテムよりもはるかに優れていることがよくあります。川や湖の底に散らばっている火打石の破片を探せば、簡単に火打石を手に入れることができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.7.text": "石器の頭は、棒や小枝、骨などと組み合わせることで道具として完成させられます。$(br2)石のナイフは植物を刈ることで$(thing)藁$()を集めることができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.8.text": "$(thing)斧$() を使用すると、葉も含めて木全体を切り倒すことができます。$(l:the_world/wild_fruits#fruit_trees)果樹の苗木$() を入手するには、斧が必要です。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "$(thing)シャベル$()は土系ブロックを掘るのに使えます。また、$(thing)土$()や$(thing)草ブロック$()に$(item)使用する$()ことで、$(thing)道$()を作ることもできます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "$(thing)クワ$()は$(l:agriculture/growing_crops)農業$()に使用する道具です。また、ナイフと同様に葉や草などの植物の除去にも使えます。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "$(thing)ハンマー$()は$(l:game_mechanics/damage_types)打撃$()系の武器として使えますが、主要な用途は$(l:craftsmanship/anvils)鍛造$()作業でしょう。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "最後に、$(thing)槍$()は投げて攻撃できる原始的な武器であり、$(l:game_mechanics/damage_types)貫通$()属性の武器としても扱えます。石器時代の狩りの主役ですね。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "関連項目"
+}

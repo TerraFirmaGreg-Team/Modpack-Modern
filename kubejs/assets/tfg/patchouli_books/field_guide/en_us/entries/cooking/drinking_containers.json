@@ -1,154 +1,154 @@
 {
-    "name": "Drinking Containers",
+    "name": "guide.tfg.field_guide.entries.cooking.drinking_containers.name",
     "category": "tfg:cooking",
     "icon": "tfc:ceramic/jug",
     "pages": [
         {
             "type": "patchouli:text",
-            "title": "Introduction",
+            "title": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.intro.title",
             "anchor": "intro",
-            "text": "If you are tired of drinking directly out of streams and ponds like a wild horse then consider making a $(item)Drinking Vessel!$()$(br2)Every time you drink from a vessel you will consume $(thing)100mB$() of fluid and damage the vessel 1 durability (if applicable) or has a chance of breaking (if applicable, can be changed in TFC server config)."
+            "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.intro.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Drinking from a container will also work for acquiring drink effects from $(item)Alcohol$() or other fluids, as well as $(l:cooking/food_and_water#nutrients)Nutrient$() values.$(br2)$(o)$(7)Some drinking containers can even be played as a musical instrument when empty.$()"
+            "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.1.text"
         },
         {
             "type": "tfg:table",
             "anchor": "table",
             "strings": [
                 {
-                    "text": "Vessel",
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.0.text",
                     "bold": true
                 },
                 {
-                    "text": "Capacity (mb)",
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.1.text",
                     "bold": true
                 },
                 {
-                    "text": "Health/ Break%",
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.2.text",
                     "bold": true
                 },
                 {
-                    "text": "Ceramic Jug"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.3.text"
                 },
                 {
-                    "text": "100"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.4.text"
                 },
                 {
-                    "text": "2%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.5.text"
                 },
                 {
-                    "text": "Wine Glass"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.6.text"
                 },
                 {
-                    "text": "100"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.7.text"
                 },
                 {
-                    "text": "2%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.8.text"
                 },
                 {
-                    "text": "Leather Flask"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.9.text"
                 },
                 {
-                    "text": "500"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.10.text"
                 },
                 {
-                    "text": "100"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.11.text"
                 },
                 {
-                    "text": "Iron Flask"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.12.text"
                 },
                 {
-                    "text": "2000"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.13.text"
                 },
                 {
-                    "text": "400"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.14.text"
                 },
                 {
-                    "text": "Red Steel Flask"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.15.text"
                 },
                 {
-                    "text": "2000"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.16.text"
                 },
                 {
-                    "text": "∞"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.17.text"
                 },
                 {
-                    "text": "Electric Flask"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.18.text"
                 },
                 {
-                    "text": "4000"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.19.text"
                 },
                 {
-                    "text": "∞"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.20.text"
                 },
                 {
-                    "text": "Silica Glass Bottle"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.21.text"
                 },
                 {
-                    "text": "500"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.22.text"
                 },
                 {
-                    "text": "0.5%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.23.text"
                 },
                 {
-                    "text": "Hematitic Glass Bottle"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.24.text"
                 },
                 {
-                    "text": "400"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.25.text"
                 },
                 {
-                    "text": "2%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.26.text"
                 },
                 {
-                    "text": "Olivine Glass Bottle"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.27.text"
                 },
                 {
-                    "text": "400"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.28.text"
                 },
                 {
-                    "text": "1%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.29.text"
                 },
                 {
-                    "text": "Volcanic Glass Bottle"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.30.text"
                 },
                 {
-                    "text": "400"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.31.text"
                 },
                 {
-                    "text": "4%"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.32.text"
                 },
                 {
-                    "text": "Borosilicate Flask"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.33.text"
                 },
                 {
-                    "text": "144"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.34.text"
                 },
                 {
-                    "text": "∞"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.35.text"
                 },
                 {
-                    "text": "Borosilicate Beaker"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.36.text"
                 },
                 {
-                    "text": "1296"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.37.text"
                 },
                 {
-                    "text": "∞"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.38.text"
                 },
                 {
-                    "text": "Borosilicate Vial"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.39.text"
                 },
                 {
-                    "text": "16"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.40.text"
                 },
                 {
-                    "text": "∞"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.strings.41.text"
                 }
             ],
             "text": "",
-            "title": "Drinking Containers",
+            "title": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.table.title",
             "legend": [],
             "columns": 2,
             "first_column_width": 90,
@@ -165,19 +165,19 @@
         {
             "type": "patchouli:crafting",
             "anchor": "juicer",
-            "title": "Juicer",
+            "title": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.juicer.title",
             "recipe": "beneath:crafting/juicer",
-            "text": "The $(item)Juicer$() is a special item that can extract the water contained in $(thing)Fruits$(), $(thing)Mushrooms$(), and $(thing)Cacti$() into drinkable water."
+            "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.juicer.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "electric_flask",
             "item": "tfg:electric_flask",
-            "text": "Similar to a $(l:logistics/exploration_gear#digger_helmet)Digger Helmet$(), the $(item)Electric Flask$() will automatically drink for you when you're thirsty. Unlike the digger helmet, it works with any drinkable fluid!$(br2)It requires charging to work, though you can still drink from it manually if the charge runs out. It also holds $(thing)4,000mB$() of fluid."
+            "text": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.electric_flask.text"
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.drinking_containers.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/drinks",

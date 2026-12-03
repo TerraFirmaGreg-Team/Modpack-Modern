@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.logistics.railgun.name": "Międzyplan. działo szynowe",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.sender.title": "Nadajnik działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.6.text": "Użyj $(l:craftsmanship/building_tools#terminals)terminalu$(), aby łatwo zbudować multiblok.",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.7.text": "$(bold)Ważne:$() Ten multiblok może tylko $(italic)wysyłać$() przedmioty. Upewnij się, że chunk zawierający $(item)międzyplanetarne działo szynowe$() jest zawsze objęty wymuszonym ładowaniem!",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.ammo.title": "Pociski działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.input_bus.title": "Magistrala wejściowa działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.monitor.title": "Monitor logistyczny",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.redstone.title": "Kontrola redstone",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.supply_exact.title": "Dostarczaj dokładnie",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.delay.title": "Opóźnienie",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.receiver.title": "Odbiornik działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.24.text": "Użyj $(l:craftsmanship/building_tools#terminals)terminalu$(), aby łatwo zbudować multiblok.",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.output_bus.title": "Magistrala wyjściowa działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.tips.title": "Wskazówki dotyczące działa szynowego",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.relations.title": "Czytaj dalej"
+}

@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Акведуки",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Акведуки$() — це інструмент для переміщення $(thing)рідин$(). Оскільки $(item)дерев’яні відра$() не можуть переносити джерела води, $(thing)акведуки$() використовуються для переміщення рідин горизонтально на будь-яку відстань до місця призначення. Вони можуть транспортувати будь-який тип води, зокрема $(thing)прісну воду$(), $(thing)солону воду$() та $(thing)воду з гарячих джерел$(), а також $(thing)лаву$().$(br)Акведуки зі звичайною водою всередині можуть $(l:agriculture/growing_crops#hydration)зволожувати сільськогосподарські грядки$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "Щоб використовувати $(thing)акведук$(), просто з’єднай їх у горизонтальну лінію та розмісти один край поруч із $(thing)джерелом$() або $(thing)спадною$() водою. Через деякий час вода почне текти мережею акведуків і виходити з іншого краю.$(br2)$(bold)Примітка:$() Якщо акведуки прибрати, вода перестане текти, а $(thing)акведуки$() не створюють постійних блоків-джерел — будь-яка вода зникне після того, як акведуки буде прибрано.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Мережа акведуків",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "Мережа акведуків із водою або лавою.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Додаткове читання"
+}
