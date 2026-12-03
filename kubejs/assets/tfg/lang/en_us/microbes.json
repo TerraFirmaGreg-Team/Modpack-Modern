@@ -1,4 +1,5 @@
 {
+    "__comment1": "The 8 categories of microbes",
 
     "tfg.microbe.category.photolithoautotroph": "Photolithoautotroph",
     "tfg.microbe.category.photolithoheterotroph": "Photolithoheterotroph",
@@ -8,6 +9,8 @@
     "tfg.microbe.category.chemolithoheterotroph": "Chemolithoheterotroph",
     "tfg.microbe.category.chemoorganoautotroph": "Chemoorganoautotroph",
     "tfg.microbe.category.chemoorganoheterotroph": "Chemoorganoheterotroph",
+
+    "__comment2": "Every traits for the microbes",
 
     "tfg.microbe.trait.psychrophile": "Psychrophile",
     "tfg.microbe.trait.mesophile": "Mesophile",
@@ -39,6 +42,18 @@
     "tfg.microbe.resistance.mercury": "Resistant to mercury",
     "tfg.microbe.resistance.silver": "Resistant to silver",
 
-    "tfg.microbe.modified_strain": "Modified strain"
+    "tfg.microbe.modified_strain": "Modified strain",
+
+    "__comment": "List of all the species of Microbes",
+
+	"material.tfg.arthrospira": "Arthrospira",
+	"material.tfg.chlorobium": "Chlorobium",
+	"material.tfg.heliobacterium": "Heliobacterium",
+	"material.tfg.sulfolobus": "Sulfolobus",
+	"material.tfg.acidithiobacillus_ferrooxidans": "Acidithiobacillus ferrooxidans",
+	"material.tfg.gallionella": "Gallionella",
+	"material.tfg.pyrococcus": "Pyrococcus",
+	"material.tfg.psychrobacter": "Psychrobacter",
+	"material.tfg.streptomyces": "Streptomyces"
 
 }
