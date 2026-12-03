@@ -107,7 +107,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "Looking for something a little more impressive, or want to bring your forge indoors? Check out one of the upgrades for the forge:$(li)$(bold)$(l:beneath/beneath_mechanics#hellforge)Hellforge$()$(li)$(bold)$(l:craftsmanship/gas_burner)Gas Burner$()$(li)$(bold)$(l:cooking/cooking_methods#fire_box)Fire Box$()"
+            "text": "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.10.text"
         },
         {
             "type": "patchouli:relations",

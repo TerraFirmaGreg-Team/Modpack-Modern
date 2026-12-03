@@ -6,7 +6,7 @@
         {
             "type": "patchouli:text",
             "anchor": "index",
-            "text": "$(li)$(bold)$(l:cooking/jam#automating_jam)Automating Jam$()$(li)$(bold)$(l:cooking/jam#shelves)Jar Shelves$()$(li)$(bold)$(l:cooking/jam#jarbnets)Jarbnets$()"
+            "text": "guide.tfg.field_guide.entries.cooking.jam.pages.index.text"
         },
         {
             "type": "patchouli:spotlight",
@@ -19,8 +19,8 @@
             "type": "patchouli:spotlight",
             "item": "tfg:copper_pot",
             "anchor": "automating_jam",
-            "title": "Automating Jam",
-            "text": "Jam can also be mass-produced in a $(l:cooking/cooking_methods#copper_pot)Copper Pot$(). Add sugar water and fruit into the pot as well as a jar in the \"bowl\" slot and jam will automatically be produced."
+            "title": "guide.tfg.field_guide.entries.cooking.jam.pages.automating_jam.title",
+            "text": "guide.tfg.field_guide.entries.cooking.jam.pages.automating_jam.text"
         },
         {
             "type": "patchouli:crafting",

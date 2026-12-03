@@ -103,32 +103,32 @@
             "border": false
         },
         {
-            "title": "Heat Sources",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.title",
             "anchor": "heat_sources",
             "type": "patchouli:text",
-            "text": "Many cooking methods require a source of $(l:game_mechanics/heating#temps)Heat$() to run recipes. You can view the minimum temperature of a recipe in $(emi). Which heat source you use will depend on what's convenient or the recipe itself. Some cooking methods may even give better $(l:cooking/decay#table)Decay Modifiers$() than others."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "gas_burner",
             "item": "tfg:gas_burner",
-            "title": "Gas Burner",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.title",
             "link_recipes": false,
-            "text": "$(thing)Gas Burners$() are devices that burn liquid fuels to produce heat. They are highly adapatable, allowing you to set their maximum temperature, but only obtainable later on. Read more about them in their $(l:craftsmanship/gas_burner)Dedicated Entry$()."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "fire_box",
             "item": "tfg:fire_box",
-            "title": "Fire Box",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.title",
             "link_recipes": false,
-            "text": "A $(thing)Fire Box$() is a direct upgrade to a $(l:craftsmanship/charcoal_forge)Charcoal Forge$(). They can burn solid fuels such as logs or charcoal and support intaking air from $(l:craftsmanship/charcoal_forge#bellows)Bellows$(). They can be powered on/off with redstone and fuel can be inserted with hoppers or other item logistsic methods. Fire boxes cannot spread fire so they are safe to keep indoors."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.text"
         },
         {
             "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.title",
             "anchor": "oven",
             "type": "patchouli:text",
-            "text": "$(thing)Ovens$() are a great way of cooking lots of food in a way that improves their shelf life. Oven-baked food decays at ~90% of the rate of regular food. Ovens are a multiblock structure consisting of a $(thing)Bottom Oven$(), $(thing)Top Oven$(), and $(thing)Chimneys$(). These blocks start off as clay, and must be $(thing)Cured$() by raising their temperature to a certain amount for long enough."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.text"
         },
         {
             "type": "patchouli:text",
@@ -302,8 +302,8 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Insulated Oven",
-            "text": "Example of an insulated oven with appliances and a finish.",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -364,23 +364,23 @@
             }
         },
         {
-            "title": "Appliances",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.title",
             "anchor": "appliances",
             "type": "patchouli:text",
-            "text": "$(thing)Appliances$() are devices that can be $(l:game_mechanics/heating#temps)Heated$() to run recipes. All appliances use the same system for heating which means you can mix and match which $(l:cooking/cooking_methods#heat_sources)Heat Source$() you want to use.$(li)$(bold)$(l:cooking/cooking_methods#fire_box_top_oven)Fire Box Top Oven$()$(li)$(bold)$(l:cooking/cooking_methods#copper_pot)Copper Pot$()$(li2)$(l:cooking/cooking_methods#condenser)Condenser$()$(li)$(bold)$(l:cooking/cooking_methods#skillet)Skillet$()$(bold)$(li)$(l:cooking/cooking_methods#baking_dish)Baking Dish$()"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "fire_box_top_oven",
             "item": "tfg:fire_box_top_oven",
-            "title": "Fire Box Top Oven",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.title",
             "link_recipes": false,
-            "text": "Despite its name, a $(thing)Fire Box Top Oven$() can be heated by more than just the $(l:cooking/cooking_methods#fire_box)Fire Box$().$(br)Consider this device as a mix between a $(l:cooking/cooking_methods#top_oven)Top Oven$() and a $(l:cooking/cooking_methods#grill)Grill$() while providing a better $(l:cooking/decay#table)Decay Modifier$() than either. Fire box top ovens have 9 slots instead of 4 and do not require insulation or chimneys."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "The $(item)Fire Box Top Oven$() can spread heat to other appliances above itself and to other fire box top ovens next to itself at a loss of 300°C per transfer.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.29.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -439,7 +439,7 @@
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "A $(item)Fire Box Top Oven$() spreading heat upward to other appliances, and sideways to more ovens.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.30.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -521,7 +521,7 @@
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Hoppers, chutes, and funnels make great early automation methods.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.31.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -607,14 +607,14 @@
             "type": "patchouli:spotlight",
             "anchor": "copper_pot",
             "item": "tfg:copper_pot",
-            "title": "Copper Pot",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.title",
             "link_recipes": false,
-            "text": "The $(thing)Copper Pot$() is a versitile appliance which comes with a suite of optional attachments. Copper pots can hold multiple fluid and item inputs as well as special bowl and tool slots. When broken, the pot will retain these items for transport similar to a $(l:craftsmaship/barrels)Barrel$(). Hoppers, pipes, and other logistic methods can interact with copper pots."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "$(item)Copper Pot$() attachments are placed above the pot, usually with a 1-block gap.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.33.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -719,14 +719,14 @@
             "type": "patchouli:spotlight",
             "anchor": "condenser",
             "item": "tfg:condenser",
-            "title": "Condenser",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.title",
             "link_recipes": false,
-            "text": "The $(thing)Condenser$() is an attachment for the $(l:cooking/cooking_methods#copper_pot)Copper Pot$() used for distilling liquids. When placed above the copper pot, running any condensing recipes will result in their vapors condensing in the top block and flowing out of the spigot face. Fluid containers, such as a $(l:craftsmanship/barrels)Barrel$() can be placed against the spigot or right below it to collect the fluid. Otherwise, it will be void."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Some recipes will require coolants to be added to the condenser. Which can be specific fluids, or depend on their inherent temperature (K).",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.35.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -812,14 +812,14 @@
             "type": "patchouli:spotlight",
             "anchor": "skillet",
             "item": "tfg:skillet",
-            "title": "Skillet",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.title",
             "link_recipes": false,
-            "text": "A $(thing)Skillet$() is a simple appliance, similar to the $(l:cooking/cooking_methods#copper_pot)Copper Pot$(), but lacking any fluid handling or attachments. Skillets support tool and bowl slots and perform simple meal assembly recipes. They do not \"cook\" items like a grill or top oven does."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Skillets also support logistics automation like other appliances! Also, a remarkable thwacking instruments...",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.37.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -879,14 +879,14 @@
             "type": "patchouli:spotlight",
             "anchor": "baking_dish",
             "item": "tag:tfg:baking_dishes",
-            "title": "Baking Dishes",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.title",
             "link_recipes": false,
-            "text": "$(thing)Baking Dishes$() are not appliances in the typical sense. You cook recipes using them by first filling them with ingredients, sealing, picking them up, and then placing them in $(l:cooking/cooking_methods#fire_box_top_oven)Fire Box Top Ovens$(). When finished cooking the output items will be found inside the dish. If the recipe produces an output fluid, any excess input fluids will be void."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Baking dishes preserve and store items similar to a $(l:logistics/personal_storage#large_vessel)Large Vessel$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.39.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
