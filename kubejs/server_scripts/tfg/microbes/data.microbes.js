@@ -4,12 +4,15 @@
 /**
  * Microbe recipe rules
  *
- * Each rule receives a GT recipe builder and adds what a microbe needs to it.
- * - MEDIUM: what the microbe eats, decided by its category. Applied to regeneration
- *   and to any recipe generated with `medium: true`.
- * - MEDIUM_OVERRIDES: extra medium for one species (e.g its own electron donor like chlorobium using H2S and outputting sulfur).
- * - ENVIRONMENT: where the microbe survives decided by its traits. Applied to every recipe (Regeneration+Recipes).
- *
+ * - MEDIUM: what the microbe eats, decided by its category. Always added to regeneration.
+ *   Never added to environment recipes (addTFGMicrobeInput).
+ * - MEDIUM_OVERRIDES: species specific medium (extra inputs, outputs or unusual conditions)
+ * - ENVIRONMENTS: what a recipe provides on each axis (temperature, pH, oxygen): what it adds to the recipe
+ *   and which trait values tolerate it. A microbe only runs a recipe if it tolerates every axis.
+ * - DEFAULT_ENVIRONMENT: used for every axis a recipe does not declare.
+ * - NATIVE_ENVIRONMENT: environment a species needs, from its traits (only regeneration).
+ * - GROWTH_FORMS / CELL_SIZES / OXYGEN : regeneration balancing.
+ * 
  * All values are placeholders
  */
 
@@ -31,12 +34,15 @@ const TFG_MICROBE_MEDIUM = {
 	// Other categories: photolithoheterotroph, photoorganoautotroph, chemolithoheterotroph, chemoorganoautotroph
 }
 
-/** 
- * Some microbes have specific traits like needing extra input, having custom outputs or unusual conditions. This is where you add them.
- * { replace: true, apply } replaces the category medium entirely
+/**
+ * Some microbes need extra inputs, have custom outputs or unusual conditions. This is where you add them.
+ * - A function is added after the category medium.
+ * - { replace: true, apply } replaces the category medium entirely.
+ * - Only applies to Regeneration recipes
  */
+
 const TFG_MICROBE_MEDIUM_OVERRIDES = {
-	// E.g. Chlorobium as a sulfur bacterium: low level light, required CO2 for photosynthesis, H2S as electron donor
+	// Chlorobium, a sulfur bacterium: low light, CO2 for photosynthesis, H2S as electron donor
 	chlorobium: {
 		replace: true,
 		apply: r => r
@@ -47,26 +53,52 @@ const TFG_MICROBE_MEDIUM_OVERRIDES = {
 	},
 }
 
-const TFG_MICROBE_ENVIRONMENT = {
+/**
+ * Environments a recipe can provide, per axis.
+ * - tolerated: trait values that can live in it
+ * - apply: what the environment adds to the recipe
+ */
+
+const TFG_MICROBE_ENVIRONMENTS = {
 	temperature: {
-		psychrophile: r => r.addCondition(TFGConditions.climateAvgTemperatureLessThan(5)),
-		thermophile: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(25, 45)),
-		hyperthermophile: r => r.inputFluids(Fluid.of('gtceu:steam', 4000)).addCondition(TFGConditions.climateAvgTemperatureRange(50, 80)),
+		cold:    { tolerated: ['psychrophile'],                    apply: r => r.addCondition(TFGConditions.climateAvgTemperatureLessThan(-5)) },
+		ambient: { tolerated: ['mesophile'],                       apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(-5, 30)) },
+		warm:    { tolerated: ['mesophile', 'thermophile'],        apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(30, 60)) },
+		hot:     { tolerated: ['thermophile', 'hyperthermophile'], apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(60, 110)) },
 	},
 	ph: {
-		acidophile: r => r.inputFluids(Fluid.of('gtceu:sulfuric_acid', 5000)),
-		alkaliphile: r => r.itemInputs('gtceu:sodium_hydroxide_dust'),
+		acidic:   { tolerated: ['acidophile'],  apply: r => r.inputFluids(Fluid.of('gtceu:sulfuric_acid', 5000)) },
+		neutral:  { tolerated: ['neutrophile'] },
+		alkaline: { tolerated: ['alkaliphile'], apply: r => r.itemInputs('gtceu:sodium_hydroxide_dust') },
 	},
 	oxygen: {
-		obligate_aerobe: r => r.addCondition(TFGConditions.oxygenated(true)),
+		aerobic:      { tolerated: ['obligate_aerobe', 'facultative'], apply: r => r.addCondition(TFGConditions.oxygenated(true)) },
+		facultative:  { tolerated: ['facultative'] },
+		// Cleanroom atmospheres for later
+		microaerobic: { tolerated: ['microaerophile', 'facultative'] },
+		anaerobic:    { tolerated: ['obligate_anaerobe', 'facultative'] },
 	},
 }
 
+/** Used for every axis a recipe does not declare. */
+const TFG_MICROBE_DEFAULT_ENVIRONMENT = {
+	temperature: 'ambient',
+	ph: 'neutral',
+	oxygen: 'aerobic',
+}
+
+/** Environment a species needs for each of its traits - Only applies to Regeneration recipes. */
+const TFG_MICROBE_NATIVE_ENVIRONMENT = {
+	temperature: { psychrophile: 'cold', mesophile: 'ambient', thermophile: 'warm', hyperthermophile: 'hot' },
+	ph:          { acidophile: 'acidic', neutrophile: 'neutral', alkaliphile: 'alkaline' },
+	oxygen:      { obligate_aerobe: 'aerobic', facultative: 'facultative', microaerophile: 'microaerobic', obligate_anaerobe: 'anaerobic' },
+}
+
 /**
- * Regeneration behaviour by growth form. Placeholder values to be balanced.
- * - duration: multiplier on the base regeneration duration, refer to recipes.microbes.js
+ * Regeneration behaviour by growth form.
+ * - duration: multiplier on the base regeneration duration check recipes.microbes.js
  * - consume:  multiplier on the cell-size chance that the input culture is consumed
- * - outputs:  [min, max] cultures produced; a range gives a random amount
+ * - outputs:  [min, max] culture produced
  */
 
 const TFG_MICROBE_GROWTH_FORMS = {
@@ -74,4 +106,28 @@ const TFG_MICROBE_GROWTH_FORMS = {
 	colonial:    { duration: 1.0,  consume: 1.0, outputs: [3, 3] }, // bigger output
 	biofilm:     { duration: 1.0,  consume: 0.5, outputs: [2, 2] }, // input often kept
 	filamentous: { duration: 1.0,  consume: 1.0, outputs: [0, 5] }, // random: big or bad
+}
+
+/**
+ * Regeneration behaviour by cell size. Chances that the input culture is consumed.
+ * Multiplied by the growth form's consume factor.
+ */
+
+const TFG_MICROBE_CELL_SIZES = {
+	small:  { consume: 3000 },
+	medium: { consume: 2000 },
+	large:  { consume: 1000 },
+}
+
+/**
+ * Regeneration behaviour by oxygen trait.
+ * - duration: multiplier on the base regeneration duration
+ * Obligate aerobes are specialised: in a breathable environment they grow faster
+ * While facultative trade speed for being able to live anywhere. Anaerobic metabolism yields less energy, so it's slower.
+ */
+const TFG_MICROBE_OXYGEN_CLASSES = {
+	obligate_aerobe:   { duration: 0.8 },
+	facultative:       { duration: 1.0 },
+	microaerophile:    { duration: 1.2 },
+	obligate_anaerobe: { duration: 1.2 },
 }
