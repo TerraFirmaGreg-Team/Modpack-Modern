@@ -78,6 +78,9 @@ const registerAdAstraItemTags = (event) => {
 	event.add('ad_astra:held_over_head', 'tfg:tier_2_double_rocket')
 	event.add('ad_astra:held_over_head', 'tfg:tier_3_double_rocket')
 	event.add('ad_astra:held_over_head', 'tfg:tier_4_double_rocket')
+
+	event.add('tfg:radios', 'ad_astra:radio')
+	event.add('tfg:radios', 'etched:radio')
 }
 
 const registerAdAstraBlockTags = (event) => {

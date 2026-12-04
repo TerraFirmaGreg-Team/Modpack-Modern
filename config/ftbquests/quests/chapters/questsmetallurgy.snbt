@@ -3719,6 +3719,30 @@
 			x: 16.585884353741505d
 			y: -13.857482993197287d
 		}
+		{
+			dependencies: [
+				"0C9B7745D812555A"
+				"223D8B06DC3EF71D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{quests.tfg_tips.reinforced_glider.desc}"]
+			id: "5BC1C9CB5BC35871"
+			subtitle: "{quests.tfg_tips.reinforced_glider.subtitle}"
+			tasks: [{
+				id: "212DC1DB5E46987C"
+				item: {
+					Count: 1
+					id: "hangglider:reinforced_hang_glider"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{quests.tfg_tips.reinforced_glider.title}"
+			x: 13.5d
+			y: -16.0d
+		}
 	]
 	subtitle: ["{quests.metal_age.subtitle}"]
 	title: "{quests.metal_age}"

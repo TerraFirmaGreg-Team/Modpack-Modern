@@ -1128,12 +1128,6 @@
 			y: -3.5d
 		}
 		{
-			id: "3972FA9B1C2C6E60"
-			linked_quest: "685E1C207FCAFECE"
-			x: 6.0d
-			y: -8.0d
-		}
-		{
 			id: "3D8885B8803E2BD9"
 			linked_quest: "281D25FF34849430"
 			x: 10.5d
@@ -1191,6 +1185,12 @@
 			id: "03ABA66AFAAFB613"
 			linked_quest: "168251ED221ADBA7"
 			x: 34.5d
+			y: -8.0d
+		}
+		{
+			id: "3169A36DB6AC73B0"
+			linked_quest: "5BC1C9CB5BC35871"
+			x: 6.0d
 			y: -8.0d
 		}
 	]
@@ -2838,7 +2838,7 @@
 			id: "210664E49DC2A80B"
 			subtitle: "{quests.transport.ancient_beetle.subtitle}"
 			tasks: [{
-				icon: "arthropocolypse:scarab_spawn_egg"
+				icon: "aliencraft_kepler:ancient_beetle_egg"
 				id: "5BD1FBFEA429D6A9"
 				observe_type: 5
 				timer: 0L
