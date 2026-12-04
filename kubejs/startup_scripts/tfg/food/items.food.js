@@ -175,4 +175,25 @@ function registerTFGFoodItems(event) {
 	});
 
 	//#endregion
+	//#region Tools
+	const toolTypes = [
+		'whisk',
+		'spatula',
+		'laddle'
+	];
+
+	toolTypes.forEach(tool => {
+
+		event.create(`tfg:${tool}`)
+			.translationKey(`item.tfg.${tool}`)
+			.texture(`tfg:item/${tool}`)
+			.tag('tfc:usable_on_tool_rack')
+			.tag('forge:tools')
+			.tag(`forge:tools/${tool}s`)
+			.tag('tfg:appliance_tools');
+
+	})
+
+	//#endregion
+
 };
