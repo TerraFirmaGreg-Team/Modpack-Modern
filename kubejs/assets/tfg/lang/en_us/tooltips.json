@@ -419,6 +419,22 @@
     "tfg.tooltip.environment.pressure_bar": "%s bar",
     "tfg.tooltip.environment.gravity_mss": "%s m/s²",
     "tfg.tooltip.environment.gravity_bss": "%s block/s²",
-    "tfg.tooltip.me_network.channels": "%s Exposed Channels"
+    "tfg.tooltip.me_network.channels": "%s Exposed Channels",
+
+	"tfg.tooltip.isp.dynamic_meal": "§d[Dynamic Food]: §7§oThis food item dynamically changes its nutritional value based on the ingredients used to make it.§r",
+	"tfg.tooltip.isp.copy_food": "§3[Copy Food]: §7§oCopies expiration date and traits from ingredients.§r",
+	"tfg.tooltip.isp.reset_food": "§2[Reset Food]: §7§oResets expiration date.§r",
+	"tfg.tooltip.isp.meal.header": "§6Meal Modifier:§r",
+	"tfg.tooltip.isp.meal.food": "§eBase Food Values:§r",
+	"tfg.tooltip.isp.meal.hunger": "§f🍖 Hunger§r",
+	"tfg.tooltip.isp.meal.water": "§f💧 Water§r",
+	"tfg.tooltip.isp.meal.saturation": "§f☆ Saturation§r",
+	"tfg.tooltip.isp.meal.decay_modifier": "§f🦴 Decay Modifier§r",
+	"tfg.tooltip.isp.meal.portions": "§eIngredient Modifiers:§r",
+	"tfg.tooltip.isp.meal.ingredient": "Ingredient Type",
+	"tfg.tooltip.isp.meal.ingredient_any": "Any Food",
+	"tfg.tooltip.isp.meal.nutrient_modifier": "Nutrient Modifier",
+	"tfg.tooltip.isp.meal.water_modifier": "Water Modifier",
+	"tfg.tooltip.isp.meal.saturation_modifier": "Saturation Modifier"
 
 }
