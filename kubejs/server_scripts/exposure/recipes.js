@@ -29,7 +29,7 @@ const registerExposureRecipes = (event) => {
 		A: 'minecraft:lever',
 		B: '#forge:small_gears',
 		C: '#minecraft:wooden_buttons',
-		D: '#forge:plates/wrought_iron',
+		D: '#forge:foils/wrought_iron',
 		E: 'tfc:lens',
 		F: '#forge:screws/any_bronze'
 	}).id('exposure:camera')
