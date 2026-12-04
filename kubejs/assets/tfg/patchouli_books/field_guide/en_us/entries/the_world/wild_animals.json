@@ -246,7 +246,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:polar_bear",
             "scale": 0.55,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.polar_bear.name",
             "anchor": "polar_bear",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.polar_bear.text"
         },
@@ -254,7 +253,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:grizzly_bear",
             "scale": 0.55,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.grizzly_bear.name",
             "anchor": "grizzly_bear",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.grizzly_bear.text"
         },
@@ -262,7 +260,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:black_bear",
             "scale": 0.55,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.black_bear.name",
             "anchor": "black_bear",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.black_bear.text"
         },
@@ -270,7 +267,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:cougar",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.cougar.name",
             "anchor": "cougar",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.cougar.text"
         },
@@ -278,7 +274,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:panther",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.panther.name",
             "anchor": "panther",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.panther.text"
         },
@@ -286,7 +281,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:lion",
             "scale": 0.55,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lion.name",
             "anchor": "lion",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lion.text"
         },
@@ -294,7 +288,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:tiger",
             "scale": 0.55,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.tiger.name",
             "anchor": "tiger",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.tiger.text"
         },
@@ -302,7 +295,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:sabertooth",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.sabertooth.name",
             "anchor": "sabertooth",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.sabertooth.text"
         },
@@ -332,7 +324,6 @@
             "entity": "tfc:crocodile",
             "anchor": "crocodile",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.crocodile.name",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.crocodile.text"
         },
         {
@@ -353,7 +344,6 @@
             "entity": "tfc:boar",
             "anchor": "boar",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.boar.name",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.boar.text"
         },
         {
@@ -361,7 +351,6 @@
             "entity": "tfc:moose",
             "anchor": "moose",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.moose.name",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.moose.text"
         },
         {
@@ -369,7 +358,6 @@
             "entity": "tfc:wildebeest",
             "anchor": "wildebeest",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.wildebeest.name",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.wildebeest.text"
         },
         {
@@ -377,7 +365,6 @@
             "entity": "tfg:bison",
             "anchor": "bison",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bison.name",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bison.text"
         },
         {
@@ -390,7 +377,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:rabbit",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.rabbit.name",
             "anchor": "rabbit",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.rabbit.text"
         },
@@ -398,7 +384,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:fox",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fox.name",
             "anchor": "fox",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fox.text"
         },
@@ -413,7 +398,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:caribou",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.caribou.name",
             "anchor": "caribou",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.caribou.text"
         },
@@ -428,7 +412,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:bongo",
             "scale": 0.9,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bongo.name",
             "anchor": "bongo",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bongo.text"
         },
@@ -457,7 +440,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:peafowl",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.peafowl.name",
             "anchor": "peafowl",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.peafowl.text"
         },
@@ -466,7 +448,6 @@
             "entity": "tfg:lemming",
             "scale": 1.5,
             "offset": -0.2,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lemming.name",
             "anchor": "lemming",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lemming.text"
         },
@@ -474,7 +455,6 @@
             "type": "patchouli:entity",
             "entity": "tfg:jerboa",
             "scale": 1.2,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.jerboa.name",
             "anchor": "jerboa",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.jerboa.text"
         },
@@ -482,7 +462,6 @@
             "type": "patchouli:entity",
             "entity": "tfg:mongoose",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.mongoose.name",
             "anchor": "mongoose",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.mongoose.text"
         },
@@ -500,15 +479,20 @@
             "type": "patchouli:entity",
             "entity": "tfc:penguin",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.penguin.name",
-            "anchor": "penguin",
-            "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.penguin.text"
+            "anchor": "blue_penguin",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.blue_penguin.text"
+        },
+        {
+            "type": "patchouli:entity",
+            "entity": "fowlplay:penguin",
+            "scale": 0.7,
+            "anchor": "emperor_penguin",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.emperor_penguin.text"
         },
         {
             "type": "patchouli:entity",
             "entity": "tfc:turtle",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.turtle.name",
             "anchor": "turtle",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.turtle.text"
         },
@@ -522,7 +506,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:cod",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.cod.name",
             "anchor": "cod",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.cod.text"
         },
@@ -530,7 +513,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:pufferfish",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.pufferfish.name",
             "anchor": "pufferfish",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.pufferfish.text"
         },
@@ -538,7 +520,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:jellyfish",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.jellyfish.name",
             "anchor": "jellyfish",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.jellyfish.text"
         },
@@ -546,7 +527,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:tropical_fish",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.tropical_fish.name",
             "anchor": "tropical_fish",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.tropical_fish.text"
         },
@@ -554,7 +534,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:salmon",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.salmon.name",
             "anchor": "salmon",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.salmon.text"
         },
@@ -562,7 +541,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:bluegill",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bluegill.name",
             "anchor": "bluegill",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.bluegill.text"
         },
@@ -576,7 +554,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:isopod",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.isopod.name",
             "anchor": "isopod",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.isopod.text"
         },
@@ -584,7 +561,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:lobster",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lobster.name",
             "anchor": "lobster",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.lobster.text"
         },
@@ -592,7 +568,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:crayfish",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.crayfish.name",
             "anchor": "crayfish",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.crayfish.text"
         },
@@ -600,7 +575,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:horseshoe_crab",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.horseshoe_crab.name",
             "anchor": "horseshoe_crab",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.horseshoe_crab.text"
         },
@@ -614,7 +588,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:orca",
             "scale": 0.25,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.orca.name",
             "anchor": "orca",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.orca.text"
         },
@@ -622,7 +595,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:dolphin",
             "scale": 0.4,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.dolphin.name",
             "anchor": "dolphin",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.dolphin.text"
         },
@@ -630,7 +602,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:manatee",
             "scale": 0.25,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.manatee.name",
             "anchor": "manatee",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.manatee.text"
         },
@@ -638,7 +609,6 @@
             "type": "patchouli:entity",
             "entity": "tfg:leopard_seal",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.leopard_seal.name",
             "anchor": "leopard_seal",
             "text": "guide.tfg.field_guide.entries.the_world.wild_animals.pages.leopard_seal.text"
         },

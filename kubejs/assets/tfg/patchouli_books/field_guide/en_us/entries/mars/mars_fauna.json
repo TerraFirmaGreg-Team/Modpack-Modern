@@ -150,7 +150,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:pentetic{NoAI:1b}",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.pentetic_jellie.name",
             "anchor": "pentetic_jellie",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.pentetic_jellie.text"
         },
@@ -158,7 +157,6 @@
             "type": "patchouli:entity",
             "entity": "wan_ancient_beasts:eater{NoAI:1b}",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.eater.name",
             "anchor": "eater",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.eater.text"
         },
@@ -166,7 +164,6 @@
             "type": "patchouli:entity",
             "entity": "species:cruncher{NoAI:1b}",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.cruncher.name",
             "anchor": "cruncher",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.cruncher.text"
         },
@@ -175,7 +172,6 @@
             "entity": "wan_ancient_beasts:glider{NoAI:1b}",
             "scale": 0.4,
             "offset": 0.2,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.glider.name",
             "anchor": "glider",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.glider.text"
         },
@@ -184,7 +180,6 @@
             "entity": "wan_ancient_beasts:crusher{NoAI:1b}",
             "scale": 0.5,
             "offset": 0.5,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.crusher.name",
             "anchor": "crusher",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.crusher.text"
         },
@@ -192,7 +187,6 @@
             "type": "patchouli:entity",
             "entity": "species:springling{NoAI:1b}",
             "scale": 0.9,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.springling.name",
             "anchor": "springling",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.springling.text"
         },
@@ -200,15 +194,21 @@
             "type": "patchouli:entity",
             "entity": "species:goober{NoAI:1b}",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.goober.name",
             "anchor": "goober",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.goober.text"
         },
         {
             "type": "patchouli:entity",
+            "entity": "wan_ancient_beasts:walker{NoAI:1b}",
+            "scale": 0.6,
+            "offset": 2.2,
+            "anchor": "walker",
+            "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.walker.text"
+        },
+        {
+            "type": "patchouli:entity",
             "entity": "wan_ancient_beasts:raider{NoAI:1b}",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.raider.name",
             "anchor": "raider",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.raider.text"
         },
@@ -216,7 +216,6 @@
             "type": "patchouli:entity",
             "entity": "wan_ancient_beasts:toxlacanth{NoAI:1b}",
             "scale": 0.35,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.toxlacanth.name",
             "anchor": "toxlacanth",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.toxlacanth.text"
         },
@@ -224,7 +223,6 @@
             "type": "patchouli:entity",
             "entity": "species:stackatick{NoAI:1b}",
             "scale": 0.4,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.stackatick.name",
             "anchor": "stackatick",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.stackatick.text"
         },
@@ -232,7 +230,6 @@
             "type": "patchouli:entity",
             "entity": "species:quake{NoAI:1b}",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.quake.name",
             "anchor": "quake",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.quake.text"
         },
@@ -240,7 +237,6 @@
             "type": "patchouli:entity",
             "entity": "endermanoverhaul:badlands_enderman{NoAI:1b}",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.endermen.name",
             "anchor": "endermen",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.endermen.text"
         },
@@ -248,7 +244,6 @@
             "type": "patchouli:entity",
             "entity": "ad_astra:martian_raptor{NoAI:1b}",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.skeletal_raptor.name",
             "anchor": "skeletal_raptor",
             "text": "guide.tfg.field_guide.entries.mars.mars_fauna.pages.skeletal_raptor.text"
         },

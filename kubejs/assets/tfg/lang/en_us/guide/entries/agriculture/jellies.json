@@ -8,11 +8,8 @@
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)Jellies$() are quite picky and will refuse to produce anything outside their natural habitat; however, they will breed just fine in any environment.$(br2)You can use a $(l:agriculture/animal_husbandry#feeding_trough)Feeding Trough$() to feed and breed them, but they require hand-feeding (either a player or deployer) to give any of their products.$(br2)$(#B0B0B0)$(o)Or maybe they just want attention...",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "Feeding",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)Nutritional Mash$() is the main food of all $(thing)jellies$(), primarily made from fruits, mushrooms, and some dimension-specific ingredients.",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name": "Herbal Jellie",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)Herbal$() jellies spawn on Earth in warm forests, with $(l:the_world/climate#temperature)temperature$() between 1-10°C and $(l:the_world/climate#rainfall)rainfall$() of at least 150mm. They produce $(thing)Herbal Slime Balls$().",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name": "Phosphorum Jellie",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)Phosphorum$() jellies spawn on Earth in cold forests, with $(l:the_world/climate#temperature)temperature$() between -10-0°C and $(l:the_world/climate#rainfall)rainfall$() of at least 150mm. They produce $(thing)Phosphorum Slime Balls$() and additionally eat $(thing)rotten flesh$().",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name": "Rock Jellie",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)Rock$() jellies rarely spawn on Earth in caves of mountainous biomes. Currently, they do nothing.",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Further Reading",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)The following pages are too faded to be read...$()"

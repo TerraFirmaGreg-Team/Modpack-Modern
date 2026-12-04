@@ -120,7 +120,7 @@
             "type": "patchouli:entity",
             "text": "guide.tfg.field_guide.entries.game_mechanics.pets.pages.7.text",
             "entity": "tfc:cat{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,geneticSize:16}",
-            "title": " ",
+            "name": " ",
             "scale": 0.7
         },
         {
@@ -133,7 +133,7 @@
             "type": "patchouli:entity",
             "entity": "tfg:fox{NoAI:1b,birth:-100000000L,oldDay:9223372036854775807L,FoxType:1}",
             "scale": 0.7,
-            "title": " ",
+            "name": " ",
             "text": "guide.tfg.field_guide.entries.game_mechanics.pets.pages.9.text"
         },
         {
