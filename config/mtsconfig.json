@@ -13,7 +13,7 @@
 			"comment": "If true, only OPs will be able to pick up vehicles with wrenches.  Does not affect client worlds."
 		},
 		"creativePickupVehiclesOnly": {
-			"value": true,
+			"value": false,
 			"comment": "If true, vehicles can only be picked up in creative mode."
 		},
 		"preventBlockBreakingWhileRiding": {
