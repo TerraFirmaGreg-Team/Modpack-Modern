@@ -20,7 +20,6 @@
             "type": "patchouli:entity",
             "entity": "minecraft:axolotl",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.axolotl.name",
             "anchor": "axolotl",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.axolotl.text"
         },
@@ -28,7 +27,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:frog",
             "scale": 1.0,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.frog.name",
             "anchor": "frog",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.frog.text"
         },
@@ -36,7 +34,6 @@
             "type": "patchouli:entity",
             "entity": "species:mammutilation",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.mammutilation.name",
             "anchor": "mammutilation",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.mammutilation.text"
         },
@@ -44,7 +41,6 @@
             "type": "patchouli:entity",
             "entity": "beneath:red_elk",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.red_elk.name",
             "anchor": "red_elk",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.red_elk.text"
         },
@@ -52,7 +48,6 @@
             "type": "patchouli:entity",
             "entity": "minecraft:zombie_horse",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.zombie_horse.name",
             "anchor": "zombie_horse",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.zombie_horse.text"
         },
@@ -60,7 +55,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:ice",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.ice_jellie.name",
             "anchor": "ice_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.ice_jellie.text"
         },
@@ -68,7 +62,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:plant",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.plant_jellie.name",
             "anchor": "plant_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.plant_jellie.text"
         },
@@ -76,7 +69,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:glowberry",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.glowberry_jellie.name",
             "anchor": "glowberry_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.glowberry_jellie.text"
         },
@@ -84,7 +76,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:spring",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.spring_jellie.name",
             "anchor": "spring_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.spring_jellie.text"
         },
@@ -92,7 +83,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:biotite",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.biotite_jellie.name",
             "anchor": "biotite_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.biotite_jellie.text"
         },
@@ -100,7 +90,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:lava",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.lava_jellie.name",
             "anchor": "lava_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.lava_jellie.text"
         },
@@ -108,7 +97,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:milk",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.milk_jellie.name",
             "anchor": "milk_jellie",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.milk_jellie.text"
         },
@@ -116,7 +104,6 @@
             "type": "patchouli:entity",
             "entity": "minecraft:piglin",
             "scale": 0.9,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.piglin.name",
             "anchor": "piglin",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.piglin.text"
         },
@@ -124,7 +111,6 @@
             "type": "patchouli:entity",
             "entity": "tfc:crocodile",
             "scale": 0.5,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.crocodile.name",
             "anchor": "crocodile",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.crocodile.text"
         },
@@ -132,7 +118,6 @@
             "type": "patchouli:entity",
             "entity": "minecraft:phantom",
             "scale": 0.4,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.phantom.name",
             "anchor": "phantom",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.phantom.text"
         },
@@ -140,7 +125,6 @@
             "type": "patchouli:entity",
             "entity": "primitive_creatures:tfc",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.kaolin_klayze.name",
             "anchor": "kaolin_klayze",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.kaolin_klayze.text"
         },
@@ -148,7 +132,6 @@
             "type": "patchouli:entity",
             "entity": "primitive_creatures:golem_2",
             "scale": 1.0,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.graphite_glayze.name",
             "anchor": "graphite_glayze",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.graphite_glayze.text"
         },
@@ -156,7 +139,6 @@
             "type": "patchouli:entity",
             "entity": "species:cliff_hanger",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.cliff_hanger.name",
             "anchor": "cliff_hanger",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.cliff_hanger.text"
         },
@@ -164,15 +146,13 @@
             "type": "patchouli:entity",
             "entity": "species:leaf_hanger",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.leaf_hanger.name",
             "anchor": "leaf_hanger",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.leaf_hanger.text"
         },
         {
             "type": "patchouli:entity",
-            "entity": "endermanoverhaul:nether_wastes_enderman",
+            "entity": "endermanoverhaul:swamp_enderman",
             "scale": 1.0,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.endermen.name",
             "anchor": "endermen",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.endermen.text"
         },
@@ -180,7 +160,6 @@
             "type": "patchouli:entity",
             "entity": "species:spectre",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.spectre.name",
             "anchor": "spectre",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.spectre.text"
         },
@@ -188,7 +167,6 @@
             "type": "patchouli:entity",
             "entity": "species:wicked",
             "scale": 0.9,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.wicked.name",
             "anchor": "wicked",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.wicked.text"
         },
@@ -196,7 +174,6 @@
             "type": "patchouli:entity",
             "entity": "species:ghoul",
             "scale": 0.7,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.ghoul.name",
             "anchor": "ghoul",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.ghoul.text"
         },
@@ -204,7 +181,6 @@
             "type": "patchouli:entity",
             "entity": "species:bewereager",
             "scale": 0.8,
-            "name": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.bewereager.name",
             "anchor": "bewereager",
             "text": "guide.tfg.field_guide.entries.beneath.beneath_fauna.pages.bewereager.text"
         },

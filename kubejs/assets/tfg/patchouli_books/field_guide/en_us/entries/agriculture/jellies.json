@@ -41,7 +41,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:herbal",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name",
             "anchor": "herbal",
             "text": "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text"
         },
@@ -49,7 +48,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:phosphorum",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name",
             "anchor": "phosphorum",
             "text": "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text"
         },
@@ -57,7 +55,6 @@
             "type": "patchouli:entity",
             "entity": "jellies:rock",
             "scale": 0.6,
-            "name": "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name",
             "anchor": "rock",
             "text": "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text"
         },

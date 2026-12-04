@@ -54,7 +54,6 @@
     "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.text": "Breaking asphalt roads, hot asphalt, slabs, or stairs drops $(thing)Asphalt Rubble$() instead of the intact block. Processing the rubble in an $(thing)Extractor$() recovers a small amount of asphalt mixture.",
     "guide.tfg.field_guide.entries.logistics.roads.pages.paving_cart.title": "Paving Cart",
     "guide.tfg.field_guide.entries.logistics.roads.pages.paving_cart.text": "The $(thing)Paving Cart$() is a specialized cart used for laying down road surfaces quickly and efficiently. It can be filled with $(6)$(t:#rnr:road_materials)Road Materials$() and $(thing)Crushed Base Course$() and then attached to a $(l:agriculture/animal_husbandry#equines)Horse$() with $(item)$(k:key.astikorcarts.desc)$() to create roads as you travel. The cart can also fill in any existing base course blocks.",
-    "guide.tfg.field_guide.entries.logistics.roads.pages.37.name": "Paving Cart",
     "guide.tfg.field_guide.entries.logistics.roads.pages.37.text": "The blades of the paving cart will lower with $(item)$(k:key.use)$() indicating that the cart will plow roads when moved.",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "Width Adjustment Slider",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.text": "The cart allows you to adjust the width of the path in the GUI, opened with $(item)$(k:key.sneak)-$(k:key.use)$().",
