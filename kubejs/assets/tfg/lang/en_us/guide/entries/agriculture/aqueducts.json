@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Aqueducts",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Aqueducts$() are a tool used for moving $(thing)Fluids$() around. Since $(item)Wooden Buckets$() are not able to transport water sources, $(thing)Aqueducts$() exist to move fluids horizontally any distance to their destination. They can be used to transport any type of water―including $(thing)Fresh Water$(), $(thing)Salt Water$(), and $(thing)Hot Spring Water$()―as well as $(thing)Lava$().$(br)Aqueducts with plain water in them can $(l:agriculture/growing_crops#hydration)hydrate farmland$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "In order to use an $(thing)Aqueduct$(), you must simply connect them in a horizontal pattern, and place one end adjacent to either a $(thing)Source$() or $(thing)Falling$() water. After waiting a short while, water will begin to flow through the aqueduct network, and out the other end.$(br2)$(bold)Note:$() If aqueducts are removed, water will cease flowing, and $(thing)Aqueducts$() will not create permanent source blocks―any water will disappear after the aqueducts are removed.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Aqueduct Network",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "An aqueduct network with water or lava.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Further Reading"
+}

@@ -30,11 +30,12 @@ global.GREATE_DISABLED_FLUIDS = /** @type {const} */ ([
 ]);
 
 global.GREATE_BELTS = /** @type {const} */ ([
-    "greate:andesite_alloy_belt_connector",
-    "greate:stone_belt_connector",
+    "greate:andesite_alloy_belt_connector", // plank
+    "greate:stone_belt_connector", // leather
     "greate:rubber_belt_connector",
     "greate:silicone_rubber_belt_connector",
-    "greate:styrene_butadiene_rubber_belt_connector"
+    "greate:styrene_butadiene_rubber_belt_connector",
+
 ]);
 
 global.GREATE_CRUSHING_WHEELS = /** @type {const} */ ([

@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "火を起こす",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)火$()の利用は重要な進歩です。火を起こすには$(thing)火起こし器$()が必要です。火起こし器を使用するには火を起こしたい地点の地面に向かって$(item)$(k:key.use)$()を長押しすると、煙と共に火が起きます。正常に点火するには数回試す必要があるかもしれません。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "成功すると、完成した焚き火がその場に設置されます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "焚き火GUI",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.6.text": "多くの便利なアイテムを、焚き火で加熱することで作成できます。棒を加熱すると2つの$(thing)松明$()を作成できます。松明は時間経過などで燃え尽きるため、$(thing)火起こし器$()または別の$(thing)松明$()を使用して再点火する必要があります。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "焚き火はグリルまたは鍋を追加できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.relations.title": "関連項目"
+}

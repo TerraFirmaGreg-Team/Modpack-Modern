@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.jellies.name": "果凍怪",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.0.text": "$(thing)果凍怪$()是出現在各個星球和環境中的友善黏液團。$(br2)牠們有各種用途，但最常見的是生產特定種類的$(thing)黏液球$()。$(br2)我有提過牠們非常友善嗎？熟悉度夠高時，牠們會成為你的$(l:game_mechanics/pets)寵物$()，開心地跟著你到處走！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.index.text": "$(li)$(bold)$(l:agriculture/jellies#produce)產物$()$(li)$(bold)$(l:agriculture/jellies#feeding)餵食$()$(li)$(bold)地球物種$()$(li2)$(l:agriculture/jellies#herbal)草本$()$(li2)$(l:agriculture/jellies#phosphorum)磷光$()$(li2)$(l:agriculture/jellies#rock)岩石$()$(li)$(bold)地底物種$()$(li2)$(l:beneath/beneath_fauna#ice_jellie)冰$()$(li2)$(l:beneath/beneath_fauna#plant_jellie)植物$()$(li2)$(l:beneath/beneath_fauna#glowberry_jellie)發光莓$()$(li2)$(l:beneath/beneath_fauna#spring_jellie)溫泉$()$(li2)$(l:beneath/beneath_fauna#lava_jellie)熔岩$()$(li2)$(l:beneath/beneath_fauna#biotite_jellie)黑雲母$()$(li2)$(l:beneath/beneath_fauna#milk_jellie)牛奶$()$(br2)$(o)(下頁續……)$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.2.text": "$(li)$(bold)月球物種$()$(li2)$(l:the_moon/moon_fauna#certus_jellie)賽特斯$()$(li)$(bold)火星物種$()$(li2)$(l:mars/mars_fauna#pentetic_jellie)五酸$()$(li)$(bold)$(l:agriculture/jellies#spoiler)？？？$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.3.text": "$(thing)果凍怪$()是雌雄同體，可以和任何其他$(thing)果凍怪$()繁殖！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.title": "產物",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)果凍怪$()相當挑剔，離開自然棲息地就拒絕生產任何東西，但在任何環境都能正常繁殖。$(br2)可以用$(l:agriculture/animal_husbandry#feeding_trough)飼料槽$()餵食和繁殖牠們，但要取得產物必須親手餵食(玩家或機械手皆可)。$(br2)$(#B0B0B0)$(o)也可能牠們只是想要被關注……",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "餵食",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)營養糊$()是所有$(thing)果凍怪$()的主食，主要由水果、蘑菇和一些特定維度的材料製成。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name": "草本果凍怪",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)草本$()果凍怪生成於地球溫暖的森林，$(l:the_world/climate#temperature)溫度$()介於 1-10°C，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm，會產出$(thing)草本黏液球$()。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name": "磷光果凍怪",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)磷光$()果凍怪生成於地球寒冷的森林，$(l:the_world/climate#temperature)溫度$()介於 -10-0°C，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm，會產出$(thing)磷光黏液球$()，也會吃$(thing)腐肉$()。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name": "岩石果凍怪",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)岩石$()果凍怪偶爾生成於地球山地生態域的洞穴，目前沒有任何作用。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "延伸閱讀",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)接下來的頁面褪色得太嚴重，無法閱讀……$()"
+}

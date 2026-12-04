@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.cooking.cheese.name": "Сироваріння",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.0.text": "Щоб виготовити сир, молоко спочатку має $(thing)згорнутися$(). Для згортання молока потрібен $(thing)сичуг$(). Сичуг отримують зі шлунка тварин $(thing)жуйних$(). До них належать $(l:the_world/wild_animals#yak)яки$(), $(l:the_world/wild_animals#cow)корови$(), $(l:the_world/wild_animals#sheep)вівці$(), $(l:the_world/wild_animals#goat)кози$() та $(l:the_world/wild_animals#musk_ox)мускусні корови$(). Щоб згорнути молоко, запечатай його в $(item)діжці$() разом із сичугом на 4 години.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.title": "Сирний згусток",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.text": "Кисляк можна перетворити на $(thing)кисломолочний сир$(), запечатавши його в діжці разом із $(thing)марляю$(). $(l)Марля не використовується повторно$().$(br)Сирні згустки можна змішати з кількома інгредієнтами та підсмажити, щоб приготувати $(item)сирні шматочки в пивному клярі$(), або витримати, щоб отримати вологий і сухий сир.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.title": "Сирні головки",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.text": "Сирні головки — це блоки, виготовлені із $(item)сирного згустку$(). Щоб збільшити термін зберігання, сирні головки слід $(thing)витримувати$() у $(l:cooking/decay#cellar)льосі$(). Щоб отримати їстівний сир із сирної головки, потрібно зрізати його з головки, натиснувши $(item)$(k:key.use)$() за допомогою $(thing)ножа$(). Якщо головку розрізати або зламати, витримка втрачається!$(br)$(thing)Сухі сири$() виготовляються із сирного згустку та солі, а $(thing)вологі сири$() витримуються в морській воді.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.3.text": "Етапи витримки сирної головки: $(thing)свіжий$() + 28 днів → $(thing)витриманий$() + 112 днів → $(thing)вінтажний$().",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.relations.title": "Докладніше"
+}

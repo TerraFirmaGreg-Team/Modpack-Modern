@@ -1,0 +1,17 @@
+{
+    "show_progress": false,
+    "pause_game": true,
+    "dont_generate_book": false,
+    "macros": {
+        "$(tfg)": "$(bold)$(#ff0fb7)TerraFirma$(#595959)Greg$()",
+        "$(tfg_short)": "$(bold)$(#ff0fb7)TF$(#595959)G$()",
+        "$(emi)": "$(d)E$(a)M$(b)I$()"
+    },
+    "landing_text": "guide.tfg.field_guide.book.landing_text",
+    "creative_tab": "tfg:tfg",
+    "subtitle": "2.0.0",
+    "name": "guide.tfg.field_guide.book.name",
+    "model": "tfg:field_guide",
+    "use_resource_pack": true,
+    "i18n": true
+}

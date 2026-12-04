@@ -1070,6 +1070,7 @@
 	"block.tfg.heat_pump": "Heat Pump",
 	"block.tfg.rotor_vent": "Exhaust Vent",
 	"block.tfg.pyrolyse_oven": "Pyrolyse Oven",
+	"block.tfg.automotive_workshop": "Automotive Workshop",
 	"block.gtceu.ulv_super_tank": "Basic Super Tank",
 	"block.gtceu.ulv_super_chest": "Basic Super Chest",
 	"block.gtceu.ulv_hermetic_casing": "Basic Hermetic Casing",
@@ -1637,11 +1638,13 @@
 	"block.tfg.girder.wood.metal_brace": "Metal Braced Girder",
 	"block.tfg.girder.wood.copper_brace": "Copper Braced Girder",
 	"block.tfg.girder.wood.zinc_brace": "Zinc Braced Girder",
+	"block.tfg.girder.wood.rope_brace": "Rope Braced Girder",
 	"block.tfg.strut.wood.tin_alloy_brace": "Tin Alloy Braced Strut",
 	"block.tfg.strut.wood.brass_brace": "Brass Braced Strut",
 	"block.tfg.strut.wood.metal_brace": "Metal Braced Strut",
 	"block.tfg.strut.wood.copper_brace": "Copper Braced Strut",
 	"block.tfg.strut.wood.zinc_brace": "Zinc Braced Strut",
+	"block.tfg.strut.wood.rope_brace": "Rope Braced Strut",
 
 
 	"block.tfg.groundcover.fallen_copper_lamp": "Fallen Copper Lamp",

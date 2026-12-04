@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "機織り",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.0.text": "$(thing)機織り$()とは、さまざまな種類の糸を組み合わせて$(thing)布$()を作る工程のことです。機織りの最後の工程は$(thing)織機$()で行われますが、$(l:agriculture/animal_husbandry#wooly_animals)羊毛を持つ動物$()から得られる$(thing)羊毛$()のような一部の布地は、織り上げるために$(thing)紡錘$()を用いて$(thing)羊毛の糸$()を準備する必要があります。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text": "$(thing)未焼成の紡錘の頭$()は、粘土を成形して作られます。これを$(l:game_mechanics/heating)焼成$()することで、$(thing)紡錘の頭$()を作ることができます。紡錘を完成させるには、$(thing)棒$()と組み合わせてクラフトしてください。また、紡錘は$(l:craftsmanship/metallurgy)金属$()からも作ることができます。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "糸つむぎ",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text": "紡錘で $(thing)羊毛$() をクラフトすると、 $(thing)羊毛の糸$()が作成できます。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "織機",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "織機 $(thing)木材の板$() と $(thing)棒$()でクラフトできます。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "布地",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "$(thing)羊毛の布$()のレシピには、$(thing)羊毛の糸$()が16個必要です。織機に材料を追加するには、$(item)$(k:key.use)$()を使用します。その後、$(item)$(k:key.use)$()を長押しして、織機の作業を開始します。作業が完了したら、$(item)$(k:key.use)$()を押してアイテムを受け取ります。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "織機の稼働段階。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "関連項目"
+}

@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "§l최초의 불",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)불$()은 중요한 기술적 발전입니다. 불을 피우기 위해서는 $(thing)불피우개$()가 필요합니다. 불피우개를 사용하려면 간단히 $(item)$(k:key.use)$()을 땅에 대고 꾹 누르면 됩니다. 잠시 기다리면, 연기가 나며 불이 피워집니다. 불을 성공적으로 피우기 위해서는 몇 번 다시 시도해야 할 수도 있습니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "성공했다면 모닥불이 만들어집니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "모닥불 창",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.6.text": "모닥불로 아이템을 가열하면 많은 유용한 아이템이 만들어집니다. 막대기를 가열하면 $(thing)횃불$()이 만들어집니다. 횃불은 결국 꺼지기 때문에 $(thing)불피우개$()를 사용해서 다시 켜거나 새로운 $(thing)횃불$()을 설치해야 합니다.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "석쇠나 냄비가 추가된 모닥불."
+}
