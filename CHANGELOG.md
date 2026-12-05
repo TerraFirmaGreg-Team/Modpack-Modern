@@ -25,6 +25,7 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Rebalanced melee weapon damage so earlier GregTech weapons do less damage (to match TFC weapons), while LV+ weapons now do more (#4857) @Pyritie
 - Cameras and film are now available in the bronze age @Pyritie
 - Metal foils are now also craftable on an anvil @Pyritie
+- Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss

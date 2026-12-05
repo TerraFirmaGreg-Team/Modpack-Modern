@@ -509,7 +509,7 @@ const registerRailWaysRecipes = (event) => {
 	// Monorails
 	event.recipes.createSequencedAssembly([
 		'32x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
@@ -517,7 +517,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/wrought_iron')
 
 	event.recipes.gtceu.assembler('railways/monorail/wrought_iron')
-		.itemInputs('create:metal_girder', '2x #forge:plates/wrought_iron')
+		.itemInputs('#tfg:girder', '2x #forge:plates/wrought_iron')
 		.itemOutputs('32x railways:track_monorail')
 		.duration(200)
 		.EUt(32)
@@ -527,14 +527,14 @@ const registerRailWaysRecipes = (event) => {
 		'BGB'
 	], {
 		B: '#forge:bolts/wrought_iron',
-		G: 'create:metal_girder',
+		G: '#tfg:girder',
 		H: '#forge:tools/hammers',
 		P: '#forge:plates/wrought_iron'
 	}).id(`tfg:railways/shaped/track_monorail`)
 
 	event.recipes.createSequencedAssembly([
 		'64x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
@@ -542,7 +542,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/steel')
 
 	event.recipes.gtceu.assembler('railways/monorail/steel')
-		.itemInputs('create:metal_girder', '2x #forge:plates/steel')
+		.itemInputs('#tfg:girder', '2x #forge:plates/steel')
 		.itemOutputs('64x railways:track_monorail')
 		.duration(200)
 		.EUt(32)

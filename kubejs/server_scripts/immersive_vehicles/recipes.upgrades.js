@@ -515,7 +515,7 @@ function registerImmersiveVehiclesUpgradeRecipes(event) {
 	], {
 		A: 'gtceu:steel_drum',
 		B: '#forge:small_fluid_pipes/copper',
-		C: 'create:metal_girder',
+		C: '#tfg:girder',
 		D: '#forge:screws/steel',
 		E: '#forge:tools/screwdrivers'
 	}).id('mts:automotives.upgrade_fuel')
