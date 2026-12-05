@@ -394,10 +394,23 @@ function registerTFGFoodItemTags(event) {
 		'#forge:tools/butchery_knives',
 		'#tfc:maces',
 		'#forge:whisks',
-		'#forge:rods/wooden'
+		'#forge:rods/wooden',
+		'#tfchotornot:tongs'
 	];
 	applianceTools.forEach(item => {
 		event.add('tfg:appliance_tools', item)
+	});
+
+	/**
+	 * List of items that can't go into a firebox top oven.
+	 * @type {Item[]}
+	 */
+	const fireBoxTopOvenBlacklist = [
+		'#firmalife:usable_on_oven',
+		'#forge:tools/igniter'
+	];
+	fireBoxTopOvenBlacklist.forEach(item => {
+		event.add('tfg:oven_blacklisted', item)
 	});
 }
 

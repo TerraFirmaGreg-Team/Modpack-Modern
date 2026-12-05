@@ -234,5 +234,36 @@ function registerTFGAppliancesRecipes(event) {
 	// Recycling
 	TFGHelpers.registerMaterialInfo('tfc:ceramic/unfired_pot', [GTMaterials.Clay, 5]);
 	TFGHelpers.registerMaterialInfo('tfg:ceramic_pot', [GTMaterials.Brick, 5]);
+
+//#endregion
+//#region Tools
+
+	// Whisk
+	event.shaped('tfg:whisk', [
+		' B ',
+		'A  '
+	], {
+		A: '#forge:rods/wooden',
+		B: '#forge:whisks'
+	}).id('tfg:shaped/whisk');
+
+	// Spatula
+	event.shaped('tfg:spatula', [
+		' B ',
+		'A  '
+	], {
+		A: '#forge:rods/wooden',
+		B: '#tfg:metal_bars'
+	}).id('tfg:shaped/spatula');
+
+	// Laddle
+	event.shaped('tfg:ladle', [
+		' B ',
+		'A  '
+	], {
+		A: '#forge:rods/wooden',
+		B: '#tfc:bowls'
+	}).id('tfg:shaped/ladle');
+
 //#endregion
 };
