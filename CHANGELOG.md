@@ -2,7 +2,7 @@
 
 ### Changes
 #### Immersive Vehicles
-Adds a vehicle mod, Immersive Vehicles, to gradually replace Immersive Aircraft. On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
+Added a vehicle mod, Immersive Vehicles, to gradually replace Immersive Aircraft. On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
 
 Both IV and IA will coexist for a little while (likely until a couple versions into 0.14) to allow time to transition from one to the other. All IA vehicles have crafting recipes to be converted into a corresponding IV vehicle, with the exception of the Airship. IV will be adding its own airship, at which point the IA one will get its own conversion recipe.
 
@@ -13,6 +13,7 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Added a vehicle field guide entry!
 - Added a new multiblock for crafting all of the vehicles, and the Ad Astra Rover and Rockets have been moved to it too @Redeix
 - Please send us any balancing feedback about the vehicles!
+- If you'd like to send us recipes etc for any other vehicle packs, we can add them to our [Optional Mods](https://wiki.terrafirmagreg.team/modern/en_us/modpack/optional-mods) page.
 #### Other Changes
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
 - Added braced wood girders and struts (#5369) @blackheart612
@@ -34,7 +35,7 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
-- Fixed a rare crash involving liquid concrete and syrups and AE2
+- Fixed a rare crash involving liquid concrete and syrups with AE2
 #### Create: Fluid Logistics
 - Fixed the repackager not combining fluid and item packages into one
 - Fixed the package list filter not matching fluids inside packages
@@ -44,6 +45,8 @@ After this period is over, IA will be converted into an optional mod, so if you 
 #### Particular
 - Cold Breath effect now works with TFC
 - Rainbows now properly check TFC's changes to rainfall
+#### Joy of Painting
+- Added
 
 ## [0.13.19] - 18-11-2026
 ### Java security vulnerability

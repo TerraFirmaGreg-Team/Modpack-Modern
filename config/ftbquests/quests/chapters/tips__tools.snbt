@@ -2138,8 +2138,8 @@
 				}
 			]
 			title: "{quests.tfg_tips.chalk.title}"
-			x: -1.0d
-			y: 5.0d
+			x: 0.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2152,8 +2152,8 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tape_measure.title}"
-			x: -2.5d
-			y: 3.0d
+			x: -0.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2174,7 +2174,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tools_tips.markings.title}"
-			x: 0.0d
+			x: 0.5d
 			y: 5.0d
 		}
 		{
@@ -2788,8 +2788,8 @@
 				}
 			]
 			title: "{quests.tfg_tips.flare_gun.title}"
-			x: -1.5d
-			y: -0.5d
+			x: -3.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2802,8 +2802,8 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.confetti_gun.title}"
-			x: 1.5d
-			y: -0.5d
+			x: -2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2859,8 +2859,8 @@
 				}
 			]
 			title: "{quests.tfg_tips.painting.title}"
-			x: 1.0d
-			y: 5.0d
+			x: -0.5d
+			y: -1.0d
 		}
 	]
 	subtitle: ["{quests.tfg_tips.tools_tips.subtitle}"]
