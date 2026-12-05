@@ -18,7 +18,7 @@
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.soup.title": "炖汤配方",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.soup.text": "汤是用 3-5 个$(thing)水果$()、$(thing)蔬菜$()或$(thing)肉类$()放进装着$(thing)水$()的陶锅里煮成的。配方完成时，锅里的水会变红。按下$(item)$(k:key.use)$()并手持$(l:cooking/bowls)碗$()即可盛出。汤能把多种营养合并到一餐之中。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.simple_recipes.title": "简单配方",
-    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.simple_recipes.text": "陶锅还可以将某些液体转化为其他液体。例如，在水中煮沸 5 份$(thing)草木灰$()可以制成$(thing)碱液$()。",
+    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.simple_recipes.text": "陶锅还可以将某些液体转化为其他液体。例如，在$(thing)水$()中煮沸 5 份$(thing)草木灰$()可以制成$(thing)碱液$()。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.title": "烤炉",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.text": "$(thing)烤炉$()是大量烹饪食物并延长其保存期限的好方法。烤炉烘烤的食物腐坏速度只有普通食物的 90%。烤炉是一个多方块结构，由$(thing)烤炉底$()、$(thing)烤炉顶$()和$(thing)烟囱$()组成。这些方块起初是黏土状态，必须通过长时间加热到足够高的温度来$(thing)硬化$()。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.13.text": "烤炉可以用$(thing)$(t:#firmalife:oven_insulation)砖块$()、其他烤炉方块，或任何能给木炭炉隔热的东西来隔热——也就是说你完全可以用石头方块！$(br2)$(l:game_mechanics/heating#tongs)钳子$()或$(item)手套$()是安全取出烤炉内炽热物品的工具。只需拿着它对烤炉按$(item)$(k:key.use)$()即可取出物品，否则你可能会被烫伤！$(br2)$(item)烤炉配件$()可以扩展烤炉的功能。",

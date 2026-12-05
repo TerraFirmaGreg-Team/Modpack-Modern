@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "Patyki i kamienie",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "W $(tfg) pierwsze, co możesz zdobyć, to patyki, gałęzie, krzemień i kamienie. Leżą porozrzucane na ziemi niemal w każdym klimacie. Aby je podnieść, użyj $(item)$(k:key.use)$() lub je zniszcz.",
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "Przykład",
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "Garstka powszechnych patyków i kamieni.",
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "Interfejs ciosania.",

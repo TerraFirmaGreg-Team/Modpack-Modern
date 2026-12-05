@@ -5,6 +5,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.title": "Dostosowywalne bloki",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.text": "$(tfg_short) zawiera kilka modów dodających bloki o konfigurowalnym wyglądzie, które pozwalają tworzyć niezwykle szczegółowe budowle.$(br2)",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.copycats.title": "Naśladowcy",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.architects_cutter.text": "$(bold)Domum Ornamentum$() dodaje bloki, które mogą naśladować wygląd innych bloków, a nawet łączyć kilka bloków w jeden. Wytwarza się je w $(thing)krajalnicy architekta$().$(br2)Wszystkie bloki tego moda możesz zobaczyć, wyszukując $(6)@domum_ornamentum$() w $(emi).",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wands.title": "Różdżki konstrukcyjne",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wand_upgrades.title": "Ulepszenia różdżek",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.wand_upgrades.text": "Są też ulepszenia różdżek, które dają jeszcze więcej funkcji.$(br2)Różdżki mają wytrzymałość, ale można je naprawiać $(item)zestawami naprawczymi$().",

@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Érctelér információk",
 	"tfg.emi.ore_veins.rock_types": "Kőzettípusokban megtalálható:",
 	"tfg.emi.ore_veins.rarity": "Gyakorisága: %d",
 	"tfg.emi.ore_veins.rarity.common": "Gyakori",
@@ -60,7 +59,6 @@
 	"tfg.ore_patchouli_name.gold": "Termésarany",
 	"tfg.ore_patchouli_name.silver": "Termésezüst",
 	"tfg.ore_patchouli_name.iron": "Meteorvas",
-	"emi.category.tfg.fluid_vein_info": "Közegér információ",
 	"tfg.emi.fluid_veins.yield_range": "Ér hozama: %s-tól %s-ig",
 	"tfg.emi.fluid_veins.depletion": "Kimerülési esély: %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "Minden egyes alkalommal, amikor a közeg kinyerésre kerül akkor van egy %s-os esély, hogy az ér kimerül %s-val/vel a(z) %s kezdő kapacitásból",
