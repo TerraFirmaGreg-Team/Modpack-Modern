@@ -1013,5 +1013,25 @@ const registerMinecraftRecipes = (event) => {
 		A: '#tfc:pit_kiln_straw',
 		B: '#forge:rings',
 		C: '#forge:rods/wooden'
-	}).id('tfg:shaped/brush_from_straw')
+	}).id('tfg:shaped/brush_from_straw_ring')
+
+	event.shaped('minecraft:brush', [
+		'AAA',
+		' B ',
+		' C '
+	], {
+		A: '#tfg:feathers',
+		B: '#forge:string',
+		C: '#forge:rods/wooden'
+	}).id('tfg:shaped/brush_from_feathers_string')
+
+	event.shaped('minecraft:brush', [
+		'AAA',
+		' B ',
+		' C '
+	], {
+		A: '#tfc:pit_kiln_straw',
+		B: '#forge:string',
+		C: '#forge:rods/wooden'
+	}).id('tfg:shaped/brush_from_straw_string')
 }
