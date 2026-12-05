@@ -29,7 +29,7 @@ const registerExposureRecipes = (event) => {
 		A: 'minecraft:lever',
 		B: '#forge:small_gears',
 		C: '#minecraft:wooden_buttons',
-		D: '#forge:foils/wrought_iron',
+		D: '#tfg:any_bronze_foil',
 		E: 'tfc:lens',
 		F: '#forge:screws/any_bronze'
 	}).id('exposure:camera')
@@ -56,11 +56,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		' EE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/white',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:dusts/gunpowder',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil']
 	}).id('exposure:black_and_white_film')
 
 	event.shaped('exposure:high_sensitivity_black_and_white_film', [
@@ -68,11 +68,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		'FEE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/white',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:dusts/gunpowder',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 		F: '#forge:dusts/glowstone'
 	}).id('exposure:high_sensitivity_black_and_white_film')
 
@@ -81,11 +81,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		' EE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/blue',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:foils/gold',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 	}).id('exposure:color_film')
 
 	event.shaped('exposure:high_sensitivity_color_film', [
@@ -93,11 +93,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		'FEE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/blue',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:foils/gold',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 		F: '#forge:dusts/glowstone'
 	}).id('exposure:high_sensitivity_color_film')
 

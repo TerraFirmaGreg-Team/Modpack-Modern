@@ -21,6 +21,10 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Added a new EMI tab for the field guide @Pyritie @Xikaro
 - Added synthetic leather @Pyritie
 - Added new ponders for the steam engine, bloomery, and blast furnace (#5309) @Muffin199
+- Lye can now also be used to make dyes, at a worse rate than vinegar @Pyritie
+- Rebalanced melee weapon damage so earlier GregTech weapons do less damage (to match TFC weapons), while LV+ weapons now do more (#4857) @Pyritie
+- Cameras and film are now available in the bronze age @Pyritie
+- Metal foils are now also craftable on an anvil @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
@@ -34,6 +38,11 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Fixed the repackager not combining fluid and item packages into one
 - Fixed the package list filter not matching fluids inside packages
 - Fixed missing sounds
+#### GregTech Cables
+- Fixed rendering issue with shaders
+#### Particular
+- Cold Breath effect now works with TFC
+- Rainbows now properly check TFC's changes to rainfall
 
 ## [0.13.19] - 18-11-2026
 ### Java security vulnerability
