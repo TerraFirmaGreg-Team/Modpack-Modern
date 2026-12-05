@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.heating.name": "Podgrzewanie przedmiotów",
     "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.text": "$(li)$(bold)$(l:game_mechanics/heating#temps)Lista temperatur$()$(li)$(bold)Ochrona$()$(li2)$(l:game_mechanics/heating#tongs)Szczypce$()$(li2)$(l:game_mechanics/heating#cloth)Rękawice i łapki do garnków$()$(li2)$(l:game_mechanics/heating#equipment)Inne wyposażenie$()",
     "guide.tfg.field_guide.entries.game_mechanics.heating.pages.tongs.title": "Szczypce",
     "guide.tfg.field_guide.entries.game_mechanics.heating.pages.4.text": "$(bold)Uwaga:$() Nawet ze szczypcami gorące lub zimne przedmioty w ekwipunku wpływają na twoją $(l:game_mechanics/player_temperature)temperaturę$().",
     "guide.tfg.field_guide.entries.game_mechanics.heating.pages.metal_tong_parts.title": "Metalowe elementy szczypiec",

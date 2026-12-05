@@ -46,6 +46,7 @@
 	"sodium.options.use_block_face_culling.name": "Użyj cullingu powierzchni bloków",
 	"sodium.options.use_compact_vertex_format.name": "Użyj kompaktowego formatu wierzchołków",
 	"sodium.options.use_entity_culling.name": "Użyj Entity Culling",
+	"sodium.options.use_entity_culling.tooltip": "Jeśli włączone, byty, które są uważane za niewidzialne w chunkach będą ignorowane podczas renderingu. To może pomóc z wydajnością poprzez ignorowanie renderowania bytów pod ziemią lub za ścianami.",
 	"sodium.options.use_fog_occlusion.name": "Użyj okluzji mgły",
 	"sodium.options.use_no_error_context.name": "Używaj braku kontekstu błędu",
 	"sodium.options.use_persistent_mapping.name": "Używaj trwałego mapowania",

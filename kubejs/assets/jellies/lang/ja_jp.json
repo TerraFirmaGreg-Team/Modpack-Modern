@@ -28,6 +28,7 @@
 	"config.jellies.option.produceFamiliarity.comment.1": "デフォルト: 0.15",
 	"config.jellies.option.produceTicks": "生産時間",
 	"config.jellies.option.produceTicks.comment.0": "ジェリーが生産物を生産するのにかかる時間。",
+	"config.jellies.option.produceTicks.comment.1": "デフォルト: 23500",
 	"config.jellies.option.redeixJellie": "イーブイジェリー",
 	"config.jellies.option.springJellie": "温泉ジェリー",
 	"config.jellies.option.tetoJellie": "テトジェリー",

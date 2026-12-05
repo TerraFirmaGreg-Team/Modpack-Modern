@@ -8,11 +8,8 @@
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)Джеллі$() досить вибагливі й відмовляються виробляти будь-що за межами свого природного середовища, проте розмножуються без проблем у будь-яких умовах.$(br2)Ти можеш використовувати $(l:agriculture/animal_husbandry#feeding_trough)годівницю$(), щоб годувати їх і розводити, але для отримання будь-якої продукції їх потрібно годувати власноруч (гравцем або активатором).$(br2)$(#B0B0B0)$(o)А може, їм просто бракує уваги...",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "Годування",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)Поживна суміш$() — це основна їжа всіх $(thing)джеллі$(), яку переважно виготовляють із фруктів, грибів та деяких інгредієнтів, характерних для певного виміру.",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name": "Трав'яний джеллі",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)Трав'яні$() джеллі з'являються на Землі в теплих лісах за $(l/climate#temperature)температурою$() від 1 до 10 °C та $(l/climate#rainfall)рівня опадів$() щонайменше 150 мм. Вони виробляють $(thing)трав'яні слизові кульки$().",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name": "Фосфорумовий джеллі",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)Фосфорумові$() джеллі з'являються на Землі в холодних лісах за $(l/climate#temperature)температурою$() від -10 до 0 °C та $(l/climate#rainfall)рівня опадів$() щонайменше 150 мм. Вони виробляють $(thing)фосфорумові слизові кульки$() та додатково харчуються $(thing)гнилою плоттю$().",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name": "Кам'яний джеллі",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)Кам'яні$() джеллі рідко з'являються на Землі в печерах гірських біомів. Наразі вони нічого не роблять.",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Докладніше",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)Наступні сторінки занадто вицвіли, щоб їх можна було прочитати...$()"

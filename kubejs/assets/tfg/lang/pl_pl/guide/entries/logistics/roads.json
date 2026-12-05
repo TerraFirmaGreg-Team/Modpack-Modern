@@ -33,7 +33,6 @@
     "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.title": "Zrywanie i odzyskiwanie materiałów",
     "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.text": "Przy niszczeniu asfaltowych dróg, gorącego asfaltu, płyt lub schodów zamiast całego bloku wypada $(thing)tłuczeń asfaltowy$(). Przetworzenie tłucznia w $(thing)ekstraktorze$() pozwala odzyskać niewielką ilość mieszaniny asfaltu.",
     "guide.tfg.field_guide.entries.logistics.roads.pages.paving_cart.title": "Wóz brukarski",
-    "guide.tfg.field_guide.entries.logistics.roads.pages.37.name": "Wóz brukarski",
     "guide.tfg.field_guide.entries.logistics.roads.pages.37.text": "Użycie $(item)$(k:key.use)$() opuszcza lemiesze wozu brukarskiego, co oznacza, że podczas jazdy będzie on tworzył drogi.",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "Suwak regulacji szerokości",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.text": "Wóz pozwala dostosować szerokość ścieżki w jego interfejsie, otwieranym przez $(item)$(k:key.sneak)-$(k:key.use)$().",

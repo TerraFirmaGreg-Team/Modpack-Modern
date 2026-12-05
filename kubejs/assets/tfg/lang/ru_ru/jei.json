@@ -1,10 +1,19 @@
 {
 	"tfc.jei.flint_knapping": "Обработка кремния",
 	"tfc.jei.straw_knapping": "Обработка соломы",
+	"emi.category.tfg.blaze_burner": "Топливо для горелок всполоха",
+	"emi.category.tfg.combustion_engine": "Топливо для двигателя внутреннего сгорания",
+	"emi.category.tfg.block_interaction": "Взаимодействие с блоками",
+	"emi.category.tfg.large_boiler_booster": "Бустер большого котла",
+	"emi.category.tfg.artisan_table": "Ремесленный стол",
 	"emi.category.tfg.bartering_loot": "Обмен с пиглинами",
 	"emi.category.tfg.panning_loot": "Промывка в лотке",
 	"emi.category.tfg.sluicing_loot": "Промываемое в шлюзе",
 	"emi.category.tfg.item_repair": "Ремонт оборудования",
 	"emi.category.tfg.gas_burner_fuel": "Топливо для газовых горелок",
-	"emi.category.tfg.greenhouse_plantable": "Растения теплицы"
+	"emi.category.tfg.greenhouse_plantable": "Растения теплицы",
+	"emi.category.tfg.unpostable": "Растения грибницы",
+	"emi.category.tfg.field_guide": "Прочитать полевое руководство",
+	"emi.category.tfg.ore_vein_info": "Информация о руде",
+	"emi.category.tfg.fluid_vein_info": "Информация о жидкостной жиле"
 }
