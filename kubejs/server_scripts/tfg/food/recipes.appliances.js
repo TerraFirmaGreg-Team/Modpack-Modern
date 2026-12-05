@@ -243,7 +243,7 @@ function registerTFGAppliancesRecipes(event) {
 		' B ',
 		'A  '
 	], {
-		A: '#forge:rods/wood',
+		A: '#forge:rods/wooden',
 		B: '#forge:whisks'
 	}).id('tfg:shaped/whisk');
 
@@ -252,18 +252,18 @@ function registerTFGAppliancesRecipes(event) {
 		' B ',
 		'A  '
 	], {
-		A: '#forge:rods/wood',
+		A: '#forge:rods/wooden',
 		B: '#tfg:metal_bars'
 	}).id('tfg:shaped/spatula');
 
 	// Laddle
-	event.shaped('tfg:laddle', [
+	event.shaped('tfg:ladle', [
 		' B ',
 		'A  '
 	], {
-		A: '#forge:rods/wood',
+		A: '#forge:rods/wooden',
 		B: '#tfc:bowls'
-	}).id('tfg:shaped/laddle');
+	}).id('tfg:shaped/ladle');
 
 //#endregion
 };

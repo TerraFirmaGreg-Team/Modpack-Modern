@@ -179,7 +179,7 @@ function registerTFGFoodItems(event) {
 	const toolTypes = [
 		'whisk',
 		'spatula',
-		'laddle'
+		'ladle'
 	];
 
 	toolTypes.forEach(tool => {
