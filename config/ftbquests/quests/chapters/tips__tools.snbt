@@ -10,14 +10,14 @@
 		{
 			id: "1AD1F9822B738105"
 			linked_quest: "2E36E5755B2F551C"
-			x: 1.5d
+			x: 1.0d
 			y: 8.5d
 		}
 		{
 			id: "338395C5F9B3A67D"
 			linked_quest: "044DD42F4F1E900F"
 			x: 2.5d
-			y: 4.0d
+			y: 3.0d
 		}
 	]
 	quests: [
@@ -576,7 +576,7 @@
 				item: "gtceu:item_smart_filter"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 9.5d
 			y: 8.0d
 		}
 		{
@@ -614,7 +614,7 @@
 				}
 			]
 			title: "{quests.high_voltage.250_iq.title}"
-			x: 10.0d
+			x: 9.5d
 			y: 9.0d
 		}
 		{
@@ -643,7 +643,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.crates.title}"
-			x: 7.0d
+			x: 6.5d
 			y: 6.0d
 		}
 		{
@@ -661,7 +661,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tape.title}"
-			x: 7.0d
+			x: 6.5d
 			y: 7.0d
 		}
 		{
@@ -674,7 +674,7 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.gt_filters.title}"
-			x: 9.0d
+			x: 8.5d
 			y: 8.5d
 		}
 		{
@@ -694,7 +694,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.magnets.title}"
-			x: 10.0d
+			x: 9.5d
 			y: 11.5d
 		}
 		{
@@ -713,7 +713,7 @@
 				}
 				type: "item"
 			}]
-			x: 5.0d
+			x: 4.5d
 			y: 13.0d
 		}
 		{
@@ -761,7 +761,7 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.gt_power_tools.title}"
-			x: 9.0d
+			x: 8.5d
 			y: 11.5d
 		}
 		{
@@ -777,7 +777,7 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.hazard_materials.title}"
-			x: 6.0d
+			x: 5.5d
 			y: 13.0d
 		}
 		{
@@ -796,7 +796,7 @@
 				}
 				type: "item"
 			}]
-			x: 7.0d
+			x: 6.5d
 			y: 13.0d
 		}
 		{
@@ -857,7 +857,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.hazmat.title}"
-			x: 6.0d
+			x: 5.5d
 			y: 14.0d
 		}
 		{
@@ -882,7 +882,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.long_distance_fluids.title}"
-			x: 6.0d
+			x: 5.5d
 			y: 6.0d
 		}
 		{
@@ -907,7 +907,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.long_distance_items.title}"
-			x: 5.0d
+			x: 4.5d
 			y: 6.0d
 		}
 		{
@@ -927,7 +927,7 @@
 				type: "dimension"
 			}]
 			title: "{quests.tfg_tips.gt.title}"
-			x: 4.5d
+			x: 4.0d
 			y: 8.5d
 		}
 		{
@@ -940,7 +940,7 @@
 				item: "gtceu:duct_tape"
 				type: "item"
 			}]
-			x: 3.5d
+			x: 3.0d
 			y: 11.0d
 		}
 		{
@@ -961,7 +961,7 @@
 				type: "item"
 			}]
 			title: "Tricorder"
-			x: 2.5d
+			x: 2.0d
 			y: 11.0d
 		}
 		{
@@ -974,7 +974,7 @@
 				item: "gtceu:machine_memory_card"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 10.5d
 		}
 		{
@@ -988,7 +988,7 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 9.5d
 		}
 		{
@@ -1031,7 +1031,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.lamps.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 12.0d
 		}
 		{
@@ -1067,7 +1067,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.glass_blocks.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 12.0d
 		}
 		{
@@ -1089,7 +1089,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.glassblowing_tools.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 12.0d
 		}
 		{
@@ -1150,7 +1150,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.glassblowing.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 10.5d
 		}
 		{
@@ -1171,7 +1171,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.trowel.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 9.0d
 		}
 		{
@@ -1194,7 +1194,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.fishing_net.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 7.5d
 		}
 		{
@@ -1221,7 +1221,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.cane.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 9.0d
 		}
 		{
@@ -2058,7 +2058,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.digger_helmet.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 7.5d
 		}
 		{
@@ -2138,7 +2138,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.chalk.title}"
-			x: -1.5d
+			x: -1.0d
 			y: 5.0d
 		}
 		{
@@ -2153,7 +2153,7 @@
 			}]
 			title: "{quests.tfg_tips.tape_measure.title}"
 			x: -2.5d
-			y: 4.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2196,7 +2196,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tools_tips.harvest_basket.title}"
-			x: -6.0d
+			x: -5.5d
 			y: 10.0d
 		}
 		{
@@ -2460,7 +2460,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.hiking.title}"
-			x: -3.0d
+			x: -2.5d
 			y: 10.0d
 		}
 		{
@@ -2651,7 +2651,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.feeding_troughs.title}"
-			x: -6.0d
+			x: -5.5d
 			y: 6.5d
 		}
 		{
@@ -2675,7 +2675,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.scraping_knives.title}"
-			x: -3.0d
+			x: -2.5d
 			y: 6.5d
 		}
 		{
@@ -2702,10 +2702,12 @@
 				}
 			]
 			title: "{quests.tfg_tips.tools_tips.swim_gear.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 6.0d
 		}
 		{
+			dependencies: ["72B3EA6588E18CCC"]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.terrafirmacraft.desc}"]
 			disable_toast: true
 			icon: {
@@ -2730,7 +2732,7 @@
 				type: "dimension"
 			}]
 			title: "{quests.tfg_tips.terrafirmacraft.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 8.25d
 		}
 		{
@@ -2802,6 +2804,63 @@
 			title: "{quests.tfg_tips.confetti_gun.title}"
 			x: 1.5d
 			y: -0.5d
+		}
+		{
+			dependencies: ["72B3EA6588E18CCC"]
+			description: ["{quests.tfg_tips.painting.desc}"]
+			icon: {
+				Count: 1
+				id: "xercapaint:item_palette"
+				tag: {
+					basic: [B;
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+					]
+				}
+			}
+			id: "698B40B159E55C62"
+			subtitle: "{quests.tfg_tips.painting.subtitle}"
+			tasks: [
+				{
+					id: "1905BD260D8FF2B2"
+					item: "xercapaint:item_palette"
+					type: "item"
+				}
+				{
+					id: "58631CC46F2AC043"
+					item: "xercapaint:item_easel"
+					type: "item"
+				}
+				{
+					id: "0FA9DCB4FAB88F1F"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:paint_canvases)"
+						}
+					}
+					title: "{quests.tasktype.item.any} #tfg:paint_canvases"
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.painting.title}"
+			x: 1.0d
+			y: 5.0d
 		}
 	]
 	subtitle: ["{quests.tfg_tips.tools_tips.subtitle}"]

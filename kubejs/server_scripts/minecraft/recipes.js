@@ -994,4 +994,24 @@ const registerMinecraftRecipes = (event) => {
 		.EUt(4)
 
 	TFGHelpers.registerMaterialInfo('minecraft:clock', [GTMaterials.Brass, 2, GTMaterials.Redstone, 1])
+
+	event.shaped('minecraft:brush', [
+		'AAA',
+		' B ',
+		' C '
+	], {
+		A: '#tfg:feathers',
+		B: '#forge:rings',
+		C: '#forge:rods/wooden'
+	}).id('minecraft:brush')
+
+	event.shaped('minecraft:brush', [
+		'AAA',
+		' B ',
+		' C '
+	], {
+		A: '#tfc:pit_kiln_straw',
+		B: '#forge:rings',
+		C: '#forge:rods/wooden'
+	}).id('tfg:shaped/brush_from_straw')
 }

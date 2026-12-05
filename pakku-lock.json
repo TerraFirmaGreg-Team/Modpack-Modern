@@ -10128,6 +10128,67 @@
             ]
         },
         {
+            "pakku_id": "KijulD1Bk2KATJU9",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "joy-of-painting",
+                "modrinth": "joy-of-painting"
+            },
+            "name": {
+                "curseforge": "Joy of Painting",
+                "modrinth": "Joy of Painting"
+            },
+            "id": {
+                "curseforge": "350727",
+                "modrinth": "YOs4tZea"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "xercapaint-1.20.1-2.0.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8521/309/xercapaint-1.20.1-2.0.0.jar",
+                    "id": "8521309",
+                    "parent_id": "350727",
+                    "hashes": {
+                        "sha1": "6310a9d55ae2dbd8af8f8d526d332aa9dbc413fb",
+                        "md5": "36af2d2bf11ce94162ac2d08ba71efdf"
+                    },
+                    "required_dependencies": [],
+                    "size": 431716,
+                    "date_published": "2026-07-27T16:39:46.750Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "xercapaint-1.20.1-2.0.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/lK1v231e/xercapaint-1.20.1-2.0.0.jar",
+                    "id": "lK1v231e",
+                    "parent_id": "YOs4tZea",
+                    "hashes": {
+                        "sha512": "77e5256bb270b1714185d6961b274f1929c0802577edc5add5a42aaab0c68bcaf30422e44745c36c2510c654b7e33e158a9349f103c733651ecafe5c468df507",
+                        "sha1": "6310a9d55ae2dbd8af8f8d526d332aa9dbc413fb"
+                    },
+                    "required_dependencies": [],
+                    "size": 431716,
+                    "date_published": "2026-07-27T16:39:49.052050Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "NZy1xTZhTOBxDiDt",
             "type": "MOD",
             "side": "CLIENT",
