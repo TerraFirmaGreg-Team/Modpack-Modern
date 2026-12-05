@@ -43,23 +43,16 @@ function registerTFGSoupFoodRecipes(event) {
 	});
 
     // Oatmeal
-	for (let i = 1; i <= 4; i++) {
-		global.processorRecipe(event, `oatmeal_${i}`, 20*15, GTValues.VA[GTValues.LV], {
-			itemInputs: [
-				'4x #tfc:bowls',
-				'tfc:food/oat_grain',
-				`${i}x #tfg:foods/usable_in_oatmeal`,
-				'#tfc:sweetener'
-			],
-			fluidInputs: ['#tfc:milks 1000'],
-			itemOutputs: ['4x tfg:food/oatmeal'],
-			circuit: i,
-			itemOutputProvider: TFC.isp.of('4x tfg:food/oatmeal').simpleModifier('tfg:add_bowl').meal(
-				(food) => food.hunger(4).water(5).saturation(1).decayModifier(1.4).grain(0.8).dairy(1.5),
-				[(portion) => portion.nutrientModifier(0.7).saturationModifier(0.7)]
-			)
-		});
-	};
+	global.generateMealFoodRecipes(event, [
+			'tfc:food/oat_grain',
+			'3x #tfg:foods/usable_in_oatmeal',
+			'#tfc:sweetener'
+		], '4x #tfc:bowls', '#tfc:milks 1000', null, '4x tfg:food/oatmeal',
+		true, true,
+		TFC.isp.of('4x tfg:food/oatmeal').simpleModifier('tfg:add_bowl').meal(
+			(food) => food.hunger(4).water(5).saturation(1).decayModifier(1.4).grain(0.8).dairy(1.5),
+			[(portion) => portion.nutrientModifier(0.7).saturationModifier(0.7)]
+	));
 
 	//#endregion
     //#region Stocks
@@ -71,30 +64,32 @@ function registerTFGSoupFoodRecipes(event) {
 			'#forge:bones',
 			'gtceu:small_salt_dust',
 			'tfg:spice/bay_leaf'
-		], null, '#tfg:clean_water 1000', 'tfg:rich_stock 1000');
+		], null, '#tfg:clean_water 1000', 'tfg:rich_stock 1000',
+		null, true, true, null, null, 600
+	);
 
 	// Light Stock
     global.generateMealFoodRecipes(event, [
-        '#tfg:foods/makes_light_stock',
-        '#tfc:foods/vegetables',
-        '#forge:bones',
-        'gtceu:small_salt_dust',
-        'firmalife:spice/basil_leaves'
-    ], null, '#tfg:clean_water 1000', 'tfg:light_stock 1000');
+			'#tfg:foods/makes_light_stock',
+			'#tfc:foods/vegetables',
+			'#forge:bones',
+			'gtceu:small_salt_dust',
+			'firmalife:spice/basil_leaves'
+		], null, '#tfg:clean_water 1000', 'tfg:light_stock 1000',
+		null, true, true, null, null, 600
+	);
 
     //#endregion
     //#region Sauces
 
 	// Brown Gravy
-	global.processorRecipe(event, 'brown_gravy', 20*5, GTValues.VA[GTValues.ULV], {
-		itemInputs: [
+    global.generateMealFoodRecipes(event, [
 			'#tfc:foods/flour',
 			'firmalife:food/butter',
 			'tfg:spice/allspice'
-		],
-		fluidInputs: ['tfg:light_stock 1000', 'tfg:rich_stock 1000'],
-		fluidOutputs: [Fluid.of('tfg:brown_gravy', 2000)]
-	});
+		], null, ['tfg:light_stock 1000', 'tfg:rich_stock 1000'], 'tfg:brown_gravy 2000',
+		null, true, true, null, null, 300
+	);
 
     //#endregion
 

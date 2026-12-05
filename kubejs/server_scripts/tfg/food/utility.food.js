@@ -883,7 +883,13 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 	genPotRecipe = genPotRecipe !== false;
 	genProcessorRecipe = genProcessorRecipe !== false;
 	let recipeDuration = duration ? duration : 200;
-	let recipeTemp = temp ? temp : 200;
+	let recipeTemp = null;
+	if (temp === undefined) {
+		recipeTemp = 200;
+	}
+	if (temp > 0) {
+		recipeTemp = temp;
+	}
 
 	if (typeof inputItems === 'string') inputItems = [inputItems];
 
@@ -929,7 +935,7 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 		let potInputFluids = typeof inputFluids === 'string' ? [inputFluids] : (inputFluids || []);
 		let potOutputFluids = typeof outputFluids === 'string' ? [outputFluids] : (outputFluids || []);
 
-		let recipe = global.TFGPotRecipes(event, id).duration(recipeDuration).temperature(recipeTemp);
+		let recipe = global.TFGPotRecipes(event, id).duration(recipeDuration);
 		let outputItemsData;
 
 		if (potInputItems.length > 6) throw new Error(`Too many input items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
@@ -940,7 +946,8 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 		if (potInputItems.length > 0) recipe.itemInputs(potInputItems);
 		if (potInputFluids.length > 0) recipe.fluidInputs(potInputFluids);
 		if (potOutputFluids.length > 0) recipe.fluidOutputs(potOutputFluids);
-		if (catalyst > 0) recipe.catalyst(catalyst);
+		if (recipeTemp) recipe.temperature(recipeTemp);
+		if (catalyst) recipe.catalyst(catalyst);
 		if (potOutputItems.length > 0) {
 			if (outputProvider) {
 				outputItemsData = outputProvider;
