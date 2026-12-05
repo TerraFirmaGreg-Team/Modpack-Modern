@@ -5,6 +5,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.warming.title": "Ocieplenie",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.warming.text": "Gdy ten efekt jest aktywny, stale $(thing)ogrzewa$() gracza, maksymalnie do temperatury $(n)25°C$()",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.quenched.title": "Opity",
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.quenched.text": "Gdy ten efekt jest aktywny, zapobiega naturalnemu spadkowi paska $(l:cooking/food_and_water#thirst)pragnienia$(). Nie chroni jednak przed obniżaniem paska przez efekt Pragnienia.$()",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.cure_parasites.title": "Zwalczanie pasożytów",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.cure_parasites.text": "Na poziomie podstawowym efekt ten stopniowo zmniejsza $(l:cooking/food_and_water#parasites)skażenie pasożytami$() o około 1% co 10 s.$()",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.cure_toxins.title": "Detoks",

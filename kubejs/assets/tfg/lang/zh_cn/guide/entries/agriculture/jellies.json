@@ -8,11 +8,8 @@
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)黏液灵$()非常挑剔，在非原生栖息地拒绝产出任何东西；不过在什么环境里它们都能正常繁殖。$(br2)你可以使用$(l:agriculture/animal_husbandry#feeding_trough)喂食槽$()来喂养和繁殖它们，但它们需要手动喂食（由玩家或机械手进行）才会交出任何产物。$(br2)$(#B0B0B0)$(o)又或者，它们只是想引起你的注意……",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "喂食",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)营养糊$()是所有$(thing)黏液灵$()的主食，主要由谷物、水果和一些特定维度才有的材料制成。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name": "草药黏液灵",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)草药$()黏液灵生成于主世界温暖的森林中，$(l:the_world/climate#temperature)温度$()介于 1-10°C 之间，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm。它们产出$(thing)草药黏液球$()。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name": "磷黏液灵",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)磷$()黏液灵生成于主世界寒冷的森林中，$(l:the_world/climate#temperature)温度$()介于 -10-0°C 之间，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm。它们产出$(thing)磷黏液球$()，还会吃$(thing)腐肉$()。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name": "岩石黏液灵",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)岩石$()黏液灵偶尔生成于主世界山地生物群系的洞穴中。目前它们没有任何作用。",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "延伸阅读",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)以下几页字迹模糊，无法辨认……$()"

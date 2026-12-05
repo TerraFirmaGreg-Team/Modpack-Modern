@@ -54,7 +54,6 @@
     "guide.tfg.field_guide.entries.logistics.roads.pages.breaking_and_recycling.text": "破坏沥青路、热沥青路、台阶或楼梯时，只会掉落$(thing)沥青碎块$()，无法保留完整路面方块。将碎块投入$(thing)提取机$()可回收为少量沥青混合料。",
     "guide.tfg.field_guide.entries.logistics.roads.pages.paving_cart.title": "铺路车",
     "guide.tfg.field_guide.entries.logistics.roads.pages.paving_cart.text": "$(thing)铺路车$()是一种专用推车，用于快速高效地铺设路面。它可以装满 $(6)$(t:#rnr:road_materials)道路材料$() 和$(thing)碎石基层$()，然后把它拴到$(l:agriculture/animal_husbandry#equines)马$()身上（$(item)$(k:key.astikorcarts.desc)$()），即可在行进间筑路。铺路车还能填补已有的基层方块。",
-    "guide.tfg.field_guide.entries.logistics.roads.pages.37.name": "铺路车",
     "guide.tfg.field_guide.entries.logistics.roads.pages.37.text": "对铺路车按 $(item)$(k:key.use)$() 后犁刀会放下，表示推车移动时将修筑道路。",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "宽度调节滑块",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.text": "用 $(item)$(k:key.sneak)-$(k:key.use)$() 打开界面，即可在 GUI 中调整路径的宽度。",

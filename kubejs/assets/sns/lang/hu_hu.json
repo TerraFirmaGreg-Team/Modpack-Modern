@@ -47,7 +47,7 @@
   "sns.tooltip.horseshoe.modifier": "Lovon:",
   "sns.tooltip.item_container.allowed_size": "Legnagyobb méret ami belefér: %s",
   "sns.tooltip.item_container.slot_capacity": "Férőhely kapacitása: %s",
-  "sns.tooltip.item_container.slot_count": "Férőhelyszáma: ",
+  "sns.tooltip.item_container.slot_count": "Férőhelyszáma: %s",
   "sns.tooltip.item_container.tooltip.inventory_interaction": "Leletárral való interakció: %s",
   "sns.tooltip.item_container.tooltip.pickup": "Tárgyfelvevése %s",
   "sns.tooltip.item_container.tooltip.shift": "Tartsd nyomva (shift) a tárhely információiért",

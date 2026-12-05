@@ -1,7 +1,22 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.name": "るつぼ",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.0.text": "$(thing)るつぼ$()は、$(l:craftsmanship/metallurgy#alloying)高度な合金$()の作成に使用される高度なデバイスです。これは、$(l:craftsmanship/pottery#vessel)小さい壺$()を使用して合金を作るよりも正確な方法です。$(br2)るつぼを入手するには、まず粘土よりも耐熱性に優れる$(l:craftsmanship/pottery#fire_clay)耐火粘土$()を入手する必要があります。この耐火粘土を加工して$()未焼成るつぼ$()の形に成形します。",
     "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.1.text": "$(thing)未焼成るつぼ$()の加工。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.2.text": "るつぼを成形した後、他の陶器と同様に、$(l:craftsmanship/pottery#vessel)焼成$()を行う必要があります。$(br2)るつぼを使用するには、熱源が必要です。るつぼは、下にある加熱可能なブロックならどれでも加熱できますが、できれば $(l:craftsmanship/charcoal_forge)木炭炉$() を使用することをお勧めします。$(br)重要な点として、るつぼは炉よりもはるかに速くアイテムに熱を伝えます。これは良い面もあれば悪い面もあります。$(item)錫$() のような融点の低いアイテムの加工に手間取る場合は、加熱には炉を使うことを検討してください。",
     "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.3.text": "下の炉で加熱されたるつぼ。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.advanced_alloying.text": "これでるつぼを使用する準備が整いました。るつぼにインタラクトすると、$(thing)るつぼGUI$()が表示されます。GUI上部には、るつぼ内の現在の金属容量が表示されます。一番上に表示されている金属は、抽出した場合に取り出される金属です。他に表示されている金属は、るつぼ内の現在の合金の構成です。",
     "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.advanced_alloying.title": "高度な合金",
     "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.5.text": "るつぼGUI。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.6.text": "るつぼには、追加したアイテムを溶かす9つのスロットがあり、溶けたアイテムは直接るつぼへ入ります。$(l:craftsmanship/pottery#mold)鋳型$()などの溶融金属用の容器もここに配置でき、その中身がるつぼに注ぎ込まれるため、合金の成分を精密に制御することができます。$(item)$(k:key.sneak)$()を押しながら排出先の型や容器の上にカーソルを置くと、排出が速くなります。$(br)鋳型やその他の液体容器を出力スロットに配置することも可能で、その場合はるつぼの内容物が徐々に注がれていきます。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.7.text": "左側の温度メーターは、下の$(l:craftsmanship/charcoal_forge)木炭炉$()や$(l:craftsmanship/blast_furnace)高炉$()からの熱などの外部熱源に基づいて上昇します。るつぼの中身がまだ溶けている限り、金属をるつぼから取り出すことができます。$(br2)最後に、るつぼを破壊しても中身は消えないので、必要に応じて合金の容器として持ち運ぶことができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.8.text": "るつぼの上部に表示されるテキストに、作成した合金の名称が表示されれば、合金化は成功です。$(br)もし誤って溶融中の合金に異なる種類の金属を混ぜてしまった場合、残念ながらそのバッチ全体が台無しになってしまいます。ごく少量の異種金属でも、合金を台無しにしてしまう可能性があります。また、理想的な比率に到達する前にるつぼの容量が足りなくなり、金属を無駄にしてしまったのではないかと心配になることもあるでしょう。幸いなことに、金属を少し取り出すことでスペースを確保し、さらなる材料を追加することができます。合金は鋳造されて初めて完成品となるのです！",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.molten_alloy.text": "$(4)◼$() - 合金化の結果。$(br)$(3)◼$() - 構成金属の割合一覧。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.molten_alloy.title": "合金作成",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.channel_casting.title": "鋳造樋による鋳造",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.channel_casting.text": "$(thing)鋳造樋$() と $(thing)鋳造台$() を使用すると、$(thing)るつぼ$() から一度に複数の型へ鋳造することができます。$(thing)鋳造台$() を $(thing)るつぼ$() に接続するには、$(thing)鋳造樋$() を使用し、$(thing)るつぼ$() の隣にある $(thing)鋳造樋$() 上で $(item)$(k:key.use)$() を実行します。$ $(thing)鋳造台$() に $(l:craftsmanship/pottery#mold)鋳型$() を手に持って $(item)$(k:key.sneak)-$(k:key.use)$() を実行することで、設置または取り外しが可能です。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.11.name": "鋳造のセットアップ",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.11.text": "鋳造樋は、溶融金属を接続されたすべての鋳造台に均等に分配します。これにより、鋳造台内部で鋳型が破損する心配はありません。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.automation.text": "$(li)$(l:craftsmanship/charcoal_forge#bellows)ふいご$()を$(thing)鋳型台$()で使用すると、金属の冷却が早まります。$()$(li)レッドストーンパルスで$(thing)鋳造樋$()を作動させると、金属の注ぎ出しも開始されます。$()$(li)$(thing)鋳型台$()はコンパレータ信号を出力します。$(li)金属は、流体パイプや排液中の $(l:craftsmanship/blast_furnace)高炉$() などから直接送り込むことができます。$(li)ホッパーを使用すると、鋳型を残したまま、冷却された金属アイテムを鋳型から取り出すことができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.automation.title": "自動化",
     "guide.tfg.field_guide.entries.craftsmanship.crucible.pages.relations.title": "関連項目"
 }
