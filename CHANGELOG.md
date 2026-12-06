@@ -2,26 +2,33 @@
 
 ### Changes
 #### Immersive Vehicles
-Added a vehicle mod, Immersive Vehicles, to gradually replace Immersive Aircraft. On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
+Added a vehicle mod, Immersive Vehicles (IV), to gradually replace Immersive Aircraft (IA). On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
 
 Both IV and IA will coexist for a little while (likely until a couple versions into 0.14) to allow time to transition from one to the other. All IA vehicles have crafting recipes to be converted into a corresponding IV vehicle, with the exception of the Airship. IV will be adding its own airship, at which point the IA one will get its own conversion recipe.
 
 After this period is over, IA will be converted into an optional mod, so if you really want to keep using it, you can do so.
 
 - All custom Immersive Aircraft upgrades have been deleted, and modified ones have been un-modified.
-- Re-added the transport quest chapter, with a total makeover to show all transport progression!
-- Added a vehicle field guide entry!
+- Re-added the Transport quest chapter, with a total makeover to show all transport progression!
+- Added a vehicle field guide entry explaining how Immersive Vehicles works.
 - Added a new multiblock for crafting all of the vehicles, and the Ad Astra Rover and Rockets have been moved to it too @Redeix
 - Please send us any balancing feedback about the vehicles!
 - If you'd like to send us recipes etc for any other vehicle packs, we can add them to our [Optional Mods](https://wiki.terrafirmagreg.team/modern/en_us/modpack/optional-mods) page.
+#### Jetpacks
+Because of the Quadcopter no longer being craftable, and Immersive Vehicles not having a replacement, the jetpacks have all been changed.
+- The Liquid Fuel Jetpack is now available in the steam age and takes the same fuels as the Create Combustion Engine. You will also need to craft the GregTech liquid fuel jetpack into a new TerraFirmaGreg liquid fuel jetpack.
+- All jetpacks are much better at hovering. The liquid fuel jetpack and first electric jetpack now have the same hover that the advanced nanosuit had, and the advanced electric jetpack and nanosuit now have perfect hovers.
+- Fuel consumption in all jetpacks has been doubled so they are worse at long distance travel. Remember that you can make a wireless charger to keep them charged while in your base!
+- In 0.14 we plan on making jetpacks only usable on Earth or within oxygenated areas.
 #### Other Changes
+- The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
 - Added braced wood girders and struts (#5369) @blackheart612
 - Added alloy smelter recipes for black bronze and bismuth bronze @Pyritie
 - Added a new EMI tab for the unposter (#5407) @Pyritie
 - Added a new EMI tab for the field guide @Pyritie @Xikaro
 - Added synthetic leather @Pyritie
-- Added new ponders for the steam engine, bloomery, and blast furnace (#5309) @Muffin199
+- Added new ponders for the steam engines, bloomery, and blast furnace (#5309) @Muffin199
 - Lye can now also be used to make dyes, at a worse rate than vinegar @Pyritie
 - Rebalanced melee weapon damage so earlier GregTech weapons do less damage (to match TFC weapons), while LV+ weapons now do more (#4857) @Pyritie
 - Cameras and film are now available in the bronze age @Pyritie
@@ -46,7 +53,9 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Cold Breath effect now works with TFC
 - Rainbows now properly check TFC's changes to rainfall
 #### Joy of Painting
-- Added
+- We've already got a photography and music mod, so why not? @Pyritie
+#### Create: Factory Controller
+- Adds a block that lets you move your giant wall of factory gauges into a GUI, freeing up your FPS @ashleney
 
 ## [0.13.19] - 18-11-2026
 ### Java security vulnerability
