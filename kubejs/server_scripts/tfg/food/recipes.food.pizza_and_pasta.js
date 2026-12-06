@@ -72,8 +72,8 @@ function registerTFGPizzaAndPastaFoodRecipes(event) {
 		itemOutputProvider: TFC.isp.of('2x firmalife:food/raw_rice_noodles').copyOldestFood()
 	});
 	
-	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_egg_noodles', 'firmalife:food/cooked_pasta', false, true, true)
-	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_rice_noodles', 'firmalife:food/cooked_rice_noodles', false, true, true)
+	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_egg_noodles', 'firmalife:food/cooked_pasta', true, true, true)
+	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_rice_noodles', 'firmalife:food/cooked_rice_noodles', true, true, true)
 
 	//#endregion
 	//#region Pasta
@@ -107,39 +107,14 @@ function registerTFGPizzaAndPastaFoodRecipes(event) {
 		 		[(portion) => portion.nutrientModifier(0.8).waterModifier(0.8).saturationModifier(0.8)]
 		 	)
 	});
+
+	global.generateMealFoodRecipes(event,
+		['tfc:food/tomato', 'gtceu:small_salt_dust', 'tfc:food/garlic'],
+		null, '#tfg:clean_water 200', null, '5x firmalife:food/tomato_sauce');
 	
-	event.recipes.tfg.copper_pot()
-		.itemInputs('tfc:food/tomato', 'gtceu:small_salt_dust', 'tfc:food/garlic')
-		.fluidInputs('#tfg:clean_water 200')
-		.itemOutputs(TFC.isp.of('5x firmalife:food/tomato_sauce').copyOldestFood())
-		.duration(300)
-		.temperature(100)
-		.id('tfg:copper_pot/tomato_sauce');
-	
-	event.recipes.tfg.copper_pot()
-		.itemInputs('firmalife:food/tomato_sauce_mix')
-		.fluidInputs('#tfg:clean_water 200')
-		.itemOutputs(TFC.isp.of('firmalife:food/tomato_sauce').copyFood())
-		.duration(100)
-		.temperature(100)
-		.id('tfg:copper_pot/tomato_sauce_from_mix');
-
-	global.processorRecipe(event, 'tomato_sauce', 300, 8, {
-		circuit: 1,
-		itemInputs: ['tfc:food/tomato', 'gtceu:small_salt_dust', 'tfc:food/garlic'],
-		fluidInputs: ['#tfg:clean_water 200'],
-		itemOutputs: ['5x firmalife:food/tomato_sauce'],
-		itemOutputProvider: TFC.isp.of('5x firmalife:food/tomato_sauce').copyOldestFood()
-	});
-
-	global.processorRecipe(event, 'tomato_sauce_mix', 600, 8, {
-		circuit: 2,
-		itemInputs: ['tfc:food/tomato', 'gtceu:small_salt_dust', 'tfc:food/garlic'],
-		itemOutputs: ['5x firmalife:food/tomato_sauce_mix'],
-		itemOutputProvider: TFC.isp.of('5x firmalife:food/tomato_sauce_mix').copyOldestFood()
-	});
-
-	global.generateFluidBoilingFoodRecipes(event, '#tfg:clean_water', 200, 'firmalife:food/tomato_sauce_mix', 'firmalife:food/tomato_sauce', true, false, true)
+	global.generateMealFoodRecipes(event,
+		['firmalife:food/tomato_sauce_mix'],
+		null, '#tfg:clean_water 200', null, 'firmalife:food/tomato_sauce');
 
 	//#endregion
 };

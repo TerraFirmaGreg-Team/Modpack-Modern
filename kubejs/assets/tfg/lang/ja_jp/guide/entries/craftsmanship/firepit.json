@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "火を起こす",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)火$()の利用は重要な進歩です。火を起こすには$(thing)火起こし器$()が必要です。火起こし器を使用するには火を起こしたい地点の地面に向かって$(item)$(k:key.use)$()を長押しすると、煙と共に火が起きます。正常に点火するには数回試す必要があるかもしれません。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.1.text": "2本の棒をクラフトすることで、火起こし器を作成できます。 火起こし器は、ろうそくの点火や鍛冶場の点火など、着火が必要な任意のタスクに使用できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.text": "火起こし器があれば、$(thing)焚き火$()を作成できるようになります。$(thing)丸太$()1本、$(thing)棒$()3本が必要です。火起こし器の耐久値を節約したい場合、$(thing)補助燃料$()を使用できます。補助燃料には紙、藁、落ち葉などのアイテムを使用でき、使用するアイテムの数ごとに焚き火の作成に成功する確率が10%増加します。すべてのアイテムを$(item)$(k:key.drop)$()で地面の一か所に落とします。次に、アイテムが落ちているブロックに火起こし器を使用します。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.title": "焚き火",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.name": "点火！",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "成功すると、完成した焚き火がその場に設置されます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.4.text": "焚き火を使用すると焚き火GUIが表示されます。左側には4つの$(thing)燃料$()スロットがあります。丸太、泥炭、棒の束は燃料スロットの一番上に置くことで焚き火の燃料として使用できます。燃料は一番下のスロットから順に消費されます。焚き火の現在の$(thing)温度$()を表示するメーターがあり、右側には$(l:game_mechanics/heating)加熱$()したいアイテムを入れるスロットがあります。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "焚き火GUI",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.6.text": "多くの便利なアイテムを、焚き火で加熱することで作成できます。棒を加熱すると2つの$(thing)松明$()を作成できます。松明は時間経過などで燃え尽きるため、$(thing)火起こし器$()または別の$(thing)松明$()を使用して再点火する必要があります。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.7.text": "焚き火は、$(l:cooking/cooking_methods)料理$()にも役立つ道具です。生の肉類はすべて焚き火で調理することができ、これにより保存期間が延びます。腐敗や保存方法に関する詳細は、$(l:cooking/decay)こちら$()をご覧ください。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.8.text": "焚き火は$(thing)シャベル$()で破壊できます。$(br2)焚き火は機器を追加することで機能を追加することもできます。$(thing)錬鉄グリル$()を使用すると焚き火は$(l:cooking/cooking_methods#grill)グリル$()に、$(thing)鍋$()を使用すると焚き火が$(l:cooking/cooking_methods#pot)鍋$()に変換されます。これらは$(item)$(k:key.use)$()と$(item)$(k:key.sneak)$()を長押しすると取り外せます。高温のままグリルや鍋を取り外さないようにしてください！",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "焚き火はグリルまたは鍋を追加できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.10.text": "焚き火用の燃料には、純度の違いがあります。燃料の純度は、燃焼時間や到達可能な温度に影響を与えます。最も純度の高い燃料は原木ですが、藁や落ち葉などの燃料は、調理に十分な高温にはなりません。ただし、いざという時には体を温めるのに役立ちます。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.relations.title": "関連項目"
+}

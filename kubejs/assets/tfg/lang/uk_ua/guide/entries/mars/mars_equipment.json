@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_equipment.name": "Марсіанське спорядження",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.0.text": "$(li)$(bold)Зброя ближнього бою$()$(li2)$(l:mars/mars_equipment#nano_saber)Нано-шабля$()$(li)$(bold)$(l:mars/mars_equipment#ev_guns)Вогнепальна зброя$()$(li2)$(l:mars/mars_equipment#cannon)Ручна польова гармата$()$(li2)$(l:mars/mars_equipment#rifles)Вдосконалені гвинтівки$()$(li2)$(l:mars/mars_equipment#grenades)Гранатомет$()$(li2)$(l:mars/mars_equipment#shotguns)Вдосконалені рушниці$()$(li2)$(l:mars/mars_equipment#pistols)Вдосконалені пістолети та ПП$()$(li)$(bold)Броня$()$(li2)$(l:mars/mars_equipment#space_suit)Скафандр із вольфрамової сталі$()$(li)$(bold)Щити$()$(li2)$(l:mars/mars_equipment#reinforced_shield)Посилений щит$()$(li2)$(l:mars/mars_equipment#corrupted_shield)Зіпсований щит$()$(li2)$(l:mars/mars_equipment#ricoshield)Рикошетний щит$()",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.nano_saber.text": "$(item)Нано-шабля$() — потужна зброя ближнього бою, яку ти зможеш розблокувати наприкінці етапу $(5)EV$(). Просто використай $(item)$(k:key.sneak) + $(k:key.use)$(), щоб активувати $(thing)режим «бр-р-р»$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ev_guns.text": "$(item)Істинний механізм$() використовується для створення зброї $(5)EV$() рівня. Для багатьох із цих видів зброї потрібні боєприпаси, що містять істинний  кварц. На Місяці є величезні жили цього ресурсу, або ж ти можеш налагодити його нескінченне постачання через $(l:the_moon/moon_biomes#harvester)місячний реголіт$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.title": "Ручна польова гармата",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.text": "Хочеш ходити з гарматою від танка? Ця зброя повільна, важка, але завдає величезної шкоди.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.title": "Покращена гвинтівка",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.text": "Це добре збалансована зброя, якщо ти не знаєш, що обрати.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.title": "Гранатомет",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.text": "Якщо тобі коли-небудь доведеться битися з великими групами ворогів одночасно, це може стати твоїм порятунком.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.title": "Покращений дробовик",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.text": "Чудово підходить для знищення цілей зблизька.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.title": "Покращений пістолет та пістолет-кулемет",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.text": "Хочеш стріляти швидко? Ця зброя ідеально для цього підходить.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.title": "Скафандр із вольфрамової сталі",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.text": "З цим наступним космічним костюмом ти зможеш виживати як у $(b)найхолодніших$(), так і в $(c)найспекотніших$() умовах, які може підкинути космос! Він знадобиться, щоб ти не згорів одразу, щойно ступиш на $(6)Венеру$() та $(5)Меркурій$().$(br)До того ж він дає додаткову броню та більший запас повітря!",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.reinforced_shield.text": "$(item)Посилений щит$() завдає шкоди нападникам, подібно до зачарування «Шипи» у звичайному Minecraft. Матеріали для його створення можна отримати з $(l:mars/mars_fauna#cruncher)Хрумкачів$() та $(l:mars/mars_fauna#eater)Кусак$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.corrupted_shield.text": "$(item)Зіпсований щит$() випадково телепортує нападників, що може бути корисно, щоб тримати їх якомога далі від себе... але він також може телепортувати їх тобі за спину. Зуби для його створення можна отримати з $(l:mars/mars_fauna#endermen)печерних ендерменів$() під поверхнею Марса.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ricoshield.text": "$(item)Рикошетний щит$() поглинає певну кількість шкоди, а потім вивільняє ударну хвилю, завдаючи шкоди всьому поблизу. $(item)Кінетичне ядро$() можна рідко отримати як здобич із $(l:mars/mars_fauna#quake)ворожих големів$() у марсіанських печерах.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.relations.title": "Докладніше"
+}

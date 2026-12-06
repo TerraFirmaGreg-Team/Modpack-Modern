@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "ダメージタイプ",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "刺突",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "$(thing)斬撃$()ダメージは、$(thing)斧$()や$(thing)剣$()などの長く鋭い刃を持つ武器や、大きな$(l:the_world/wild_animals#predators)クマやピューマのような捕食者$()によって与えられます。$(thing)クリーパー$()には斬撃ダメージが有効です。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "斬撃",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "$(thing)打撃$()ダメージは、$(thing)ハンマー$()や$(thing)メイス$()などの鈍器によって与えられます。基本的な$(thing)ゾンビ$()からの攻撃も打撃ダメージに分類されます。そして、$(thing)ゾンビ$()と$(thing)クリーパー$()は打撃ダメージに対してある程度の耐性を持っています。$(thing)スケルトン$()は打撃ダメージが有効です。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "$(thing)色付きの鋼$()装備の場合、$(thing)青鋼$()装備は$(thing)打撃$()ダメージに耐えるのが優れていて、$(thing)赤鋼$()装備は$(thing)刺突$()ダメージに耐えるのに優れています。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "関連項目"
+}

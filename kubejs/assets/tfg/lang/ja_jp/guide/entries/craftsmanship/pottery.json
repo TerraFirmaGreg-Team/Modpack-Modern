@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.text": "$(thing)粘土$()は、陶器に使用できる非常に便利でバランスのとれた材料です。最初は見つけるのが難しいかもしれません。粘土は草に隠れていることが多いですが、地表面に生成されます。$(l:the_world/climate#rainfall)年間降水量$()が少なくとも 175mm 以上の地域では、粘土がいたるところに斑点状に見つかり、特定の$(thing)植物$()の存在が特徴です。",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "粘土の特定",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.3.text": "$(thing)イヌワラビ$()、$(thing)カンナ$()、$(thing)アキノキリンソウ$()、$(thing)シロガネヨシ$()、$(thing)ロシアンセージ$()、$(thing)ミズカンナ$()はすべて、近くに粘土があることを示しています。川、湖、池など水源に近い小さな堆積物でも見つかります。$(br2)石の加工と同様に、粘土をこねて新しいアイテムを形成できます。これには5つの粘土が必要です。石の加工とは異なり、間違った場合は加工GUIを閉じても粘土が失われず、もう一度やり直せます。",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.4.text": "ナッピングGUI。",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.vessel.title": "小さな壺",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.jug.title": "水差し",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold.title": "鋳型",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.text": "耐火粘土の使い道は多くはありませんが、どれも重要な用途です。通常の粘土よりも丈夫で耐熱性に優れているため、高温に耐える必要があるものの製作に使われます！",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.relations.title": "関連項目"
+}

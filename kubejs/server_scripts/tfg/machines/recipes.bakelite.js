@@ -201,4 +201,20 @@ function registerTFGBakeliteRecipes(event) {
 	}).id('tfg:shaped/lv_hermetic_casing_bakelite')
 
 	TFGHelpers.registerMaterialInfo('gtceu:lv_hermetic_casing', [GTMaterials.Steel, 8])
+
+
+	// This isn't related to bakelite but it IS related to plastic so it can go here
+
+	event.recipes.gtceu.chemical_reactor('tfg:diethylhexyl_phthalate')
+		.inputFluids('gtceu:phthalic_acid 500', 'gtceu:ethanol 4000')
+		.outputFluids('tfg:diethylhexyl_phthalate 500', 'minecraft:water 4000')
+		.duration(20 * 5)
+		.EUt(GTValues.VHA[GTValues.MV])
+
+	event.recipes.gtceu.chemical_bath('tfg:synthetic_leather')
+		.inputFluids('tfg:diethylhexyl_phthalate 50')
+		.itemInputs('1x #forge:cloth', '1x #forge:foils/polyvinyl_chloride')
+		.itemOutputs('tfg:synthetic_leather')
+		.duration(20 * 5)
+		.EUt(GTValues.VHA[GTValues.MV])
 }

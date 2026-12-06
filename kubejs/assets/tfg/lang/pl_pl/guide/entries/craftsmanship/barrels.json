@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.name": "Beczki",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.1.text": "Interfejs beczki.",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.barrel_tips.title": "Wskazówki dotyczące beczek",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.crafting.title": "Wytwarzanie",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.fluid_mixing.title": "Mieszanie płynów",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.quenching.title": "Nawodnienie",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.quenching.text": "Beczki mogą schładzać $(l:game_mechanics/heating)gorące$() przedmioty. Włóż gorący przedmiot do beczki z $(thing)wodą$(), $(thing)olejem roślinnym$() lub $(thing)płynnym lodem$(), a jego temperatura szybko spadnie.$(br)Przedmioty możesz też wrzucać bezpośrednio do beczki klawiszem $(item)$(k:key.drop)$().",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.dyeing.title": "Barwienie",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.preservation.title": "Konserwacja",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.13.name": "Poziome beczki",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.13.text": "Położenie $(thing)kranika$() wskazuje, czy beczka ułożona na boku jest zapieczętowana. Jeśli kranik jest ustawiony poziomo, beczka jest zapieczętowana.",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.15.text": "Kapiąca beczka.",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.redstone.title": "Redstone",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.relations.title": "Czytaj dalej"
+}

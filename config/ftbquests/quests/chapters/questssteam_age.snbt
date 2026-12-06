@@ -44,6 +44,26 @@
 			x: -11.5d
 			y: 8.0d
 		}
+		{
+			id: "7A198EDAF18C88BF"
+			linked_quest: "3BE985DAF516E42D"
+			shape: "gear"
+			size: 1.5d
+			x: -19.5d
+			y: 19.0d
+		}
+		{
+			id: "5C0CFC07AEA237F4"
+			linked_quest: "12000ED8E9172390"
+			x: -21.0d
+			y: 19.0d
+		}
+		{
+			id: "4A4FE5F9D4B53A46"
+			linked_quest: "3C452F4E743E06B2"
+			x: -18.0d
+			y: 19.0d
+		}
 	]
 	quests: [
 		{
@@ -91,7 +111,7 @@
 			}]
 			title: "{quests.steam_age.crushing_wheel.title}"
 			x: -20.5d
-			y: 12.5d
+			y: 16.5d
 		}
 		{
 			dependencies: [
@@ -217,7 +237,7 @@
 			}]
 			title: "{quests.steam_age.mech_crafter.title}"
 			x: -19.5d
-			y: 12.5d
+			y: 17.0d
 		}
 		{
 			dependencies: ["46FA9DD4755A5548"]
@@ -702,6 +722,7 @@
 			dependencies: [
 				"6AA07588374B59AB"
 				"0C9B7745D812555A"
+				"223D8B06DC3EF71D"
 			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.steam_age.trains.desc}"]
@@ -729,8 +750,8 @@
 				}
 			]
 			title: "{quests.steam_age.trains.title}"
-			x: -15.5d
-			y: 16.0d
+			x: -16.0d
+			y: 17.0d
 		}
 		{
 			dependencies: [
@@ -910,7 +931,7 @@
 			}]
 			title: "{quests.steam_age.packager.title}"
 			x: -19.5d
-			y: 17.0d
+			y: 12.5d
 		}
 		{
 			dependencies: ["2C35D4E01AEC02AA"]
@@ -1302,7 +1323,10 @@
 			y: 11.5d
 		}
 		{
-			dependencies: ["5917B0D4708BF534"]
+			dependencies: [
+				"5917B0D4708BF534"
+				"5903C9AE3493EEED"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.transportation_tips.rnr_plow.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/roads 36"
@@ -1317,7 +1341,33 @@
 			}]
 			title: "{quests.tfg_tips.transportation_tips.rnr_plow.title}"
 			x: -18.5d
-			y: 12.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"6AA07588374B59AB"
+				"5903C9AE3493EEED"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{quests.medium_voltage.mv_jetpack.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/exploration_gear 15"
+			id: "18F2D96C0163B974"
+			optional: true
+			shape: "heart"
+			size: 1.0d
+			subtitle: "{quests.medium_voltage.mv_jetpack.subtitle}"
+			tasks: [{
+				id: "1054FB6653121349"
+				item: {
+					Count: 1
+					id: "tfg:liquid_fuel_jetpack"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "{quests.medium_voltage.mv_jetpack.title}"
+			x: -15.0d
+			y: 17.0d
 		}
 	]
 	subtitle: ["{quests.steam_age.subtitle}"]

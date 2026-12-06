@@ -60,29 +60,10 @@ const registerTFCFuels = (event) => {
 	event.fuel('minecraft:coal_block', 1415, 2200 * 9, 1.0)
 	event.fuel('gtceu:flawless_coal_gem', 1415, 1900 * 2, 1.0)
 	event.fuel('gtceu:exquisite_coal_gem', 1415, 1900 * 4, 1.0)
-	event.fuel('gtceu:flawed_coal_gem', 1415, 1900 / 2, 1.0)
-	event.fuel('gtceu:chipped_coal_gem', 1415, 1900 / 4, 1.0)
 
 	event.fuel('gtceu:coal_dust', 1415, 600, 0.85)
 	event.fuel('gtceu:small_coal_dust', 1415, 600 / 4, 0.85)
 	event.fuel('gtceu:tiny_coal_dust', 1415, 600 / 9, 0.85)
-
-	event.fuel('tfg:wood/wood/beech', 720, 3000, 0.95)
-    event.fuel('tfg:wood/log/beech', 720, 3000, 0.95)
-	event.fuel('tfg:wood/stripped_wood/beech', 720, 3000, 0.95)
-    event.fuel('tfg:wood/stripped_log/beech', 720, 3000, 0.95)
-    event.fuel('tfg:wood/wood/araucaria', 627, 3000, 0.95)
-    event.fuel('tfg:wood/log/araucaria', 627, 3000, 0.95)
-    event.fuel('tfg:wood/stripped_wood/araucaria', 627, 3000, 0.95)
-    event.fuel('tfg:wood/stripped_log/araucaria', 627, 3000, 0.95)
-	event.fuel('tfg:wood/wood/mahoe', 651, 3000, 0.95)
-    event.fuel('tfg:wood/log/mahoe', 651, 3000, 0.95)
-	event.fuel('tfg:wood/stripped_wood/mahoe', 651, 3000, 0.95)
-    event.fuel('tfg:wood/stripped_log/mahoe', 651, 3000, 0.95)
-    event.fuel('wan_ancient_beasts:ginkgo_wood', 690, 3000, 0.95)
-    event.fuel('wan_ancient_beasts:ginkgo_log', 690, 3000, 0.95)
-    event.fuel('wan_ancient_beasts:stripped_ginkgo_wood', 690, 3000, 0.95)
-    event.fuel('wan_ancient_beasts:stripped_ginkgo_log', 690, 3000, 0.95)
 }
 
 
@@ -153,6 +134,10 @@ const registerTFCFertilizers = (event) => {
 	event.fertilizer('gtceu:tiny_ender_pearl_dust', 0.055, null, 0.055)
 	event.fertilizer('gtceu:small_ender_pearl_dust', 0.125, null, 0.125)
 	event.fertilizer('ae2:ender_dust', 0.5, null, 0.5)
+	
+	event.fertilizer('tfg:tiny_ammonium_nitrate_dust', 0.055, null, null)
+	event.fertilizer('tfg:small_ammonium_nitrate_dust', 0.138, null, null)
+	event.fertilizer('tfg:ammonium_nitrate_dust', 0.55, null, null)
 }
 
 

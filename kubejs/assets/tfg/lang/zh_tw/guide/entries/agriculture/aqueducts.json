@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "引水橋",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)引水橋$()是搬運$(thing)流體$()的工具。由於$(item)木製水桶$()無法搬運水源，可用$(thing)引水橋$()將流體水平輸送任意距離。它能輸送各種水，包括$(thing)淡水$()、$(thing)鹹水$()和$(thing)溫泉水$()，也能輸送$(thing)熔岩$()。$(br)裝有普通水的引水橋可以$(l:agriculture/growing_crops#hydration)灌溉耕地$()。",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "只要將$(thing)引水橋$()水平相連，並把一端放在$(thing)水源$()或$(thing)下落的水$()旁即可。稍待片刻，水就會流過引水橋網路，從另一端流出。$(br2)$(bold)注意：$()移除引水橋後水會停止流動。$(thing)引水橋$()不會產生永久水源方塊，移除後裡面的水都會消失。",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "引水橋網路",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "含水或熔岩的引水橋網路。",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "延伸閱讀"
+}

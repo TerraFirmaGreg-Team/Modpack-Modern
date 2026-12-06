@@ -39,7 +39,6 @@ function registerTFGClayRecipes(event) {
 		{ input: "tfc:ceramic/unfired_bowl", output: "tfc:ceramic/bowl", name: "bowl" },
 		{ input: "tfc:ceramic/unfired_fire_brick", output: "tfc:ceramic/fire_brick", name: "fire_brick" },
 		{ input: "tfc:ceramic/unfired_jug", output: "tfc:ceramic/jug", name: "jug" },
-		{ input: "tfc:ceramic/unfired_pot", output: "tfc:ceramic/pot", name: "pot" },
 		{ input: "tfc:ceramic/unfired_spindle_head", output: "tfc:ceramic/spindle_head", name: "spindle_head" },
 		{ input: "tfc:ceramic/unfired_vessel", output: "tfc:ceramic/vessel", name: "vessel" },
 		{ input: "tfc:ceramic/unfired_large_vessel", output: "tfc:ceramic/large_vessel", name: "large_vessel" },

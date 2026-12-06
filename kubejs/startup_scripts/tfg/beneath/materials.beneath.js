@@ -65,6 +65,7 @@ function registerTFGBeneathMaterials(event) {
         .addOreByproducts('sulfur', 'nickel', 'copper', 'arsenic')
         .washedIn(GTMaterials.SodiumPersulfate)
         .flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+		.hazard(HazardProperty.HazardTrigger.INHALATION, GTMedicalConditions.ARSENICOSIS)
 
 	event.create('ruarsite')
         .components('1x ruthenium', '1x arsenic', '1x sulfur')
@@ -75,6 +76,7 @@ function registerTFGBeneathMaterials(event) {
         .addOreByproducts('sulfur', 'nickel', 'copper', 'arsenic')
         .washedIn(GTMaterials.SodiumPersulfate)
         .flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+		.hazard(HazardProperty.HazardTrigger.INHALATION, GTMedicalConditions.ARSENICOSIS)
 
 	event.create('ferhodsite')
         .components('2x iron', '2x rhodium', '1x iridium', '3x nickel', '1x copper', '9x sulfur')

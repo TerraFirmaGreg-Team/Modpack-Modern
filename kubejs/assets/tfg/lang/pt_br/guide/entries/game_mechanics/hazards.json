@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazardous_materials.text": "Alguns $(thing)minérios$(), $(thing)pós$() e $(thing)produtos químicos$() são perigosos e podem causar $(item)efeitos negativos$() ou até mesmo $(item)matá-lo$() se forem carregados em seu inventário. Quando carregados, eles são mostrados na tela com um $(item)Efeito de Status$().$(br2)Certos equipamentos, como $(thing)máscaras$(), $(thing)luvas$() e $(thing)trajes de materiais perigosos$(), mais tarde, podem ser usados para neutralizar esses efeitos.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.title": "Prevenção e Curas",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title": "Recipientes",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.text": "A $(thing)Máscara Facial$() oferece proteção contra qualquer risco de $(item)Inalação$(), como Arsenicose.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazmat.title": "O Traje de Proteção",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.medicine.title": "Medicamentos",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.title": "O comprimido RadAwayᵗᵐ",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.text": "Esta é a $(item)ÚNICA CURA DEFINITIVA$() para $(item)TODOS$() os perigos e a $(item)ÚNICA CURA$() efetiva para $(item)Radiação$(). No entanto, também é a mais $(thing)Cara$() e $(thing)Difícil$() de produzir, exigindo equipamentos de $(thing)nível HV$() e materiais avançados.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.respawn.title": "Falha..."
+}

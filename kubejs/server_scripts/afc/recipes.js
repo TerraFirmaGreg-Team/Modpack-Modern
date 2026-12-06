@@ -133,12 +133,44 @@ const registerAFCRecipes = (event) => {
 
 	//#endregion
 
-	global.AFC_SAPLINGS.forEach(wood => {
-		event.shaped(`4x afc:wood/fallen_leaves/${wood.sapling}`,[
-			'AA',
-			'AA'
-		], {
-			A: `afc:wood/leaves/${wood.sapling}`
-		}).id(`tfg:shaped/afc/${wood.sapling}_leaves_to_fallen_leaves`);
-	});
+	//#region GT sap processing
+
+	event.recipes.gtceu.fluid_heater('maple_sap_condense')
+		.inputFluids(Fluid.of('afc:maple_sap', 1000))
+		.outputFluids(Fluid.of('afc:maple_syrup', 250))
+		.duration(20 * 25)
+		.EUt(GTValues.VA[GTValues.ULV])
+
+	event.recipes.gtceu.fluid_heater('birch_sap_condense')
+		.inputFluids(Fluid.of('afc:birch_sap', 1000))
+		.outputFluids(Fluid.of('afc:birch_syrup', 250))
+		.duration(20 * 35)
+		.EUt(GTValues.VA[GTValues.ULV])
+
+	event.recipes.gtceu.fluid_solidifier('maple_syrup')
+		.inputFluids(Fluid.of('afc:maple_syrup', 100))
+		.itemOutputs('afc:maple_sugar')
+		.duration(20 * 12)
+		.EUt(GTValues.VHA[GTValues.ULV])
+
+	event.recipes.gtceu.fluid_solidifier('birch_syrup')
+		.inputFluids(Fluid.of('afc:birch_syrup', 100))
+		.itemOutputs('afc:birch_sugar')
+		.duration(20 * 12)
+		.EUt(GTValues.VHA[GTValues.ULV])
+
+	//#endregion
+
+
+	// Syrup into sugar
+
+	event.recipes.tfc.barrel_sealed(24000)
+		.inputFluid(Fluid.of('afc:maple_syrup', 100))
+		.outputItem('afc:maple_sugar')
+		.id('tfg:barrel/maple_syrup_to_sugar')
+
+	event.recipes.tfc.barrel_sealed(24000)
+		.inputFluid(Fluid.of('afc:birch_syrup', 100))
+		.outputItem('afc:birch_sugar')
+		.id('tfg:barrel/birch_syrup_to_sugar')
 }

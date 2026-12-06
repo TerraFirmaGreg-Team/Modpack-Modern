@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.logistics.tack.name": "Rząd koński i wozy",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.saddle.title": "Siodło",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.armor.title": "Zbroje końskie",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.horseshoes.title": "Podkowy",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.supply_cart.title": "Wóz zaopatrzeniowy",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.5.text": "Wóz zaopatrzeniowy fizycznie pokaże pierwsze przedmioty w swoim ekwipunku.",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.plow.title": "Pług",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.7.text": "Pług wyświetla swoje narzędzia. Przechodzi w tryb pracy po opuszczeniu ramion.",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.animal_cart.title": "Wóz do zwierząt",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.9.text": "Wóz do zwierząt może nawet przechowywać innych graczy.",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.paving_cart.title": "Wóz brukarski",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.paving_cart.text": "$(thing)Wóz brukarski$() to specjalistyczny wóz do szybkiego i sprawnego układania nawierzchni dróg. Przeczytasz o nim we wpisie dotyczącym $(l:logistics/roads#paving_cart)dróg$().",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.11.text": "Wóz brukarski przechodzi w tryb pracy po opuszczeniu ostrzy.",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.relations.title": "Czytaj dalej"
+}

@@ -89,15 +89,11 @@ function registerTFGIceRecipes(event) {
 		.id('tfg:barrel/packed_ice')
 
 	// Heating it back up
-	event.recipes.tfc.pot([], Fluid.of('gtceu:ice', 144), 300, 100)
-		.fluidOutput(Fluid.of('minecraft:water', 144))
-
-	event.recipes.tfg.copper_pot()
+	global.TFGPotRecipes(event, 'ice_melting')
 		.fluidInputs('gtceu:ice 144')
 		.fluidOutputs('minecraft:water 144')
 		.duration(300)
-		.temperature(100)
-		.id('tfg:copper_pot/ice_melting');
+		.temperature(100);
 
 	// Snow
 	event.recipes.firmalife.stomping('minecraft:snow', 'minecraft:snowball',

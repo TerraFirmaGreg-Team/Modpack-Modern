@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.name": "月球作物",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.title": "歌萊果",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.text": "$(bold)生態域$()：$(l:the_moon/moon_biomes#forest)歌萊森林$()、$(l:the_moon/moon_biomes#thicket)歌萊叢林$()$(br2)歌萊枝會長得很高。破壞莖不會掉落任何東西，破壞頂端的花則會掉落歌萊果或花。$(br)歌萊果食用可補充$(thing)水果$()營養，也可煮成$(item)爆開的歌萊果$()食用，或蒸餾出$(thing)氮$()。$(br)",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.1.text": "$(thing)歌萊花$()也可以種在任何礫石或沙子上手動栽培。",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.title": "歌萊產品",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.text": "建立可再生的$(item)歌萊果$()來源，是在月球長期生存的關鍵。它們是$(item)氮$()唯一真正的來源，也可以蒸餾成生質以取得$(item)碳$()。",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.relations.title": "延伸閱讀"
+}

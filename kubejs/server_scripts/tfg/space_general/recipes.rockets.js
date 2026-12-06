@@ -74,7 +74,7 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.HV])
 		.addMaterialInfo(true, true)
 
-	event.recipes.gtceu.assembler('ad_astra:assembler_tier_1_rocket')
+	event.recipes.gtceu.automotive_workshop('ad_astra:assembler_tier_1_rocket')
 		.itemInputs(
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 16),
 			'4x ad_astra:rocket_fin',
@@ -90,13 +90,15 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.HV])
 		.addMaterialInfo(true, true)
 		
-	event.recipes.gtceu.assembler('ad_astra:assembler_tier_1_double_rocket')
+	event.recipes.gtceu.automotive_workshop('ad_astra:assembler_tier_1_double_rocket')
 		.itemInputs(
-			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 24),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 16),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 8),
 			'4x ad_astra:rocket_fin',
 			'1x ad_astra:steel_engine',
 			'1x ad_astra:rocket_nose_cone',
-			'24x #forge:plates/basalt_fiber',
+			'16x #forge:plates/basalt_fiber',
+			'8x #forge:plates/basalt_fiber',
 			'6x #gtceu:circuits/hv'
 		)
 		.inputFluids(Fluid.of('gtceu:silicon', 144 * 24))
@@ -239,9 +241,10 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.EV])
 		.addMaterialInfo(true, true)
 
-	event.recipes.gtceu.assembler('ad_astra:tier_2_rocket')
+	event.recipes.gtceu.automotive_workshop('ad_astra:tier_2_rocket')
 		.itemInputs(
-			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 24),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 8),
 			'4x tfg:rocket_fin_t2',
 			'1x ad_astra:desh_engine',
 			'1x tfg:rocket_cone_t2',
@@ -255,9 +258,10 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.EV])
 		.addMaterialInfo(true, true)
 		
-	event.recipes.gtceu.assembler('ad_astra:tier_2_double_rocket')
+	event.recipes.gtceu.automotive_workshop('ad_astra:tier_2_double_rocket')
 		.itemInputs(
-			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 32),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
+			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
 			'4x tfg:rocket_fin_t2',
 			'1x ad_astra:desh_engine',
 			'1x tfg:rocket_cone_t2',

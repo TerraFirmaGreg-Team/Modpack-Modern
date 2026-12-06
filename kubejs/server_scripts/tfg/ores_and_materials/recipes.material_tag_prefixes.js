@@ -223,6 +223,13 @@ function processFoil(event, material) {
 	if (plateItem.isEmpty() || foilItem.isEmpty() || plateItem.hasTag('c:hidden_from_recipe_viewers') || plateItem.hasTag('tfg:no_vintage_gen'))
 		return;
 
+	const tfcProperty = material.getProperty(TFGPropertyKey.TFC_PROPERTY);
+	if (tfcProperty !== null) {
+		addTFCMelting(event, foilItem, material, 144 / 4, 'foil');
+		addAnvilRecipe(event, foilItem.withCount(4), plateItem, ['hit_last'], false, material, 'foil_from_plate');
+		addAnvilRecipe(event, foilItem.withCount(4), ChemicalHelper.get(TagPrefix.ingot, material, 1), ['hit_last', 'hit_second_last', 'hit_third_last'], false, material, 'foil_from_ingot');
+	}
+
 	event.custom({
 		type: "createaddition:rolling",
 		input: plateItem,

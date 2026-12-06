@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.timepiece.text": "航海士の時辰儀を製作したら、それを手に持ち、$(item)$(k:key.use)$() を押すことで、経度を確認できます。経度は東経または西経の度数で表され、本初子午線が0度、同じ気候帯では360度となることに注意してください。",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.sextant.text": "六分儀を製作したら、それを手に持ち、$(item)$(k:key.use)$() を押すことで、緯度を測定できます。緯度は北または南の度数で表されることに注意してください。つまり、赤道が0度、極域が北または南の90度となります。",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.barometer.text": "気圧計を作成したら、それを手に持ち、$(item)$(k:key.use)$() を押すことで、高度を確認できます。高度は海面基準からの距離で測定されることに注意してください。",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.footnotes.title": "脚注",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.relations.title": "関連項目"
+}

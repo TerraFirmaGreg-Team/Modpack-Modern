@@ -1,25 +1,25 @@
 {
-    "name": "Cooking Methods",
+    "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.name",
     "category": "tfg:cooking",
     "icon": "tfc:grill",
     "pages": [
         {
             "type": "patchouli:text",
-            "title": "Index",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.index.title",
             "anchor": "index",
-            "text": "$(li)$(bold)$(l:cooking/cooking_methods#firepit)Firepit$()$(li2)$(l:cooking/cooking_methods#grill)Grill$()$(li2)$(l:cooking/cooking_methods#pot)Pot$()$(li)$(bold)$(l:cooking/cooking_methods#heat_sources)Heat Sources$()$(li2)$(l:cooking/cooking_methods#gas_burner)Gas Burner$()$(li2)$(l:cooking/cooking_methods#fire_box)Fire Box$()$(li2)$(l:cooking/cooking_methods#oven)Ovens$()$(li)$(bold)$(l:cooking/cooking_methods#appliances)Appliances$()$(li2)$(l:cooking/cooking_methods#fire_box_top_oven)Fire Box Top Oven$()$(li2)$(l:cooking/cooking_methods#copper_pot)Copper Pot$()$(li2)$(l:cooking/cooking_methods#skillet)Skillet$()$(li2)$(l:cooking/cooking_methods#baking_dish)Baking Dish$()$(li)$(bold)$(l:cooking/cooking_methods#electric_oven)Electric Oven$()$(li)$(bold)$(l:cooking/cooking_methods#food_processor)Food Processor$()"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.index.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "intro",
-            "title": "Introduction",
-            "text": "Food is one of the most important elements to the mechanics of $(tfg). You will need to cook food to make it safe to eat and to boost its $(l:cooking/food_and_water#nutrients)Nutritional Properties$().$(br2)Some methods of cooking even offer benefits such as reduced decay times."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.intro.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.intro.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "firepit",
-            "title": "Firepit",
-            "text": "A $(item)Firepit$() is likely the first cooking method you will have access to. It is capable of cooking only one item at a time and uses logs as fuel."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.firepit.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.firepit.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -36,15 +36,15 @@
                     "X": "tfc:firepit[lit=true]"
                 }
             },
-            "name": "A Firepit",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.3.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
             "anchor": "grill",
-            "title": "Grill",
-            "text": "A $(thing)Grill$() is an item that can be added to a $(item)Firepit$(), $(item)Oven$(), or $(l:craftsmanship/gas_burner)Gas Burner$() to cook foods more efficiently. The grill is able to cook five items at once, and also gives these items the $(thing)Wood Grilled$() trait when cooking food, which provides a minor buff to the item's $(l:cooking/decay)expiration date$(). In order to create a firepit with grill, first create a $(l:craftsmanship/firepit)Firepit$(), then use a $(thing)Wrought Iron Grill$() on the firepit."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.grill.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.grill.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -61,15 +61,15 @@
                     "X": "tfc:grill[lit=true]"
                 }
             },
-            "name": "A Firepit with Grill",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.5.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
-            "title": "Cooking Pot",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.pot.title",
             "anchor": "pot",
-            "text": "A $(thing)Pot$() is an item that can be added to the $(item)Firepit$(), $(item)Oven$(), or $(l:craftsmanship/gas_burner)Gas Burner$() to cook new types of food and also produce some other useful items.$(br2)In order to create a firepit with a pot, first create a $(l:craftsmanship/firepit)Firepit$(), then use a $(thing)Ceramic Pot$() on the firepit."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.pot.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -83,102 +83,87 @@
                     ]
                 ],
                 "mapping": {
-                    "X": "tfc:pot[lit=true]"
+                    "X": "tfg:ceramic_pot[lit=true,firepit=true]"
                 }
             },
-            "name": "A Firepit with a Pot",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.7.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
-            "text": "The pot contains five item slots and holds up to $(thing)1000 mB$() of any fluid.$(br2)In order to cook something in the pot, first the fluid must be added by using any type of fluid container, such as a bucket, on the pot. Then add items and light the pot. It will begin boiling for a while until the recipe is completed."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.8.text"
         },
         {
             "type": "patchouli:image",
             "images": [
-                "tfc:textures/gui/book/gui/pot.png"
+                "tfg:textures/gui/field_guide/ceramic_pot.png"
             ],
-            "text": "The pot interface, actively boiling and making a type of soup.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.9.text",
             "border": false
         },
         {
-            "type": "patchouli:spotlight",
-            "anchor": "soup",
-            "item": "tfc:food/fruit_soup",
-            "title": "Soup Recipes",
-            "link_recipes": false,
-            "text": "Soup is made from 3-5 $(thing)fruits$(), $(thing)vegetables$(), or $(thing)meats$() in a pot of $(thing)water$(). When the recipe is done, the water in the pot will turn red. $(item)$(k:key.use)$() with a $(l:cooking/bowls)bowl$() to retrieve it. Soup combines multiple nutrients into a single meal."
-        },
-        {
-            "type": "patchouli:spotlight",
-            "item": "tfc:bucket/red_dye",
-            "title": "Simple Recipes",
-            "link_recipes": false,
-            "text": "Other pot recipes transform the items and fluid in the pot into something else. For example, boiling five $(thing)ash$() in $(thing)water$() makes $(thing)lye$()."
-        },
-        {
-            "title": "Heat Sources",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.title",
             "anchor": "heat_sources",
             "type": "patchouli:text",
-            "text": "Many cooking methods require a source of $(l:game_mechanics/heating#temps)Heat$() to run recipes. You can view the minimum temperature of a recipe in $(emi). Which heat source you use will depend on what's convenient or the recipe itself. Some cooking methods may even give better $(l:cooking/decay#table)Decay Modifiers$() than others."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "gas_burner",
             "item": "tfg:gas_burner",
-            "title": "Gas Burner",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.title",
             "link_recipes": false,
-            "text": "$(thing)Gas Burners$() are devices that burn liquid fuels to produce heat. They are highly adapatable, allowing you to set their maximum temperature, but only obtainable later on. Read more about them in their $(l:craftsmanship/gas_burner)Dedicated Entry$()."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "fire_box",
             "item": "tfg:fire_box",
-            "title": "Fire Box",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.title",
             "link_recipes": false,
-            "text": "A $(thing)Fire Box$() is a direct upgrade to a $(l:craftsmanship/charcoal_forge)Charcoal Forge$(). They can burn solid fuels such as logs or charcoal and support intaking air from $(l:craftsmanship/charcoal_forge#bellows)Bellows$(). They can be powered on/off with redstone and fuel can be inserted with hoppers or other item logistsic methods. Fire boxes cannot spread fire so they are safe to keep indoors."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.text"
         },
         {
-            "title": "Ovens",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.title",
             "anchor": "oven",
             "type": "patchouli:text",
-            "text": "$(thing)Ovens$() are a great way of cooking lots of food in a way that improves their shelf life. Oven-baked food decays at ~90% of the rate of regular food. Ovens are a multiblock structure consisting of a $(thing)Bottom Oven$(), $(thing)Top Oven$(), and $(thing)Chimneys$(). These blocks start off as clay, and must be $(thing)Cured$() by raising their temperature to a certain amount for long enough."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Ovens are insulated with $(thing)$(t:#firmalife:oven_insulation)Bricks$(), other oven blocks, or anything that can insulate a Forge. This means you can use stone blocks if you want!$(br2)$(l:game_mechanics/heating#tongs)Tongs$() or $(item)Mittens$() are a safe way to remove hot items from an Oven. Just $(item)$(k:key.use)$() on it while holding it to retrieve items. Otherwise, you may get burned!$(br2)$(item)Oven Appliances$() extend oven functionality."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.13.text"
         },
         {
             "type": "patchouli:text",
-            "title": "Oven Building",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_building.title",
             "anchor": "oven_building",
-            "text": "The $(thing)Oven$() first consists of the Top Oven placed on top of the Bottom Oven. All sides of each oven part, besides the front face, should then be covered with $(thing)$(t:#firmalife:oven_insulation)Oven Insulation$() blocks. Placing a stack of three chimneys directly behind the oven causes the smoke from the oven to travel up and out of it, preventing fires. If you don't do this, smoke will quickly fill up your house and fire may spread from the oven!"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_building.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "bottom_oven",
-            "text": "The Bottom Oven is used to hold fuel, which may only be logs. Press $(item)$(k:key.use)$() to add them. The bottom oven is also the part of the oven which may be lit with a $(thing)Firestarter$() or other tool. It will transfer generated heat to the top oven or appliances.$(br2)The bottom oven must be insulated to maintain heat."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.bottom_oven.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "top_oven",
-            "text": "The Top Oven contains the items that are being cooked. It will draw heat from the Bottom Oven and slowly release it over time. Press $(item)$(k:key.use)$() with an item to insert. Remember to use $(thing)Tongs$() or $(thing)Mittens$() to remove the items after.$(br2)The top oven needs insulation to reach higher temperatures. But it is not always recommended since some items like bread can burn to ash if left at high heat."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.top_oven.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Pots and Grills can be placed on top of a $(thing)Bottom Oven$(). These devices will get heat automatically from the bottom oven. The pot is only able to be used for making soup. It cannot execute regular pot recipes."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.17.text"
         },
         {
             "type": "patchouli:text",
-            "title": "Oven Curing",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.title",
             "anchor": "oven_curing",
-            "text": "Curing Oven blocks is easy, but requires patience. Simply start running your Bottom Oven as you would normally, and then wait. If an oven block is above $(t:Dark Red **)$(4)600$()°C for about 80 seconds, it will cure itself and any oven blocks around it. The curing effect will pass all the way up chimneys nearby."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.text"
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Uncured Oven",
-            "text": "Ovens should first be assembed $(n)uncured$(). You can customize the appliances and size.",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.text",
             "enable_visualize": true,
             "multiblock": {
                 "pattern": [
@@ -220,7 +205,7 @@
                     ]
                 ],
                 "mapping": {
-                    "0": "firmalife:stovetop_pot",
+                    "0": "tfg:ceramic_pot",
                     "1": "firmalife:oven_bottom[facing=south]",
                     "T": "firmalife:oven_top[facing=south]",
                     "V": "tfg:copper_pot",
@@ -232,8 +217,8 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Cured Oven",
-            "text": "Example oven structure after curing.",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -275,7 +260,7 @@
                     ]
                 ],
                 "mapping": {
-                    "0": "firmalife:stovetop_pot",
+                    "0": "tfg:ceramic_pot",
                     "1": "firmalife:cured_oven_bottom[facing=south,logs=4,lit=true]",
                     "2": "firmalife:cured_oven_bottom[facing=south,logs=3,lit=true]",
                     "3": "firmalife:cured_oven_bottom[facing=south,logs=2,lit=true]",
@@ -292,33 +277,33 @@
         {
             "type": "patchouli:crafting",
             "recipe": "firmalife:crafting/oven_insulation",
-            "text": "Crafting oven insulation for your Bottom Oven allows you to remove the need for insulating it on the sides and back. It does not remove the need for the chimney or to insulate top ovens. Use $(item)$(k:key.use)$() to apply it."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.21.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Aesthetics",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.title",
             "anchor": "countertop",
             "item": "firmalife:brick_countertop,firmalife:rustic_countertop,firmalife:tile_countertop,firmalife:stone_countertop,firmalife:rustic_finish,firmalife:tile_finish,firmalife:stone_finish",
-            "text": "$(thing)Countertops$() and $(thing)Finishes$() are aesthetic blocks that count as oven parts. Finishes are applied with $(item)$(k:key.use)$(). Only $(n)brick$() oven blocks may take on finishes. Stone finish can't be applied to brick. Use $(item)Sealed bricks$() to match the look."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Oven Hopper",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.title",
             "anchor": "oven_hopper",
             "item": "firmalife:oven_hopper",
-            "text": "The $(thing)Oven Hopper$() will input logs into any Bottom Oven that it is facing. It holds 16 logs (4 stacks of 4, like a log pile), and its inventory is fed by dropping items in the top. Item pipes are capable of doing the same thing, but they cannot act as insulation."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Ashtray",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.ashtray.title",
             "anchor": "ashtray",
             "item": "firmalife:ashtray",
-            "text": "The $(thing)Ashtray$() collects $(thing)Wood Ash$() when placed below a $(thing)Bottom Oven Block$(). There is a 0.5 chance it gains ash when fuel is consumed. Ash is extracted with $(item)$(k:key.use)$() or hoppers, and inserted via $(item)$(k:key.attack)$() it."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.ashtray.text"
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Insulated Oven",
-            "text": "Example of an insulated oven with appliances and a finish.$(br)Note: $(7)Pots and grills count as insulating blocks.$()",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -359,7 +344,7 @@
                     ]
                 ],
                 "mapping": {
-                    "3": "firmalife:stovetop_pot",
+                    "3": "tfg:ceramic_pot",
                     "1": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=4,lit=true]",
                     "2": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=3,lit=true]",
                     "0": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=2,lit=true]",
@@ -379,23 +364,23 @@
             }
         },
         {
-            "title": "Appliances",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.title",
             "anchor": "appliances",
             "type": "patchouli:text",
-            "text": "$(thing)Appliances$() are devices that can be $(l:game_mechanics/heating#temps)Heated$() to run recipes. All appliances use the same system for heating which means you can mix and match which $(l:cooking/cooking_methods#heat_sources)Heat Source$() you want to use.$(li)$(bold)$(l:cooking/cooking_methods#fire_box_top_oven)Fire Box Top Oven$()$(li)$(bold)$(l:cooking/cooking_methods#copper_pot)Copper Pot$()$(li2)$(l:cooking/cooking_methods#condenser)Condenser$()$(li)$(bold)$(l:cooking/cooking_methods#skillet)Skillet$()$(bold)$(li)$(l:cooking/cooking_methods#baking_dish)Baking Dish$()"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "fire_box_top_oven",
             "item": "tfg:fire_box_top_oven",
-            "title": "Fire Box Top Oven",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.title",
             "link_recipes": false,
-            "text": "Despite its name, a $(thing)Fire Box Top Oven$() can be heated by more than just the $(l:cooking/cooking_methods#fire_box)Fire Box$().$(br)Consider this device as a mix between a $(l:cooking/cooking_methods#top_oven)Top Oven$() and a $(l:cooking/cooking_methods#grill)Grill$() while providing a better $(l:cooking/decay#table)Decay Modifier$() than either. Fire box top ovens have 9 slots instead of 4 and do not require insulation or chimneys."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "The $(item)Fire Box Top Oven$() can spread heat to other appliances above itself and to other fire box top ovens next to itself at a loss of 300°C per transfer.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.29.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -454,7 +439,7 @@
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "A $(item)Fire Box Top Oven$() spreading heat upward to other appliances, and sideways to more ovens.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.30.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -536,7 +521,7 @@
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Hoppers, chutes, and funnels make great early automation methods.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.31.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -622,14 +607,14 @@
             "type": "patchouli:spotlight",
             "anchor": "copper_pot",
             "item": "tfg:copper_pot",
-            "title": "Copper Pot",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.title",
             "link_recipes": false,
-            "text": "The $(thing)Copper Pot$() is a versitile appliance which comes with a suite of optional attachments. Copper pots can hold multiple fluid and item inputs as well as special bowl and tool slots. When broken, the pot will retain these items for transport similar to a $(l:craftsmaship/barrels)Barrel$(). Hoppers, pipes, and other logistic methods can interact with copper pots."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "$(item)Copper Pot$() attachments are placed above the pot, usually with a 1-block gap.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.33.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -734,14 +719,14 @@
             "type": "patchouli:spotlight",
             "anchor": "condenser",
             "item": "tfg:condenser",
-            "title": "Condenser",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.title",
             "link_recipes": false,
-            "text": "The $(thing)Condenser$() is an attachment for the $(l:cooking/cooking_methods#copper_pot)Copper Pot$() used for distilling liquids. When placed above the copper pot, running any condensing recipes will result in their vapors condensing in the top block and flowing out of the spigot face. Fluid containers, such as a $(l:craftsmanship/barrels)Barrel$() can be placed against the spigot or right below it to collect the fluid. Otherwise, it will be void."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Some recipes will require coolants to be added to the condenser. Which can be specific fluids, or depend on their inherent temperature (K).",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.35.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -827,14 +812,14 @@
             "type": "patchouli:spotlight",
             "anchor": "skillet",
             "item": "tfg:skillet",
-            "title": "Skillet",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.title",
             "link_recipes": false,
-            "text": "A $(thing)Skillet$() is a simple appliance, similar to the $(l:cooking/cooking_methods#copper_pot)Copper Pot$(), but lacking any fluid handling or attachments. Skillets support tool and bowl slots and perform simple meal assembly recipes. They do not \"cook\" items like a grill or top oven does."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Skillets also support logistics automation like other appliances! Also, a remarkable thwacking instruments...",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.37.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -894,14 +879,14 @@
             "type": "patchouli:spotlight",
             "anchor": "baking_dish",
             "item": "tag:tfg:baking_dishes",
-            "title": "Baking Dishes",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.title",
             "link_recipes": false,
-            "text": "$(thing)Baking Dishes$() are not appliances in the typical sense. You cook recipes using them by first filling them with ingredients, sealing, picking them up, and then placing them in $(l:cooking/cooking_methods#fire_box_top_oven)Fire Box Top Ovens$(). When finished cooking the output items will be found inside the dish. If the recipe produces an output fluid, any excess input fluids will be void."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Baking dishes preserve and store items similar to a $(l:logistics/personal_storage#large_vessel)Large Vessel$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.39.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -934,9 +919,9 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Electric Oven",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.electric_oven.name",
             "anchor": "electric_oven",
-            "text": "The $(item)Electric Oven$() is a machine added by $(tfg) to automatically cook food items using $(thing)EU$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.electric_oven.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -954,9 +939,9 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Food Processor",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.food_processor.name",
             "anchor": "food_processor",
-            "text": "The $(item)Food Processor$() is another machine added by $(tfg_short) to automatically create meals or process food ingredients using $(thing)EU$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.food_processor.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -974,7 +959,7 @@
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/food_and_water",
@@ -988,36 +973,35 @@
     "sortnum": 4,
     "extra_recipe_mappings": {
         "tfc:wrought_iron_grill": 4,
-        "tfc:pot": 6,
         "tfc:ceramic/unfired_pot": 6,
-        "tfc:ceramic/pot": 6,
-        "tfg:fire_box": 15,
-        "firmalife:oven_insulation": 24,
-        "firmalife:rustic_finish": 25,
-        "firmalife:tile_finish": 25,
-        "firmalife:stone_finish": 25,
-        "firmalife:oven_hopper": 26,
-        "firmalife:ashtray": 27,
-        "tfg:fire_box_top_oven": 30,
-        "tfg:copper_pot": 34,
-        "tfg:condenser": 36,
-        "tfg:skillet": 38,
-        "tag:tfg:baking_dishes": 40,
-        "tfg:lv_food_oven": 42,
-        "tfg:mv_food_oven": 42,
-        "tfg:hv_food_oven": 42,
-        "tfg:ev_food_oven": 42,
-        "tfg:iv_food_oven": 42,
-        "tfg:luv_food_oven": 42,
-        "tfg:zpm_food_oven": 42,
-        "tfg:uv_food_oven": 42,
-        "tfg:lv_food_processor": 43,
-        "tfg:mv_food_processor": 43,
-        "tfg:hv_food_processor": 43,
-        "tfg:ev_food_processor": 43,
-        "tfg:iv_food_processor": 43,
-        "tfg:luv_food_processor": 43,
-        "tfg:zpm_food_processor": 43,
-        "tfg:uv_food_processor": 43
+        "tfg:ceramic_pot": 6,
+        "tfg:fire_box": 13,
+        "firmalife:oven_insulation": 22,
+        "firmalife:rustic_finish": 23,
+        "firmalife:tile_finish": 23,
+        "firmalife:stone_finish": 23,
+        "firmalife:oven_hopper": 24,
+        "firmalife:ashtray": 25,
+        "tfg:fire_box_top_oven": 28,
+        "tfg:copper_pot": 32,
+        "tfg:condenser": 34,
+        "tfg:skillet": 36,
+        "tag:tfg:baking_dishes": 38,
+        "tfg:lv_food_oven": 40,
+        "tfg:mv_food_oven": 40,
+        "tfg:hv_food_oven": 40,
+        "tfg:ev_food_oven": 40,
+        "tfg:iv_food_oven": 40,
+        "tfg:luv_food_oven": 40,
+        "tfg:zpm_food_oven": 40,
+        "tfg:uv_food_oven": 40,
+        "tfg:lv_food_processor": 41,
+        "tfg:mv_food_processor": 41,
+        "tfg:hv_food_processor": 41,
+        "tfg:ev_food_processor": 41,
+        "tfg:iv_food_processor": 41,
+        "tfg:luv_food_processor": 41,
+        "tfg:zpm_food_processor": 41,
+        "tfg:uv_food_processor": 41
     }
 }

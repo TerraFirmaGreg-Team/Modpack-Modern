@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.name": "製作木炭",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pit.text": "$(thing)木炭坑$()是取得$(thing)木炭$()的一種方法，由$(thing)原木堆$()構成。手持$(thing)原木$()按住 $(item)$(k:key.sneak)$() 再按 $(item)$(k:key.use)$() 即可放置原木堆。要放入更多原木，可手持原木直接按 $(item)$(k:key.use)$()，或拿其他東西按 $(item)$(k:key.use)$() 開啟介面。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.name": "原木堆",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.text": "原木堆下方必須有實心方塊才能放置，而且非常易燃。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.2.text": "用堅固、不可燃的方塊圍住原木堆即可形成木炭坑，木炭產量與原木堆內的原木數量成正比。點燃其中一個原木堆再將它覆蓋，就會開始燃燒；成功的話，會看到$(thing)煙霧$()粒子從結構中升起。$(br)只要完全隔熱，木炭坑可以是任何大小和形狀。$(br)預設情況下，木炭坑需要$(t:15 分鐘)遊戲中 18 小時。$()",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.3.text": "$(bold)教學投影片：$()建造 2x2x2 的木炭坑。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.4.text": "分層展示一種木炭坑的搭建方式。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pile.text": "木炭坑燒完、停止冒煙後，會留下$(thing)木炭堆$()，每堆最多 8 層$(thing)木炭$()，用鏟挖掘即可取得木炭。按 $(item)$(k:key.use)$() 可以增加或放置木炭堆。$(br2)$(bold)提示：$()不要用鵝卵石等密度高的材料覆蓋木炭坑，否則完成時可能掉落並毀掉木炭。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven.title": "焦爐",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven.text": "$(thing)焦爐$()是多方塊結構，可自動將原木轉化為木炭、將煤炭轉化為$(item)焦炭$()，同時產生$(thing)雜酚油$()。第一次生產出$(l:craftsmanship/bloomery)鍛鐵$()後就能建造，建議盡早蓋一座。焦爐能大幅改善木炭生產的便利性，而焦炭和雜酚油都是推進進度的必需品。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.7.text": "附有三個倉的焦爐範例，適合用於物品輸入、物品輸出和流體輸出。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven_tips.title": "焦爐技巧",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.coke_oven_tips.text": "$(li)焦爐最多可有 4 個倉，可取代任一焦爐磚。$(li)焦爐中心必須是空心的。$(li)焦爐的輸入倉可能被輸出物品堵住。要避免這種情況，可讓一根設定好流向的物品管道朝向輸入倉，再用漏斗或滑槽將物品推入管道。$(li)板條箱可以存放原木，箱子則不行。$(li)把所有雜酚油都存起來！",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.relations.title": "延伸閱讀"
+}
