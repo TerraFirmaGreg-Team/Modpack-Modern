@@ -163,7 +163,7 @@ function registerTFGMedicineRecipes(event) {
 			
 			// Jellie
 			let b = event.recipes.tfg.mixing_bowl()
-				.itemInputs('gtceu:sticky_resin', `#tfg:${type}_ingredients`, 'jellies:jellie/slime_ball/herbal')
+				.itemInputs('gtceu:sticky_resin', `#tfg:${type.name}_ingredients`, 'jellies:jellie/slime_ball/herbal')
 				.itemOutputs(`2x tfg:${type.name}_salvo`)
 				.duration(200)
 				.id(`tfg:mixing_bowl/${type.name}_salvo/jellie/${spoonSuffix}`);
