@@ -1,10 +1,19 @@
 {
 	"tfc.jei.flint_knapping": "Łupanie krzemienia",
 	"tfc.jei.straw_knapping": "Wiązanie słomy",
+	"emi.category.tfg.blaze_burner": "Paliwo płomiennego palnika",
+	"emi.category.tfg.combustion_engine": "Paliwo silnika spalinowego",
+	"emi.category.tfg.block_interaction": "Modyfikacje bloku",
+	"emi.category.tfg.large_boiler_booster": "Wzmocnienie dużego kotła parowego",
+	"emi.category.tfg.artisan_table": "Stół rzemieślniczy",
 	"emi.category.tfg.bartering_loot": "Handel z piglinami",
 	"emi.category.tfg.panning_loot": "Płukanie",
 	"emi.category.tfg.sluicing_loot": "Płukanie",
 	"emi.category.tfg.item_repair": "Naprawa wyposażenia",
 	"emi.category.tfg.gas_burner_fuel": "Paliwo palnika gazowego",
-	"emi.category.tfg.greenhouse_plantable": "Doniczka szklarniowa"
+	"emi.category.tfg.greenhouse_plantable": "Doniczka szklarniowa",
+	"emi.category.tfg.unpostable": "Kompostownik grzybowy pracuje",
+	"emi.category.tfg.field_guide": "Przeczytaj w przewodniku",
+	"emi.category.tfg.ore_vein_info": "Informacje o żyle rudy",
+	"emi.category.tfg.fluid_vein_info": "Informacje o żyle płynu"
 }

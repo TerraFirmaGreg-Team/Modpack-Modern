@@ -156,7 +156,7 @@
 
     "quests.tfg_tips.hazard_materials.title": "Hazardous Materials",
     "quests.tfg_tips.hazard_materials.subtitle": "Choking Hazard, Ages 3+",
-    "quests.tfg_tips.hazard_materials.desc": "With the new version of &5Gregtech&r, a &chazard system&r has been introduced. By holding &dShift&r while hovering over &cHazardous Materials&r, you can see how they might affect you.\n\nWe strongly advise using proper &6protective equipment&r to keep your &corgans intact&r.",
+    "quests.tfg_tips.hazard_materials.desc": "Some materials are hazardous to hold! By holding &dShift&r while hovering over &cHazardous Materials&r, you can see how they might affect you.\n\nWe strongly advise using proper &6protective equipment&r to keep your &corgans intact&r.",
 
     "quests.tfg_tips.face_mask.desc": "The &6Face Mask&r will protect you from &cinhaling dangerous dust&r. It’s quite &aeasy to craft&r and should prevent issues when working with &5arsenic&r.",
 
@@ -592,5 +592,9 @@
 
     "quests.tfg_tips.confetti_gun.title": "Confetti Gun",
     "quests.tfg_tips.confetti_gun.subtitle": "Congratulations!",
-    "quests.tfg_tips.confetti_gun.desc": "Celebrate your achievements with this confetti gun."
+    "quests.tfg_tips.confetti_gun.desc": "Celebrate your achievements with this confetti gun.",
+
+    "quests.tfg_tips.painting.title": "The Joy of Painting",
+    "quests.tfg_tips.painting.subtitle": "Paint some happy little trees!",
+    "quests.tfg_tips.painting.desc": "&9Joy of Painting&r is a mod about making your own paintings that you can place in-world just like the normal vanilla kind. To get started, you'll need a &ePalette&r, an &eEasel&r and a &eCanvas&r.\n\nTo add paint to your Palette, place it in your crafting grid along with the appropriate dye items. Once you have all 16 colors in your Palette, it will also show a &bcolor picker&r tool.\n\nRight-click an Easel with a Canvas to set it up, then Right-click on the Canvas with your Palette to start painting.\n\nA button on the top right will show helpful tooltips. You can also press Ctrl+Z to undo. When you're finished, Sign your painting, and then Left-click the Easel to pick it up as an item."
 }
