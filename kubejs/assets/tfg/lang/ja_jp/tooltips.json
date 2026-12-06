@@ -1,5 +1,7 @@
 {
     "tfg.tooltip.food_trait.refrigerating": "§b冷蔵保存",
+    "tfg.tooltip.food_trait.freeze_dried": "フリーズドライ",
+    "tfg.tooltip.food_trait.cellared": "貯蔵庫で保存",
     "tfg.tooltip.extraterrestrial_farming": "§4温度:§r 酸素が供給された空間は15℃になります",
     "tfg.tooltip.moon_rabbit_variant.pink": "桃色の毛皮",
     "tfg.tooltip.moon_rabbit_variant.white": "白色の毛皮",
@@ -295,5 +297,10 @@
     "tfg.tooltip.glassworking.complete": "☆  完了！ ☆",
     "tfg.tooltip.growth_time": "生育期間",
     "tfg.tooltip.digger_helmet_mining_upgrade": "§c採掘用ハンマーなどの範囲採掘では効果がありません！§r",
+    "tfg.tooltip.gas_burner.flavor_text": "§3A ガスバーナーは流体燃料を燃焼させ、上部のブロックに熱を供給します。§r\nこの装置は §lレッドストーン§r で制御できます：\n- §e15§r の信号強度を供給すると、バーナーが §o点火§r します。\n- レッドストーン信号の供給を止めると、バーナーが §o消火§r します。\n- バーナーの§o最高温度§rは、§e3-14§rの範囲のレッドストーン信号を供給することで設定できます。\n- コンパレータの出力には、現在の§o燃料残量§rが表示されます。",
+    "tfg.tooltip.planter.fertilizer_info": "肥料は任意です。作物はより速く成長し、好みの肥料を消費するときに他の肥料タイプを生産します。",
+    "tfg.tooltip.greenhouse.minimum_tier": "最低ティア: ",
+    "tfg.item.electric_flask.tooltip_1": "必要に応じて自動的に中身を飲める電気式の水筒。",
+    "tfg.item.electric_flask.tooltip_2": "§9消費電力:  §f一回飲むごとに1000 EU",
     "tfg.tooltip.campfire": "§7装飾用、無限光源またはパーティクルの放出源として使用できます。"
 }

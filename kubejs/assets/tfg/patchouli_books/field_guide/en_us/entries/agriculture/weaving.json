@@ -62,6 +62,7 @@
     "read_by_default": true,
     "sortnum": 9,
     "extra_recipe_mappings": {
+        "tag:forge:cloth": 0,
         "tag:tfg:tools/spindles": 1,
         "tag:forge:string": 2,
         "tag:tfc:looms": 3

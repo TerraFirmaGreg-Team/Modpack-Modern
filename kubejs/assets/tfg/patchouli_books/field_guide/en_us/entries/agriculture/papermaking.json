@@ -142,6 +142,7 @@
     "read_by_default": true,
     "sortnum": 11,
     "extra_recipe_mappings": {
+        "minecraft:paper": 0,
         "tfc:papyrus_strip": 2,
         "tfc:soaked_papyrus_strip": 3,
         "tfc:unrefined_paper": 4,

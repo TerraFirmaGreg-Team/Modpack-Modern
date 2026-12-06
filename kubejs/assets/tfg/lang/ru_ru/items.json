@@ -74,6 +74,7 @@
     "item.tfg.unfinished_inscriber_accumulation_press": "Незаконченный аккумулирующий пресс",
     "item.tfg.steel_drill_head": "Сталь (Сверло)",
     "item.tfg.electrical_insulator": "Керамический электроизолятор",
+    "item.tfg.liquid_fuel_jetpack": "Реактивный ранец на жидком топливе",
     "item.tfg.brick.deepslate": "Мигматитовый кирпич",
     "item.tfg.brick.dripstone": "Травертиновый кирпич",
     "item.tfg.brick.moon_stone": "Анортозитовый кирпич",
@@ -514,5 +515,6 @@
     "item.tfg.oil_palm_debris": "Остатки масличной пальмы",
     "item.tfg.oil_palm_fiber": "Волокно масличной пальмы",
     "item.tfg.electric_flask": "Электрическая фляга",
-    "item.tfg.electric_flask.filled": "Электрическая фляга (%s)"
+    "item.tfg.electric_flask.filled": "Электрическая фляга (%s)",
+    "item.tfg.synthetic_leather": "Синтетическая кожа"
 }

@@ -218,9 +218,9 @@ const registerAdAstraRecipes = (event) => {
 		'ACA',
 		'AAA'
 	], {
-		A: '#forge:rods/desh',
-		C: '#tfc:high_quality_cloth',
-	}).id('tfg:space_painting')
+		A: '#forge:rods/wooden',
+		C: '#tfg:paint_canvases',
+	}).id('tfg:shaped/space_painting')
 
 	//#endregion
 

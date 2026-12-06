@@ -8,11 +8,8 @@
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)果凍怪$()相當挑剔，離開自然棲息地就拒絕生產任何東西，但在任何環境都能正常繁殖。$(br2)可以用$(l:agriculture/animal_husbandry#feeding_trough)飼料槽$()餵食和繁殖牠們，但要取得產物必須親手餵食(玩家或機械手皆可)。$(br2)$(#B0B0B0)$(o)也可能牠們只是想要被關注……",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "餵食",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)營養糊$()是所有$(thing)果凍怪$()的主食，主要由水果、蘑菇和一些特定維度的材料製成。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.name": "草本果凍怪",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)草本$()果凍怪生成於地球溫暖的森林，$(l:the_world/climate#temperature)溫度$()介於 1-10°C，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm，會產出$(thing)草本黏液球$()。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.name": "磷光果凍怪",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)磷光$()果凍怪生成於地球寒冷的森林，$(l:the_world/climate#temperature)溫度$()介於 -10-0°C，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm，會產出$(thing)磷光黏液球$()，也會吃$(thing)腐肉$()。",
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.name": "岩石果凍怪",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)岩石$()果凍怪偶爾生成於地球山地生態域的洞穴，目前沒有任何作用。",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "延伸閱讀",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)接下來的頁面褪色得太嚴重，無法閱讀……$()"

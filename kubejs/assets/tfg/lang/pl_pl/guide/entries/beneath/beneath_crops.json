@@ -6,6 +6,7 @@
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.cassava.title": "Maniok",
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.5.text": "$(thing)Dzika maniok$() rośnie między Y=203, a Y=80.",
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.peanut.title": "Orzech ziemny",
+    "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.peanut.text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 10 – 80°C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Nawodnienie$(): 20 – 80%$(br)$(bold)Składnik odżywczy$(): potas$(br2)Orzechy ziemne dostarczają składników odżywczych z grup: $(thing)warzywa$() i $(thing)białko$()",
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.7.text": "$(thing)Dzikie orzechy ziemne$() rośną między Y=203, a Y=80.",
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.beans.title": "Czernitowe fasolki",
     "guide.tfg.field_guide.entries.beneath.beneath_crops.pages.9.text": "$(thing)Dzikie czernitowe fasolki$() rosną między Y=158 a Y=32.",
