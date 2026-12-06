@@ -34,6 +34,7 @@ Because of the Quadcopter no longer being craftable, and Immersive Vehicles not 
 - Cameras and film are now available in the bronze age @Pyritie
 - Metal foils are now also craftable on an anvil @Pyritie
 - Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
+- Fixed some tipped arrows being uncraftable, and added crafts for ones based off Salvos @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss

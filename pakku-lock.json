@@ -6079,7 +6079,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "EuphoriaPatcher-1.11.3-r5.10.1-forge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.4-r5.10.1-forge.jar",
                     "mc_versions": [
                         "1.13",
                         "18w30a",
@@ -6600,20 +6600,20 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/U81uXrw9/EuphoriaPatcher-1.11.3-r5.10.1-forge.jar",
-                    "id": "U81uXrw9",
+                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/bqVBPNTS/EuphoriaPatcher-1.11.4-r5.10.1-forge.jar",
+                    "id": "bqVBPNTS",
                     "parent_id": "4H6sumDB",
                     "hashes": {
-                        "sha512": "3011c9e64fca313989e41482352d79cbe7928d320ae3a2dac4365300c80543996e38c09b1f52b51a8cef568e1837577846d107d2e303ebb848ad958762c316ea",
-                        "sha1": "e4bcdef3fc3a5c3829c03ee4ebe695ac95726246"
+                        "sha512": "71771771f4cd1037fe5b5bd421f7c14040b27808a26c3f93a855761c362f0103cad359681972214891846497f126a4bc5c96c7dc29c8d5045385b8d6dd764689",
+                        "sha1": "085a2b348ee1a251de84a9893c1222c561662aee"
                     },
                     "required_dependencies": [],
-                    "size": 4110801,
-                    "date_published": "2026-12-03T19:30:56.119252Z"
+                    "size": 4111457,
+                    "date_published": "2026-12-05T20:41:31.724451Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "EuphoriaPatcher-1.11.3-r5.10.1-forge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.4-r5.10.1-forge.jar",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.5",
@@ -6627,16 +6627,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10018/949/EuphoriaPatcher-1.11.3-r5.10.1-forge.jar",
-                    "id": "10018949",
+                    "url": "https://edge.forgecdn.net/files/10068/71/EuphoriaPatcher-1.11.4-r5.10.1-forge.jar",
+                    "id": "10068071",
                     "parent_id": "915902",
                     "hashes": {
-                        "sha1": "e4bcdef3fc3a5c3829c03ee4ebe695ac95726246",
-                        "md5": "0ce58b89d882fd52e8cc85e99cdb0bb8"
+                        "sha1": "085a2b348ee1a251de84a9893c1222c561662aee",
+                        "md5": "add23ed6835d26422aa23b434e09615b"
                     },
                     "required_dependencies": [],
-                    "size": 4110801,
-                    "date_published": "2026-12-03T19:30:56.047Z"
+                    "size": 4111457,
+                    "date_published": "2026-12-05T20:41:33.803Z"
                 }
             ]
         },
