@@ -468,13 +468,15 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 	{
 		id: 'tfg:food/poutine',
 		texture: 'tfg:item/food/poutine',
-		mealType: 'dynamic_bowl'
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:dynamic_bowl_items']
 	},
 	// Oatmeal
 	{
 		id: 'tfg:food/oatmeal',
 		texture: 'tfg:item/food/oatmeal',
-		mealType: 'dynamic_bowl'
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:dynamic_bowl_items']
 	},
 	// Burgers
 	{
@@ -652,6 +654,51 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 			water: 2,
 			saturation: 1.5
 		}
+	},
+	// Soup
+	{
+		id: 'tfg:food/clear_soup',
+		texture: 'tfg:item/food/clear_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/cream_soup',
+		texture: 'tfg:item/food/cream_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/light_soup',
+		texture: 'tfg:item/food/light_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/rich_soup',
+		texture: 'tfg:item/food/rich_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
 	},
 	// #endregion
 ]);

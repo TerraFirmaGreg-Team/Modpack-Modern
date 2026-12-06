@@ -59,7 +59,7 @@ function registerTFGFoodData(event) {
 
 	// Ice Soup
 	event.foodItem("tfg:food/ice_soup", (food) => {
-		food.hunger(4);
+		food.hunger(0);
 		food.saturation(0);
 		food.water(20);
 		food.cooling(3);

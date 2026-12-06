@@ -5,42 +5,74 @@
  */
 function registerTFGSoupFoodRecipes(event) {
 
-	//#region Slop
+	//#region Soups
 
 	/**
-	 * Object array of `{soup type, input tag}`
-	 * @type {{String, Item<tag>}[]}
+	 * Object array of `{soup type, fluid, multiplier, portion ingredients}`
+	 * @type {{String, Fluid, Number, Item[]}[]}
 	 */
 	const soupTypes = [
-		{type: 'grain_soup', input: '#tfc:foods/grains'},
-		{type: 'fruit_soup', input: '#tfc:foods/fruits'},
-		{type: 'vegetables_soup', input: '#tfc:foods/vegetables'},
-		{type: 'protein_soup', input: '#tfc:foods/meats'},
-		{type: 'dairy_soup', input: '#tfc:foods/dairy'}
+		{type: 'clear_soup', base: '#tfg:clean_water 250', multi: 1},
+		{type: 'light_soup', base: 'tfg:light_stock 250', multi: 1.4, bonus: ['#tfc:foods/dairy', '#tfc:foods/vegetables']},
+		{type: 'rich_soup', base: 'tfg:rich_stock 250', multi: 1.4, bonus: ['#tfc:foods/meats', '#tfc:foods/vegetables']},
+		{type: 'cream_soup', base: 'firmalife:cream 250', multi: 1.2, bonus: ['#tfc:foods/fruits', '#tfc:foods/dairy']}
 	];
 
 	soupTypes.forEach((soup, i) => {
-		global.processorRecipe(event, soup.type, 300, 8, {
-			circuit: 20 + i,
+		// Ingredient Portion Modifiers
+		const portionConsumers = (soup.bonus || []).map((tag) => (a) => {
+			a
+			.ingredient(Ingredient.of(tag))
+			.nutrientModifier(0.85 * soup.multi)
+			.saturationModifier(0.85 * soup.multi)
+			.waterModifier(0.85)
+		}).concat([
+			(base) => {
+				base
+				.nutrientModifier(0.6 * soup.multi)
+				.saturationModifier(0.6 * soup.multi)
+				.waterModifier(0.6)
+			}
+		]);
+
+		let ispOutput = TFC.isp.of(`3x tfg:food/${soup.type}`).simpleModifier('tfg:add_bowl').meal(
+			(food) => {
+				food.hunger(4).water(1).saturation(1 * soup.multi).decayModifier(Math.round((3.5 / soup.multi) * 10) / 10).warming(8 * soup.multi)
+				if (soup.type === 'light_soup' || soup.type === 'rich_soup') {
+					food.vegetables(0.2).protein(0.2).hearty(2)
+				}
+				if (soup.type === 'cream_soup') {
+					food.dairy(0.2).rejuvenating(1)
+				}
+			},
+			portionConsumers
+		)
+
+		// Pot
+		global.TFGPotRecipes(event, soup.type)
+			.itemInputs('5x #tfc:foods/usable_in_soup')
+			.fluidInputs(soup.base)
+			.itemOutputs(ispOutput)
+			.catalyst('3x #tfc:bowls')
+			.tool('tfg:ladle')
+			.duration(500)
+			.temperature(300);
+
+		// Processor 
+		global.processorRecipe(event, soup.type, 500, 8, {
+			circuit: 20,
 			itemInputs: [
 				'3x #tfc:bowls',
-				`2x ${soup.input}`,
-				'3x #tfc:foods/usable_in_soup'
+				'5x #tfc:foods/usable_in_soup'
 			],
-			fluidInputs: ['#tfg:clean_water 100'],
-			itemOutputs: [`3x tfc:food/${soup.type}`],
-			itemOutputProvider: TFC.isp.of(`3x tfc:food/${soup.type}`).simpleModifier('tfg:add_bowl').meal(
-				(food) => food.hunger(4).water(1).saturation(1).decayModifier(3.5),
-				[
-					(portion) => portion
-						.ingredient(Ingredient.of('#tfc:foods/usable_in_soup'))
-						.nutrientModifier(0.75)
-						.saturationModifier(0.75)
-						.waterModifier(0.75)
-				]
-			)
+			fluidInputs: [soup.base],
+			itemOutputs: [`3x tfg:food/${soup.type}`],
+			itemOutputProvider: ispOutput
     	});
 	});
+
+	//#endregion
+	//#region Slops and Sludges
 
     // Oatmeal
 	global.generateMealFoodRecipes(event, [
@@ -65,7 +97,7 @@ function registerTFGSoupFoodRecipes(event) {
 			'gtceu:small_salt_dust',
 			'tfg:spice/bay_leaf'
 		], null, '#tfg:clean_water 1000', 'tfg:rich_stock 1000',
-		null, true, true, null, null, 600
+		null, true, true, null, null, 800
 	);
 
 	// Light Stock
@@ -76,7 +108,7 @@ function registerTFGSoupFoodRecipes(event) {
 			'gtceu:small_salt_dust',
 			'firmalife:spice/basil_leaves'
 		], null, '#tfg:clean_water 1000', 'tfg:light_stock 1000',
-		null, true, true, null, null, 600
+		null, true, true, null, null, 800
 	);
 
     //#endregion
