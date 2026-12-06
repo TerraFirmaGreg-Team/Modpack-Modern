@@ -8,4 +8,14 @@ function registerTFGItemModifications(event) {
         };
     });
 
+    // Prevent grain and flour from being edible.
+    global.TFC_GRAINS.forEach(grain => {
+        event.modify([
+            `tfc:food/${grain}_grain`,
+            `tfc:food/${grain}_flour`
+        ], item => {
+            item.foodProperties = null;
+        });
+    });
+
 };
