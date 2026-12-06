@@ -282,6 +282,7 @@ ServerEvents.recipes(event => {
 	registerMegaCellsRecipes(event)
 	registerMERequesterRecipes(event)
 	registerMinecraftRecipes(event)
+	registerMineColoniesRecipes(event)
 	registerModernMarkingRecipes(event)
 	registerMoreRedRecipes(event)
 	registerPrimitiveCreaturesRecipes(event)
