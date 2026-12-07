@@ -1,99 +1,13 @@
 // priority: 0
 "use strict";
 
-/**
- * 
- * @param {Internal.RecipesEventJS} event 
- */
+
 function registerImmersiveAircraftRecipes(event) {
-
-	//#region Recycling Util
-
-	/**
-	 * 
-	 * @param {string} id 
-	 * @param {{input: string, duration: number, outputsMacerator: Internal.ItemStack[], outputsArcFurnace: Internal.ItemStack[]}} args 
-	 */
-	let generateRecyclingRecipe = (id, args) => {
-		event.recipes.gtceu.macerator(id)
-			.itemInputs(args.input)
-			// macerator only has 6 output slots
-			.itemOutputs(args.outputsMacerator.slice(0, 6))
-			.duration(args.duration)
-			.category(GTRecipeCategories.MACERATOR_RECYCLING)
-			.EUt(GTValues.VA[GTValues.ULV]);
-
-		event.recipes.gtceu.arc_furnace(id)
-			.itemInputs(args.input)
-			.itemOutputs(args.outputsArcFurnace)
-			.duration(args.duration)
-			.category(GTRecipeCategories.ARC_FURNACE_RECYCLING)
-			.EUt(GTValues.VA[GTValues.LV])
-	}
-
-	/**
-	 * 
-	 * @param {string} inputItem 
-	 * @param {com.gregtechceu.gtceu.api.data.chemical.material.Material[]} outputMaterialsArray 
-	 * @param {{tagPrefixMacerator: TagPrefix, tagPrefixArcFurnace: TagPrefix, count: number}[]} materialToResults 
-	 * @returns {input: string, duration: number, outputsMacerator: Internal.ItemStack[], outputsArcFurnace: Internal.ItemStack[]}
-	 */
-	let createRecyclingRecipeArgs = (inputItem, outputMaterialsArray, materialToResults) => {
-
-		let outputsMacerator = []
-		let outputsArcFurnace = []
-		let duration = 0;
-
-		for (let i = 0; i < outputMaterialsArray.length; i++) {
-			if (i > 9) {
-				break;
-			}
-
-			let material = outputMaterialsArray[i];
-			let arcFurnaceMaterial = material;
-
-			let result = materialToResults[i];
-
-			/*FIXME: This should do a couple of things it doesnt do rn, but i cba to fix it myself.
-			//The arcFurnaceMaterial should have special checks to see if it should be replaced with Ash if the material is a Wood or a Polymer.
-			//It should also set itself to annealed copper if the input is regular copper
-			//Ideally we should make sure the specified material has a specific TagPrefix before pushing it into the array, cant get it to work tho. I think the method TagPrefix.doGenerateItem() is ideal for this
-			*/
-
-			outputsArcFurnace.push(ChemicalHelper.get(result.tagPrefixArcFurnace, arcFurnaceMaterial, result.count));
-			outputsMacerator.push(ChemicalHelper.get(result.tagPrefixMacerator, material, result.count));
-			duration += material.getMass() * result.count;
-		}
-
-		let result = {
-			input: inputItem,
-			duration: duration,
-			outputsMacerator: outputsMacerator,
-			outputsArcFurnace: outputsArcFurnace,
-		}
-		return result;
-	}
-
-	/**
-	 * 
-	 * @param {TagPrefix} tagPrefixMacerator 
-	 * @param {TagPrefix} tagPrefixArcFurnace 
-	 * @param {number} count 
-	 * @returns {tagPrefixMacerator: TagPrefix, tagPrefixArcFurnace: TagPrefix, count: number}
-	 */
-	let createMaterialsToResults = (tagPrefixMacerator, tagPrefixArcFurnace, count) => {
-		let result =
-		{
-			tagPrefixMacerator: tagPrefixMacerator,
-			tagPrefixArcFurnace: tagPrefixArcFurnace,
-			count: count
-		};
-		return result;
-	}
-	//#endregion
-
+	
 	event.remove({ mod: 'man_of_many_planes' });
 	event.remove({ mod: 'immersive_aircraft' });
+
+	// TODO: When IV adds its own airship, move these recipes below the Platform.isLoaded check
 
 	event.shaped('immersive_aircraft:hull', [
 		'AAA',
@@ -131,6 +45,61 @@ function registerImmersiveAircraftRecipes(event) {
 		B: '#forge:cloth',
 		C: '#minecraft:trapdoors'
 	}).id('tfg:immersive_aircraft/shaped/sail');
+	
+	event.shaped('immersive_aircraft:airship', [
+		'ABA',
+		'CDE',
+		'FGA'
+	], {
+		A: 'immersive_aircraft:sail',
+		B: 'tfg:airship_balloon',
+		C: 'immersive_aircraft:engine',
+		D: '#create:seats',
+		E: 'firmaciv:rope_coil',
+		F: '#forge:rotors',
+		G: 'tfg:airship_hull'
+	}).id('tfg:immersive_aircraft/shaped/airship')
+
+	event.shaped('immersive_aircraft:cargo_airship', [
+		'ABA',
+		'CDC',
+		'EFE'
+	], {
+		A: '#forge:rotors',
+		B: '#forge:tools/hammers',
+		C: 'immersive_aircraft:engine',
+		D: 'immersive_aircraft:airship',
+		E: 'gtceu:wood_crate',
+		F: '#forge:tools/screwdrivers'
+	}).id('tfg:immersive_aircraft/shaped/cargo_airship')
+
+	// TODO: remove these after making IA optional
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:bamboo_hopper', [GTMaterials.Aluminium, 46, GTMaterials.WroughtIron, 22, GTMaterials.StainlessSteel, 4, GTMaterials.Cupronickel, 18, GTMaterials.Copper, 6, GTMaterials.Steel, 10, GTMaterials.Bronze, 6])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:biplane', [GTMaterials.WroughtIron, 22, GTMaterials.BlueSteel, 6, GTMaterials.BlackSteel, 8, GTMaterials.Aluminium, 4, GTMaterials.Rubber, 3, GTMaterials.Steel, 4, GTMaterials.TinAlloy, 3])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:gyroscope', [GTMaterials.Brass, 5])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:gyroscope_dials', [GTMaterials.Brass, 5, GTMaterials.Aluminium, 3, GTMaterials.Steel, 4])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:gyroscope_hud', [GTMaterials.Brass, 5, GTMaterials.Aluminium, 7, GTMaterials.Steel, 4])
+	TFGHelpers.registerMaterialInfo('man_of_many_planes:economy_plane', [GTMaterials.BlueSteel, 6, GTMaterials.BlackSteel, 8, GTMaterials.Rubber, 3, GTMaterials.Steel, 4, GTMaterials.TinAlloy, 3])
+	TFGHelpers.registerMaterialInfo('man_of_many_planes:scarlet_biplane', [GTMaterials.WroughtIron, 50, GTMaterials.RedSteel, 9, GTMaterials.BlueSteel, 6, GTMaterials.RedSteel, 8, GTMaterials.Aluminium, 16, GTMaterials.Cupronickel, 9])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:gyrodyne', [GTMaterials.WroughtIron, 18, GTMaterials.RedSteel, 2, GTMaterials.BlueSteel, 2])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:hull', [GTMaterials.WroughtIron, 2])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:hull_reinforcement', [GTMaterials.BlackSteel, 4, GTMaterials.WroughtIron, 2])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:improved_landing_gear', [GTMaterials.BlackSteel, 2.5, GTMaterials.Brass, 1])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:industrial_gears', [GTMaterials.WroughtIron, 4, GTMaterials.Brass, 5, GTMaterials.Copper, 4])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:nether_engine', [GTMaterials.Aluminium, 12, GTMaterials.Cupronickel, 9, GTMaterials.Steel, 3, GTMaterials.Copper, 3, GTMaterials.Bronze, 3])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:eco_engine', [GTMaterials.RoseGold, 6, GTMaterials.SterlingSilver, 6, GTMaterials.WroughtIron, 1, GTMaterials.TinAlloy, 1])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:quadrocopter', [GTMaterials.Steel, 2, GTMaterials.WroughtIron, 1, GTMaterials.TinAlloy, 1])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:rotary_cannon', [GTMaterials.Copper, 4, GTMaterials.WroughtIron, 4])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:steel_boiler', [GTMaterials.Steel, 5, GTMaterials.WroughtIron, 1, GTMaterials.TinAlloy, 3])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:sturdy_pipes', [GTMaterials.RedSteel, 1, GTMaterials.BlueSteel, 1])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:bomb_bay', [GTMaterials.Steel, 7])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:warship', [GTMaterials.WroughtIron, 22, GTMaterials.RedSteel, 4, GTMaterials.BlueSteel, 4]);
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:airship', [GTMaterials.WroughtIron, 6])
+	TFGHelpers.registerMaterialInfo('immersive_aircraft:cargo_airship', [GTMaterials.WroughtIron, 8])
+
+	// TODO: NEGATE THIS WHEN IA IS REMOVED
+	if (Platform.isLoaded("immersive_aircraft"))
+		return;
 
 	event.shaped('immersive_aircraft:rotary_cannon', [
 		'ABA',
@@ -266,54 +235,6 @@ function registerImmersiveAircraftRecipes(event) {
 		.duration(5 * 20)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	event.shaped('tfg:black_steel_plated_airplane_propeller', [
-		'CA ',
-		'ABA',
-		' AD'
-	], {
-		A: 'gtceu:black_steel_plate',
-		B: '#forge:rotors',
-		C: '#forge:tools/hammers',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/black_steel_plated_airplane_propeller');
-
-	event.recipes.gtceu.assembler('tfg:assembler/black_steel_plated_airplane_propeller')
-		.itemInputs('#forge:rotors', '4x gtceu:black_steel_plate')
-		.itemOutputs('tfg:black_steel_plated_airplane_propeller')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/black_steel_plated_airplane_propeller',
-		createRecyclingRecipeArgs('tfg:black_steel_plated_airplane_propeller', [GTMaterials.BlackSteel], [createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3)]))
-
-	event.shaped('tfg:redblu_steel_plated_airplane_propeller', [
-		'AB ',
-		'DED',
-		' BF'
-	], {
-		A: '#forge:tools/hammers',
-		B: 'gtceu:red_steel_plate',
-		D: 'gtceu:blue_steel_plate',
-		E: '#forge:rotors',
-		F: '#forge:tools/wrenches'
-	}).id('tfg:shaped/redblu_steel_plated_airplane_propeller');
-
-	event.recipes.gtceu.assembler('tfg:assembler/redblu_steel_plated_airplane_propeller')
-		.itemInputs('#forge:rotors', '2x gtceu:red_steel_plate', '2x gtceu:blue_steel_plate')
-		.itemOutputs('tfg:redblu_steel_plated_airplane_propeller')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/redblu_steel_plated_airplane_propeller',
-		createRecyclingRecipeArgs('tfg:redblu_steel_plated_airplane_propeller', [
-			GTMaterials.RedSteel,
-			GTMaterials.BlueSteel
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	);
-
 	event.shaped('immersive_aircraft:enhanced_propeller', [
 		'CA ',
 		'ABA',
@@ -330,49 +251,6 @@ function registerImmersiveAircraftRecipes(event) {
 		.itemOutputs('immersive_aircraft:enhanced_propeller')
 		.duration(5 * 20)
 		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('immersive_aircraft:recycling/enhanced_propeller',
-		createRecyclingRecipeArgs('immersive_aircraft:enhanced_propeller', [GTMaterials.Aluminium], [createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3)]))
-
-	event.shaped('tfg:stainless_steel_plated_airplane_propeller', [
-		'CA ',
-		'ABA',
-		' AD'
-	], {
-		A: 'gtceu:stainless_steel_plate',
-		B: '#forge:rotors',
-		C: '#forge:tools/hammers',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/stainless_steel_plated_airplane_propeller');
-
-	event.recipes.gtceu.assembler('tfg:assembler/stainless_steel_plated_airplane_propeller')
-		.itemInputs('#forge:rotors', '4x gtceu:stainless_steel_plate')
-		.itemOutputs('tfg:stainless_steel_plated_airplane_propeller')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/stainless_steel_plated_airplane_propeller',
-		createRecyclingRecipeArgs('tfg:stainless_steel_plated_airplane_propeller', [GTMaterials.StainlessSteel], [createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3)]))
-
-	event.shaped('tfg:titanium_plated_airplane_propeller', [
-		'CA ',
-		'ABA',
-		' AD'
-	], {
-		A: 'gtceu:titanium_plate',
-		B: '#forge:rotors',
-		C: '#forge:tools/hammers',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/titanium_plated_airplane_propeller');
-
-	event.recipes.gtceu.assembler('tfg:assembler/titanium_plated_airplane_propeller')
-		.itemInputs('#forge:rotors', '4x gtceu:titanium_plate')
-		.itemOutputs('tfg:titanium_plated_airplane_propeller')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/titanium_plated_airplane_propeller',
-		createRecyclingRecipeArgs('tfg:titanium_plated_airplane_propeller', [GTMaterials.Titanium], [createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3)]))
 
 	event.shaped('immersive_aircraft:eco_engine', [
 		'ABC',
@@ -403,58 +281,6 @@ function registerImmersiveAircraftRecipes(event) {
 		D: 'gtceu:tin_alloy_small_fluid_pipe'
 	}).id('tfg:immersive_aircraft/shaped/steel_boiler');
 
-	generateRecyclingRecipe('immersive_aircraft:recycling/steel_boiler',
-		createRecyclingRecipeArgs('immersive_aircraft:steel_boiler', [
-			GTMaterials.Steel,
-			GTMaterials.TinAlloy,
-			GTMaterials.WroughtIron,
-			GTMaterials.BlackSteel
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dustTiny, TagPrefix.nugget, 4)
-		])
-	)
-
-	event.shaped('tfg:lv_aircraft_engine', [
-		'ABC',
-		'DED',
-		'FGF'
-	], {
-		A: 'gtceu:red_steel_plate',
-		B: 'gtceu:black_steel_plate',
-		C: 'gtceu:blue_steel_plate',
-		D: 'gtceu:lv_electric_piston',
-		E: 'immersive_aircraft:engine',
-		F: 'gtceu:tin_single_cable',
-		G: 'gtceu:lv_electric_pump'
-	}).id('tfg:shaped/lv_aircraft_engine')
-
-	generateRecyclingRecipe('tfg:recycling/lv_aircraft_engine',
-		createRecyclingRecipeArgs('tfg:lv_aircraft_engine', [
-			GTMaterials.Steel,
-			GTMaterials.Tin,
-			GTMaterials.Copper,
-			GTMaterials.Bronze,
-			GTMaterials.RedSteel,
-			GTMaterials.BlueSteel,
-			GTMaterials.BlackSteel,
-			GTMaterials.RedAlloy,
-			GTMaterials.TinAlloy
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 10),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 7),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 4),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
-
 	event.shaped('immersive_aircraft:nether_engine', [
 		'AAA',
 		'BCB',
@@ -466,90 +292,6 @@ function registerImmersiveAircraftRecipes(event) {
 		D: 'gtceu:copper_single_cable',
 		E: 'gtceu:mv_electric_pump'
 	}).id('tfg:immersive_aircraft/shaped/nether_engine')
-
-	generateRecyclingRecipe('immersive_aircraft:recycling/nether_engine',
-		createRecyclingRecipeArgs('immersive_aircraft:nether_engine', [
-			GTMaterials.Aluminium,
-			GTMaterials.Cupronickel,
-			GTMaterials.AnnealedCopper,
-			GTMaterials.Steel,
-			GTMaterials.Bronze,
-			GTMaterials.TinAlloy,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 12),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 9),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
-
-	event.shaped('tfg:hv_aircraft_engine', [
-		'AAA',
-		'BCB',
-		'DED'
-	], {
-		A: 'gtceu:stainless_steel_plate',
-		B: 'gtceu:hv_electric_piston',
-		C: 'immersive_aircraft:engine',
-		D: 'gtceu:silver_double_cable',
-		E: 'gtceu:hv_electric_pump',
-	}).id('tfg:shaped/hv_aircraft_engine')
-
-	generateRecyclingRecipe('tfg:recycling/hv_aircraft_engine',
-		createRecyclingRecipeArgs('tfg:hv_aircraft_engine', [
-			GTMaterials.StainlessSteel,
-			GTMaterials.Electrum,
-			GTMaterials.Silver,
-			GTMaterials.Steel,
-			GTMaterials.Gold,
-			GTMaterials.TinAlloy,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 14),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 9),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 5),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-		])
-	)
-
-	event.shaped('tfg:ev_aircraft_engine', [
-		'AAA',
-		'BCB',
-		'DED'
-	], {
-		A: 'gtceu:titanium_plate',
-		B: 'gtceu:ev_electric_piston',
-		C: 'immersive_aircraft:engine',
-		D: 'gtceu:aluminium_quadruple_cable',
-		E: 'gtceu:ev_electric_pump',
-	}).id('tfg:shaped/ev_aircraft_engine')
-
-	generateRecyclingRecipe('tfg:recycling/ev_aircraft_engine',
-		createRecyclingRecipeArgs('tfg:ev_aircraft_engine', [
-			GTMaterials.Titanium,
-			GTMaterials.Aluminium,
-			GTMaterials.Kanthal,
-			GTMaterials.StainlessSteel,
-			GTMaterials.Neodymium,
-			GTMaterials.TinAlloy,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 14),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 9),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 9),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-		])
-	);
 
 	event.shaped('immersive_aircraft:hull_reinforcement', [
 		'AB ',
@@ -567,129 +309,6 @@ function registerImmersiveAircraftRecipes(event) {
 		.itemOutputs('immersive_aircraft:hull_reinforcement')
 		.duration(5 * 20)
 		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('immersive_aircraft:recycling/hull_reinforcement',
-		createRecyclingRecipeArgs('immersive_aircraft:hull_reinforcement', [
-			GTMaterials.BlackSteel,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
-
-	event.shaped('tfg:redblu_steel_hull_reinforcement', [
-		'AB ',
-		'ECE',
-		' BD'
-	], {
-		A: '#forge:tools/hammers',
-		B: 'gtceu:red_steel_plate',
-		C: 'immersive_aircraft:hull',
-		D: '#forge:tools/wrenches',
-		E: 'gtceu:blue_steel_plate'
-	}).id('tfg:shaped/redblu_steel_hull_reinforcement');
-
-	event.recipes.gtceu.assembler('tfg:assembler/redblu_steel_hull_reinforcement')
-		.itemInputs('immersive_aircraft:hull', '2x gtceu:red_steel_plate', '2x gtceu:blue_steel_plate')
-		.itemOutputs('tfg:redblu_steel_hull_reinforcement')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/redblu_steel_hull_reinforcement',
-		createRecyclingRecipeArgs('tfg:redblu_steel_hull_reinforcement', [
-			GTMaterials.BlueSteel,
-			GTMaterials.RedSteel,
-			GTMaterials.RedAlloy,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1),
-		])
-	);
-
-	event.shaped('tfg:aluminium_hull_reinforcement', [
-		'AB ',
-		'BCB',
-		' BD'
-	], {
-		A: '#forge:tools/hammers',
-		B: 'vintageimprovements:aluminum_sheet',
-		C: 'immersive_aircraft:hull',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/aluminium_hull_reinforcement');
-
-	event.recipes.gtceu.assembler('tfg:assembler/aluminium_hull_reinforcement')
-		.itemInputs('immersive_aircraft:hull', '4x vintageimprovements:aluminum_sheet')
-		.itemOutputs('tfg:aluminium_hull_reinforcement')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/aluminium_hull_reinforcement',
-		createRecyclingRecipeArgs('tfg:aluminium_hull_reinforcement', [
-			GTMaterials.Aluminium,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
-
-	event.shaped('tfg:stainless_steel_hull_reinforcement', [
-		'AB ',
-		'BCB',
-		' BD'
-	], {
-		A: '#forge:tools/hammers',
-		B: 'gtceu:stainless_steel_plate',
-		C: 'immersive_aircraft:hull',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/stainless_steel_hull_reinforcement');
-
-	event.recipes.gtceu.assembler('tfg:assembler/stainless_steel_hull_reinforcement')
-		.itemInputs('immersive_aircraft:hull', '4x gtceu:stainless_steel_plate')
-		.itemOutputs('tfg:stainless_steel_hull_reinforcement')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/stainless_steel_hull_reinforcement',
-		createRecyclingRecipeArgs('tfg:stainless_steel_hull_reinforcement', [
-			GTMaterials.StainlessSteel,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
-
-	event.shaped('tfg:titanium_hull_reinforcement', [
-		'AB ',
-		'BCB',
-		' BD'
-	], {
-		A: '#forge:tools/hammers',
-		B: 'gtceu:titanium_plate',
-		C: 'immersive_aircraft:hull',
-		D: '#forge:tools/wrenches'
-	}).id('tfg:shaped/titanium_hull_reinforcement');
-
-	event.recipes.gtceu.assembler('tfg:assembler/titanium_hull_reinforcement')
-		.itemInputs('immersive_aircraft:hull', '4x gtceu:titanium_plate')
-		.itemOutputs('tfg:titanium_hull_reinforcement')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/titanium_hull_reinforcement',
-		createRecyclingRecipeArgs('tfg:titanium_hull_reinforcement', [
-			GTMaterials.Titanium,
-			GTMaterials.WroughtIron
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 1)
-		])
-	)
 
 	event.shaped('immersive_aircraft:improved_landing_gear', [
 		'ABC',
@@ -710,133 +329,6 @@ function registerImmersiveAircraftRecipes(event) {
 		.duration(5 * 20)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	generateRecyclingRecipe('immersive_aircraft:recycling/improved_landing_gear',
-		createRecyclingRecipeArgs('immersive_aircraft:improved_landing_gear', [
-			GTMaterials.BlackSteel,
-			GTMaterials.Brass
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dustTiny, TagPrefix.nugget, 7),
-		])
-	);
-
-	event.shaped('tfg:redblu_steel_landing_gear', [
-		'ABC',
-		'DEB',
-		'DDF'
-	], {
-		A: '#forge:tools/wrenches',
-		B: 'gtceu:red_steel_plate',
-		C: 'gtceu:blue_steel_rod',
-		D: '#tfg:rubber_plates',
-		E: 'gtceu:small_brass_gear',
-		F: '#forge:tools/screwdrivers'
-	}).id('tfg:shaped/redblu_steel_landing_gear')
-
-	event.recipes.gtceu.assembler('tfg:assembler/redblu_steel_landing_gear')
-		.itemInputs('3x #tfg:rubber_plates', 'gtceu:small_brass_gear', '2x gtceu:red_steel_plate', 'gtceu:blue_steel_rod')
-		.itemOutputs('tfg:redblu_steel_landing_gear')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/redblu_steel_landing_gear',
-		createRecyclingRecipeArgs('tfg:redblu_steel_landing_gear', [
-			GTMaterials.RedSteel,
-			GTMaterials.BlueSteel,
-			GTMaterials.Brass,
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dustTiny, TagPrefix.nugget, 3),
-			createMaterialsToResults(TagPrefix.dustTiny, TagPrefix.nugget, 7),
-		])
-	);
-
-	event.shaped('tfg:aluminium_landing_gear', [
-		'ABC',
-		'DEB',
-		'DDF'
-	], {
-		A: '#forge:tools/wrenches',
-		B: 'vintageimprovements:aluminum_sheet',
-		C: 'gtceu:aluminium_rod',
-		D: '#tfg:rubber_plates',
-		E: 'gtceu:cobalt_brass_gear',
-		F: '#forge:tools/screwdrivers'
-	}).id('tfg:shaped/aluminium_landing_gear')
-
-	event.recipes.gtceu.assembler('tfg:assembler/aluminium_landing_gear')
-		.itemInputs('3x #tfg:rubber_plates', 'gtceu:cobalt_brass_gear', '2x vintageimprovements:aluminum_sheet', 'gtceu:aluminium_rod')
-		.itemOutputs('tfg:aluminium_landing_gear')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/aluminium_landing_gear',
-		createRecyclingRecipeArgs('tfg:aluminium_landing_gear', [
-			GTMaterials.Aluminium,
-			GTMaterials.CobaltBrass
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-		])
-	);
-
-	event.shaped('tfg:stainless_steel_landing_gear', [
-		'ABC',
-		'DEB',
-		'DDF'
-	], {
-		A: '#forge:tools/wrenches',
-		B: 'gtceu:stainless_steel_plate',
-		C: 'gtceu:stainless_steel_rod',
-		D: '#tfg:rubber_plates',
-		E: 'gtceu:cobalt_brass_gear',
-		F: '#forge:tools/screwdrivers'
-	}).id('tfg:shaped/stainless_steel_landing_gear');
-
-	event.recipes.gtceu.assembler('tfg:assembler/stainless_steel_landing_gear')
-		.itemInputs('3x #tfg:rubber_plates', 'gtceu:cobalt_brass_gear', '2x gtceu:stainless_steel_plate', 'gtceu:stainless_steel_rod')
-		.itemOutputs('tfg:stainless_steel_landing_gear')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/stainless_steel_landing_gear',
-		createRecyclingRecipeArgs('tfg:stainless_steel_landing_gear', [
-			GTMaterials.StainlessSteel,
-			GTMaterials.CobaltBrass
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-		])
-	);
-
-	event.shaped('tfg:titanium_landing_gear', [
-		'ABC',
-		'DEB',
-		'DDF'
-	], {
-		A: '#forge:tools/wrenches',
-		B: 'gtceu:titanium_plate',
-		C: 'gtceu:titanium_rod',
-		D: '#tfg:rubber_plates',
-		E: 'gtceu:cobalt_brass_gear',
-		F: '#forge:tools/screwdrivers'
-	}).id('tfg:shaped/titanium_landing_gear');
-
-	event.recipes.gtceu.assembler('tfg:assembler/titanium_landing_gear')
-		.itemInputs('3x #tfg:rubber_plates', 'gtceu:cobalt_brass_gear', '2x gtceu:titanium_plate', 'gtceu:titanium_rod')
-		.itemOutputs('tfg:titanium_landing_gear')
-		.duration(5 * 20)
-		.EUt(GTValues.VA[GTValues.LV])
-
-	generateRecyclingRecipe('tfg:recycling/titanium_landing_gear',
-		createRecyclingRecipeArgs('tfg:titanium_landing_gear', [
-			GTMaterials.Titanium,
-			GTMaterials.CobaltBrass
-		], [
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 2),
-			createMaterialsToResults(TagPrefix.dust, TagPrefix.ingot, 3),
-		])
-	);
 	//#endregion
 
 	//#region Aircrafts
@@ -853,33 +345,6 @@ function registerImmersiveAircraftRecipes(event) {
 		E: 'immersive_aircraft:engine'
 	}).id('tfg:immersive_aircraft/shaped/quadrocopter');
 
-	event.shaped('immersive_aircraft:airship', [
-		'ABA',
-		'CDE',
-		'FGA'
-	], {
-		A: 'immersive_aircraft:sail',
-		B: 'tfg:airship_balloon',
-		C: 'immersive_aircraft:engine',
-		D: '#create:seats',
-		E: 'firmaciv:rope_coil',
-		F: '#forge:rotors',
-		G: 'tfg:airship_hull'
-	}).id('tfg:immersive_aircraft/shaped/airship')
-
-	event.shaped('immersive_aircraft:cargo_airship', [
-		'ABA',
-		'CDC',
-		'EFE'
-	], {
-		A: '#forge:rotors',
-		B: '#forge:tools/hammers',
-		C: 'immersive_aircraft:engine',
-		D: 'immersive_aircraft:airship',
-		E: 'gtceu:wood_crate',
-		F: '#forge:tools/screwdrivers'
-	}).id('tfg:immersive_aircraft/shaped/cargo_airship')
-
 	event.recipes.gtceu.assembler('tfg:immersive_aircraft/assembler/cargo_airship')
 		.itemInputs('immersive_aircraft:airship', '2x immersive_aircraft:engine', '2x gtceu:wood_crate', '2x #forge:rotors')
 		.itemOutputs('immersive_aircraft:cargo_airship')
@@ -895,8 +360,8 @@ function registerImmersiveAircraftRecipes(event) {
 		' EEEF',
 		' DDD '
 	], {
-		A: 'tfg:redblu_steel_plated_airplane_propeller',
-		B: 'tfg:lv_aircraft_engine',
+		A: 'mts:mtsofficialpack.propellersmall3blade',
+		B: 'immersive_aircraft:eco_engine',
 		C: 'tfg:airship_balloon',
 		D: 'gtceu:wrought_iron_plate',
 		E: 'immersive_aircraft:hull',
@@ -914,7 +379,7 @@ function registerImmersiveAircraftRecipes(event) {
 		'   B   ',
 		'   G   ',
 	], {
-		A: 'tfg:redblu_steel_plated_airplane_propeller',
+		A: 'mts:mtsofficialpack.propellersmall2blade',
 		B: 'gtceu:long_treated_wood_rod',
 		C: 'immersive_aircraft:sail',
 		D: 'immersive_aircraft:hull',
@@ -922,26 +387,6 @@ function registerImmersiveAircraftRecipes(event) {
 		F: 'create:hand_crank',
 		G: 'gtceu:wrought_iron_double_ingot'
 	}).id('tfg:immersive_aircraft/mechanical_crafter/gyrodyne')
-
-	event.recipes.create.mechanical_crafting('man_of_many_planes:economy_plane', [
-		' AABCBAA ',
-		'ADDBEBDDA',
-		' FGBHBGF ',
-		'    D    ',
-		'    D    ',
-		'   DAD   ',
-		'   DDD   ',
-		'   AAA   '
-	], {
-		A: 'immersive_aircraft:sail',
-		B: 'gtceu:blue_steel_plate',
-		C: 'tfg:black_steel_plated_airplane_propeller',
-		D: 'gtceu:long_treated_wood_rod',
-		E: '#create:seats',
-		F: 'gtceu:black_steel_rotor',
-		G: 'greate:rubber_belt_connector',
-		H: 'immersive_aircraft:steel_boiler'
-	}).id('tfg:man_of_many_planes/mechanical_crafter/economy_plane');
 
 	event.recipes.create.mechanical_crafting('immersive_aircraft:biplane', [
 		'   A   ',
@@ -953,33 +398,13 @@ function registerImmersiveAircraftRecipes(event) {
 		'  BEB  ',
 		'   B   '
 	], {
-		A: 'immersive_aircraft:enhanced_propeller',
+		A: 'mts:mtsofficialpack.propellerlarge2blade',
 		B: 'immersive_aircraft:hull',
-		C: 'tfg:lv_aircraft_engine',
+		C: 'immersive_aircraft:nether_engine',
 		D: 'man_of_many_planes:economy_plane',
 		E: 'gtceu:treated_wood_plate',
 		F: 'gtceu:treated_wood_frame'
 	}).id('tfg:immersive_aircraft/mechanical_crafter/biplane')
-
-	event.recipes.create.mechanical_crafting('man_of_many_planes:scarlet_biplane', [
-		'    A    ',
-		'    B    ',
-		'CCCDEDCCC',
-		' F DDD F ',
-		' CCDGDCC ',
-		'    H    ',
-		'   CHC   ',
-		'    C    '
-	], {
-		A: 'tfg:stainless_steel_plated_airplane_propeller',
-		B: 'immersive_aircraft:nether_engine',
-		C: 'immersive_aircraft:hull',
-		D: 'gtceu:red_steel_plate',
-		E: 'immersive_aircraft:biplane',
-		F: 'gtceu:black_steel_frame',
-		G: '#create:seats',
-		H: 'tfc:metal/ingot/red_steel'
-	}).id('tfg:man_of_many_planes/mechanical_crafter/scarlet_biplane')
 
 	event.recipes.create.mechanical_crafting('immersive_aircraft:bamboo_hopper', [
 		'  A   A  ',
@@ -990,7 +415,7 @@ function registerImmersiveAircraftRecipes(event) {
 		' BHBGBHB ',
 		'  B   B  '
 	], {
-		A: 'tfg:stainless_steel_plated_airplane_propeller',
+		A: 'gtceu:stainless_steel_rotor',
 		B: 'immersive_aircraft:hull',
 		C: 'immersive_aircraft:nether_engine',
 		D: 'gtceu:long_aluminium_rod',
@@ -1000,53 +425,47 @@ function registerImmersiveAircraftRecipes(event) {
 		H: 'gtceu:aluminium_frame'
 	}).id('tfg:immersive_aircraft/mechanical_crafter/bamboo_hopper')
 
+	if (Platform.isLoaded('man_of_many_planes')) {
+		event.recipes.create.mechanical_crafting('man_of_many_planes:economy_plane', [
+			' AABCBAA ',
+			'ADDBEBDDA',
+			' FGBHBGF ',
+			'    D    ',
+			'    D    ',
+			'   DAD   ',
+			'   DDD   ',
+			'   AAA   '
+		], {
+			A: 'immersive_aircraft:sail',
+			B: 'gtceu:blue_steel_plate',
+			C: 'gtceu:black_steel_rotor',
+			D: 'gtceu:long_treated_wood_rod',
+			E: '#create:seats',
+			F: 'gtceu:black_steel_rotor',
+			G: 'greate:rubber_belt_connector',
+			H: 'immersive_aircraft:steel_boiler'
+		}).id('tfg:man_of_many_planes/mechanical_crafter/economy_plane');
+
+		event.recipes.create.mechanical_crafting('man_of_many_planes:scarlet_biplane', [
+			'    A    ',
+			'    B    ',
+			'CCCDEDCCC',
+			' F DDD F ',
+			' CCDGDCC ',
+			'    H    ',
+			'   CHC   ',
+			'    C    '
+		], {
+			A: 'gtceu:stainless_steel_rotor',
+			B: 'immersive_aircraft:nether_engine',
+			C: 'immersive_aircraft:hull',
+			D: 'gtceu:red_steel_plate',
+			E: 'immersive_aircraft:biplane',
+			F: 'gtceu:black_steel_frame',
+			G: '#create:seats',
+			H: 'tfc:metal/ingot/red_steel'
+		}).id('tfg:man_of_many_planes/mechanical_crafter/scarlet_biplane')
+	}
+
 	//#endregion
-
-	// Custom stuff
-
-	//Scaffolding Frame
-	event.shaped('tfg:scaffolding_frame',
-		[
-			' A ',
-			'ABA',
-			' A '
-		],
-		{
-			A: '#forge:rods/wood',
-			B: '#forge:cloth'
-		}).id('tfg:shaped/scaffolding_frame');
-
-	//Airship Hull
-	event.shaped('tfg:airship_hull', [
-		'A B',
-		'C C',
-		'CCC'
-	], {
-		A: '#forge:tools/screwdrivers',
-		B: '#forge:tools/hammers',
-		C: 'immersive_aircraft:hull'
-	}).id('tfg:shaped/airship_hull');
-	event.recipes.gtceu.assembler('tfg:assembler/airship_hull')
-		.itemInputs('5x immersive_aircraft:hull')
-		.itemOutputs('tfg:airship_hull')
-		.duration(40)
-		.circuit(1)
-		.EUt(GTValues.VA[GTValues.ULV]);
-
-	//Airship Balloon
-	event.shaped('tfg:airship_balloon', [
-		'ABA',
-		'BAB',
-		'ABA'
-	], {
-		A: '#forge:string',
-		B: 'immersive_aircraft:sail'
-	}).id('tfg:shaped/airship_balloon')
-
-	event.recipes.gtceu.assembler('tfg:assembler/airship_balloon')
-		.itemInputs('4x immersive_aircraft:sail', '4x #forge:string')
-		.itemOutputs('tfg:airship_balloon')
-		.duration(40)
-		.circuit(1)
-		.EUt(GTValues.VA[GTValues.ULV])
 }

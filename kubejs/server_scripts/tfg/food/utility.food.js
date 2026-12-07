@@ -116,6 +116,123 @@ global.cookingRecipe = (event, id, input, out, fluid, isFirmaDynamic) => {
 };
 
 //#endregion
+//#region Proxys
+
+/**
+ * Proxy for generating Copper Pot and Ceramic Pot recipes at the same time.
+ * 
+ * Example:
+ * ```js
+ * global.TFGPotRecipes(event, 'sugar_water')
+ * 	.itemInputs('#tfc:sweetener')
+ * 	.fluidInputs('#tfg:clean_water 2000')
+ * 	.fluidOutputs('firmalife:sugar_water 2000')
+ * 	.tool('firmalife:spoon')
+ * 	.duration(200)
+ * 	.temperature(300);
+ * ```
+ *
+ * @param {*} event 
+ * @param {String} id String for the recipe ID. Omit the namespace.
+ */
+global.TFGPotRecipes = function(event, id) {
+	let a = event.recipes.tfg.ceramic_pot().id(`tfg:ceramic_pot/${global.linuxUnfucker(id)}`);
+	let b = event.recipes.tfg.copper_pot().id(`tfg:copper_pot/${global.linuxUnfucker(id)}`);
+	return {
+		itemInputs: function(v) { a.itemInputs(v); b.itemInputs(v); return this; },
+		itemOutputs: function(v) { a.itemOutputs(v); b.itemOutputs(v); return this; },
+		fluidInputs: function(v) { a.fluidInputs(v); b.fluidInputs(v); return this; },
+		fluidOutputs: function(v) { a.fluidOutputs(v); b.fluidOutputs(v); return this; },
+		catalyst: function(v) { a.catalyst(v); b.catalyst(v); return this; },
+		tool: function(v) { a.tool(v); b.tool(v); return this; },
+		duration: function(v) { a.duration(v); b.duration(v); return this; },
+		temperature: function(v) { a.temperature(v); b.temperature(v); return this; }
+	};
+};
+
+/**
+ * Proxy for generating Mixing Bowl recipes with both a spoon and a mixer attachment at the same time.
+ *
+ * Example:
+ * ```js
+ * global.TFGMixingBowlRecipes(event, 'sugar_water', 4)
+ * 	.itemInputs('#tfc:sweetener')
+ * 	.fluidInputs('#tfg:clean_water 2000')
+ * 	.fluidOutputs('firmalife:sugar_water 2000')
+ * 	.temperature(300)
+ * 	.duration(200);
+ * ```
+ *
+ * @param {Internal.RecipesEventJS} event
+ * @param {String} id String for the recipe ID. Omit the namespace.
+ * @param {Number|null} circuit Circuit number for the mixer attachment, can be null, defaults to null.
+ */
+global.TFGMixingBowlRecipes = function(event, id, circuit) {
+	let mixerCircuit = circuit != null ? circuit : null;
+
+	let spoonRecipe = event.recipes.tfg.mixing_bowl()
+		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/spoon`)
+		.tool('firmalife:spoon');
+
+	let mixerRecipe = event.recipes.tfg.mixing_bowl()
+		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/mixer`)
+		.attachment('mixer', x => {
+			if (mixerCircuit != null) {
+				x.circuit(circuit);
+			}
+		});
+
+	return {
+		itemInputs: function() {
+			spoonRecipe.itemInputs.apply(spoonRecipe, arguments);
+			mixerRecipe.itemInputs.apply(mixerRecipe, arguments);
+			return this;
+		},
+		itemOutputs: function() {
+			spoonRecipe.itemOutputs.apply(spoonRecipe, arguments);
+			mixerRecipe.itemOutputs.apply(mixerRecipe, arguments);
+			return this;
+		},
+		fluidInputs: function() {
+			if (arguments[0] != null) {
+				spoonRecipe.fluidInputs.apply(spoonRecipe, arguments);
+				mixerRecipe.fluidInputs.apply(mixerRecipe, arguments);
+			}
+			return this;
+		},
+		fluidOutputs: function() {
+			if (arguments[0] != null) {
+				spoonRecipe.fluidOutputs.apply(spoonRecipe, arguments);
+				mixerRecipe.fluidOutputs.apply(mixerRecipe, arguments);
+			}
+			return this;
+		},
+		itemOutputProvider: function(v) {
+			if (v != null) {
+				spoonRecipe.itemOutputProvider(v);
+				mixerRecipe.itemOutputProvider(v);
+			}
+			return this;
+		},
+		duration: function(v) {
+			spoonRecipe.duration(v);
+			mixerRecipe.duration(v);
+			return this;
+		},
+		temperature: function(v) {
+			spoonRecipe.temperature(v);
+			mixerRecipe.temperature(v);
+			return this;
+		},
+		catalyst: function(v) {
+			spoonRecipe.catalyst(v);
+			mixerRecipe.catalyst(v);
+			return this;
+		}
+	};
+};
+
+//#endregion
 //#region Jam Generator
 
 /**
@@ -126,65 +243,34 @@ global.cookingRecipe = (event, id, input, out, fluid, isFirmaDynamic) => {
  * @param {Item} jar The item ID of the sealed jar.
  * @param {Item} unsealedJar The item ID of the unsealed jar.
  */
-global.generateJamProcessorRecipes = function(event, fruitId, fruitName, jar, unsealedJar) {
+global.generateJamRecipes = function(event, fruitId, fruitName, jar, unsealedJar) {
 	if (!fruitId || !fruitName || !jar || !unsealedJar) {
-		throw new Error(`Missing parameters for generateJamProcessorRecipes: fruitId=${fruitId}, fruitName=${fruitName}, jar=${jar}, unsealedJar=${unsealedJar}`);
+		throw new Error(`Missing parameters for generateJamProcessorAndCopperPotRecipes: fruitId=${fruitId}, fruitName=${fruitName}, jar=${jar}, unsealedJar=${unsealedJar}`);
 	}
 
 	global.processorRecipe(event, `jam/${fruitName}`, 100, 8, {
 		circuit: 15,
-		itemInputs: [`4x ${fruitId}`, "#tfc:sweetener", "4x #tfc:empty_jar_with_lid"],
-		fluidInputs: ['#tfg:clean_water 100'],
-		itemOutputs: [`4x ${jar}`],
-		itemOutputProvider: TFC.isp.of(`4x ${jar}`).copyFood()
+		itemInputs: [fruitId, '#tfc:empty_jar_with_lid'],
+		fluidInputs: ['firmalife:sugar_water 500'],
+		itemOutputs: [jar],
+		itemOutputProvider: TFC.isp.of(jar).resetFood()
 	});
 
 	global.processorRecipe(event, `jam/${fruitName}_unsealed`, 100, 8, {
 		circuit: 16,
-		itemInputs: [`4x ${fruitId}`, "#tfc:sweetener", "4x tfc:empty_jar"],
-		fluidInputs: ['#tfg:clean_water 100'],
-		itemOutputs: [`4x ${unsealedJar}`],
-		itemOutputProvider: TFC.isp.of(`4x ${unsealedJar}`).copyFood()
+		itemInputs: [fruitId, 'tfc:empty_jar'],
+		fluidInputs: ['firmalife:sugar_water 500'],
+		itemOutputs: [unsealedJar],
+		itemOutputProvider: TFC.isp.of(unsealedJar).resetFood()
 	});
-};
 
-/**
- * Function to generate jam pot and vat recipes.
- * @param {*} event 
- * @param {Item} fruitId The item ID of the fruit.
- * @param {string} fruitName The name of the fruit.
- * @param {Item} jar The item ID of the sealed jar.
- * @param {ResourceTexture_} texture The texture to use for the pot fluid.
- */
-global.generateJamPotAndVatRecipes = function(event, fruitId, fruitName, jar, texture) {
-	if (!fruitId || !fruitName || !jar || !texture) {
-		throw new Error(`Missing parameters for generateJamPotAndVatRecipes: fruitId=${fruitId}, fruitName=${fruitName}, jar=${jar}, texture=${texture}`);
-	}
-
-	for (let i = 2; i <= 4; i++) {
-		let ingredients = [];
-		for (let j = 0; j < i; j++) {
-			ingredients.push(TFC.ingredient.notRotten(fruitId));
-		}
-		ingredients.push('#tfc:sweetener');
-
-		event.recipes.tfc.pot_jam(
-			`${i}x ${jar}`,
-			ingredients,
-			TFC.fluidStackIngredient('#tfg:clean_water', 100),
-			500,
-			200,
-			texture
-		).id(`tfg:pot/jam/${fruitName}_x${i}`)
-	}
-
-	event.recipes.firmalife.vat()
-		.inputFluid(TFC.fluidStackIngredient('firmalife:sugar_water', 500))
-		.inputItem(TFC.ingredient.notRotten(fruitId))
-		.length(100)
-		.temperature(200)
-		.jar(jar)
-		.id(`tfg:vat/jam/${fruitName}`);
+	global.TFGPotRecipes(event, `jam/${fruitName}`)
+		.itemInputs(fruitId)
+		.fluidInputs('firmalife:sugar_water 500')
+		.itemOutputs(TFC.isp.of(jar).resetFood())
+		.catalyst('#tfc:empty_jar_with_lid', 1)
+		.duration(100)
+		.temperature(200);
 };
 
 /**
@@ -223,8 +309,7 @@ global.generateAllJamRecipes = function(event, fruitId, fruitName, jar, unsealed
 	}
 
 	global.generateJamUnsealingRecipe(event, jar, unsealedJar, fruitName);
-	global.generateJamPotAndVatRecipes(event, fruitId, fruitName, jar, texture);
-	global.generateJamProcessorRecipes(event, fruitId, fruitName, jar, unsealedJar);
+	global.generateJamRecipes(event, fruitId, fruitName, jar, unsealedJar);
 };
 
 //#endregion
@@ -239,15 +324,17 @@ global.generateAllJamRecipes = function(event, fruitId, fruitName, jar, unsealed
  * @param {Item} inputItem The item ID of the food item to be boiled.
  * @param {Item} outputItem The item ID of the resulting boiled food item.
  * @param {Boolean|null} genPotRecipe Whether to generate pot recipes. Defaults to `true`.
- * @param {Boolean|null} genVatRecipe Whether to also generate a vat recipe to match. Defaults to `true`.
+ * @param {Boolean|null} genCopperPotRecipe Whether to also generate a copper pot recipe to match. Defaults to `true`.
  * @param {Boolean|null} genOvenRecipe Whether to also generate a food oven recipe to match. Defaults to `true`. Defaults to `true`.
  * @param {Number|null|undefined} circuit Optional circuit value for the oven recipe.
  * @param {Boolean|null} copyDynamic Optional override for ISP results to use `.firmaLifeCopyDynamicFood()` instead of `.copyFood()`
+ * @param {Number} temperature Sets the temperature for pot recipes. Defaults to 200.
  */
-global.generateFluidBoilingFoodRecipes = function(event, inputFluid, fluidQty, inputItem, outputItem, genPotRecipe, genVatRecipe, genOvenRecipe, circuit, copyDynamic) {
+global.generateFluidBoilingFoodRecipes = function(event, inputFluid, fluidQty, inputItem, outputItem, genPotRecipe, genCopperPotRecipe, genOvenRecipe, circuit, copyDynamic, temperature) {
 	genPotRecipe = genPotRecipe !== false;
-	genVatRecipe = genVatRecipe !== false;
+	genCopperPotRecipe = genCopperPotRecipe !== false;
 	genOvenRecipe = genOvenRecipe !== false;
+	let recipeTemp = temperature ? temperature : 200;
 	
 	if (!inputFluid || !fluidQty || !inputItem || !outputItem) {
 		throw new Error(`Missing parameters for generateFluidBoilingFoodRecipes: inputFluid=${inputFluid}, FluidQty=${fluidQty}, inputItem=${inputItem}, outputItem=${outputItem}`);
@@ -255,30 +342,28 @@ global.generateFluidBoilingFoodRecipes = function(event, inputFluid, fluidQty, i
 
 	const unfuckedInput = global.linuxUnfucker(inputItem);
 	const unfuckedOutput = global.linuxUnfucker(outputItem);
+	let ispOut = (copyDynamic) ? TFC.isp.of(outputItem).firmaLifeCopyDynamicFood() : TFC.isp.of(outputItem).copyFood();
 	
 	if (genPotRecipe) {
-		for (let i = 1; i <= 5; i++) {
-			event.recipes.tfc.pot(
-				Array(i).fill(TFC.ingredient.notRotten(inputItem)),
-				TFC.fluidStackIngredient(inputFluid, fluidQty * i),
-				500,
-				200
-				)
-				.itemOutput((copyDynamic) ? TFC.isp.of(`${i}x ${outputItem}`).firmaLifeCopyDynamicFood() : TFC.isp.of(`${i}x ${outputItem}`).copyFood()
-			).id(`tfg:pot/${unfuckedInput}_boiled_into_${unfuckedOutput}_${i}`);
-		}
+
+		event.recipes.tfg.ceramic_pot()
+			.itemInputs(inputItem)
+			.fluidInputs(`${inputFluid} ${fluidQty}`)
+			.itemOutputs(ispOut)
+			.duration(100)
+			.temperature(recipeTemp)
+			.id(`tfg:ceramic_pot/${unfuckedInput}_boiled_into_${unfuckedOutput}`);
 	}
 
-	let ispOut = (copyDynamic) ? TFC.isp.of(outputItem).firmaLifeCopyDynamicFood() : TFC.isp.of(outputItem).copyFood();
-
-	if (genVatRecipe) {
-		event.recipes.firmalife.vat()
-			.inputFluid(TFC.fluidStackIngredient(inputFluid, fluidQty))
-			.inputItem(TFC.ingredient.notRotten(inputItem))
-			.outputItem(ispOut)
-			.length(100)
-			.temperature(200)
-			.id(`tfg:vat/${unfuckedInput}_boiled_into_${unfuckedOutput}`);
+	if (genCopperPotRecipe) {
+		
+		event.recipes.tfg.copper_pot()
+			.itemInputs(inputItem)
+			.fluidInputs(`${inputFluid} ${fluidQty}`)
+			.itemOutputs(ispOut)
+			.duration(100)
+			.temperature(recipeTemp)
+			.id(`tfg:copper_pot/${unfuckedInput}_boiled_into_${unfuckedOutput}`);
 	}
 
 	if (genOvenRecipe) {
@@ -299,17 +384,18 @@ global.generateFluidBoilingFoodRecipes = function(event, inputFluid, fluidQty, i
  * @param {*} event 
  * @param {Item} inputItem The item ID of the food item to be boiled.
  * @param {Item} outputItem The item ID of the resulting boiled food item.
- * @param {Boolean|null} genVatRecipe Whether to also generate a vat recipe to match.
- * @param {Boolean|null} genVatRecipe Whether to also generate a vat recipe to match.
+ * @param {Boolean|null} genPotRecipe Whether to also generate a vat recipe to match.
+ * @param {Boolean|null} genCopperPotRecipe Whether to also generate a vat recipe to match.
  * @param {Boolean|null} genOvenRecipe Whether to also generate a food oven recipe to match.
  * @param {Number|null} circuit The circuit value for the food oven recipe.
  * @param {Boolean|null} copyDynamic Optional override for ISP results to use `.firmaLifeCopyDynamicFood()` instead of `.copyFood()`
+ * @param {Number} temperature Sets the temperature for pot recipes. Defaults to 200.
  */
-global.generateWaterBoilingFoodRecipes = function(event, inputItem, outputItem, genPotRecipe, genVatRecipe, genOvenRecipe, circuit, copyDynamic) {
+global.generateWaterBoilingFoodRecipes = function(event, inputItem, outputItem, genPotRecipe, genCopperPotRecipe, genOvenRecipe, circuit, copyDynamic, temperature) {
 	if (!inputItem || !outputItem) {
 		throw new Error(`Missing parameters for generateWaterBoilingFoodRecipes: inputItem=${inputItem}, outputItem=${outputItem}`);
 	};
-	global.generateFluidBoilingFoodRecipes(event, '#tfg:clean_water', 100, inputItem, outputItem, genPotRecipe, genVatRecipe, genOvenRecipe, circuit);
+	global.generateFluidBoilingFoodRecipes(event, '#tfg:clean_water', 100, inputItem, outputItem, genPotRecipe, genCopperPotRecipe, genOvenRecipe, circuit, copyDynamic, temperature);
 };
 
 /**
@@ -319,16 +405,18 @@ global.generateWaterBoilingFoodRecipes = function(event, inputItem, outputItem, 
  * @param {Item} inputItem The item ID of the food item to be boiled.
  * @param {Item} outputItem The item ID of the resulting boiled food item.
  * @param {Boolean|null} genPotRecipe Whether to also generate a pot recipe to match.
- * @param {Boolean|null} genVatRecipe Whether to also generate a vat recipe to match.
+ * @param {Boolean|null} genCopperPotRecipe Whether to also generate a vat recipe to match.
  * @param {Boolean|null} genOvenRecipe Whether to also generate a food oven recipe to match.
  * @param {Number|null} circuit The circuit value for the food oven recipe.
  * @param {Boolean|null} copyDynamic Optional override for ISP results to use `.firmaLifeCopyDynamicFood()` instead of `.copyFood()`
+ * @param {Number} temperature Sets the temperature for pot recipes. Defaults to 400.
  */
-global.generateOilBoilingFoodRecipes = function(event, inputItem, outputItem, genPotRecipe, genVatRecipe, genOvenRecipe, circuit, copyDynamic) {
+global.generateOilBoilingFoodRecipes = function(event, inputItem, outputItem, genPotRecipe, genCopperPotRecipe, genOvenRecipe, circuit, copyDynamic, temperature) {
 	if (!inputItem || !outputItem) {
 		throw new Error(`Missing parameters for generateOilBoilingFoodRecipes: inputItem=${inputItem}, outputItem=${outputItem}`);
 	};
-	global.generateFluidBoilingFoodRecipes(event, '#firmalife:oils', 100, inputItem, outputItem, genPotRecipe, genVatRecipe, genOvenRecipe, circuit);
+	let fryTemp = temperature ? temperature : 400;
+	global.generateFluidBoilingFoodRecipes(event, '#firmalife:oils', 100, inputItem, outputItem, genPotRecipe, genCopperPotRecipe, genOvenRecipe, circuit, copyDynamic, fryTemp);
 };
 
 //#endregion
@@ -643,50 +731,47 @@ global.toFluidStack = function(fluid) {
  * Function for generating mixing bowl, advanced shapeless, and food processor recipes at once.
  * @param {*} event 
  * @param {Internal.Ingredient[]|null} inputItems Array of ingredients < 6. Ex. `['2x #tfg:martian_eggs', '2x betterend:cave_pumpkin_chunks', 'betterend:amber_root_product']`.
- * @param {Internal.Fluid|null} inputFluid Input fluid string. Ex. `'minecraft:water 1000'`. Can be an array if mixing bowl recipe isnt used.
+ * @param {Internal.Fluid|null} inputFluids Array of input fluid strings. Ex. `'minecraft:water 1000'`.
  * @param {Internal.Fluid|null} outputFluid Output fluid string. Ex. `'minecraft:water 1000'`.
- * @param {Internal.Item|null} outputItem Output item with count < 6. Ex. `'5x betterend:cave_pumpkin_pie_dough'`.
+ * @param {Internal.Item|null} outputItems Output item with count < 6. Ex. `'5x betterend:cave_pumpkin_pie_dough'`.
  * @param {Boolean|null} genShapelessRecipe Wether to generate an advanced shapeless recipe. Defaults to false. Will ignore fluid output since its not compatible.
- * @param {Boolean|null} genMixingBowlRecipe Wether to generate a firmalife mixing bowl recipe. Defaults to true.
+ * @param {Boolean|null} genMixingBowlRecipe Wether to generate a tfg mixing bowl recipe. Defaults to true.
  * @param {Boolean|null} genProcessorRecipe Wether to generate a food processor recipe. Defaults to true.
  * @param {Number|null} circuit Optional field for setting a food processor circuit number.
- * @param {Internal.ItemStackProvider|null} outputProvider Optional override for a custom output provider. Defaults to `TFC.isp.of(outputItem).copyOldestFood()` or `resetFood` if mixing bowl is used. Note that mixing bowls do not support output providers.
+ * @param {Internal.ItemStackProvider|null} outputProvider Optional override for a custom output provider. Defaults to `TFC.isp.of(outputItem[0]).copyOldestFood()`.
  * @param {String|null} idOverride Optional override to set a custom id. Defaults to outputItem, or outputFluid if outputItem isnt set.
  */
-global.generateMixingFoodRecipes = function(event, inputItems, inputFluid, outputFluid, outputItem, genShapelessRecipe, genMixingBowlRecipe, genProcessorRecipe, circuit, outputProvider, idOverride) {
+global.generateMixingFoodRecipes = function(event, inputItems, inputFluids, outputFluid, outputItems, genShapelessRecipe, genMixingBowlRecipe, genProcessorRecipe, circuit, outputProvider, idOverride) {
 	genShapelessRecipe = genShapelessRecipe === true;
 	genProcessorRecipe = genProcessorRecipe !== false;
 	genMixingBowlRecipe = genMixingBowlRecipe !== false;
 
 	// Normalize items to TFC ingredients.
 	if (typeof inputItems === 'string') inputItems = [inputItems];
-	const formattedInputItems = global.ingredientStackInputParser(inputItems);
+	if (typeof outputItems === 'string') outputItems = [outputItems];
+	const formattedInputItems = inputItems ? global.ingredientStackInputParser(inputItems) : [];
 	// Normalize fluids to TFC ingredients.
-	const fluidArray = (typeof inputFluid === 'string') ? [inputFluid] : inputFluid;
+	const fluidArray = (typeof inputFluids === 'string') ? [inputFluids] : inputFluids;
 	const formattedFluidItems = fluidArray ? global.fluidIngredientInputParser(fluidArray) : [];
 	
 	// Format outputs just for error handling.
-	const formattedOutputItems = outputItem && global.ingredientStackInputParser(outputItem);
+	const formattedOutputItems = outputItems && global.ingredientStackInputParser(outputItems);
 
 	let id;
 	if (idOverride) {
 		id = global.linuxUnfucker(idOverride);
 	} else {
-		id = outputItem ? global.linuxUnfucker(outputItem) : global.linuxUnfucker(outputFluid);
+		id = outputItems ? global.linuxUnfucker(outputItems) : global.linuxUnfucker(outputFluid);
 	};
 
 	if (genShapelessRecipe) {
 		let outputItemData;
 		
-		if (outputItem) {
-			if (genMixingBowlRecipe) {
-				outputItemData = TFC.isp.of(outputItem).resetFood()
+		if (outputItems) {
+			if (outputProvider) {
+				outputItemData = outputProvider
 			} else {
-				if (outputProvider) {
-					outputItemData = outputProvider
-				} else {
-					outputItemData = TFC.isp.of(outputItem).copyOldestFood()
-				}
+				outputItemData = TFC.isp.of(outputItems[0]).copyOldestFood()
 			}
 		} else {
 			throw new Error(`No output item for generateMixingFoodRecipes recipe ID: 'tfg:shapeless/${id}'`);
@@ -710,19 +795,15 @@ global.generateMixingFoodRecipes = function(event, inputItems, inputFluid, outpu
 
 		if (circuit != null) processorData.circuit = circuit;
 		if (inputItems) processorData.itemInputs = inputItems;
-		if (inputFluid) processorData.fluidInputs = typeof inputFluid === 'string' ? [inputFluid] : inputFluid;
+		if (inputFluids) processorData.fluidInputs = typeof inputFluids === 'string' ? [inputFluids] : inputFluids;
 		
-		if (outputItem) {
-			processorData.itemOutputs = [outputItem];
+		if (outputItems) {
+			processorData.itemOutputs = outputItems;
 			
-			if (genMixingBowlRecipe) {
-				processorData.itemOutputProvider = TFC.isp.of(outputItem).resetFood()
+			if (outputProvider) {
+				processorData.itemOutputProvider = outputProvider
 			} else {
-				if (outputProvider) {
-					processorData.itemOutputProvider = outputProvider
-				} else {
-				processorData.itemOutputProvider = TFC.isp.of(outputItem).copyOldestFood();
-				}
+				processorData.itemOutputProvider = TFC.isp.of(outputItems[0]).copyOldestFood();
 			}
 		}
 		if (outputFluid) {
@@ -733,18 +814,47 @@ global.generateMixingFoodRecipes = function(event, inputItems, inputFluid, outpu
 	}
 
 	if (genMixingBowlRecipe) {
-		let recipe = event.recipes.firmalife.mixing_bowl();
+		let bowlInputItems = typeof inputItems === 'string' ? [inputItems] : (inputItems || []);
+		let bowlOutputItems = typeof outputItems === 'string' ? [outputItems] : (outputItems || []);
+		let bowlInputFluids = typeof inputFluids === 'string' ? [inputFluids] : (inputFluids || []);
+		let bowlOutputFluids = typeof outputFluid === 'string' ? [outputFluid] : (outputFluid || []);
 
-		if (formattedInputItems.length > 5) throw new Error(`Too many input items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}'`)
-		if (formattedOutputItems && formattedOutputItems.length > 5) throw new Error(`Too many output items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}'`)
+		for (const spoon of [true, false]) {
+			let spoonSuffix = spoon ? 'spoon' : 'mixer';
 
-		if (formattedInputItems.length > 0) recipe.itemIngredients(formattedInputItems);
-		if (inputFluid) recipe.fluidIngredient(global.toFluidStackIngredient(typeof inputFluid === 'string' ? inputFluid : inputFluid[0]));
-		
-		if (outputItem) recipe.outputItem(outputItem);
-		if (outputFluid) recipe.outputFluid(global.toFluidStack(typeof outputFluid === 'string' ? outputFluid : outputFluid[0]));
-		
-		recipe.id(`tfg:mixing_bowl/${id}`);
+			let recipe = event.recipes.tfg.mixing_bowl().duration(200);
+			let outputItemsData;
+
+			if (bowlInputItems.length > 3) throw new Error(`Too many input items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+			if (bowlOutputItems.length > 3) throw new Error(`Too many output items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+			if (bowlInputFluids.length > 2) throw new Error(`Too many input fluids for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+			if (bowlOutputFluids.length > 2) throw new Error(`Too many output fluids for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+
+			if (bowlInputItems.length > 0) recipe.itemInputs(bowlInputItems);
+			if (bowlInputFluids.length > 0) recipe.fluidInputs(bowlInputFluids);
+			if (bowlOutputFluids.length > 0) recipe.fluidOutputs(bowlOutputFluids);
+			if (bowlOutputItems.length > 0) {
+				if (outputProvider) {
+					outputItemsData = outputProvider;
+				} else {
+					outputItemsData = TFC.isp.of(bowlOutputItems[0]).copyOldestFood();
+				}
+				recipe.itemOutputs(outputItemsData);
+			} 
+
+			let circuitNum = circuit ? circuit : 0;
+			if (spoon) {
+				recipe.tool('firmalife:spoon');
+			} else {
+				recipe.attachment('mixer', x => {
+					if (circuit !== null && circuit !== undefined) {
+						x.circuit(circuit);
+					}
+				});
+			}
+
+			recipe.id(`tfg:mixing_bowl/${id}/${spoonSuffix}`);
+		};
 	}
 };
 
@@ -756,9 +866,10 @@ global.generateMixingFoodRecipes = function(event, inputItems, inputFluid, outpu
  * Requires an input item and input fluid.
  * @param {*} event 
  * @param {Internal.Ingredient[]} inputItems Array of ingredients < 6. Ex. `['2x #tfg:martian_eggs', '2x betterend:cave_pumpkin_chunks', 'betterend:amber_root_product']`.
- * @param {Internal.Fluid|Internal.Fluid[]} inputFluid Input fluid string. Ex. `'minecraft:water 1000'`. Can be array if pot recipe isnt used.
- * @param {Internal.Fluid|Internal.Fluid[]|null} outputFluid Output fluid string. Ex. `'minecraft:water 1000'`. Can be array if pot recipe isnt used.
- * @param {Internal.Item|null} outputItem Output item with count < 6. Ex. `'5x betterend:cave_pumpkin_pie_dough'`.
+ * @param {Internal.Ingredient[]} catalyst Ex. '#tfc:bowls'. Can be null.
+ * @param {Internal.Fluid|Internal.Fluid[]} inputFluids Input fluid string. Ex. `'minecraft:water 1000'`. Can be array if pot recipe isnt used.
+ * @param {Internal.Fluid|Internal.Fluid[]|null} outputFluids Output fluid string. Ex. `'minecraft:water 1000'`. Can be array if pot recipe isnt used.
+ * @param {Internal.Item|null} outputItems Output item with count < 6. Ex. `'5x betterend:cave_pumpkin_pie_dough'`.
  * @param {Boolean|null} genPotRecipe Wether to generate a pot recipe. Defaults to true.
  * @param {Boolean|null} genProcessorRecipe Wether to generate a food processor recipe. Defaults to true.
  * @param {Internal.ItemStackProvider|null} outputProvider Optional override for a custom output provider. Defaults to `TFC.isp.of(outputItem).copyOldestFood()`.
@@ -768,64 +879,76 @@ global.generateMixingFoodRecipes = function(event, inputItems, inputFluid, outpu
  * @param {Number|null} tier Optional field for setting processor tier voltage. `GTValues.VA[GTValues.LV]`.
  * @param {String|null} idOverride Optional override to set a custom id. Defaults to outputItem, or outputFluid if outputItem isnt set.
  */
-global.generateMealFoodRecipes = function(event, inputItems, inputFluid, outputFluid, outputItem, genPotRecipe, genProcessorRecipe, outputProvider, circuit, duration, temp, tier, idOverride) {
+global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFluids, outputFluids, outputItems, genPotRecipe, genProcessorRecipe, outputProvider, circuit, duration, temp, tier, idOverride) {
 	genPotRecipe = genPotRecipe !== false;
 	genProcessorRecipe = genProcessorRecipe !== false;
 	let recipeDuration = duration ? duration : 200;
+	let recipeTemp = temp ? temp : 200;
 
-	// Normalize items to TFC ingredients.
 	if (typeof inputItems === 'string') inputItems = [inputItems];
-	const formattedInputItems = global.ingredientStackInputParser(inputItems);
 
 	let id;
 	if (idOverride) {
 		id = global.linuxUnfucker(idOverride);
 	} else {
-		id = outputItem ? global.linuxUnfucker(outputItem) : global.linuxUnfucker(outputFluid);
+		id = outputItems ? global.linuxUnfucker(outputItems) : global.linuxUnfucker(outputFluids);
 	};
 
-	if (genProcessorRecipe) {
+		if (genProcessorRecipe) {
 		let processorData = {};
 		let processorTier = tier ? tier : GTValues.VA[GTValues.LV];
 
 		if (circuit != null) processorData.circuit = circuit;
-		if (inputItems) processorData.itemInputs = inputItems;
-		if (inputFluid) processorData.fluidInputs = typeof inputFluid === 'string' ? [inputFluid] : inputFluid;
 		
-		if (outputItem) {
-			processorData.itemOutputs = [outputItem];
+		let combinedInputs = inputItems ? (Array.isArray(inputItems) ? inputItems.slice() : [inputItems]) : [];
+		if (catalyst) {
+			combinedInputs = combinedInputs.concat(catalyst);
+		}
+		if (combinedInputs.length > 0) processorData.itemInputs = combinedInputs;
+
+		if (inputFluids) processorData.fluidInputs = typeof inputFluids === 'string' ? [inputFluids] : inputFluids;
+		
+		if (outputItems) {
+			processorData.itemOutputs = [outputItems];
 			if (outputProvider) {
 				processorData.itemOutputProvider = outputProvider
 			} else {
-			processorData.itemOutputProvider = TFC.isp.of(outputItem).copyOldestFood();
+			processorData.itemOutputProvider = TFC.isp.of(outputItems).copyOldestFood();
 			}
 		}
-		if (outputFluid) {
-			processorData.fluidOutputs = typeof outputFluid === 'string' ? [outputFluid] : outputFluid;
+		if (outputFluids) {
+			processorData.fluidOutputs = typeof outputFluids === 'string' ? [outputFluids] : outputFluids;
 		}
 
 		global.processorRecipe(event, id, recipeDuration, processorTier, processorData);
 	}
 
 	if (genPotRecipe) {
-		if (formattedInputItems.length > 5) throw new Error(`Too many input items for generateMealFoodRecipes recipe ID: 'tfg:pot/${id}'`)
+		let potInputItems = typeof inputItems === 'string' ? [inputItems] : (inputItems || []);
+		let potOutputItems = typeof outputItems === 'string' ? [outputItems] : (outputItems || []);
+		let potInputFluids = typeof inputFluids === 'string' ? [inputFluids] : (inputFluids || []);
+		let potOutputFluids = typeof outputFluids === 'string' ? [outputFluids] : (outputFluids || []);
 
-		let potTemp = temp ? temp : 200;
-		let potInputFluid = global.toFluidStackIngredient(typeof inputFluid === 'string' ? inputFluid : inputFluid[0])
-		let recipe = event.recipes.tfc.pot(formattedInputItems, potInputFluid, recipeDuration, potTemp);
+		let recipe = global.TFGPotRecipes(event, id).duration(recipeDuration).temperature(recipeTemp);
+		let outputItemsData;
 
-		if (outputItem) {
+		if (potInputItems.length > 6) throw new Error(`Too many input items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+		if (potOutputItems.length > 2) throw new Error(`Too many output items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+		if (potInputFluids.length > 2) throw new Error(`Too many input fluids for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+		if (potOutputFluids.length > 2) throw new Error(`Too many output fluids for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
+
+		if (potInputItems.length > 0) recipe.itemInputs(potInputItems);
+		if (potInputFluids.length > 0) recipe.fluidInputs(potInputFluids);
+		if (potOutputFluids.length > 0) recipe.fluidOutputs(potOutputFluids);
+		if (catalyst > 0) recipe.catalyst(catalyst);
+		if (potOutputItems.length > 0) {
 			if (outputProvider) {
-				recipe.itemOutput = outputProvider
+				outputItemsData = outputProvider;
 			} else {
-			recipe.itemOutput = TFC.isp.of(outputItem).copyOldestFood();
+				outputItemsData = TFC.isp.of(potOutputItems[0]).copyOldestFood();
 			}
+			recipe.itemOutputs(outputItemsData);
 		}
-		if (outputFluid) recipe.fluidOutput(
-			global.toFluidStack(typeof outputFluid === 'string' ? outputFluid : outputFluid[0])
-		);
-		
-		recipe.id(`tfg:pot/${id}`);
 		
 	}
 };

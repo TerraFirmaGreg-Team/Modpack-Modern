@@ -114,28 +114,33 @@ const registerAdAstraRecipes = (event) => {
 
 	//#region Rover
 
-	event.recipes.gtceu.shaped('ad_astra:wheel', [
-		' A ',
-		'ABA',
-		' A '
-	], {
-		A: '#forge:plates/polyphenylene_sulfide',
-		B: '#forge:rings/stainless_steel',
-	}).addMaterialInfo().id('tfg:ad_astra_wheel')
-
-	event.recipes.gtceu.assembler('tfg:tier_1_rover')
+	event.recipes.gtceu.automotive_workshop('tfg:rover_soldering_alloy')
 		.itemInputs(
 			'gtceu:mv_sensor',
-			'ad_astra:radio',
+			'#tfg:radios',
 			'ad_astra:gas_tank',
-			'4x ad_astra:wheel',
-			'2x gtceu:hv_electric_motor',
+			'4x mts:mtsofficialpack.wheellarge',
+			'4x gtceu:hv_electric_motor',
 			'4x #forge:plates/stainless_steel',
 			'4x #forge:frames/stainless_steel')
+		.inputFluids(Fluid.of('gtceu:polyethylene', 16 * 144), Fluid.of('gtceu:soldering_alloy', 10 * 144))
 		.itemOutputs('ad_astra:tier_1_rover')
 		.duration(400)
 		.EUt(GTValues.VA[GTValues.HV])
-		.addMaterialInfo(true)
+			
+	event.recipes.gtceu.automotive_workshop('tfg:rover_woods_metal')
+		.itemInputs(
+			'gtceu:mv_sensor',
+			'#tfg:radios',
+			'ad_astra:gas_tank',
+			'4x mts:mtsofficialpack.wheellarge',
+			'4x gtceu:hv_electric_motor',
+			'4x #forge:plates/stainless_steel',
+			'4x #forge:frames/stainless_steel')
+		.inputFluids(Fluid.of('gtceu:polyethylene', 16 * 144), Fluid.of('tfg:woods_metal', 5 * 144))
+		.itemOutputs('ad_astra:tier_1_rover')
+		.duration(400)
+		.EUt(GTValues.VA[GTValues.HV])
 
 	//#endregion
 
@@ -213,9 +218,9 @@ const registerAdAstraRecipes = (event) => {
 		'ACA',
 		'AAA'
 	], {
-		A: '#forge:rods/desh',
-		C: '#tfc:high_quality_cloth',
-	}).id('tfg:space_painting')
+		A: '#forge:rods/wooden',
+		C: '#tfg:paint_canvases',
+	}).id('tfg:shaped/space_painting')
 
 	//#endregion
 

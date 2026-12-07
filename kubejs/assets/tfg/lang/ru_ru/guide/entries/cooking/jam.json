@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.cooking.jam.name": "Создание джемов",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.index.text": "$(li)$(bold)$(l:cooking/jam#jarring_station) Станция для разлива $()$(li)$(bold)$(l:cooking/jam#shelves) Полки для банок$()$(li)$(bold)$(l:cooking/jam#jarbnets) Подставки для банок$()",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.title": "Хранения Варенья",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.text": "$(thing)Банки$() используются для длительного хранения фруктов в виде варенья. Банки начинаются с $(thing)пустых банок$(), которые можно получить с помощью $(thing)стеклодувной мастерской$(). Затем к ним добавляется $(thing)крышка для банки$(), и получается $(thing)пустая банка с крышкой$().$(br)В кастрюле вскипятите $(thing)сахар$() с 2–4 кусочками $(thing)фруктов$(). Когда все будет готово, $(item)$(k:key.use)$() с пустой банкой и крышкой, чтобы получить $(thing)герметично закрытую банку с джемом$().",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.title": "Автоматизация варенья",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.text": "Варенье можно производить в больших количествах в $(l:cooking/cooking_methods#vat)чане$() с помощью $(l:cooking/cooking_methods#jarring_station)стерилизационной станции$(). Засыпьте ингредиенты в чан, закройте его с помощью красного камня, а затем извлеките готовый продукт из стерилизационной станции.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.title": "Распаковка",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.text": "Чтобы использовать банку в рецептах, сначала откройте ее на верстаке. Крышку достать невозможно. Открытая банка хранится всего несколько дней!",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.title": "Полки для банок",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.text": "$(thing)Полки для банок$() можно крепить к прочным стенам. Их можно разместить непосредственно на стене или на уже существующем блоке с установленными банками. Верхняя часть полки для банок считается прочной поверхностью для размещения предметов, других банок или блоков.$(br)Банки можно размещать на любых прочных поверхностях с помощью $(item)$(k:key.use)$(). На блоке можно разместить четыре банки любого типа.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.title": "Подставки для банок",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.text": "Подставки — это косметический блок для хранения $(item)банок$(), $(item)свечей$() и $(item)кувшинов$(). Его можно открыть и закрыть, щёлкнув по нему пустой рукой и нажав $(item)$(k:key.sneak)$(). Если внутри есть свечи, их можно зажечь, чтобы получить немного света.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.relations.title": "Читать далее"
+}

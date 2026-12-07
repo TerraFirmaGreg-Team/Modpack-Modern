@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Акведуки",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Акведуки$() это блок, используемый для перемещения $(thing)Жидкостей$(). $(item)Деревянные вёдра$() не способны перемещать источники воды, поэтому для перемещения жидкостей на любую дистанцию по горизонтали существуют $(thing)Акведуки$(). Их можно использовать для перемещения любого типа воды: $(thing)Обычной$(), $(thing)Морской$() и $(thing)Родниковой$(). Ещё можно перемещать $(thing)Лаву$().$(br)Акведуки с обычной водой могут $(l:agriculture/growing_crops#hydration)орошать посевы$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "Чтобы использовать $(thing)Акведук$(), тебе нужно просто соединить несколько штук в одну горизонтальную структуру, один из концов которой касается $(thing)Источника$() или $(thing)Текущей$() воды. Вскоре вода начнёт течь по сети акведуков до другого конца.$(br2)$(bold)Учти:$() убрав акведуки, ты прервеёшь поток воды, $(thing)Акведуки$() не создают постоянные блоки-источники, поэтому вода исчезнет если их убрать.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Сеть акведуков",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "Сеть акведуков с водой или лавой",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Читать далее"
+}

@@ -5,6 +5,7 @@
  */
 const registerTooltips = (event) => {
 
+	registerWoodStructTooltips(event);
 	registerCropTooltips(event);
 
 	//Your IDE may say that "item" and "advanced" are never used, but they are required! So dont remove them <3
@@ -276,36 +277,6 @@ const registerTooltips = (event) => {
 	})
 
 	// Supports
-	global.TFC_WOOD_TYPES.forEach(wood => {
-		event.addAdvanced([`tfc:wood/support/${wood}`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
-	global.AFC_WOOD_TYPES.forEach(wood => {
-		event.addAdvanced([`afc:wood/support/${wood}`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
-	global.BENEATH_WOOD_TYPES.forEach(wood => {
-		event.addAdvanced([`beneath:wood/support/${wood}`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
-	global.AD_ASTRA_WOOD.forEach(wood => {
-		event.addAdvanced([`tfg:${wood.name}_support`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
-	global.WAB_WOOD.forEach(wood => {
-		event.addAdvanced([`tfg:wood/support/${wood.name}`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
-	global.TFG_NEW_WOOD_TYPES.forEach(wood => {
-		event.addAdvanced([`tfg:wood/support/${wood.name}`], (item, advanced, text) => {
-			text.add(1, Text.translate('tfg.tooltip.support.tier1'))
-		})
-	})
 	event.addAdvanced(['tfg:light_concrete_support', 'tfg:dark_concrete_support', 'tfg:rebar_support'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.support.tier2'))
 	})
@@ -453,14 +424,30 @@ const registerTooltips = (event) => {
 	event.addAdvanced(['#tfc:fired_vessels'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "3,024"))
 	})
-	event.addAdvanced(['tfg:electric_flask'], (item, advanced, text) => {
+	event.addAdvanced(['tfg:electric_flask', 'tfg:gas_burner'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "4,000"))
 	})
 	event.addAdvanced(['waterflasks:iron_flask', 'waterflasks:red_steel_flask'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "2,000"))
 	})
-	event.addAdvanced(['tfc:wooden_bucket', 'firmalife:mixing_bowl'], (item, advanced, text) => {
+	event.addAdvanced(['tfc:wooden_bucket'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "1,000"))
+	})
+	event.addAdvanced(['tfg:mixing_bowl'], (item, advanced, text) => {
+		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "3"))
+		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "8,000"))
+	})
+	event.addAdvanced(['tfg:copper_pot'], (item, advanced, text) => {
+		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "6"))
+		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "12,000"))
+	})
+	event.addAdvanced(['#tfg:baking_dishes'], (item, advanced, text) => {
+		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "6"))
+		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "1,000"))
+	})
+	event.addAdvanced(['tfg:ceramic_pot'], (item, advanced, text) => {
+		text.add(1, Text.translate("gtceu.universal.tooltip.item_storage_capacity", "6"))
+		text.add(2, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "4,000"))
 	})
 	event.addAdvanced(['waterflasks:leather_flask','tfc:silica_glass_bottle'], (item, advanced, text) => {
 		text.add(1, Text.translate("gtceu.universal.tooltip.fluid_storage_capacity", "500"))
@@ -588,7 +575,16 @@ const registerTooltips = (event) => {
     })
 
 	// Deprecated Items
-	event.addAdvanced(['vintageimprovements:lathe', 'ae2:fe_p2p_tunnel', 'gtceu:steam_large_turbine', 'gtceu:bronze_large_boiler', 'gtceu:steel_large_boiler', 'gtceu:titanium_large_boiler', 'gtceu:tungstensteel_large_boiler'], (item, advanced, text) => {
+	event.addAdvanced([
+		'vintageimprovements:lathe',
+		'ae2:fe_p2p_tunnel',
+		'gtceu:steam_large_turbine',
+		'gtceu:bronze_large_boiler', 
+		'gtceu:steel_large_boiler',
+		'gtceu:titanium_large_boiler',
+		'gtceu:tungstensteel_large_boiler',
+		'gtceu:liquid_fuel_jetpack',
+	], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.obsolete.depreciated'))
 	})
 

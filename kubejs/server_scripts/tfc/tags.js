@@ -70,7 +70,6 @@ function registerTFCItemTags(event) {
 		"waterflasks:iron_flask",
 		"waterflasks:red_steel_flask",
 		"tfc:wool_cloth",
-		"firmalife:mixing_bowl",
 		"#gtceu:molds",
 		"#gtceu:molds",
 		"create:wrench",
@@ -88,7 +87,6 @@ function registerTFCItemTags(event) {
 		"species:harpoon",
 		"species:crankbow",
 		"tfg:trowel",
-		"tfc:ceramic/pot",
 		"minecraft:lead",
 		"gtceu:brick_wooden_form",
 		"firmalife:watering_can"
@@ -189,12 +187,6 @@ function registerTFCItemTags(event) {
 	event.add("tfc:foods/grains", "firmalife:food/cooked_pasta");
 	event.add("tfc:foods/grains", "firmalife:food/toast");
 
-	// Чтобы жарились бревна из TFC в пиролиз. печке
-	// Почему нельзя просто добавить тег в тег? (допустим minecraft:logs), потому что из-за этого ломаются все рецепты minecraft:logs, магия...
-	global.TFC_WOOD_TYPES.forEach((woodType) => {
-		event.add("minecraft:logs_that_burn", `#tfc:${woodType}_logs`);
-	});
-
 	// Allows TFC stick bundles to be burned in the coke/pyrolyse ovens
 	event.add("minecraft:logs_that_burn", "tfc:stick_bundle");
 
@@ -205,8 +197,6 @@ function registerTFCItemTags(event) {
 	event.add("tfc:forge_fuel", "minecraft:coal_block");
 	event.add("tfc:forge_fuel", 'gtceu:flawless_coal_gem');
 	event.add("tfc:forge_fuel", 'gtceu:exquisite_coal_gem');
-	event.add("tfc:forge_fuel", 'gtceu:flawed_coal_gem');
-	event.add("tfc:forge_fuel", 'gtceu:chipped_coal_gem');
 
 	event.add("tfc:forge_fuel", "gtceu:coal_dust");
 	event.add("tfc:forge_fuel", "gtceu:small_coal_dust");
@@ -227,28 +217,6 @@ function registerTFCItemTags(event) {
 	event.remove("tfc:blast_furnace_fuel", "minecraft:charcoal");
 	event.add("tfc:blast_furnace_fuel", "gtceu:coke_gem");
 	event.add("tfc:blast_furnace_fuel", "beneath:cursecoal");
-
-	// Тэги для сундуков, чтобы отличать их виды
-	global.TFC_WOOD_TYPES.forEach((woodType) => {
-		event.add("tfg:default_chests", `tfc:wood/chest/${woodType}`);
-		event.add("tfg:trapped_chests", `tfc:wood/trapped_chest/${woodType}`);
-	});
-
-	//Hardwood Tags
-	global.TFC_HARDWOOD_TYPES.forEach((woodType) => {
-		event.add("tfg:hardwood", `#tfc:${woodType}_logs`);
-		event.add("tfg:stripped_hardwood", `tfc:wood/stripped_log/${woodType}`);
-		event.add("tfg:stripped_hardwood", `tfc:wood/stripped_wood/${woodType}`);
-		event.add("tfg:hardwood_supports", `tfc:wood/support/${woodType}`);
-	});
-
-	//Softwood Tags
-	global.TFC_SOFTWOOD_TYPES.forEach((woodType) => {
-		event.add("tfg:softwood", `#tfc:${woodType}_logs`);
-		event.add("tfg:stripped_softwood", `tfc:wood/stripped_log/${woodType}`);
-		event.add("tfg:stripped_softwood", `tfc:wood/stripped_wood/${woodType}`);
-		event.add("tfg:softwood_supports", `tfc:wood/support/${woodType}`);
-	});
 
 	// Теги для сосудов по цветам
 	global.MINECRAFT_DYE_NAMES.forEach((dye) => {
@@ -472,16 +440,6 @@ function registerTFCItemTags(event) {
     event.add('forge:dyes/brown', 'gtceu:small_goethite_dust')
     event.add('forge:dyes/yellow', 'gtceu:small_limonite_dust')
     event.add('forge:dyes/yellow', 'gtceu:small_gold_dust')
-
-	//Hanging Signs Soft & Hard Wood
-	global.TFC_EQUIPMENT_METALS.forEach(metal => {
-		event.add(`tfg:hanging_sign/${metal}/hardwood`, global.TFC_HARDWOOD_TYPES.map(wood => `tfc:wood/hanging_sign/${metal}/${wood}`))
-		event.add(`tfg:hanging_sign/${metal}/softwood`, global.TFC_SOFTWOOD_TYPES.map(wood => `tfc:wood/hanging_sign/${metal}/${wood}`))
-		event.add(`tfg:hanging_sign/${metal}/hardwood`, global.AFC_HARDWOOD_TYPES.map(wood => `afc:wood/hanging_sign/${metal}/${wood}`))
-		event.add(`tfg:hanging_sign/${metal}/softwood`, global.AFC_SOFTWOOD_TYPES.map(wood => `afc:wood/hanging_sign/${metal}/${wood}`))
-		event.add(`tfg:hanging_sign/${metal}/hardwood`, `beneath:wood/hanging_sign/${metal}/warped`)
-		event.add(`tfg:hanging_sign/${metal}/softwood`, `beneath:wood/hanging_sign/${metal}/crimson`)
-	})
 
 	event.add('tfc:fluxstone', 'tfg:loose/dripstone')
 
@@ -909,14 +867,12 @@ function registerTFCFluidTags(event) {
 
 	// Can use any liquid.
 	event.add('tfc:usable_in_pot', '#forge:neutral_fluids')
-	event.add('firmalife:usable_in_vat', '#forge:neutral_fluids')
 
 	// Can use only neutral fluids.
 	event.add('tfc:usable_in_barrel', '#forge:neutral_fluids');
 	event.add('tfc:usable_in_wooden_bucket', '#forge:neutral_fluids');
 	// Ceramic jugs and glass bottles
 	event.add('tfc:usable_in_jug', '#forge:neutral_fluids');
-	event.add('firmalife:usable_in_mixing_bowl', '#forge:neutral_fluids');
 
 	// All fluids are given the '#tfg:not_solid' tag incase we have a use for them regardless of state.
 	event.add('tfg:not_solid', '#forge:liquid')

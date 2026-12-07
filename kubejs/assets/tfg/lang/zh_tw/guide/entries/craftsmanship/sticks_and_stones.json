@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "木棒與石頭",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "在$(tfg)中，最先能取得的是木棒、樹枝、燧石和碎石，幾乎在每種氣候的地面上都能找到。按 $(item)$(k:key.use)$() 或破壞它們即可撿起。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "範例",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "散落的木棒和石頭。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knapping.text": "除了在地上撿木棒和樹枝，徒手破壞樹葉也能取得木棒。有了一些石頭和木棒，就可以開始$(thing)打製$()了。打製是將兩塊石頭互相敲擊，敲出特定形狀。打製時，手中至少拿著兩塊石頭，對空中按右鍵即可開啟$(thing)打製介面$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "打製介面。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.4.text": "要打製特定物品，按 $(item)$(k:key.attack)$() 移除方格，直到形成所需圖案。例如，依照右側的配方即可做出刀刃。$(br2)和合成配方一樣，圖案的位置不影響產物，有些配方也有多種有效的變體。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "石刀刃用各種不同的岩石都可以製作。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "打製燧石",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.text": "燧石可以打製出許多與石頭相同的物品，也能做出箭頭等獨特物品，且數值通常遠優於石製物品。檢查河流和湖泊底部有沒有散落的燧石，就能輕鬆找到。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.7.text": "所有石製工具頭都能和木棒、樹枝、骨頭或其他棒狀物合成為工具。$(br2)石刀破壞草叢可收集$(thing)乾草$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.8.text": "$(thing)斧頭$()可以砍倒整棵樹，包括原木和樹葉。取得$(l:the_world/wild_fruits#fruit_trees)果樹樹苗$()需要斧頭。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "$(thing)鏟$()可以挖掘土壤類的方塊。對$(thing)泥土$()或$(thing)草方塊$()$(item)使用$()鏟也可以製造$(thing)土徑$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "$(thing)鋤頭$()是$(l:agriculture/growing_crops)耕作$()的實用工具，但也可以像刀一樣用來砍除樹葉和其他植物。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "$(thing)錘子$()可以作為$(l:game_mechanics/damage_types)鈍擊$()武器使用，但更重要的是它是用於$(l:craftsmanship/anvils)鍛造$()的工具。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "最後，$(thing)標槍$()是一種原始武器，可以投擲攻擊目標，也能當作$(l:game_mechanics/damage_types)穿刺$()武器。",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "延伸閱讀"
+}

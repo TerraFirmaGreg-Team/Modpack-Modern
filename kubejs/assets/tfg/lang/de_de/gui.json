@@ -12,11 +12,9 @@
 	"tfg.gui.smr_generator.credit": "Credits an das Frontiers Team",
 	"tfg.gui.smr_generator.lubricant_used": "Schmiermittel: %s",
 	"tfg.emi.bacon_requirement": "Speck - Das rohe Schweinefleisch muss erst geräuchert werden.",
-	"emi.category.tfg.block_interaction": "Block Modifikationen",
 	"emi.category.deafission.fission_reactor_coolant": "Kernspaltungsreaktor Kühlmittel",
 	"emi.category.deafission.fission_reactor_processing": "Kernspaltungsreaktor Materialhalter",
 	"emi.category.deafission.fission_reactor_fuel": "Kernspaltungsreaktor Treibstoff",
-	"emi.category.tfg.blaze_burner": "Lohenbrenner Treibstoff",
 	"tfg.emi.liquid_bb_burn_time": "Dauer: %d Sek.",
 	"tfg.emi.liquid_bb_superheat": "§lSiedeverzogen",
 	"tfg.gui.spawn_condition.temperate": "Gemäßigt"

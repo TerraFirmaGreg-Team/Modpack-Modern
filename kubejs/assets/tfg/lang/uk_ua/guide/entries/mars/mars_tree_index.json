@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.name": "Індекс марсіанських грибів",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.0.text": "Це список усіх величезних грибів на Марсі та кліматів, у яких вони ростуть.$(br2)Шукаєш певний тип грибної ніжки, щоб прикрасити свою базу? Цей список допоможе тобі знайти потрібний. Список відсортовано за алфавітом по типу ніжки.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.title": "Зміст",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.text": "$(li)$(bold)Великі гриби$()$(li2)$(l:mars/mars_tree_index#aeronos)Аеронос$()$(li2)$(l:mars/mars_tree_index#alphacene)Альфацен$()$(li2)$(l:mars/mars_tree_index#crimson)Багряний$()$(li2)$(l:mars/mars_tree_index#glacian)Глаціан$()$(li2)$(l:mars/mars_tree_index#strophar)Строфар$()$(li2)$(l:mars/mars_tree_index#warped)Химерний$()$(li)$(bold)$(l:mars/mars_tree_index#iodine)Йод$()",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.title": "Аеронос",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.text": "$(bold)Гриб Аеронос$()$(br)$(thing)Температура$(): −100°C і вище$(br)Частіше трапляється на сході.$(br)$(thing)Днів росту$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.title": "Альфацен",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.text": "$(bold)Гриб Альфацен$()$(br)$(thing)Температура$(): −85°C і вище$(br)З’являється як на сході, так і на заході.$(br)$(thing)Днів росту$(): 3$(br2)Блоки грибів альфацену можна поєднати з $(l:mars/mars_crops#bulbkin)шматочками балбкіна$(), щоб отримати $(item)пил світлокаменю$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.title": "Багрянець",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.text": "$(bold)Багряний гриб$()$(br)$(thing)Температура$(): −109 — −13°C$(br)Частіше трапляється на сході.$(br)$(thing)Днів росту$(): 6$(br2)$(bold)Порада:$() Хочеш похизуватися? Ти можеш збудувати $(l:logistics/boats#canoe)човен$() з багряних ніжок.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.title": "Глаціан",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.text": "$(bold)Глаціанський гриб$()$(br)$(thing)Температура$(): -107°C і нижче$(br)Зустрічається як на сході, так і на заході.$(br)$(thing)Днів росту$(): 9",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.title": "Строфар",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.text": "$(bold)Гриб Строфар$()$(br)$(thing)Температура$(): −100°C і вище$(br)Частіше трапляється на заході.$(br)$(thing)Днів росту$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.title": "Химерний гриб",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.text": "$(bold)Химерний гриб$()$(br)$(thing)Температура$(): -109 — -13 °C$(br)Частіше трапляється на заході.$(br)$(thing)Днів росту$(): 6$(br2)$(bold)Порада:$() Хочеш похизуватися? Ти можеш збудувати $(l:logistics/boats#rowboat)човен$() або $(l:logistics/boats#sloop)шлюп$() з викривлених стебел.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.title": "Йод",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.text": "$(l:mars/mars_tree_index#crimson)Багряні$() та $(l:mars/mars_tree_index#warped)химерні$() гриби можна підсочувати для отримання відповідно $(4)кримзену$() та $(3)варпану$().$(br2)Тобі знадобляться обидва, щоб почати виробництво $(thing)йоду$(), але вони нечасто ростуть в одному місці, тож тобі, можливо, доведеться трохи помандрувати. Саджанці також можна отримати від відповідних $(l:mars/mars_fauna#endermen)ендерменів$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.9.text": "Змішай кримзен і варпан разом із деякою кількістю криптону з дистиляції марсіанського повітря (процес замкнений у циклі) та нагрій суміш теплом свого $(l:mars/fission)реактора поділу$(), і ти отримаєш $(item)йод$()!$(br2)Цей процес повільний, але наразі тобі не знадобиться багато йоду, а на подальших планетах з’являться кращі способи його отримання.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.relations.title": "Докладніше"
+}

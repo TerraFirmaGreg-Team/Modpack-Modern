@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.the_world.geology.pages.rocks.title": "岩層",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.5.text": "大陸の最上層の岩は火成噴出岩または$(l:the_world/geology#sedimentary)堆積岩$()のいずれかになります。堆積岩の下には、その上にある岩石の$(l:the_world/geology#metamorphic)変成$()形態が存在する可能性が高いです。例えば、$(thing)大理石$()(変成岩)は、$(thing)石灰岩$()や$(thing)白亜$()の下に見られることがよくあります。高品位の変成岩は、他の変成岩や火成岩の地下深くに見つかります。",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.6.text": "TFCの世界の断面図。",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.metamorphism.text": "$(li)$(thing)粘板岩$()は$(thing)頁岩$()、$(thing)粘土岩$()、および$(thing)礫岩$()の下に形成されます。$(li)$(thing)大理石$()は$(thing)石灰岩$()、$(thing)苦灰岩$()、および$(thing)白亜$()の下に形成されます。$(li)$(thing)珪岩$()は$(thing)角岩$()の下に形成されます。$(li)$(thing)千枚岩$()は$(thing)粘板岩$()の下に形成されます。$(li)$(thing)片岩$()と$(thing)片麻岩$()は$(thing)千枚岩$()、または他の火成貫入岩の下に形成されます。",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.ocean_floors.text": "海底は$(l:the_world/geology#igneous_extrusive)火成噴出岩$()で構成されています。火成噴出岩はマグマが急速に冷却されることで形成されます。火成噴出岩の下には、同じ$(item)品位$()の$(l:the_world/geology)火成貫入岩$()が存在する可能性があります。例えば、$(thing)玄武岩$()(苦鉄質/火成噴出岩)の下には、$(thing)斑れい岩$()(苦鉄質/火成貫入岩)が存在する可能性があります。",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.ocean_floors.title": "海底",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.uplift_regions.title": "隆起地域",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.relations.title": "関連項目"
+}

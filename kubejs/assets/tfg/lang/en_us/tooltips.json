@@ -385,7 +385,7 @@
     "tfg.tooltip.fire_box_top_oven.flavor_text": "Fire Box Top Ovens accept heat from appliances like Fire Boxes and Gas Burners and will pass it on to neighboring blocks with a loss. Insert items manually or automatically for §3cooking§r or §emelting in vessels§r.",
     "tfg.tooltip.recipe.error.no_fluid_space": "⚠ Not enough fluid output space!",
     "tfg.tooltip.recipe.error.no_item_space": "⚠ Not enough item output space!",
-    "tfg.tooltip.recipe.error.rotten": "⚠ Cannot cook with rotten ingredients!",
+    "tfg.tooltip.recipe.error.rotten": "⚠ Cannot process with rotten ingredients!",
     "tfg.tooltip.recipe.error.no_coolant": "⚠ Missing condenser coolant!",
     "tfg.tooltip.recipe.error.no_condenser": "⚠ Missing condenser!",
     "tfg.tooltip.recipe.error.no_mixer": "⚠ Missing mixer requirements!",
@@ -397,6 +397,9 @@
 	"tfg.tooltip.condenser.coolant_temp": "§3❄ Max Coolant Fluid Temp§r: %s K",
 	"tfg.tooltip.condenser.condensate_info": "§6[Info]:§r Condensers drip condensate from their spigot face into containers. Condensate will be void if a container is not present!",
 	"tfg.tooltip.foodtrait.fire_box_baked": "Fire Box Baked",
+    "tfg.tooltip.baking_dish.bakes_into": "Bakes into [%s] at %s in a §3Fire Box Top Oven§r.",
+    "tfg.tooltip.baking_dish.flavor_text": "§6Seal ingredients§r in a baking dish and place it inside a §3Fire Box Top Oven§r to cook delicious baked goods!",
+    "tfg.tooltip.ceramic_pot.flavor_text": "Place in a §6Firepit§r to make campfire meals, or on top of a heating device like a §3Bottom Oven§r.",
 
     "tfg.tooltip.planter.fertilizer_info": "Fertilizers are optional. Crops will grow faster and produce other fertilizer types when consuming their preferred fertilizer.",
     "tfg.tooltip.greenhouse.minimum_tier": "Min. Tier: ",
@@ -431,6 +434,22 @@
     "tfg.tooltip.environment.pressure_bar": "%s bar",
     "tfg.tooltip.environment.gravity_mss": "%s m/s²",
     "tfg.tooltip.environment.gravity_bss": "%s block/s²",
-    "tfg.tooltip.me_network.channels": "%s Exposed Channels"
+    "tfg.tooltip.me_network.channels": "%s Exposed Channels",
+
+	"tfg.tooltip.isp.dynamic_meal": "§d[Dynamic Food]: §7§oThis food item dynamically changes its nutritional value based on the ingredients used to make it.§r",
+	"tfg.tooltip.isp.copy_food": "§3[Copy Food]: §7§oCopies expiration date and traits from ingredients.§r",
+	"tfg.tooltip.isp.reset_food": "§2[Reset Food]: §7§oResets expiration date.§r",
+	"tfg.tooltip.isp.meal.header": "§6Meal Modifier:§r",
+	"tfg.tooltip.isp.meal.food": "§eBase Food Values:§r",
+	"tfg.tooltip.isp.meal.hunger": "§f🍖 Hunger§r",
+	"tfg.tooltip.isp.meal.water": "§f💧 Water§r",
+	"tfg.tooltip.isp.meal.saturation": "§f☆ Saturation§r",
+	"tfg.tooltip.isp.meal.decay_modifier": "§f🦴 Decay Modifier§r",
+	"tfg.tooltip.isp.meal.portions": "§eIngredient Modifiers:§r",
+	"tfg.tooltip.isp.meal.ingredient": "Ingredient Type",
+	"tfg.tooltip.isp.meal.ingredient_any": "Any Food",
+	"tfg.tooltip.isp.meal.nutrient_modifier": "Nutrient Modifier",
+	"tfg.tooltip.isp.meal.water_modifier": "Water Modifier",
+	"tfg.tooltip.isp.meal.saturation_modifier": "Saturation Modifier"
 
 }

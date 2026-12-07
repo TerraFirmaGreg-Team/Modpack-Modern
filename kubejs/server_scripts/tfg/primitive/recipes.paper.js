@@ -33,20 +33,6 @@ function registerTFGPapermakingRecipes(event) {
 		.duration(100)
 		.EUt(7)
 
-	function generatePotRecipe(id, maxAmountOfInputItems, inputItem, inputFluid, inputFluidAmount, outputItem, ticks, temperature) {
-		for (let i = 0; i < maxAmountOfInputItems; i++) {
-			let iPlusOne = i + 1
-			let inputsArray = new Array(iPlusOne)
-			for (let j = 0; j < iPlusOne; j++) {
-				inputsArray[j] = inputItem
-			}
-
-			event.recipes.tfc.pot(inputsArray, Fluid.of(inputFluid, inputFluidAmount * iPlusOne), ticks, temperature)
-				.itemOutput(`${iPlusOne}x ${outputItem}`)
-				.id(`tfg:pot/${iPlusOne}x_${id}`)
-		}
-	}
-
 	//remove chemical bath recipe
 	event.remove({ id: 'gtceu:chemical_bath/paper_from_wood_dust' })
 	event.remove({ id: 'gtceu:chemical_bath/paper_from_wood_dust_distilled' })
@@ -71,18 +57,6 @@ function registerTFGPapermakingRecipes(event) {
 		.chancedOutput('gtceu:hardwood_dust', 8000)
 		.duration(70)
 		.EUt(2)
-
-	//Replace any recipe that outputs wood dust to use hardwood dust if it's ID string contains the name of one of the hardwood types.
-	//This absolutely fuckin sucks but it works
-	event.forEachRecipe({ output: 'gtceu:wood_dust' }, r => {
-		global.TFC_HARDWOOD_TYPES.forEach(hardwoodType => {
-			if (r.id.toString().includes(hardwoodType)) {
-				r.replaceOutput('gtceu:wood_dust', 'gtceu:hardwood_dust')
-				r.replaceOutput('gtceu:small_wood_dust', 'gtceu:small_hardwood_dust')
-				r.replaceOutput('gtceu:tiny_wood_dust', 'gtceu_tiny_hardwood_dust')
-			}
-		})
-	})
 
 	//Replace any input that uses softwood dust to use our custom tag (we cant add it to the forge tag because it will literally fuck everything up by making softwood pulp obtainable using hardwood pulp)
 	event.replaceInput([
@@ -118,27 +92,28 @@ function registerTFGPapermakingRecipes(event) {
 		.id('tfg:quern/soaked_hardwood_strip')
 
 	//Cook hardwood dust in lye
-	event.recipes.firmalife.vat()
-		.inputItem('gtceu:hardwood_dust')
-		.inputFluid(Fluid.of('tfc:lye', 300))
-		.outputItem('gtceu:thermochemically_treated_hardwood_dust')
-		.id('tfg:vat/thermochemically_treat_hardwood_dust')
-
-	event.recipes.firmalife.vat()
-		.inputItem('gtceu:small_hardwood_dust')
-		.inputFluid(Fluid.of('tfc:lye', 75))
-		.outputItem('gtceu:small_thermochemically_treated_hardwood_dust')
-		.id('tfg:vat/thermochemically_treat_small_hardwood_dust')
-
-	event.recipes.firmalife.vat()
-		.inputItem('gtceu:tiny_hardwood_dust')
-		.inputFluid(Fluid.of('tfc:lye', 33))
-		.outputItem('gtceu:tiny_thermochemically_treated_hardwood_dust')
-		.id('tfg:vat/thermochemically_treat_tiny_hardwood_dust')
 	
-	generatePotRecipe('thermochemically_treat_hardwood_dust', 3, 'gtceu:hardwood_dust', 'tfc:lye', 300, 'gtceu:thermochemically_treated_hardwood_dust', 600, 300)
-	generatePotRecipe('thermochemically_treat_small_hardwood_dust', 5, 'gtceu:small_hardwood_dust', 'tfc:lye', 75, 'gtceu:small_thermochemically_treated_hardwood_dust', 600, 300)
-	generatePotRecipe('thermochemically_treat_tiny_hardwood_dust', 5, 'gtceu:tiny_hardwood_dust', 'tfc:lye', 33, 'gtceu:tiny_thermochemically_treated_hardwood_dust', 600, 300)
+	global.TFGPotRecipes(event, 'thermochemically_treat_hardwood_dust')
+		.itemInputs('gtceu:hardwood_dust')
+		.fluidInputs('tfc:lye 300')
+		.itemOutputs('gtceu:thermochemically_treated_hardwood_dust')
+		.duration(300)
+		.temperature(100);
+
+	global.TFGPotRecipes(event, 'thermochemically_treat_small_hardwood_dust')
+		.itemInputs('gtceu:small_hardwood_dust')
+		.fluidInputs('tfc:lye 75')
+		.itemOutputs('gtceu:small_thermochemically_treated_hardwood_dust')
+		.duration(300)
+		.temperature(100);
+
+	global.TFGPotRecipes(event, 'thermochemically_treat_tiny_hardwood_dust')
+		.itemInputs('gtceu:tiny_hardwood_dust')
+		.fluidInputs('tfc:lye 33')
+		.itemOutputs('gtceu:tiny_thermochemically_treated_hardwood_dust')
+		.duration(300)
+		.temperature(100);
+	
 	generateMixerRecipe(event, 'gtceu:hardwood_dust', Fluid.of('tfc:lye', 150), 'gtceu:thermochemically_treated_hardwood_dust', null, [], 150, GTValues.VHA[GTValues.LV], 64, 'tfg:mixer/mix_hardwood_dust_with_lye')
 	generateMixerRecipe(event, 'gtceu:small_hardwood_dust', Fluid.of('tfc:lye', 37), 'gtceu:small_thermochemically_treated_hardwood_dust', null, [], 100, GTValues.VHA[GTValues.LV], 64, 'tfg:mixer/mix_small_hardwood_dust_with_lye')
 	generateMixerRecipe(event, 'gtceu:tiny_hardwood_dust', Fluid.of('tfc:lye', 16), 'gtceu:tiny_thermochemically_treated_hardwood_dust', null, [], 50, GTValues.VHA[GTValues.LV], 64, 'tfg:mixer/mix_tiny_hardwood_dust_with_lye')
@@ -150,6 +125,13 @@ function registerTFGPapermakingRecipes(event) {
 	event.recipes.greate.pressing(Item.of('tfg:soaked_unrefined_paper'), 'gtceu:thermochemically_treated_hardwood_dust')
 		.recipeTier(0)
 		.id('greate:pressing/soaked_unrefined_paper')
+
+	event.recipes.tfg.copper_pot()
+		.itemInputs('gtceu:thermochemically_treated_hardwood_dust')
+		.itemOutputs('tfg:soaked_unrefined_paper')
+		.attachment('press', x => x)
+		.duration(200)
+		.id('tfg:copper_pot/soaked_unrefined_paper');
 
 	event.recipes.firmalife.stomping('tfg:soaked_unrefined_paper', "gtceu:thermochemically_treated_hardwood_dust",
 		'tfg:block/thermochemically_treated_hardwood_dust', 'tfg:block/soaked_unrefined_paper', 'minecraft:entity.slime.squish')

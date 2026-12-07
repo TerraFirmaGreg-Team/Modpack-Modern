@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.name": "Культури Місяця",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.title": "Плод Хорусу",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.text": "$(bold)Біоми$(): $(l:the_moon/moon_biomes#forest)Хорусовий ліс$(), $(l:the_moon/moon_biomes#thicket)Хорусові хащі$()$(br2)Хорусові рослини ростуть високими утвореннями. Зламавши стебло, ти нічого не отримаєш, а якщо зламати квіти на верхівці, випадуть фрукти хоруса або квітка.$(br)Фрукти хоруса можна їсти як $(thing)фрукти$(), приготувати та з’їсти як $(item)попкорн із хорусових плодів$() або перегнати в $(thing)азот$().$(br)",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.1.text": "$(thing)Квіти хорусу$() також можна вирощувати вручну, висаджуючи їх на будь-якому гравії чи піску.",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.title": "Хорусові продукти",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.text": "Створення відновлюваного джерела $(item)плодів хорусу$() має вирішальне значення для тривалого виживання на Місяці. Це єдине надійне джерело $(item)азоту$(), а також їх можна переганяти в біомасу для отримання $(item)вуглецю$().",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.relations.title": "Докладніше"
+}

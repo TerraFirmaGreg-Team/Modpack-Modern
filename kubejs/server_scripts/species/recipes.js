@@ -112,10 +112,12 @@ function registerSpeciesRecipes(event) {
 		.duration(200)
         .circuit(1)
 
-	event.recipes.firmalife.mixing_bowl()
-		.outputItem('2x species:wicked_treat')
-		.itemIngredients(['#tfg:medicine', 'minecraft:bone_meal', 'minecraft:bone_meal'])
-		.id('tfg:mixing_bowl/wicked_treat')
+	event.recipes.tfg.mixing_bowl()
+		.itemOutputs('2x species:wicked_treat')
+		.itemInputs(['#tfg:medicine', 'minecraft:bone_meal', 'minecraft:bone_meal'])
+		.tool('firmalife:spoon')
+		.duration(200)
+		.id('tfg:mixing_bowl/wicked_treat');
 
 	event.recipes.gtceu.mixer('tfg:wicked_treat')
 		.itemInputs('#tfg:medicine', '2x minecraft:bone_meal')
@@ -169,7 +171,21 @@ function registerSpeciesRecipes(event) {
 		.id("tfg:quern/werefang")
 
 	event.recipes.gtceu.macerator('tfg:bone_spike')
-		.itemInputs(["species:bone_spike", "species:bone_vertebra", "species:bone_bark"])
+		.itemInputs("species:bone_spike")
+		.itemOutputs("9x minecraft:bone_meal")
+		.duration(50)
+		.EUt(2)
+		.category(GTRecipeCategories.MACERATOR_RECYCLING);
+
+	event.recipes.gtceu.macerator('tfg:bone_vertebra')
+		.itemInputs("species:bone_vertebra")
+		.itemOutputs("9x minecraft:bone_meal")
+		.duration(50)
+		.EUt(2)
+		.category(GTRecipeCategories.MACERATOR_RECYCLING);
+
+	event.recipes.gtceu.macerator('tfg:bone_bark')
+		.itemInputs("species:bone_bark")
 		.itemOutputs("9x minecraft:bone_meal")
 		.duration(50)
 		.EUt(2)
