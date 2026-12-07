@@ -74,6 +74,7 @@
     "item.tfg.unfinished_inscriber_accumulation_press": "未完成的累加壓印模板",
     "item.tfg.steel_drill_head": "鋼鑽頭",
     "item.tfg.electrical_insulator": "陶瓷絕緣子",
+    "item.tfg.liquid_fuel_jetpack": "液體燃料噴射背包",
     "item.tfg.brick.deepslate": "混合岩磚",
     "item.tfg.brick.dripstone": "石灰華磚",
     "item.tfg.brick.moon_stone": "斜長岩磚",
@@ -514,5 +515,6 @@
     "item.tfg.oil_palm_debris": "油棕殘渣",
     "item.tfg.oil_palm_fiber": "油棕纖維",
     "item.tfg.electric_flask": "電動水壺",
-    "item.tfg.electric_flask.filled": "%s電動水壺"
+    "item.tfg.electric_flask.filled": "%s電動水壺",
+    "item.tfg.synthetic_leather": "合成皮革"
 }

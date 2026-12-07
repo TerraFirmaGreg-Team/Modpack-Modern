@@ -35,6 +35,8 @@
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.dyes.text": "$(li)$(bold)$(7)白色$()：矽/赤鐵礦玻璃+$(thing)蘇打灰$()$(li)$(bold)$(0)黑色$()：任何玻璃+$(thing)石墨粉$()$(li)$(bold)$(8)灰色$()：任何玻璃+$(thing)石墨粉$()+$(thing)蘇打灰$()$(li)$(bold)$(7)淡灰色$()：任何玻璃+$(thing)石墨粉$()+2x$(thing)蘇打灰$()$(li)$(bold)$(5)紫色$()：任何玻璃+$(thing)鐵粉$()+$(thing)銅粉$()$(li)$(bold)$(#964b00)棕色$()：任何玻璃+$(thing)鎳粉$()$(li)$(bold)$(3)青色$()：非火山岩玻璃+$(thing)銅粉$()+$(thing)藍寶石粉$()$(li)$(bold)$(2)綠色$()：矽/赤鐵礦玻璃+$(thing)鐵粉$()",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.dyes.title": "染料顏色",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.21.text": "$(li)$(bold)$(a)淺綠色$()：矽/赤鐵礦玻璃+$(thing)鐵粉$()+$(thing)蘇打灰$()$(li)$(bold)$(b)淺藍色$()：矽玻璃+$(thing)青金石粉$()$(li)$(bold)$(1)藍色$()：矽玻璃+$(thing)銅粉$()$(li)$(bold)$(4)紅色$()：矽/赤鐵礦玻璃+$(thing)錫粉$()$(li)$(bold)$(6)黃色$()：矽/赤鐵礦玻璃+$(thing)銀粉$()$(li)$(bold)$(#ef8e38)橙色$()：矽玻璃+$(thing)黃鐵礦粉$()$(li)$(bold)$(5)洋紅色$()：矽/赤鐵礦玻璃+$(thing)紅寶石粉$()$(li)$(bold)$(d)粉紅色$()：矽玻璃+$(thing)金粉$()$(li)$(bold)$(0)遮光$()：非矽玻璃+$(thing)紫水晶粉$()",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.1.text": "C",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.2.text": "T",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.19.text": "矽",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.38.text": "赤鐵礦",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.glass_color_availability.strings.57.text": "橄欖石",
