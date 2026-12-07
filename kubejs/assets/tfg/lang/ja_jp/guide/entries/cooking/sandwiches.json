@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "サンドイッチ作り",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "$(thing)サンドイッチ$()は、2つの$(thing)$(n)$(t:パン、フラットブレッド、またはスライスパン) パン$() アイテムと、3つの $(n)$(thing)$(t:tfc:#usable_in_sandwich)サンドイッチの具$() を組み合わせることで作れる食事です。$(br2)腐った材料はサンドイッチの具として使えませんが、サンドイッチが作成されると劣化度がリセットされれ、完全に新鮮な状態から劣化していきます。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "サンドイッチ",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "サンドイッチは、その内容によって栄養価が変化する食事アイテムです。使用される具材によって、$(l:cooking/food_and_water#nutrients) 栄養素$()の含有量が決まります。$(br2)$(t:§70.8§r§l∑§r§7食材 §r+ §70.5§r§l∑§r§7パン§r)栄養価を算出するには、各食材の栄養価を合計し、0.8掛けます。ただし、パンについては0.5掛けです。$()。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "ジャムサンドイッチ",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "ジャムサンドイッチも、通常のサンドイッチと同じ計算式が適用される動的な食事アイテムです。$(br)ジャムサンドイッチを作成すると、空の瓶が残ります。$(br2)ジャムは、$(thing)調理済みの肉や魚$() または $(thing)チーズ$() と組み合わせることでのみ、ジャムサンドイッチを作ることができます。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "関連項目"
+}

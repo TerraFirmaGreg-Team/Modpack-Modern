@@ -29,7 +29,7 @@ const registerExposureRecipes = (event) => {
 		A: 'minecraft:lever',
 		B: '#forge:small_gears',
 		C: '#minecraft:wooden_buttons',
-		D: '#forge:plates/wrought_iron',
+		D: '#tfg:any_bronze_foil',
 		E: 'tfc:lens',
 		F: '#forge:screws/any_bronze'
 	}).id('exposure:camera')
@@ -56,11 +56,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		' EE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/white',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:dusts/gunpowder',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil']
 	}).id('exposure:black_and_white_film')
 
 	event.shaped('exposure:high_sensitivity_black_and_white_film', [
@@ -68,11 +68,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		'FEE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/white',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:dusts/gunpowder',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 		F: '#forge:dusts/glowstone'
 	}).id('exposure:high_sensitivity_black_and_white_film')
 
@@ -81,11 +81,11 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		' EE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/blue',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:foils/gold',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 	}).id('exposure:color_film')
 
 	event.shaped('exposure:high_sensitivity_color_film', [
@@ -93,38 +93,30 @@ const registerExposureRecipes = (event) => {
 		'CDD',
 		'FEE'
 	], {
-		A: '#forge:rings/wrought_iron',
+		A: '#tfg:any_bronze_ring',
 		B: '#forge:dyes/blue',
-		C: '#forge:foils/wrought_iron',
+		C: '#tfg:any_bronze_foil',
 		D: '#forge:foils/gold',
-		E: 'tfc:food/dried_kelp',
+		E: ['tfc:food/dried_kelp', 'gtceu:polyethylene_foil'],
 		F: '#forge:dusts/glowstone'
 	}).id('exposure:high_sensitivity_color_film')
 
 	// Creating the developer
 
 	// Pyrogallol
-	event.recipes.tfc.pot(['gtceu:small_saltpeter_dust'], Fluid.of('tfc:tannin', 500), 30 * 20, 450)
-		.itemOutput('tfg:pyrogallol_dust')
-		.id('tfg:pot/tannin_to_pyrogallol_saltpeter')
+	global.TFGPotRecipes(event, 'tannin_to_pyrogallol_saltpeter')
+		.itemInputs('gtceu:small_saltpeter_dust')
+		.fluidInputs('tfc:tannin 500')
+		.itemOutputs('tfg:pyrogallol_dust')
+		.duration(600)
+		.temperature(450);
 
-	event.recipes.tfc.pot(['gtceu:small_soda_ash_dust'], Fluid.of('tfc:tannin', 500), 30 * 20, 450)
-		.itemOutput('tfg:pyrogallol_dust')
-		.id('tfg:pot/tannin_to_pyrogallol_soda_ash')
-
-	event.recipes.firmalife.vat()
-		.inputs('gtceu:small_saltpeter_dust', Fluid.of('tfc:tannin', 500))
-		.length(30 * 20)
-		.temperature(450)
-		.outputItem('tfg:pyrogallol_dust')
-		.id('tfg:vat/tannin_to_pyrogallol_saltpeter')
-
-	event.recipes.firmalife.vat()
-		.inputs('gtceu:small_soda_ash_dust', Fluid.of('tfc:tannin', 500))
-		.length(30 * 20)
-		.temperature(450)
-		.outputItem('tfg:pyrogallol_dust')
-		.id('tfg:vat/tannin_to_soda_ash')
+	global.TFGPotRecipes(event, 'tannin_to_pyrogallol_soda_ash')
+		.itemInputs('gtceu:small_soda_ash_dust')
+		.fluidInputs('tfc:tannin 500')
+		.itemOutputs('tfg:pyrogallol_dust')
+		.duration(600)
+		.temperature(450);
 
 	event.recipes.gtceu.chemical_reactor('tfg:tannin_to_pyrogallol_saltpeter')
 		.itemInputs('gtceu:small_saltpeter_dust')
@@ -141,9 +133,13 @@ const registerExposureRecipes = (event) => {
 		.EUt(7)
 
 	// Developer
-	event.recipes.tfc.pot(['#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes'], Fluid.of('tfc:lye', 1000), 30 * 20, 450)
-		.fluidOutput(Fluid.of('tfg:bw_photographic_developer', 1000))
-		.id('tfg:pot/bw_developer')
+
+	global.TFGPotRecipes(event, 'bw_developer')
+		.itemInputs('#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes')
+		.fluidInputs('tfc:lye 1000')
+		.fluidOutputs('tfg:bw_photographic_developer 1000')
+		.duration(600)
+		.temperature(450);
 
 	event.recipes.gtceu.mixer('tfg:bw_developer')
 		.itemInputs('#forge:dusts/pyrogallol', 'gtceu:small_soda_ash_dust', 'gtceu:small_sulfur_dust', '#exposure:black_printing_dyes')

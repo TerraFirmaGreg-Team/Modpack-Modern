@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.jellies.name": "Żelki",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.2.text": "$(li)$(bold)Gatunki księżycowe$()$(li2)$(l:the_moon/moon_fauna#certus_jellie)Certusowy$()$(li)$(bold)Gatunki marsjańskie$()$(li2)$(l:mars/mars_fauna#pentetic_jellie)Pentetynowy$()$(li)$(bold)$(l:agriculture/jellies#spoiler)???$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.3.text": "$(thing)Żelki$() są hermafrodytami i mogą się rozmnażać z jakimkolwiek innym $(thing)żelkiem$()!",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.title": "Produkty",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "Karmienie",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)Papka odżywcza$() to podstawowy pokarm wszystkich $(thing)żelków$(), wytwarzany głównie z owoców, grzybów i niektórych składników typowych dla danego wymiaru.",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)Kamienne$() żelki rzadko pojawiają się na Ziemi w jaskiniach biomów górskich. Obecnie nic nie robią.",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Czytaj dalej",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)Następne strony są zbyt wyblakłe, aby je przeczytać...$()"
+}

@@ -1,0 +1,5 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.4.text": "プレイヤーが$(thing)梁の支えがない石ブロック$()の近くにある$(thing)$()を掘ると、崩落が発生することがあります。一度崩落が始まると、もともと$(thing)梁の支えがある$()ブロックであっても連鎖的に崩れてしまう可能性があります。$(br2)洞窟の天井などで見られる硬い石ブロックは梁がなくとも$(thing)支えがある$()状態として扱われます。また、下に崩落しないブロックがある石ブロックも$(thing)支えがある$()状態になります。さらに、$(thing)梁$()を使えば一定範囲内をまとめて支えることができます。",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.explosives.title": "爆発物",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.relations.title": "関連項目"
+}

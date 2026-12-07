@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Indeks drzew Głębin",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Araukaria",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)Araukaria$()$(br)Występuje wyłącznie w $(thing)leżu pająków$().$(br)$(thing)Czas wzrostu$(): 5 dni",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Buk",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)Buk$()$(br)Występuje w $(thing)cierniowym gaju$() i $(thing)bujnych jaskiniach$().$(br)$(thing)Czas wzrostu$(): 6 dni",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "Miłorząb",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)Miłorząb$()$(br)Występuje wyłącznie w $(thing)bujnych jaskiniach$().$(br)$(thing)Czas wzrostu$(): 7 dni",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Mahoe",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)Mahoe$()$(br)Występuje wyłącznie w $(thing)cierniowym gaju$().$(br)$(thing)Czas wzrostu$(): 5 dni",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Namorzyny",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)Namorzyny$()$(br)Występują tylko w $(thing)dusznym bagnie$().$(br)$(thing)Dni wzrostu$(): 7$(br2)Można je też znaleźć $(l:the_world/earth_tree_index#mangrove)w świecie podstawowym$().",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Czytaj dalej"
+}

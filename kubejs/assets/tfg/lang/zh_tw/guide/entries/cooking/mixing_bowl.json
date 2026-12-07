@@ -1,0 +1,6 @@
+{
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.name": "攪拌碗",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.0.text": "攪拌碗能輕鬆混合物品和流體。手持$(thing)湯匙$()對攪拌碗按 $(item)$(k:key.use)$() 放入湯匙即可使用，湯匙會留在碗中，且不會損耗耐久度。",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.1.text": "放入材料後按 $(item)$(k:key.use)$() 即可開始攪拌。攪拌碗最多可放入$(6)5 個物品材料$()和$(3)1 種流體材料$()，配方需要$(n)精確數量$()的物品。若配方產出流體，多餘的流體材料都會被清除，要小心！",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title": "延伸閱讀"
+}

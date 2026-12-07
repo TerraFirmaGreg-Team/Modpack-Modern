@@ -40,6 +40,7 @@ const registerTFGMaterials = (event) => {
 	registerTFGPrimitiveMaterials(event);
 	registerTFGFoodMaterials(event)
 	registerTFGRockMaterials(event);
+	registerTFGMiscAlloyMaterials(event);
 
 	registerTFGRocketMaterials(event);
 	registerTFGMoonMaterials(event);
@@ -51,8 +52,9 @@ const registerTFGMaterials = (event) => {
 
 	registerTFGEtchingMaterials(event);
 	registerTFGGarnetSandMaterials(event);
-	registerTFGBakeliteMaterials(event);
+	registerTFGPolymerMaterials(event);
 	registerTFGRefrigerantMaterials(event);
+	registerTFGWeaponryMaterials(event);
 	registerTFGCoilMaterials(event);
 	registerTFGBouleMaterials(event);
 	registerTFGRotorMaterials(event);
@@ -61,7 +63,6 @@ const registerTFGMaterials = (event) => {
 	registerTFGZirconiumMaterials(event);
 	registerTFGAluminaMaterials(event)
 	registerTFGGemSlurryMaterials(event);
-	registerTFGMiscAlloyMaterials(event);
 	registerTFGCasingsMaterials(event);
 	registerTFGPlatlineMaterials(event);
 	registerTFGPetroChemMaterials(event);

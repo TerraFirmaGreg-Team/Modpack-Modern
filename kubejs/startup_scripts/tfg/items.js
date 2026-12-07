@@ -10,6 +10,7 @@ const registerTFGItems = (event) => {
 	registerTFGFoodItems(event)
 	registerTFGPrimitiveItems(event);
 	registerTFGNuclearItems(event);
+	registerWoodStructItems(event);
 	registerTFGWoodItems(event);
 	registerTFGAircraftItems(event);
 	registerTFGSpaceItems(event);
@@ -107,4 +108,9 @@ const registerTFGItems = (event) => {
 		.texture('tfg:item/pgm_cement')
 		.tag('forge:pgm_cement')
 
+	// Polymers
+	
+	event.create('tfg:synthetic_leather')
+		.tag('forge:leather')
+		.tag('tfc:any_knapping')
 }

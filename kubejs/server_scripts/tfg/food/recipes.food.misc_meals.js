@@ -5,11 +5,12 @@
  */
 function registerTFGMiscMealFoodRecipes(event) {
 
-	// These don't seem to work with the set_bowl ISP modifier
-	event.recipes.tfc.pot(['#tfc:bowls', 'firmalife:ice_shavings', 'firmalife:ice_shavings', 'firmalife:ice_shavings',  'firmalife:ice_shavings'],
-		Fluid.of('minecraft:water', 1000), 20, 10)
-		.itemOutput(TFC.isp.of('tfg:food/ice_soup'))
-		.id('tfg:pot/ice_soup');
+	global.TFGPotRecipes(event, 'ice_soup')
+		.itemInputs('4x firmalife:ice_shavings')
+		.fluidInputs('#tfg:clean_water 1000')
+		.catalyst('#tfc:bowls')
+		.itemOutputs(TFC.isp.of('tfg:food/ice_soup').resetFood())
+		.duration(100);
 
 	event.recipes.tfg.food_processor('ice_soup')
 		.itemInputs('#tfc:bowls', '4x firmalife:ice_shavings')

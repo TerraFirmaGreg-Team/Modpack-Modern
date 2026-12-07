@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.name": "Glina i ceramika",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.title": "Glina",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "Wskaźniki powierzchniowe gliny",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.text": "Glina wraz z roślinami, które mogą wskazywać na jej obecność.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.4.text": "Interfejs ciosania.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.vessel.title": "Mała waza",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.jug.title": "Dzban",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold.title": "Formy odlewnicze",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold_types.title": "Typy form odlewniczych",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.10.text": "Następnie formę trzeba wypalić, jak wszystkie gliniane przedmioty, żeby była użyteczna, na przykład w $(l:craftsmanship/pit_kiln)piecu ziemnym$().$(br2)Po wypaleniu można wlać do niej stopiony metal. Gdy metal wystarczająco ostygnie, można go wyjąć.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.casting.title": "Odlewanie",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.kaolin_clay.title": "Glina kaolinowa",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.13.text": "Jeśli widzisz kwiat, ale na powierzchni nie ma gliny, kop głębiej!",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.title": "Glina ogniotrwała",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.text": "Glina ogniotrwała ma niewiele zastosowań, ale każde z nich jest ważne. To wytrzymalsza odmiana gliny, lepiej znosząca wysoką temperaturę. Robi się z niej rzeczy, które bardzo się nagrzewają!",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.20.text": "$(thing)Ogniotrwałe formy odlewnicze sztabki$() to wytrzymalszy rodzaj $(l:craftsmanship/pottery#mold)formy odlewniczej sztabki$(). Pękają z szansą 1 na 100, w porównaniu do 1 na 10 zwykłej formy.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.relations.title": "Czytaj dalej"
+}

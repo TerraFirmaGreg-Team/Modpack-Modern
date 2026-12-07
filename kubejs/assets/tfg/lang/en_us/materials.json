@@ -163,8 +163,8 @@
 	"material.tfg.oxidized_nuclear_residue": "Oxidized Nuclear Residue",
 	"material.tfg.refined_nuclear_residue": "Refined Nuclear Residue",
 	"material.tfg.mars_air": "Mars Air",
-	"material.tfg.liquid_mars_air": "Liquid Mars Air",
 
+	"material.tfg.venus_air": "Venus Air",
 	"material.tfg.raw_rich_brine": "Raw Rich Brine",
 	"material.tfg.basic_bromine_exhaust": "Basic Bromine Exhaust",
 	"material.tfg.brominated_iodine_vapor": "Brominated Iodine Vapor",
@@ -189,10 +189,8 @@
 	"material.tfg.crimsene.comment": "Like Crimson and Warped nether trees, but made to sound more like chemicals",
 	"material.tfg.crimsene": "Crimsene",
 	"material.tfg.warpane": "Warpane",
-	"material.tfg.mycelienzene.comment": "This is made up, it's like Mycelium + Benzene. The second one should just sound more fancy or processed",
+	"material.tfg.mycelienzene.comment": "This is made up, it's like Mycelium + Benzene.",
 	"material.tfg.mycelienzene": "Mycelienzene",
-	"material.tfg.cooked_mycelienzane": "1,3-Mycelienzane",
-	"material.tfg.cooked_mycelienzane.comment": "These two are real",
 	"material.tfg.iodomethane": "Iodomethane",
 	"material.tfg.trideuteroiodomethane": "Trideuteroiodomethane",
 
@@ -500,7 +498,7 @@
 	"material.tfg.inert_slag": "Inert Slag",
 	"material.tfg.garnet_residual_slag": "Garnet Residual Slag",
 	"material.tfg.enriched_cr_y_residue": "Enriched Chromium-Yttrium Residue",
-	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",
+	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",,
 
 	"material.tfg.pgm_calcine": "PGM Calcine",
 	"material.tfg.fayalite_slag": "Fayalite Slag",
@@ -530,6 +528,7 @@
 	"material.tfg.ir_rh_solution": "Ir-Rh Solution",
 	"material.tfg.rhodium_solution": "Rhodium Solution",
 	"material.tfg.ammonium_hexachloroiridate": "Ammonium Hexachloroiridate",
-	"material.tfg.rhodium_salt": "Rhodium Salt"
+	"material.tfg.rhodium_salt": "Rhodium Salt",
 
+	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate"
 }

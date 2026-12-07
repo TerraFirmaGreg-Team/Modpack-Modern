@@ -1,0 +1,18 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.quern.name": "Жорно",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text": "$(thing)Жорна$() — це пристрій для подрібнення предметів. Вони можуть подрібнювати необроблену руду для $(l:game_mechanics/mining#processing)переробки$(), а також використовуються для виготовлення порошків, $(thing)барвників$() та деяких інших предметів. Жорна складаються з $(thing)основи$() та $(thing)верхнього жорна$().$(br)Жорна можна автоматизувати, подаючи $(thing)механічну енергію$() на їхню верхню частину зі швидкістю <32 об/хв.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.1.text": "Основу жорен можна виготовити з трьох $(t:#forge:smooth_stone)$(6)гладких кам’яних$() блоків і трьох будь-яких інших $(t:#forge:stone)$(6)кам’яних$() блоків.$(br2)Необроблені кам’яні блоки можна отримати шляхом $(l:craftsmanship/anvils#raw_rock)видобування$(), а гладкі блоки — за допомогою $(l:craftsmanship/chisel)зубила$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "Жорнам потрібен $(thing)ручний камінь$() для роботи.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "Наведи на верхню частину блоку жорен та $(item)$(k:key.use)$(), щоб встановити ручний камінь.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text": "Використай $(item)$(k:key.use)$() по верхній частині ручного каменя, щоб додати предмети.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text": "Використай $(item)$(k:key.use)$() по ручці, щоб обертати ручний камінь.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text": "Результат з’явиться на основі жорен. $(item)$(k:key.use)$() будь‑де по основі, щоб забрати його.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.text": "$(l:game_mechanics/mining#processing)Руди$() можна подрібнювати, щоб отримати більше металу.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.title": "Подрібнена руда",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text": "Жорна використовуються для виготовлення різних $(thing)порошків$() з пилу, наприклад, $(thing)Сірка$(). $(thing)Самоцвіт$() також можна подрібнити на порошок.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.title": "Порошки",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.text": "$(thing)Барвники$() можна отримувати з різних квітів.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.title": "Барвники",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text": "$(thing)Рослини$() можна обробити ножем або жорнами, щоб отримати $(thing)зерно$(), яке потім можна змолоти на $(thing)борошно$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title": "Докладніше"
+}

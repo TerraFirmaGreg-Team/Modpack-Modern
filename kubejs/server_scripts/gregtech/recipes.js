@@ -852,4 +852,70 @@ const registerGTCEURecipes = (event) => {
 			'stretch',
 			'blow'
 		]).id('tfg:glassworking/glass_vial')
+
+
+	event.shaped('gtceu:empty_spray_can', [
+		'A',
+		'B',
+		'C'
+	], {
+		A: '#forge:tools/screwdrivers',
+		B: 'minecraft:redstone',
+		C: 'gtceu:fluid_cell'
+	}).id('tfg:shaped/empty_spray_can')
+
+	// Cells
+	event.recipes.tfc.anvil('gtceu:fluid_cell', '#forge:double_ingots/tin', ['hit_last', 'bend_not_last', 'bend_not_last'])
+		.tier(2)
+		.id('tfg:anvil/fluid_cell_tin')
+		
+	event.recipes.tfc.anvil('gtceu:fluid_cell', '#forge:ingots/steel', ['hit_last', 'bend_not_last', 'bend_not_last'])
+		.tier(4)
+		.id('tfg:anvil/fluid_cell_steel')
+
+	event.recipes.create.sequenced_assembly('gtceu:steel_fluid_cell', 'gtceu:double_steel_plate', [
+		event.recipes.create.deploying('gtceu:double_steel_plate', ['gtceu:double_steel_plate', 'gtceu:double_steel_plate']),
+		event.recipes.create.deploying('gtceu:double_steel_plate', ['gtceu:double_steel_plate', '#tfg:any_bronze_ring']),
+		event.recipes.create.deploying('gtceu:double_steel_plate', ['gtceu:double_steel_plate', '#tfg:any_bronze_ring']),
+		event.recipes.greate.pressing('gtceu:double_steel_plate', 'gtceu:double_steel_plate')
+	]).transitionalItem('gtceu:double_steel_plate')
+	.loops(0)
+	.id('tfg:sequenced_assembly/steel_fluid_cell');
+
+	event.replaceInput({ id: 'gtceu:assembler/fluid_cell_large_steel' }, 'gtceu:bronze_ring', '2x #tfg:any_bronze_ring');
+	TFGHelpers.registerMaterialInfo('gtceu:steel_fluid_cell', [GTMaterials.Steel, 4])
+
+	// Change the liquid fuel jetpack from LV to ULV
+	event.remove({ id: 'gtceu:shaped/fluid_jetpack' })
+	event.remove({ id: 'gtceu:shapeless/fluid_jetpack_clear' })
+	event.shapeless('tfg:liquid_fuel_jetpack', 'gtceu:liquid_fuel_jetpack')
+	event.shapeless('tfg:liquid_fuel_jetpack', 'tfg:liquid_fuel_jetpack')
+
+	event.shaped('tfg:liquid_fuel_jetpack', [
+		'ABC',
+		'DED',
+		'FGF'
+	], {
+		A: '#forge:tools/wire_cutters',
+		B: 'mts:mtsofficialpack.sparkplug',
+		C: '#forge:tools/wrenches',
+		D: 'gtceu:steel_fluid_cell',
+		E: 'gtceu:lv_electric_pump',
+		F: '#forge:rotors/lead',
+		G: '#forge:small_fluid_pipes/potin'
+	}).id('tfg:shaped/fluid_jetpack')
+
+	event.shaped('tfg:liquid_fuel_jetpack', [
+		'ABC',
+		'DED',
+		'FGF'
+	], {
+		A: '#forge:tools/wire_cutters',
+		B: 'mts:mtsofficialpack.sparkplug',
+		C: '#forge:tools/wrenches',
+		D: 'gtceu:steel_fluid_cell',
+		E: 'greate:steel_mechanical_pump',
+		F: '#forge:rotors/lead',
+		G: '#forge:small_fluid_pipes/potin'
+	}).id('tfg:shaped/fluid_jetpack_greate')
 }

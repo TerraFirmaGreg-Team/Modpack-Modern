@@ -657,7 +657,7 @@
 				"{image:tfg:textures/quests/firepit.png width:100 height:100 align:center}"
 			]
 			guide_page: "tfg:field_guide tfg:craftsmanship/firepit"
-			icon: "tfc:pot"
+			icon: "tfc:firepit"
 			id: "5301A38F7EA81140"
 			subtitle: "{quests.stone_age.firepit.subtitle}"
 			tasks: [
@@ -1378,7 +1378,16 @@
 			tasks: [
 				{
 					id: "38AD3CF566E22669"
-					item: "tfc:ceramic/pot"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"tfc:item_heat": {
+								heat: 0.0f
+								ticks: 0L
+							}
+						}
+						id: "tfg:ceramic_pot"
+					}
 					type: "item"
 				}
 				{
@@ -2578,7 +2587,11 @@
 			y: 8.0d
 		}
 		{
-			dependencies: ["76B145EFF9B5DB67"]
+			dependencies: [
+				"76B145EFF9B5DB67"
+				"18EC4CB75BF22292"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.create_canoe.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/boats 26"
 			icon: "firmaciv:canoe_icon_only"
@@ -2605,6 +2618,22 @@
 			title: "{quests.tfg_tips.create_canoe.title}"
 			x: 9.5d
 			y: 9.0d
+		}
+		{
+			dependencies: ["669F84C6A2A64145"]
+			description: ["{quests.stone_age.ores_emi.desc}"]
+			icon: "firmaciv:firmaciv_compass"
+			id: "04956BC1D18AE362"
+			shape: "circle"
+			subtitle: "{quests.stone_age.ores_emi.subtitle}"
+			tasks: [{
+				id: "0C844D73F506F9A1"
+				title: "{quests.tasktype.checkmark}"
+				type: "checkmark"
+			}]
+			title: "{quests.stone_age.ores_emi.title}"
+			x: 15.5d
+			y: 7.5d
 		}
 	]
 	subtitle: ["{quests.stone_age.subtitle}"]

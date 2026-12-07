@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.1.text": "Hőmérséklet (°C)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.2.text": "Csapadék (mm)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.basil.text": "A $(thing)vad bazsalikom$() 12-25°C között nő és 300-500mm csapadákban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.bay.text": "A $(thing)vad nemes babér$() 8-14°C között nő és 25-225mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cardamom.text": "A $(thing)vad kardamom$() 18-30°C között nő és 350-500mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cilantro.text": "A $(thing)vad koriander$() 5-15°C között nő és 0-150mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cumin.text": "A $(thing)vad rómaikömény$() 6-20°C között nő és 50-250mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.oregano.text": "A $(thing)vad oregánó$() 5-13°C között nő és 50-150mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.pimento.text": "A $(thing)vad pimento$() 5-30°C között nő és 200-450mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.vanilla.text": "A $(thing)vad vanilla$() 18-30°C között nő és 200-500mm csapadékban.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.seed_ball.text": "A $(item)magbombát$() arra lehet használni, hogy különféle típusú füveket ültessünk. Ez hasznos lehet miután megtisztítottad a bázisodat az építéshez. A magbomba elkészítéséhez szükséged van  $(item)komposztra$() és 4 $(thing)magra$().",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.butterfly_grass.text": "Egy gumós selyemkóró.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.34.text": "A gumós selyemkóró idővel beérik. Amikor egy teljesen kifejődött, esély van rá, hogy tovább terjedjen a környező blokkokra vagy átalakuljon valami újjá. A gumós selyemkórók, melyekre egy másik fűblokk terjedt már nem terjednek tovább.$(br)Miután a gumós selyemkóró megváltoztat egy másik fűblokkot, felveheted őket egy $(item)ollóval$()."
+}

@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.cooking.drinks.name": "Effets des Boissons",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.aged_alcohol.title": "Alcool âgé",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.aged_alcohol.text": "Les $(thing)Alcools âgés$() sont préparés en vieillissant encore plus les alcools vieillis dans des tonneaux scellés. Ces alcools octroient un effet plus puissant et plus durable.",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.vintage_alcohol.title": "Vin",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.wine.title": "Thés",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.milk.title": "Douceur",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.spring_water.text": "$(li)Chocolat chaud : Célérité (0:30), vous réchauffe de 4°C$(li)Café : Rapidité (0:30), vous réchauffe de 4°C$(li)Limonade : Célérité (0:30), vous rafraîchit de 2°C$(li)Nalivka : Célérité (4:00), vous rafraîchit de 2°C$(li)Kvas : Célérité (2:00), vous rafraîchit de 2°C$(li)Compote : Sauts améliorés II (0:30)",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.sea_water.text": "Du $(thing)Lait$() peut être obtenu auprès de bétail femelle en cliquant droit avec un seau en bois ou en métal une fois que votre familiarité a atteint un certain niveau. (Si la traite ne fonctionne pas, assurez-vous que les seaux ne soient pas empilés !)$(br)Bien qu'il n'octroie pas de buff, le lait remplit vos besoins en produits laitiers si vous le buvez après manger, et peut plus tard être transformé en fromage.",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.yogurt.text": "Boir un $(thing)Granité$() vous rafraîchit de 4°C, parfait pour l'été ! Aussi pratique pour voyager dans le Beneath."
+}

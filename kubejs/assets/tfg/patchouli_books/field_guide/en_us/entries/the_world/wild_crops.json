@@ -1,161 +1,162 @@
 {
-    "name": "Earth Crops",
+    "name": "guide.tfg.field_guide.entries.the_world.wild_crops.name",
     "category": "tfg:the_world",
     "icon": "tfc:textures/item/seeds/onion.png",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "$(li)$(bold)$(l:the_world/wild_crops#wild_crops)Wild Crops$()$(li)$(bold)$(#0000eb)Crops$()$(li2)$(l:the_world/wild_crops#barley)Barley$()$(li2)$(l:the_world/wild_crops#beet)Beet$()$(li2)$(l:the_world/wild_crops#cabbage)Cabbage$()$(li2)$(l:the_world/wild_crops#canola)Canola$()$(li2)$(l:the_world/wild_crops#carrot)Carrot$()$(li2)$(l:the_world/wild_crops#cucumber)Cucumber$()$(li2)$(l:the_world/wild_crops#flax)Flax$()$(li2)$(l:the_world/wild_crops#garlic)Garlic$()$(li2)$(l:the_world/wild_crops#green_bean)Green Bean$()$(li2)$(l:the_world/wild_crops#jute)Jute$()$(li2)$(l:the_world/wild_crops#lentil)Lentil$()$(li2)$(l:the_world/wild_crops#maize)Maize$()"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.0.text"
         },
         {
             "type": "patchouli:text",
-            "text": "$(li2)$(l:the_world/wild_crops#melon)Melon$()$(li2)$(l:the_world/wild_crops#oat)Oat$()$(li2)$(l:the_world/wild_crops#onion)Onion$()$(li2)$(l:the_world/wild_crops#papyrus)Papyrus$()$(li2)$(l:the_world/wild_crops#potato)Potato$()$(li2)$(l:the_world/wild_crops#pumpkin)Pumpkin$()$(li2)$(l:the_world/wild_crops#radish)Radish$()$(li2)$(l:the_world/wild_crops#red_bell_pepper)Red Bell Pepper$()$(li2)$(l:the_world/wild_crops#rice)Rice$()$(li2)$(l:the_world/wild_crops#rye)Rye$()$(li2)$(l:the_world/wild_crops#soybean)Soybean$()$(li2)$(l:the_world/wild_crops#squash)Squash$()$(li2)$(l:the_world/wild_crops#sugarcane)Sugarcane$()$(li2)$(l:the_world/wild_crops#sunflower)Sunflower$()$(li2)$(l:the_world/wild_crops#tomatoes)Tomato$()$(li2)$(l:the_world/wild_crops#wheat)Wheat$()$(li2)$(l:the_world/wild_crops#yellow_bell_pepper)Yellow Bell Pepper$()"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.1.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "intro",
-            "text": "Crops are a source of food and other materials. While each crop is slightly different, crops all have some similar principles. In order to start growing crops, you will need some $(thing)Seeds$(), which can be obtained by searching for $(l:the_world/wild_crops#wild_crops)Wild Crops$() and breaking them.$(br2)Once you have obtained seeds, you will also need a $(thing)Hoe$() to cultivate farmland."
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.intro.text"
         },
         {
             "type": "patchouli:text",
-            "text": "In addition to finding wild crops, seeds can also be produced from existing crops. When a fully mature crop dies―Either by weather, or leaving it to rot―It will go to seed, dropping more seeds that can be used to grow even more crops next season."
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.3.text"
         },
         {
             "type": "patchouli:text",
-            "title": "Wild Crops",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crops.title",
             "anchor": "wild_crops",
-            "text": "$(thing)Wild Crops$() can be found scattered around the world, growing in small patches. They can be harvested for some $(thing)Products$() and $(thing)Seeds$(), which can then be cultivated themselves.$(br2)Wild crops are only mature from June to October. Otherwise, they appear dead until the next Summer."
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crops.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Wild crops will spawn in climates near where the crop itself can be cultivated, so if you are looking for a specific crop, look in the climate where the crop can be cultivated.$(br2)However, unlike $(l:agriculture/growing_crops)Crops$() that the player has planted, wild crops do not require $(l:agriculture/growing_crops#hydration)Hydration$(). Instead, they are found in areas depending on the average $(l:the_world/climate#temperature)Temperature$() and $(l:the_world/climate#rainfall)Rainfall$()."
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.5.text"
         },
         {
             "type": "tfg:table",
             "strings": [
                 {
-                    "text": "Crop",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.0.text",
                     "bold": true
                 },
                 {
-                    "text": "Temperature (°C)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.1.text",
                     "bold": true
                 },
                 {
-                    "text": "Rainfall (mm)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.2.text",
                     "bold": true
                 },
                 {
-                    "text": "Barley"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.3.text"
                 },
                 {
-                    "text": " -8 - 26"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.4.text"
                 },
                 {
-                    "text": " 70 - 310"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.5.text"
                 },
                 {
-                    "text": "Oat"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.6.text"
                 },
                 {
-                    "text": "  3 - 40"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.7.text"
                 },
                 {
-                    "text": "140 - 400"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.8.text"
                 },
                 {
-                    "text": "Rye"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.9.text"
                 },
                 {
-                    "text": "-11 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.10.text"
                 },
                 {
-                    "text": "100 - 350"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.11.text"
                 },
                 {
-                    "text": "Maize"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.12.text"
                 },
                 {
-                    "text": " 13 - 40"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.13.text"
                 },
                 {
-                    "text": "300 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.14.text"
                 },
                 {
-                    "text": "Wheat"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.15.text"
                 },
                 {
-                    "text": " -4 - 35"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.16.text"
                 },
                 {
-                    "text": "100 - 400"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.17.text"
                 },
                 {
-                    "text": "Rice"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.18.text"
                 },
                 {
-                    "text": " 15 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.19.text"
                 },
                 {
-                    "text": "100 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.20.text"
                 },
                 {
-                    "text": "Beet"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.21.text"
                 },
                 {
-                    "text": " -5 - 20"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.22.text"
                 },
                 {
-                    "text": " 70 - 300"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.23.text"
                 },
                 {
-                    "text": "Cabbage"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.24.text"
                 },
                 {
-                    "text": "-10 - 27"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.25.text"
                 },
                 {
-                    "text": " 60 - 280"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.26.text"
                 },
                 {
-                    "text": "Carrot"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.27.text"
                 },
                 {
-                    "text": "  3 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.28.text"
                 },
                 {
-                    "text": "100 - 400"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.29.text"
                 },
                 {
-                    "text": "Garlic"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.30.text"
                 },
                 {
-                    "text": "-20 - 18"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.31.text"
                 },
                 {
-                    "text": " 60 - 310"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.32.text"
                 },
                 {
-                    "text": "Green Bean"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.33.text"
                 },
                 {
-                    "text": "  2 - 35"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.34.text"
                 },
                 {
-                    "text": "150 - 410"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.35.text"
                 },
                 {
-                    "text": "Melon"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.36.text"
                 },
                 {
-                    "text": "  5 - 37"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.37.text"
                 },
                 {
-                    "text": "200 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.strings.38.text"
                 }
             ],
             "text": "",
-            "title": "Wild Crop Requirements",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements.title",
+            "anchor": "wild_crop_requirements",
             "legend": [],
             "columns": 2,
             "first_column_width": 80,
@@ -173,128 +174,129 @@
             "type": "tfg:table",
             "strings": [
                 {
-                    "text": "Crop",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.0.text",
                     "bold": true
                 },
                 {
-                    "text": "Temperature (°C)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.1.text",
                     "bold": true
                 },
                 {
-                    "text": "Rainfall (mm)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.2.text",
                     "bold": true
                 },
                 {
-                    "text": "Potato"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.3.text"
                 },
                 {
-                    "text": " -1 - 37"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.4.text"
                 },
                 {
-                    "text": "200 - 410"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.5.text"
                 },
                 {
-                    "text": "Pumpkin"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.6.text"
                 },
                 {
-                    "text": "  0 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.7.text"
                 },
                 {
-                    "text": "120 - 390"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.8.text"
                 },
                 {
-                    "text": "Onion"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.9.text"
                 },
                 {
-                    "text": "  0 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.10.text"
                 },
                 {
-                    "text": "100 - 390"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.11.text"
                 },
                 {
-                    "text": "Soybean"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.12.text"
                 },
                 {
-                    "text": "  8 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.13.text"
                 },
                 {
-                    "text": "160 - 410"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.14.text"
                 },
                 {
-                    "text": "Squash"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.15.text"
                 },
                 {
-                    "text": "  5 - 33"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.16.text"
                 },
                 {
-                    "text": " 90 - 390"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.17.text"
                 },
                 {
-                    "text": "Sugarcane"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.18.text"
                 },
                 {
-                    "text": " 12 - 38"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.19.text"
                 },
                 {
-                    "text": "160 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.20.text"
                 },
                 {
-                    "text": "Tomato"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.21.text"
                 },
                 {
-                    "text": "  0 - 36"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.22.text"
                 },
                 {
-                    "text": "120 - 390"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.23.text"
                 },
                 {
-                    "text": "Jute"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.24.text"
                 },
                 {
-                    "text": "  5 - 37"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.25.text"
                 },
                 {
-                    "text": "100 - 410"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.26.text"
                 },
                 {
-                    "text": "Papyrus"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.27.text"
                 },
                 {
-                    "text": " 19 - 37"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.28.text"
                 },
                 {
-                    "text": "310 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.29.text"
                 },
                 {
-                    "text": "Red Bell Pepper"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.30.text"
                 },
                 {
-                    "text": " 16 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.31.text"
                 },
                 {
-                    "text": "190 - 400"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.32.text"
                 },
                 {
-                    "text": "Yellow Bell Pepper"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.33.text"
                 },
                 {
-                    "text": " 16 - 30"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.34.text"
                 },
                 {
-                    "text": "190 - 400"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.35.text"
                 },
                 {
-                    "text": "Sunflower"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.36.text"
                 },
                 {
-                    "text": "  5 - 40"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.37.text"
                 },
                 {
-                    "text": "100 - 450"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.strings.38.text"
                 }
             ],
             "text": "",
-            "title": "Wild Crop Requirements",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_2.title",
+            "anchor": "wild_crop_requirements_2",
             "legend": [],
             "columns": 2,
             "first_column_width": 80,
@@ -312,65 +314,66 @@
             "type": "tfg:table",
             "strings": [
                 {
-                    "text": "Crop",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.0.text",
                     "bold": true
                 },
                 {
-                    "text": "Temperature (°C)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.1.text",
                     "bold": true
                 },
                 {
-                    "text": "Rainfall (mm)",
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.2.text",
                     "bold": true
                 },
                 {
-                    "text": "Canola"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.3.text"
                 },
                 {
-                    "text": " -5 - 25"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.4.text"
                 },
                 {
-                    "text": " 50 - 350"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.5.text"
                 },
                 {
-                    "text": "Flax"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.6.text"
                 },
                 {
-                    "text": " -8 - 25"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.7.text"
                 },
                 {
-                    "text": "175 - 475"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.8.text"
                 },
                 {
-                    "text": "Cucumber"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.9.text"
                 },
                 {
-                    "text": " 15 - 40"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.10.text"
                 },
                 {
-                    "text": "350 - 500"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.11.text"
                 },
                 {
-                    "text": "Radish"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.12.text"
                 },
                 {
-                    "text": " -16 - 4"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.13.text"
                 },
                 {
-                    "text": "75 - 325"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.14.text"
                 },
                 {
-                    "text": "Lentil"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.15.text"
                 },
                 {
-                    "text": " -18 - 2"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.16.text"
                 },
                 {
-                    "text": "250 - 425"
+                    "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.strings.17.text"
                 }
             ],
             "text": "",
-            "title": "Wild Crop Requirements",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wild_crop_requirements_3.title",
+            "anchor": "wild_crop_requirements_3",
             "legend": [],
             "columns": 2,
             "first_column_width": 80,
@@ -387,8 +390,8 @@
         {
             "type": "patchouli:text",
             "anchor": "barley",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -8 - 26 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 18 - 75 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Barley is a single block crop. Barley seeds can be planted on farmland and will produce $(thing)Barley$() and $(thing)Barley Seeds$() as a product.",
-            "title": "Barley"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.barley.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.barley.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -535,8 +538,8 @@
         {
             "type": "patchouli:text",
             "anchor": "oat",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 3 - 40 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 35 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Oat is a single block crop. Oat seeds can be planted on farmland and will produce $(thing)Oat$() and $(thing)Oat Seeds$() as a product.",
-            "title": "Oat"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.oat.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.oat.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -683,8 +686,8 @@
         {
             "type": "patchouli:text",
             "anchor": "rye",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -11 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 85 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Rye is a single block crop. Rye seeds can be planted on farmland and will produce $(thing)Rye$() and $(thing)Rye Seeds$() as a product.",
-            "title": "Rye"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.rye.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.rye.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -831,8 +834,8 @@
         {
             "type": "patchouli:text",
             "anchor": "maize",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 13 - 40 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 75 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Maize is a two block tall crop. Maize seeds can be planted on farmland, will grow two blocks tall, and will produce $(thing)Maize$() and $(thing)Maize Seeds$() as a product.",
-            "title": "Maize"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.maize.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.maize.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -969,8 +972,8 @@
         {
             "type": "patchouli:text",
             "anchor": "wheat",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -4 - 35 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Wheat is a single block crop. Wheat seeds can be planted on farmland and will produce $(thing)Wheat$() and $(thing)Wheat Seeds$() as a product.",
-            "title": "Wheat"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wheat.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.wheat.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1117,12 +1120,12 @@
         {
             "type": "patchouli:text",
             "anchor": "rice",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 15 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Rice is a single block crop. Rice must be grown underwater - it must be planted on farmland, in freshwater that is a single block deep. It will produce $(thing)Rice$() and $(thing)Rice Seeds$() as a product.",
-            "title": "Rice"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.rice.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.rice.title"
         },
         {
             "type": "tfg:multimultiblock",
-            "text": "Note: in order to grow, the rice block must be $(thing)Waterlogged$().",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.23.text",
             "multiblocks": [
                 {
                     "pattern": [
@@ -1265,8 +1268,8 @@
         {
             "type": "patchouli:text",
             "anchor": "beet",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -5 - 20 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 18 - 85 %$(br)$(bold)Nutrient$(): Potassium$(br2)Beets are a single block crop. Beet seeds can be planted on farmland and will produce $(thing)Beet$() and $(thing)Beet Seeds$() as a product.",
-            "title": "Beet"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.beet.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.beet.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1379,8 +1382,8 @@
         {
             "type": "patchouli:text",
             "anchor": "cabbage",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -10 - 27 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 15 - 65 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Cabbage is a single block crop. Cabbage seeds can be planted on farmland and will produce $(thing)Cabbage$() and $(thing)Cabbage Seeds$() as a product.",
-            "title": "Cabbage"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.cabbage.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.cabbage.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1493,8 +1496,8 @@
         {
             "type": "patchouli:text",
             "anchor": "carrot",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 3 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 100 %$(br)$(bold)Nutrient$(): Potassium$(br2)Carrot is a single block crop. Carrot seeds can be planted on farmland and will produce $(thing)Carrot$() and $(thing)Carrot Seeds$() as a product.",
-            "title": "Carrot"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.carrot.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.carrot.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1590,8 +1593,8 @@
         {
             "type": "patchouli:text",
             "anchor": "garlic",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -20 - 18 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 15 - 75 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Garlic is a single block crop. Garlic seeds can be planted on farmland and will produce $(thing)Garlic$() and $(thing)Garlic Seeds$() as a product.",
-            "title": "Garlic"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.garlic.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.garlic.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1687,12 +1690,12 @@
         {
             "type": "patchouli:text",
             "anchor": "green_bean",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 2 - 35 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 38 - 100 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Green Beans is a climbing two block tall crop. Green Bean seeds can be planted on farmland, will grow two blocks tall if a stick is present, and will produce $(thing)Green Beans$() and $(thing)Green Bean Seeds$() as a product.",
-            "title": "Green Beans"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.green_bean.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.green_bean.title"
         },
         {
             "type": "tfg:multimultiblock",
-            "text": "The stick is required in order for the crop to fully grow.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.33.text",
             "multiblocks": [
                 {
                     "pattern": [
@@ -1867,8 +1870,8 @@
         {
             "type": "patchouli:text",
             "anchor": "potato",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -1 - 37 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 50 - 100 %$(br)$(bold)Nutrient$(): Potassium$(br2)Potatoes are a single block crop. Potato seeds can be planted on farmland and will produce $(thing)Potatoes$() and $(thing)Potato Seeds$() as a product.",
-            "title": "Potatoes"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.potato.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.potato.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -1998,8 +2001,8 @@
         {
             "type": "patchouli:text",
             "anchor": "pumpkin",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 0 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 30 - 80 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Pumpkins are a spreading crop. Pumpkin seeds can be planted on farmland and will place up to two $(thing)Pumpkin Blocks$() on the ground next to it while it is mature. If the pumpkin blocks are harvested, and the plant matures again, it can grow more pumpkins. Pumpkins can be made into $(l:game_mechanics/lighting#jack_o_lanterns)Jack 'o Lanterns$().",
-            "title": "Pumpkins"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.pumpkin.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.pumpkin.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2170,8 +2173,8 @@
         {
             "type": "patchouli:text",
             "anchor": "melon",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 5 - 37 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 75 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Melons are a spreading crop. Melon seeds can be planted on farmland and will place up to two $(thing)Melon Blocks$() on the ground next to it while it is mature. If the melon blocks are harvested, and the plant matures again, it can grow more melon.",
-            "title": "Melons"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.melon.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.melon.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2342,8 +2345,8 @@
         {
             "type": "patchouli:text",
             "anchor": "red_bell_pepper",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 16 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 60 %$(br)$(bold)Nutrient$(): Potassium$(br2)Red Bell Peppers are a pick-able crop. When they are near mature, they can be harvested with $(item)$(k:key.use)$() to obtain Green Bell Peppers. Harvesting with $(item)$(k:key.use)$() allows the plant to grow more peppers in the future rather than destroying the plant.",
-            "title": "Red Bell Peppers"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.red_bell_pepper.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.red_bell_pepper.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2473,8 +2476,8 @@
         {
             "type": "patchouli:text",
             "anchor": "yellow_bell_pepper",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 16 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 60 %$(br)$(bold)Nutrient$(): Potassium$(br2)Yellow Bell Peppers are a pick-able crop. When they are near mature, they can be harvested with $(item)$(k:key.use)$() to obtain Green Bell Peppers. Harvesting with $(item)$(k:key.use)$() allows the plant to grow more peppers in the future rather than destroying the plant.",
-            "title": "Yellow Bell Peppers"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.yellow_bell_pepper.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.yellow_bell_pepper.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2604,8 +2607,8 @@
         {
             "type": "patchouli:text",
             "anchor": "onion",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 0 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 90 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Onions are a single block crop. Onion seeds can be planted on farmland and will produce $(thing)Onions$() and $(thing)Onion Seeds$() as a product.",
-            "title": "Onions"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.onion.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.onion.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2735,8 +2738,8 @@
         {
             "type": "patchouli:text",
             "anchor": "soybean",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 8 - 30 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 40 - 100 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Soybean is a single block crop. Soybean seeds can be planted on farmland and will produce $(thing)Soybean$() and $(thing)Soybean Seeds$() as a product.",
-            "title": "Soybean"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.soybean.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.soybean.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -2866,8 +2869,8 @@
         {
             "type": "patchouli:text",
             "anchor": "squash",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 5 - 33 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 23 - 95 %$(br)$(bold)Nutrient$(): Potassium$(br2)Squash is a single block crop. Squash seeds can be planted on farmland and will produce $(thing)Squash$() and $(thing)Squash Seeds$() as a product.",
-            "title": "Squash"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.squash.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.squash.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3014,8 +3017,8 @@
         {
             "type": "patchouli:text",
             "anchor": "sugarcane",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 12 - 38 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 40 - 100 %$(br)$(bold)Nutrient$(): Potassium$(br2)Sugarcane is a two block tall crop. Sugarcane seeds can be planted on farmland, will grow two blocks tall, and will produce $(thing)Sugarcane$() and $(thing)Sugarcane Seeds$() as a product. Sugarcane can be used to make $(thing)Sugar$().",
-            "title": "Sugarcane"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.sugarcane.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.sugarcane.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3194,12 +3197,12 @@
         {
             "type": "patchouli:text",
             "anchor": "tomatoes",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 0 - 36 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 30 - 95 %$(br)$(bold)Nutrient$(): Potassium$(br2)Tomatoes are a climbing two block tall crop. Tomato seeds can be planted on farmland, will grow two blocks tall if a stick is present, and will produce $(thing)Tomatoes$() and $(thing)Tomato Seeds$() as a product.",
-            "title": "Tomatoes"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.tomatoes.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.tomatoes.title"
         },
         {
             "type": "tfg:multimultiblock",
-            "text": "The stick is required in order for the crop to fully grow.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.53.text",
             "multiblocks": [
                 {
                     "pattern": [
@@ -3374,8 +3377,8 @@
         {
             "type": "patchouli:text",
             "anchor": "jute",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 5 - 37 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 25 - 100 %$(br)$(bold)Nutrient$(): Potassium$(br2)Jute is a two block tall crop. Jute seeds can be planted on farmland, will grow two blocks tall, and will produce $(thing)Jute$() and $(thing)Jute Seeds$() as a product.",
-            "title": "Jute"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.jute.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.jute.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3512,8 +3515,8 @@
         {
             "type": "patchouli:text",
             "anchor": "papyrus",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 19 - 37 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 70 - 100 %$(br)$(bold)Nutrient$(): Potassium$(br2)Papyrus is a two block tall crop. Papyrus seeds can be planted on farmland, will grow two blocks tall, and will produce $(l:agriculture/papermaking)Papyrus$() and $(thing)Papyrus Seeds$() as a product.",
-            "title": "Papyrus"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.papyrus.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.papyrus.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3650,8 +3653,8 @@
         {
             "type": "patchouli:text",
             "anchor": "sunflower",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 5 - 40 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 20 - 80 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)A Sunflower is a two block tall crop. Sunflower seeds can be planted on farmland, will grow two blocks tall, and will produce $(item)Sunflower Caps$() which can be processed into $(thing)Seed Oil$(). Seed Oil can both be used as Lamp Fuel, as well as $(thing)Bio Diesel$() later on.$(br)A Sunflower also counts as a Flower for the purposes of $(l:agriculture/beekeeping)Beekeeping$().",
-            "title": "Sunflower"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.sunflower.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.sunflower.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3804,13 +3807,13 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Sunflowers$() grow between 5 and 40C, and 100 to 450mm of rainfall. Their seeds can also be roasted and eaten!"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.59.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "canola",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -5 - 25 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 10 - 60 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Canola is a two block tall crop. Canola seeds can be planted on farmland, will grow two blocks tall, and will produce $(item)Canola Ovules$() which can be processed into $(thing)Seed Oil$(). Seed Oil can both be used as Lamp Fuel, as well as $(thing)Bio Diesel$() later on.$(br)Canola also counts as a Flower for the purposes of $(l:agriculture/beekeeping)Beekeeping$().",
-            "title": "Canola"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.canola.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.canola.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -3963,14 +3966,14 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Canola$(), also known as $(thing)Rapeseed$(), grows between -7 and 25C, and 50 to 350mm of rainfall.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.61.text",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
             "anchor": "flax",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -8 - 25 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 15 - 65 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Flax is a two block tall crop. Flax seeds can be planted on farmland, will grow two blocks tall, and will produce $(item)Flax Stems$() which can be processed into $(thing)Linen$() or $(thing)Burlap$().$(br)Flax also counts as a Flower for the purposes of $(l:agriculture/beekeeping)Beekeeping$().",
-            "title": "Flax"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.flax.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.flax.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -4123,13 +4126,13 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Flax$() grows between -5 and 23C, and 175 to 475mm of rainfall."
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.63.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "cucumber",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): 5 - 40 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 70 - 100 %$(br)$(bold)Nutrient$(): Nitrogen$(br2)Cucumbers are a two block tall crop. Cucumber seeds can be planted on farmland, will grow two blocks tall, and will produce $(item)Cucumbers$() which give $(thing)Vegetable$() nutrition.$(br)$(bold)Cucumbers need a stick to fully mature.$()",
-            "title": "Cucumber"
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.cucumber.text",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.cucumber.title"
         },
         {
             "type": "tfg:multimultiblock",
@@ -4261,14 +4264,14 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Cucumber$() grows between 15 and 40C, and 350 to 500mm of rainfall.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.65.text",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
             "anchor": "radish",
-            "title": "Radish",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -20 - 20 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 15 - 65 %$(br)$(bold)Nutrient$(): Potassium$(br2)Radishes can be eaten for $(thing)Vegetable$() nutrition. If you need a plant that can survive in colder temperatures, radishes are a good choice."
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.radish.title",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.radish.text"
         },
         {
             "type": "tfg:multimultiblock",
@@ -4376,14 +4379,14 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Radishes$() grow between -16 and 4C, and 75 to 325mm of rainfall.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.67.text",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
             "anchor": "lentil",
-            "title": "Lentil",
-            "text": "$(bold)$(l:the_world/climate#temperature)Temperature$(): -20 - 18 °C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Hydration$(): 50 - 100 %$(br)$(bold)Nutrient$(): Phosphorus$(br2)Lentils can be eaten for $(thing)Vegetable$() nutrition, although it is recommended to cook them first. Lentils are another good choice for farming in colder climates."
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.lentil.title",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.lentil.text"
         },
         {
             "type": "tfg:multimultiblock",
@@ -4491,12 +4494,12 @@
                     }
                 }
             ],
-            "text": "$(thing)Wild Lentils$() grow between -18 and 2C, and 250 to 425mm of rainfall.",
+            "text": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.69.text",
             "enable_visualize": false
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.the_world.wild_crops.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:the_world/wild_fruits",

@@ -1,28 +1,28 @@
 {
-    "name": "Quern",
+    "name": "guide.tfg.field_guide.entries.craftsmanship.quern.name",
     "category": "tfg:craftsmanship",
     "icon": "tfc:quern",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "The $(thing)Quern$() is a device for grinding items. It can crush raw ores for $(l:game_mechanics/mining#processing)processing$(), as well as make powders, $(thing)dyes$(), and some other items. It is assembled from a $(thing)Base$() and $(thing)Handstone$().$(br)Querns can be automated by supplying $(thing)Mechanical Power$() to their top face at <32RPM."
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text"
         },
         {
             "type": "patchouli:crafting",
             "recipe": "tfc:crafting/quern",
-            "text": "The base of the quern can be crafted with three $(t:#forge:smooth_stone)$(6)smooth stone$() and three of any other $(t:#forge:stone)$(6)stone$() blocks.$(br2)Raw stone blocks can be acquired via $(l:craftsmanship/anvils#raw_rock)extraction$(), and smooth blocks with the $(l:craftsmanship/chisel)chisel$()."
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.1.text"
         },
         {
             "type": "patchouli:crafting",
             "recipe": "tfc:crafting/handstone",
-            "text": "The quern needs a $(thing)Handstone$() to operate."
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text"
         },
         {
             "type": "patchouli:image",
             "images": [
                 "tfc:textures/gui/book/tutorial/quern_empty.png"
             ],
-            "text": "Point at the top of the quern block and $(item)$(k:key.use)$() to place the handstone.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text",
             "border": true
         },
         {
@@ -30,7 +30,7 @@
             "images": [
                 "tfc:textures/gui/book/tutorial/quern_add_item.png"
             ],
-            "text": "Use $(item)$(k:key.use)$() on the top of the handstone to add items.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text",
             "border": true
         },
         {
@@ -38,7 +38,7 @@
             "images": [
                 "tfc:textures/gui/book/tutorial/quern_handle.png"
             ],
-            "text": "Use $(item)$(k:key.use)$() the handle to spin the handstone.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text",
             "border": true
         },
         {
@@ -46,35 +46,38 @@
             "images": [
                 "tfc:textures/gui/book/tutorial/quern_result.png"
             ],
-            "text": "The output should appear on the base of the quern. $(item)$(k:key.use)$() anywhere on the base to retrieve it.",
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text",
             "border": true
         },
         {
             "type": "tfg:quern_recipe",
             "recipe": "tfg:quern/copper_crushed_ore_from_normal_raw_ore",
-            "text": "$(l:game_mechanics/mining#processing)Ores$() can be crushed to obtain more metal.",
-            "title": "Crushed Ore"
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.text",
+            "title": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.title",
+            "anchor": "crushed_ore"
         },
         {
             "type": "tfg:quern_recipe",
             "recipe": "tfg:quern/sulfur",
-            "text": "The quern is used to make various $(thing)Powders$() from dust, like $(thing)Sulfur$(). $(thing)Gems$() can also be ground into powder.",
-            "title": "Powders"
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text",
+            "title": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.title",
+            "anchor": "powders"
         },
         {
             "type": "tfg:quern_recipe",
             "recipe": "tfc:quern/red_dye",
-            "text": "$(thing)Dye$() can be obtained from various flowers.",
-            "title": "Dyes"
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.text",
+            "title": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.title",
+            "anchor": "dyes"
         },
         {
             "type": "tfg:quern_recipe",
             "recipe": "tfc:quern/barley_grain",
-            "text": "$(thing)Crops$() can be processed with a knife or quern to acquire $(thing)Grain$(), which can further be ground into $(thing)Flour$()."
+            "text": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text"
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:the_world/geology",

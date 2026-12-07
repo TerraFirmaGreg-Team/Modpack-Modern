@@ -378,33 +378,34 @@ const registerRailWaysRecipes = (event) => {
 
 	SNR_SMOKESTACK_MATERIALS.forEach(mat => {
 		event.shaped(`railways:smokestack_long${mat.base_mat}`, [
-			'C  ',
+			'DCD',
 			'BAB'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:bolts/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:plates/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_long${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_long${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:bolts/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(5)
 			.itemOutputs(`railways:smokestack_long${mat.base_mat}`)
 			.duration(200)
 			.EUt(28)
 			
 		event.shaped(`railways:smokestack_coalburner${mat.base_mat}`, [
-			'B B',
 			'BCB',
-			'BAB'
+			'DAD'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:plates/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:bolts/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_coalburner${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_coalburner${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `6x #forge:plates/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(6)
 			.itemOutputs(`railways:smokestack_coalburner${mat.base_mat}`)
 			.duration(200)
@@ -428,15 +429,17 @@ const registerRailWaysRecipes = (event) => {
 
 		event.shaped(`railways:smokestack_streamlined${mat.base_mat}`, [
 			'C  ',
-			'BAB'
+			'BAB',
+			'D D'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:plates/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:bolts/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_streamlined${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_streamlined${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(8)
 			.itemOutputs(`railways:smokestack_streamlined${mat.base_mat}`)
 			.duration(200)
@@ -506,7 +509,7 @@ const registerRailWaysRecipes = (event) => {
 	// Monorails
 	event.recipes.createSequencedAssembly([
 		'32x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
@@ -514,7 +517,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/wrought_iron')
 
 	event.recipes.gtceu.welder('railways/monorail/wrought_iron')
-		.itemInputs('create:metal_girder', '2x #forge:plates/wrought_iron')
+		.itemInputs('#tfg:girder', '2x #forge:plates/wrought_iron')
 		.itemOutputs('32x railways:track_monorail')
 		.duration(200)
 		.EUt(32)
@@ -524,14 +527,14 @@ const registerRailWaysRecipes = (event) => {
 		'BGB'
 	], {
 		B: '#forge:bolts/wrought_iron',
-		G: 'create:metal_girder',
+		G: '#tfg:girder',
 		H: '#forge:tools/hammers',
 		P: '#forge:plates/wrought_iron'
 	}).id(`tfg:railways/shaped/track_monorail`)
 
 	event.recipes.createSequencedAssembly([
 		'64x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
@@ -539,7 +542,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/steel')
 
 	event.recipes.gtceu.welder('railways/monorail/steel')
-		.itemInputs('create:metal_girder', '2x #forge:plates/steel')
+		.itemInputs('#tfg:girder', '2x #forge:plates/steel')
 		.itemOutputs('64x railways:track_monorail')
 		.duration(200)
 		.EUt(32)
@@ -735,96 +738,6 @@ const registerRailWaysRecipes = (event) => {
 		.itemOutputs('32x railways:track_phantom')
 		.duration(100)
 		.EUt(16)
-
-	// TFC Wood Tracks
-	global.TFC_WOOD_TYPES.forEach(woodType => {
-		// Normal
-		event.recipes.createSequencedAssembly([
-			`32x railways:track_tfc_${woodType}`,
-		], `tfc:wood/planks/${woodType}_slab`, [
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}`, [`railways:track_incomplete_tfc_${woodType}`, `tfc:wood/planks/${woodType}_slab`]),
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}`, [`railways:track_incomplete_tfc_${woodType}`, '#tfg:track_rods']),
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}`, [`railways:track_incomplete_tfc_${woodType}`, '#tfc:mortar']),
-			event.recipes.greate.pressing(`railways:track_incomplete_tfc_${woodType}`, `railways:track_incomplete_tfc_${woodType}`),
-		]).transitionalItem(`railways:track_incomplete_tfc_${woodType}`).loops(2).id(`tfg:railways/sequenced_assembly/track_create_${woodType}`)
-
-		event.recipes.gtceu.welder(`railways/track_${woodType}`)
-			.itemInputs(`3x tfc:wood/planks/${woodType}_slab`, '2x #tfg:track_rods')
-			.inputFluids(Fluid.of('gtceu:concrete', 144))
-			.itemOutputs(`32x railways:track_tfc_${woodType}`)
-			.duration(200)
-			.EUt(16)
-			.circuit(2)
-
-		event.shaped(`16x railways:track_tfc_${woodType}`, [
-			'R R',
-			'MHM',
-			'SSS'
-		], {
-			H: '#forge:tools/hammers',
-			M: '#tfc:mortar',
-			R: '#tfg:track_rods',
-			S: `tfc:wood/planks/${woodType}_slab`
-		}).id(`tfg:railways/shaped/track_create_${woodType}`)
-
-		// Narrow
-		event.recipes.createSequencedAssembly([
-			`32x railways:track_tfc_${woodType}_narrow`,
-		], `tfc:wood/planks/${woodType}_slab`, [
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}_narrow`, [`railways:track_incomplete_tfc_${woodType}_narrow`, '#tfg:track_rods']),
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}_narrow`, [`railways:track_incomplete_tfc_${woodType}_narrow`, '#tfc:mortar']),
-			event.recipes.greate.pressing(`railways:track_incomplete_tfc_${woodType}_narrow`, `railways:track_incomplete_tfc_${woodType}_narrow`),
-		]).transitionalItem(`railways:track_incomplete_tfc_${woodType}_narrow`).loops(2).id(`tfg:railways/sequenced_assembly/track_create_${woodType}_narrow`)
-
-		event.recipes.gtceu.welder(`railways/track_create_${woodType}_narrow`)
-			.itemInputs(`tfc:wood/planks/${woodType}_slab`, '2x #tfg:track_rods')
-			.inputFluids(Fluid.of('gtceu:concrete', 144))
-			.itemOutputs(`32x railways:track_tfc_${woodType}_narrow`)
-			.duration(200)
-			.EUt(16)
-			.circuit(1)
-
-		event.shaped(`16x railways:track_tfc_${woodType}_narrow`, [
-			'R R',
-			'MHM',
-			' S '
-		], {
-			H: '#forge:tools/hammers',
-			M: '#tfc:mortar',
-			R: '#tfg:track_rods',
-			S: `tfc:wood/planks/${woodType}_slab`
-		}).id(`tfg:railways/shaped/track_create_${woodType}_narrow`)
-
-		// Wide
-		event.recipes.createSequencedAssembly([
-			`32x railways:track_tfc_${woodType}_wide`,
-		], `tfc:wood/planks/${woodType}_slab`, [
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}_wide`, [`railways:track_incomplete_tfc_${woodType}_wide`, `tfc:wood/planks/${woodType}`]),
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}_wide`, [`railways:track_incomplete_tfc_${woodType}_wide`, `#tfg:track_rods`]),
-			event.recipes.createDeploying(`railways:track_incomplete_tfc_${woodType}_wide`, [`railways:track_incomplete_tfc_${woodType}_wide`, '#tfc:mortar']),
-			event.recipes.greate.pressing(`railways:track_incomplete_tfc_${woodType}_wide`, `railways:track_incomplete_tfc_${woodType}_wide`)
-		]).transitionalItem(`railways:track_incomplete_tfc_${woodType}_wide`).loops(2).id(`tfg:railways/sequenced_assembly/track_create_${woodType}_wide`)
-
-		event.recipes.gtceu.welder(`railways/track_${woodType}_wide`)
-			.itemInputs(`5x tfc:wood/planks/${woodType}_slab`, '2x #tfg:track_rods')
-			.inputFluids(Fluid.of('gtceu:concrete', 144))
-			.itemOutputs(`32x railways:track_tfc_${woodType}_wide`)
-			.duration(200)
-			.EUt(16)
-			.circuit(3)
-
-		event.shaped(`16x railways:track_tfc_${woodType}_wide`, [
-			'R R',
-			'MHM',
-			'BSB'
-		], {
-			B: `tfc:wood/planks/${woodType}`,
-			H: '#forge:tools/hammers',
-			M: '#tfc:mortar',
-			R: '#tfg:track_rods',
-			S: `tfc:wood/planks/${woodType}_slab`
-		}).id(`tfg:railways/shaped/track_create_${woodType}_wide`)
-	});
 
 	event.shapeless('8x railways:track_phantom', ['#forge:tiny_dusts/ender_pearl', '8x #create:tracks'])
 		.id('tfg:shapeless/phantom_tracks')

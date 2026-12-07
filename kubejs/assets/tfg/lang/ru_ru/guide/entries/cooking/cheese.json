@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.cooking.cheese.name": "Изготовление сыра",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.0.text": "Чтобы сделать сыр, сначала нужно будет $(thing)сквасить$() молоко, для этого тебе понадобится $(thing)Сычуг$(), получаемый из $(thing)жвачных$() животных, а именно:\n$(l:the_world/wild_animals#yak)Яки$().\n$(l:the_world/wild_animals#cow)Коровы$().\n$(l:the_world/wild_animals#sheep)Овцы$().\n$(l:the_world/wild_animals#goat)Козы$(), и\n$(l:the_world/wild_animals#musk_ox)Овцебыки$(). Чтобы сделать простоквашу, просто запечатай молоко с сычугом в $(item)бочке$(), на 4 часа.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.title": "Творог",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.text": "Простокваша может быть превращена в $(thing)Творог$(). Просто запечатай её вместе с $(thing)марлей$() в бочке. Эту $(l)Марлю нельзя будет использовать снова$().$(br)Творог сам по себе может быть ингредиентом блюда, ты можешь сделать $(item)сырные шарики в пивном кляре$(). И конечно же, ты можешь превратить творог в сыр!",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.title": "Головка сыра",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.text": "Головка сыра, это блок, который можно сделать из $(item)Творога$(). Сыр можно $(thing)состарить$() в $(l:cooking/decay#cellar)Погребе$(), это увеличит срок его хранения. Чтобы получить съедобный сыр из головки сыра, просто нажми $(item)$(k:key.use), по нему, держа $(thing)Нож$() в руках. Если сыр будет разрезан или сломан, процесс старения будет утерян! $(br)$(thing)Сухие сыры$(), которые делаются из творога и соли, не требуют особых условий созревания, когда $(thing)Мокрые сыры$() созревают в морской воде.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.3.text": "Стадии созревания головки сыра:\n$(thing)Свежий$() +28 дней → $(thing)Выдержанный$() +112 дней → $(thing)Элитный$().",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.relations.title": "Читать далее"
+}

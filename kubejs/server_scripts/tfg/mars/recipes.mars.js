@@ -4,32 +4,16 @@ function registerTFGMarsRecipes(event) {
 
 	// Mars air
 
-	event.recipes.gtceu.vacuum_freezer('tfg:liquid_mars_air')
-		.inputFluids(Fluid.of('tfg:mars_air', 4000))
-		.outputFluids(Fluid.of('tfg:liquid_mars_air', 4000))
-		.duration(80)
-		.EUt(GTValues.VA[GTValues.EV])
-
 	event.recipes.gtceu.centrifuge('tfg:centrifuge_mars_air')
 		.inputFluids(Fluid.of('tfg:mars_air', 10000))
-		.outputFluids(Fluid.of('gtceu:carbon_dioxide', 3900), Fluid.of('gtceu:nitrogen', 1000), Fluid.of('gtceu:argon', 500))
+		.outputFluids(
+			Fluid.of('gtceu:carbon_dioxide', 8000),
+			Fluid.of('gtceu:nitrogen', 1000),
+			Fluid.of('gtceu:argon', 500),
+			Fluid.of('gtceu:oxygen', 500))
+		.itemOutputs('gtceu:tiny_ammonium_chloride_dust')
 		.duration(1600)
 		.EUt(GTValues.VA[GTValues.LV])
-
-	// TODO: move neon and xenon somewhere else
-	event.recipes.gtceu.distillation_tower('tfg:distill_liquid_mars_air')
-		.inputFluids(Fluid.of('tfg:liquid_mars_air', 100000))
-		.outputFluids(Fluid.of('gtceu:carbon_dioxide', 80000))
-		.outputFluids(Fluid.of('gtceu:nitrogen', 7000))
-		.outputFluids(Fluid.of('gtceu:argon', 5000))
-		.outputFluids(Fluid.of('gtceu:oxygen', 3000))
-		.outputFluids(Fluid.of('gtceu:krypton', 1000))
-		.outputFluids(Fluid.of('gtceu:neon', 1000))
-		.outputFluids(Fluid.of('gtceu:xenon', 1000))
-		.chancedOutput('gtceu:ammonium_chloride_dust', 1)
-		.disableDistilleryRecipes(true)
-		.duration(2000)
-		.EUt(GTValues.VA[GTValues.EV])
 
 	//#region Mars Water
 
@@ -41,14 +25,14 @@ function registerTFGMarsRecipes(event) {
 		.EUt(GTValues.VHA[GTValues.ULV])
 
 	event.recipes.gtceu.centrifuge('mars_semiheavy_water')
-		.inputFluids(Fluid.of('tfg:semiheavy_ammoniacal_water', 1000))
-		.outputFluids(Fluid.of('tfg:semiheavy_water', 500))
-		.itemOutputs('2x #forge:tiny_dusts/ammonium_chloride')
-		.duration(20*9)
+		.inputFluids(Fluid.of('tfg:semiheavy_ammoniacal_water', 500))
+		.outputFluids(Fluid.of('tfg:semiheavy_water', 250))
+		.itemOutputs('#forge:tiny_dusts/ammonium_chloride')
+		.duration(20*4.5)
 		.EUt(GTValues.VHA[GTValues.ULV])
 
-	event.recipes.vintageimprovements.centrifugation([Fluid.of('tfg:semiheavy_water', 500), '2x #forge:tiny_dusts/ammonium_chloride'], Fluid.of('tfg:semiheavy_ammoniacal_water', 1000))
-		.processingTime(50 * global.VINTAGE_IMPROVEMENTS_DURATION_MULTIPLIER)
+	event.recipes.vintageimprovements.centrifugation([Fluid.of('tfg:semiheavy_water', 250), '#forge:tiny_dusts/ammonium_chloride'], Fluid.of('tfg:semiheavy_ammoniacal_water', 500))
+		.processingTime(100 * global.VINTAGE_IMPROVEMENTS_CENTRIFUGE_MULTIPLIER)
 		.minimalRPM(32)
 		.id('tfg:vi/centrifuge_mars_semiheavy_water')
 

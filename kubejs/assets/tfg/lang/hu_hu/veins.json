@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Érctelér információk",
 	"tfg.emi.ore_veins.rock_types": "Kőzettípusokban megtalálható:",
 	"tfg.emi.ore_veins.rarity": "Gyakorisága: %d",
 	"tfg.emi.ore_veins.rarity.common": "Gyakori",
@@ -7,7 +6,7 @@
 	"tfg.emi.ore_veins.rarity.rare": "Ritka",
 	"tfg.emi.ore_veins.rarity.very_rare": "Nagyon ritka",
 	"tfg.emi.ore_veins.rarity.tooltip": "A telér minden %d chunkonként képződik",
-	"tfg.emi.ore_veins.density": "Sűrűsége: ",
+	"tfg.emi.ore_veins.density": "Sűrűsége: %d",
 	"tfg.emi.ore_veins.y_ranges": "Y-szint: %d-től %d-ig",
 	"tfg.emi.ore_veins.projected": "Felszín alatt: %d-től %d-ig",
 	"tfg.emi.ore_veins.projected.emi.0": "Telér mélysége a",
@@ -60,7 +59,6 @@
 	"tfg.ore_patchouli_name.gold": "Termésarany",
 	"tfg.ore_patchouli_name.silver": "Termésezüst",
 	"tfg.ore_patchouli_name.iron": "Meteorvas",
-	"emi.category.tfg.fluid_vein_info": "Közegér információ",
 	"tfg.emi.fluid_veins.yield_range": "Ér hozama: %s-tól %s-ig",
 	"tfg.emi.fluid_veins.depletion": "Kimerülési esély: %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "Minden egyes alkalommal, amikor a közeg kinyerésre kerül akkor van egy %s-os esély, hogy az ér kimerül %s-val/vel a(z) %s kezdő kapacitásból",

@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "Приготування канапок",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "$(thing)Канапки$() — це страва, що дозволяє поєднати два $(thing)$(n)$(t:Bread, Flat Bread, or Bread Slice)хлібні$() вироби та три $(n)$(thing)$(t:tfc:#usable_in_sandwich)інгредієнти для канапок$().$(br2)Інгредієнти для канапок не повинні бути зіпсованими, але після створення канапка вважається свіжим і псується так, ніби його щойно виготовили.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "Канапки",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "Канапки— це динамічні страви. Використані інгредієнти визначають, які $(l:cooking/food_and_water#nutrients)поживні речовини$() вони міститимуть.$(br2)$(t:§70.8§r§l∑§r§7Ingredients §r+ §70.5§r§l∑§r§7Bread§r)Щоб розрахувати поживну цінність, склади поживну цінність усіх інгредієнтів і помнож отриману суму на 0,8, а поживну цінність хліба — на 0,5$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "Канапка із варенням",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "Канапки із варенням також є динамічними стравами, для яких використовується та сама формула розрахунку, що й для звичайних канапок.$(br)Після приготування канапки з варенням залишиться порожня банка.$(br2)Варення можна поєднувати лише з $(thing)приготованим м’ясом і рибою$() або $(thing)сиром$(), щоб приготувати канапку із варенням.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "Докладніше"
+}

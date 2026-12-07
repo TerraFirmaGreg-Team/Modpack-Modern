@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.mars.fission.name": "Energia jądrowa",
+    "guide.tfg.field_guide.entries.mars.fission.pages.fission_reactor.title": "Reaktor jądrowy",
+    "guide.tfg.field_guide.entries.mars.fission.pages.fission_reactor.text": "Zwróć uwagę na centralną kolumnę $(thing)pojemników na paliwo$() oraz wolną przestrzeń na $(l:mars/fission#components)komponenty$() i $(l:mars/fission#holder)pojemniki na materiały$().",
+    "guide.tfg.field_guide.entries.mars.fission.pages.mechanics.title": "Rozszczepienie atomu",
+    "guide.tfg.field_guide.entries.mars.fission.pages.components.title": "Komponenty",
+    "guide.tfg.field_guide.entries.mars.fission.pages.holder.title": "Przepisy przetwarzania",
+    "guide.tfg.field_guide.entries.mars.fission.pages.math.title": "Przykład",
+    "guide.tfg.field_guide.entries.mars.fission.pages.depleted.title": "Zubożone pręty paliwowe",
+    "guide.tfg.field_guide.entries.mars.fission.pages.heat_exchanger.text": "A skoro już mowa o parze, ta przetwarzana przez uranowe pręty paliwowe jest trochę zbyt „pikantna” dla twoich turbin parowych. Najpierw musisz przepuścić ją przez $(item)wymiennik ciepła$().",
+    "guide.tfg.field_guide.entries.mars.fission.pages.earth.title": "Rozszczepienie na Ziemi",
+    "guide.tfg.field_guide.entries.mars.fission.pages.tips.title": "Wskazówki",
+    "guide.tfg.field_guide.entries.mars.fission.pages.28.text": "Na koniec koniecznie przeczytaj też zadania $(5)EN$() dotyczące rozszczepienia! Znacznie szerzej omawiają wszystkie etapy pomiędzy kolejnymi prętami paliwowymi oraz ogólny postęp.",
+    "guide.tfg.field_guide.entries.mars.fission.pages.relations.title": "Czytaj dalej"
+}
