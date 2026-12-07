@@ -4,28 +4,28 @@ function registerTFGMoonRegolithRecipes(event) {
 
 	//#region Moon Harvester
 
-	event.recipes.gtceu.moon_dust_harvester('tfg:lunar_assurine_harvester')
+	event.recipes.tfg.moon_dust_harvester('tfg:lunar_assurine_harvester')
 		.biome('tfg:moon/lunar_asurine_dense')
 		.itemOutputsRanged('#forge:dusts/certus_regolith', 1, 5)
 		.duration(20 * 80)
 		.EUt(GTValues.VA[GTValues.LV])
 		.circuit(1)
 
-	event.recipes.gtceu.moon_dust_harvester('tfg:lunar_chorus_dense')
+	event.recipes.tfg.moon_dust_harvester('tfg:lunar_chorus_dense')
 		.biome('tfg:moon/lunar_chorus_dense')
 		.itemOutputsRanged('#forge:dusts/goethe_regolith', 1, 5)
 		.duration(20 * 80)
 		.EUt(GTValues.VA[GTValues.LV])
 		.circuit(2)
 
-	event.recipes.gtceu.moon_dust_harvester('tfg:lunar_corals_dense')
+	event.recipes.tfg.moon_dust_harvester('tfg:lunar_corals_dense')
 		.biome('tfg:moon/lunar_corals_dense')
 		.itemOutputsRanged('#forge:dusts/bright_regolith', 1, 5)
 		.duration(20 * 80)
 		.EUt(GTValues.VA[GTValues.LV])
 		.circuit(3)
 
-	event.recipes.gtceu.moon_dust_harvester('tfg:lunar_lights_dense')
+	event.recipes.tfg.moon_dust_harvester('tfg:lunar_lights_dense')
 		.biome('tfg:moon/lunar_lights_dense')
 		.itemOutputsRanged('#forge:dusts/cassiterite_regolith', 1, 5)
 		.duration(20 * 80)
