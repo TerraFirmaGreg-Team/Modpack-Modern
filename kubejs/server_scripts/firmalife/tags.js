@@ -117,15 +117,14 @@ const registerFirmaLifeBlockTags = (event) => {
 
 const registerFirmaLifeFluidTags = (event) => {
 
-    event.removeAllTagsFrom('firmalife:coconut_milk');
     event.removeAllTagsFrom('firmalife:pina_colada');
+	event.remove('tfc:milks', 'firmalife:coconut_milk')
     
     // Добавляем тег для скрытия в EMI
     event.add('c:hidden_from_recipe_viewers', 'firmalife:metal/chromium')
     event.add('c:hidden_from_recipe_viewers', 'firmalife:metal/stainless_steel')
     event.add('c:hidden_from_recipe_viewers', 'firmalife:chocolate')
     event.add('c:hidden_from_recipe_viewers', 'firmalife:fruity_fluid')
-    event.add('c:hidden_from_recipe_viewers', 'firmalife:coconut_milk')
     event.add('c:hidden_from_recipe_viewers', 'firmalife:pina_colada')
 
     // Im going to leave these, but I dont think this tag does anything(?).

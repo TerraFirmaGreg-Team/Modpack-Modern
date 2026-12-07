@@ -363,6 +363,10 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfc:drinkables', 'tfg:light_stock')
 	event.add('tfc:any_drinkables', 'tfg:light_stock')
 
+	event.add('minecraft:water', 'tfg:seafood_stock')
+	event.add('tfc:drinkables', 'tfg:seafood_stock')
+	event.add('tfc:any_drinkables', 'tfg:seafood_stock')
+
 	event.add('tfc:drinkables', 'gtceu:ethanol')
 	event.add('tfc:any_drinkables', 'gtceu:ethanol')
 	event.add('tfc:drinkables', 'gtceu:methanol')

@@ -228,10 +228,6 @@ function registerTFGFoodData(event) {
 			effect.chance(0.2);
 			effect.duration(20*5);
 		});
-		data.food(food => {
-			food.protein(0.25);
-			food.vegetables(0.25);
-		});
 	});
 
 	// Light Stock
@@ -241,9 +237,14 @@ function registerTFGFoodData(event) {
 			effect.chance(0.2);
 			effect.duration(20*5);
 		});
-		data.food(food => {
-			food.protein(0.25);
-			food.vegetables(0.25);
+	});
+
+	// Seafood Stock
+	event.drinkable('tfg:seafood_stock', (data) => {
+		data.thirst(4);
+		data.effect("tfc:thirst", (effect) => {
+			effect.chance(0.2);
+			effect.duration(20*5);
 		});
 	});
 
@@ -253,11 +254,6 @@ function registerTFGFoodData(event) {
 		data.effect("tfc:thirst", (effect) => {
 			effect.chance(0.3);
 			effect.duration(20*5);
-		});
-		data.food(food => {
-			food.protein(0.5);
-			food.vegetables(0.5);
-			food.grain(0.25);
 		});
 	});
 

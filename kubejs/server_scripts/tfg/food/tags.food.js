@@ -96,6 +96,17 @@ function registerTFGFoodItemTags(event) {
 	});
 
 	/**
+	 * List of items that can make seafood stock.
+	 * @type {string[]}
+	 */
+	const makesSeafoodStock = [
+		'#minecraft:fishes',
+	];
+	makesSeafoodStock.forEach(item => {
+		event.add('tfg:foods/makes_seafood_stock', item);
+	});
+
+	/**
 	 * List of items that can make rich stock.
 	 * @type {string[]}
 	 */
@@ -215,9 +226,7 @@ function registerTFGFoodItemTags(event) {
 	 */
 	const citrus_fruits = [
 		'tfc:food/orange',
-		'tfc:jar/orange_unsealed',
 		'tfc:food/lemon',
-		'tfc:jar/lemon_unsealed',
 		'minecraft:glow_berries'
 	];
 	citrus_fruits.forEach(item => {

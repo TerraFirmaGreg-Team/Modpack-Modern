@@ -226,18 +226,26 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 	//#endregion
 	//#region Coconut Processing
 
-	global.generateCuttingFoodRecipes(event, 'tfg:palm_tree/coconut_fruit_brown', 'tfg:food/opened_brown_coconut', false, true);
-	global.generateCuttingFoodRecipes(event, 'tfg:palm_tree/coconut_fruit_green', 'tfg:food/opened_green_coconut', false, true);
+	['green', 'brown'].forEach(type => {
+		global.generateCuttingFoodRecipes(event, `tfg:palm_tree/coconut_fruit_${type}`, `tfg:food/opened_${type}_coconut`, false, true);
 
-	event.recipes.tfc.barrel_instant()
-		.outputFluid(Fluid.of('firmalife:coconut_milk', 500))
-		.inputItem(TFC.ingredient.notRotten('tfg:food/opened_green_coconut'))
-		.id('tfg:barrel/opened_green_coconut_draining');
+		event.recipes.tfg.copper_pot()
+			.itemInputs(`tfg:palm_tree/coconut_fruit_${type}`)
+			.itemOutputs(TFC.isp.of(`tfg:food/opened_${type}_coconut`).copyFood())
+			.duration(200)
+			.attachment('press', x => x)
+			.id(`tfg:copper_pot/press/opened_${type}_coconut`);
+	});
 
-	global.processorRecipe(event, 'opened_green_coconut_draining', 100, 8, {
+	global.TFGMixingBowlRecipes(event, 'coconut_milk')
+		.fluidOutputs('firmalife:coconut_milk 1000')
+		.itemInputs('tfg:food/opened_green_coconut', 'tfg:food/opened_brown_coconut')
+		.duration(40);
+
+	global.processorRecipe(event, 'coconut_milk', 100, 8, {
 		circuit: 1,
-		itemInputs: ['tfg:food/opened_green_coconut'],
-		fluidOutputs: [Fluid.of('firmalife:coconut_milk', 500)]
+		itemInputs: ['tfg:food/opened_green_coconut', 'tfg:food/opened_brown_coconut'],
+		fluidOutputs: [Fluid.of('firmalife:coconut_milk', 1000)]
 	});
 
 	//#endregion

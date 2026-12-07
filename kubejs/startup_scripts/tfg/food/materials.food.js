@@ -34,6 +34,9 @@ function registerTFGFoodMaterials(event) {
 	event.create('tfg:light_stock')
 		.liquid(new GTFluidBuilder().customStill().state(GTFluidState.LIQUID).temperature(360));
 
+	event.create('tfg:seafood_stock')
+		.liquid(new GTFluidBuilder().customStill().state(GTFluidState.LIQUID).temperature(360));
+
 	event.create('tfg:brown_gravy')
 		.liquid(new GTFluidBuilder().customStill().state(GTFluidState.LIQUID).temperature(360));
 

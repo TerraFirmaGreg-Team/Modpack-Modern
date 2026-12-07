@@ -111,6 +111,17 @@ function registerTFGSoupFoodRecipes(event) {
 		null, true, true, null, null, 800
 	);
 
+	// Seafood Stock
+    global.generateMealFoodRecipes(event, [
+			'#tfg:foods/makes_seafood_stock',
+			'#tfc:foods/vegetables',
+			'#forge:bones',
+			'gtceu:small_salt_dust',
+			'tfg:spice/cilantro_leaves'
+		], null, '#tfg:clean_water 1000', 'tfg:seafood_stock 1000',
+		null, true, true, null, null, 800
+	);
+
     //#endregion
     //#region Sauces
 
