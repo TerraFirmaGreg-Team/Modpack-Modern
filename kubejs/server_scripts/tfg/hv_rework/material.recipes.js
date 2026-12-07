@@ -77,7 +77,7 @@ function registerTFGHVMaterialRecipes(event) {
 	// Perlite
 
 	event.remove({ id: 'gtceu:extractor/extract_igneous_mafic_dust'})
-    event.recipes.gtceu.coal_liquefaction_tower('tfg:molten_mafic_silicate')
+    event.recipes.tfg.coal_liquefaction_tower('tfg:molten_mafic_silicate')
         .itemInputs(Item.of('tfg:igneous_mafic_dust', 16))
         .perTick(true)
 	    .chancedFluidInput(Fluid.of('gtceu:hydrogen', 1), 1000)
