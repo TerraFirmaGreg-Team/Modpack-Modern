@@ -252,7 +252,7 @@ function registerImmersiveVehiclesGunsRecipes(event) {
 		.circuit(10)
 		.duration(400)
 		
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.aa_spotlight')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.aa_spotlight')
 		.itemInputs('10x #forge:plates/steel', '3x #forge:small_gears/steel', '2x greate:steel_shaft', 
 					'greate:large_steel_cogwheel', '20x #forge:screws/steel', '8x #forge:fine_wires/red_alloy',
 					'2x #gtceu:lamps', 'tfc:lens')
@@ -261,7 +261,7 @@ function registerImmersiveVehiclesGunsRecipes(event) {
 		.circuit(11)
 		.duration(800)
 	
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.aa_mg')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.aa_mg')
 		.itemInputs('10x #forge:plates/steel', '3x #forge:small_gears/aluminium', '2x greate:aluminium_shaft', 
 					'greate:large_aluminium_cogwheel', '20x #forge:screws/steel', '8x #forge:fine_wires/red_alloy',
 					'4x firmaciv:cannon_barrel', '8x #forge:tiny_fluid_pipes/steel')

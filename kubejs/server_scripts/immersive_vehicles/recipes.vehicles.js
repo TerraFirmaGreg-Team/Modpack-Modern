@@ -24,7 +24,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		H: '#create:seats'
 	}).id('mts:automotives.biplane');
 
-	event.recipes.gtceu.automotive_workshop('mts:automotives.biplane')
+	event.recipes.tfg.automotive_workshop('mts:automotives.biplane')
 		.itemInputs(
 			'10x create:brass_casing', '6x firmaciv:small_triangular_sail', '6x #forge:plates/black_steel',
 			'2x mts:mtsofficialpack.wheelmedium', 'tfg:generators/steel_combustion_engine', '#create:seats',
@@ -43,7 +43,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: '_olive', dye: 'green' }
 	];
 	bell47s.forEach(bell => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.bell47g${bell.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.bell47g${bell.suffix}`)
 			.itemInputs(
 				'4x #forge:glass', '6x #forge:rods/invar', '6x #forge:frames/invar',
 				'4x #forge:plates/invar', '2x gtceu:lv_sensor', 'create:controls', 
@@ -75,7 +75,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow' }
 	];
 	bell206s.forEach(bell => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.bell206_${bell.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.bell206_${bell.suffix}`)
 			.itemInputs(
 				'4x gtceu:tempered_glass', '16x #forge:plates/magnalium', '2x gtceu:computer_monitor_cover',
 				'create:controls', '2x gtceu:mv_sensor', '6x #forge:frames/aluminium', 
@@ -99,7 +99,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: '_tan', dye: 'yellow' }
 	];
 	pzlp11s.forEach(pzlp11 => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.pzlp11${pzlp11.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.pzlp11${pzlp11.suffix}`)
 			.itemInputs(
 				'#forge:glass', '6x #forge:rods/steel', '2x gtceu:lv_sensor',
 				'create:controls', '4x #gtceu:batteries/lv', '14x #forge:plates/invar', 
@@ -123,7 +123,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: '_tan', dye: 'yellow' }
 	];
 	pzl37s.forEach(pzl37 => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.pzl37los${pzl37.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.pzl37los${pzl37.suffix}`)
 			.itemInputs(
 				'4x #forge:glass', '2x gtceu:lv_sensor', 'create:controls',
 				'6x #gtceu:batteries/lv', '16x #forge:plates/invar', '6x #forge:frames/invar',
@@ -148,7 +148,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'white', dye: 'white' }
 	];
 	trimotors.forEach(trimotor => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.trimotor_${trimotor.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.trimotor_${trimotor.suffix}`)
 			.itemInputs(
 				'4x gtceu:tempered_glass', '3x gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '8x #gtceu:batteries/mv', 
@@ -175,7 +175,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow' }
 	];
 	comanches.forEach(comanche => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.comanche_${comanche.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.comanche_${comanche.suffix}`)
 			.itemInputs(
 				'4x gtceu:tempered_glass', '2x gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '4x #gtceu:batteries/mv', 
@@ -207,7 +207,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'red2', dye: 'white', alt: 0 }
 	];
 	skyhawks.forEach(skyhawk => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.skyhawk_${skyhawk.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.skyhawk_${skyhawk.suffix}`)
 			.itemInputs(
 				'4x gtceu:tempered_glass', 'gtceu:steel_gearbox', '2x gtceu:mv_sensor',
 				'2x gtceu:computer_monitor_cover', '2x create:controls', '4x #gtceu:batteries/mv', 
@@ -239,7 +239,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 1 }
 	];
 	vulcanairs.forEach(vulcanair => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.vulcanair_${vulcanair.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.vulcanair_${vulcanair.suffix}`)
 			.itemInputs(
 				'6x gtceu:tempered_glass', '2x gtceu:stainless_steel_gearbox', '4x gtceu:hv_sensor',
 				'4x gtceu:computer_monitor_cover', '2x create:controls', '6x #gtceu:batteries/hv', 
@@ -266,7 +266,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow' }
 	];
 	eclipses.forEach(eclipse => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.e500_${eclipse.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.e500_${eclipse.suffix}`)
 			.itemInputs(
 				'6x gtceu:tempered_glass', '2x gtceu:stainless_steel_turbine_casing', '4x gtceu:hv_sensor',
 				'4x gtceu:computer_monitor_cover', '4x #gtceu:circuits/hv', '6x #gtceu:batteries/hv', 
@@ -305,7 +305,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	fiskers.forEach(fisker => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.fisker_type_a_${fisker.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.fisker_type_a_${fisker.suffix}`)
 			.itemInputs('mts:belroftmotors.engine_tuna', '6x #forge:glass', '2x #forge:frames/invar',
 				'8x #forge:plates/invar', '#gtceu:circuits/lv', 'create:controls',
 				'2x #gtceu:batteries/lv', '4x #forge:single_cables/tin', 'mts:belroftmotors.tuna_propeller')
@@ -350,7 +350,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	];
 
 	corallums.forEach(corallum => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.corallum_${corallum.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.corallum_${corallum.suffix}`)
 			.itemInputs('2x mts:belroftmotors.engine_barracuda', '6x #forge:glass', '2x #forge:frames/aluminium',
 				'8x #forge:plates/aluminium', '#gtceu:circuits/mv', 'create:controls', 
 				'gtceu:computer_monitor_cover', '4x #gtceu:batteries/mv', '8x #forge:single_cables/copper',
@@ -391,7 +391,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	];
 
 	starfishes.forEach(starfish => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.starfish_${starfish.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.starfish_${starfish.suffix}`)
 			.itemInputs('3x mts:belroftmotors.engine_barracuda', '4x gtceu:tempered_glass', '2x #forge:frames/stainless_steel',
 				'8x #forge:plates/vanadium_steel', '2x #gtceu:circuits/hv', 'create:controls', 
 				'2x gtceu:computer_monitor_cover', '4x #gtceu:batteries/hv', '8x #forge:single_cables/gold',
@@ -430,7 +430,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		K: '#tfg:smokestacks'
 	}).id('mts:automotives.boilerbox');
 
-	event.recipes.gtceu.automotive_workshop('mts:automotives.boilerbox')
+	event.recipes.tfg.automotive_workshop('mts:automotives.boilerbox')
 		.itemInputs(
 			'6x create:brass_casing', '2x create:flywheel', '2x mts:mtsofficialpack.wheelmedium',
 			'6x #forge:plates/black_steel', '#create:seats', '3x #forge:glass_panes', 
@@ -454,7 +454,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow' }
 	];
 	quads.forEach(quad => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.quad_${quad.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.quad_${quad.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginequad', '4x mts:mtsofficialpack.wheelmedium', '6x #forge:rods/steel', 
 				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
@@ -485,7 +485,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	silvers.forEach(silver => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.silver_${silver.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.silver_${silver.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.engine_mahogany', '2x mts:mtsofficialpack.wheellarge', '6x #forge:rods/steel', 
 				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
@@ -521,7 +521,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	brotchens.forEach(brotchen => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.brotchen_${brotchen.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.brotchen_${brotchen.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.bee_i3_engine', '#create:valve_handles', '6x #forge:glass',
 				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
@@ -552,7 +552,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	bullfrogs.forEach(bullfrog => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.bullfrog_${bullfrog.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.bullfrog_${bullfrog.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.enginepounderv8', '#create:valve_handles', '6x #forge:glass',
 				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
@@ -586,7 +586,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'purple', dye: 'purple', alt: 0 },
 	];
 	scouts.forEach(scout => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.scout_${scout.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.scout_${scout.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.engineamci4', '#create:valve_handles', '6x #forge:glass',
 				'2x #gtceu:circuits/lv', '2x #gtceu:batteries/lv',
@@ -616,7 +616,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'white', dye: 'white', alt: 0 }
 	];
 	brigadiers.forEach(brigadier => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.gmcbrig_${brigadier.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.gmcbrig_${brigadier.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginedetroitdiesel', '#create:valve_handles', '6x #forge:glass',
 				'2x #gtceu:circuits/lv', '4x #gtceu:batteries/lv',
@@ -657,7 +657,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'ambulance_red', dye: 'white', alt: 1 }
 	];
 	adventures.forEach(adventure => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.adventure_${adventure.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.adventure_${adventure.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.enginepounderv8', '#create:valve_handles', '8x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '2x #gtceu:batteries/mv',
@@ -698,7 +698,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'fire_chief', dye: 'white', alt: 1 }
 	];
 	keepers.forEach(keeper => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.keeper_${keeper.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.keeper_${keeper.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.engine_highlander_v8', '#create:valve_handles', '8x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '2x #gtceu:batteries/mv',
@@ -740,7 +740,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	paragons.forEach(paragon => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.paragon_${paragon.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.paragon_${paragon.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.engine_flatliner_h8', '#create:valve_handles', '10x gtceu:tempered_glass',
 				'2x #gtceu:circuits/mv', '6x mts:belroftmotors.convex_truck_wheel', '4x #gtceu:batteries/mv',
@@ -777,7 +777,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	citadels.forEach(citadel => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.citadel_${citadel.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.citadel_${citadel.suffix}`)
 			.itemInputs(
 				'mts:belroftmotors.engine_turbo_hauler_v8', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/mv', '2x gtceu:computer_monitor_cover', '4x #gtceu:batteries/mv',
@@ -794,7 +794,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.addMaterialInfo(true)
 	})
 
-	event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.firetruck`)
+	event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.firetruck`)
 		.itemInputs(
 			'mts:mtsofficialpack.enginedetroitdiesel', '#create:valve_handles', '6x gtceu:tempered_glass',
 			'2x create:hose_pulley', '2x mts:mtsofficialpack.gunfireextinguisher', '4x #gtceu:batteries/mv',
@@ -827,7 +827,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	mustangs.forEach(mustang => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.fordmustang69_${mustang.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.fordmustang69_${mustang.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginefordfe428', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/hv', '4x gtceu:computer_monitor_cover', '6x #gtceu:batteries/hv',
@@ -863,7 +863,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 }
 	];
 	mercedeses.forEach(merc => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.merc230_${merc.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.merc230_${merc.suffix}`)
 			.itemInputs(
 				'mts:mtsofficialpack.enginemercedesm102', '#create:valve_handles', '6x gtceu:tempered_glass',
 				'4x #gtceu:circuits/hv', '4x gtceu:computer_monitor_cover', '6x #gtceu:batteries/hv',
@@ -884,7 +884,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 
 	// #region Trailers
 
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbedbox')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.brigbedbox')
 		.itemInputs('16x #forge:plates/steel', '2x #forge:frames/steel', '2x #minecraft:doors')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 4 * 144))
 		.itemOutputs('mts:mtsofficialpack.brigbedbox')
@@ -893,7 +893,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.circuit(20)
 		.addMaterialInfo(true)
 
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbeddump')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.brigbeddump')
 		.itemInputs('6x #forge:plates/steel', '2x #forge:frames/steel')
 		.itemOutputs('mts:mtsofficialpack.brigbeddump')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -901,14 +901,14 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.circuit(21)
 		.addMaterialInfo(true)
 
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbedflat')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.brigbedflat')
 		.itemInputs('8x #minecraft:planks', '4x #forge:plates/steel')
 		.itemOutputs('mts:mtsofficialpack.brigbedflat')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)
 		.addMaterialInfo(true)
 		
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbedlogs')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.brigbedlogs')
 		.itemInputs('2x #forge:plates/steel', '4x #forge:rods/long/steel')
 		.itemOutputs('mts:mtsofficialpack.brigbedlogs')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -916,7 +916,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.circuit(22)
 		.addMaterialInfo(true)
 
-	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbedstake')
+	event.recipes.tfg.automotive_workshop('mts:mtsofficialpack.brigbedstake')
 		.itemInputs('mts:mtsofficialpack.brigbedflat', '16x #tfc:lumber')
 		.itemOutputs('mts:mtsofficialpack.brigbedstake')
 		.EUt(GTValues.VHA[GTValues.LV])
@@ -931,7 +931,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'grey', dye: 'gray' }
 	];
 	brig_tankers.forEach(tanker => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.brigbedtanker_${tanker.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.brigbedtanker_${tanker.suffix}`)
 			.itemInputs('16x #forge:plates/steel', '16x #forge:plates/steel', '2x #forge:frames/steel', 'create:fluid_valve')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 4 * 144),
@@ -950,7 +950,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: '_tan', dye: 'black' }
 	];
 	brig_transports.forEach(transport => {
-		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.brigbedtransport${transport.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:mtsofficialpack.brigbedtransport${transport.suffix}`)
 			.itemInputs('2x #forge:frames/steel', '2x #forge:plates/steel', '6x #forge:cloth')
 			.inputFluids(
 				Fluid.of('gtceu:soldering_alloy', 4 * 144),
@@ -961,7 +961,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.addMaterialInfo(true)
 	})
 	
-	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.boat_trailer')
+	event.recipes.tfg.automotive_workshop('mts:belroftmotors.boat_trailer')
 		.itemInputs('8x #forge:rods/steel', '2x #forge:rods/long/steel', '2x #forge:plates/steel')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 2 * 144))
 		.itemOutputs('mts:belroftmotors.boat_trailer')
@@ -970,7 +970,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.circuit(24)
 		.addMaterialInfo(true)
 	
-	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.trailer_cars')
+	event.recipes.tfg.automotive_workshop('mts:belroftmotors.trailer_cars')
 		.itemInputs('8x #forge:rods/steel', '4x #forge:rods/long/steel', '4x #forge:plates/steel')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 4 * 144))
 		.itemOutputs('mts:belroftmotors.trailer_cars')
@@ -979,7 +979,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		.circuit(25)
 		.addMaterialInfo(true)
 	
-	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.trailer_trucks')
+	event.recipes.tfg.automotive_workshop('mts:belroftmotors.trailer_trucks')
 		.itemInputs('8x #forge:rods/steel', '6x #forge:rods/long/steel', '6x #forge:plates/steel')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 6 * 144))
 		.itemOutputs('mts:belroftmotors.trailer_trucks')
@@ -1009,7 +1009,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		{ suffix: 'yellow', dye: 'yellow', alt: 0 },
 	];
 	dry_vans.forEach(dry_van => {
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.trailer_dry_van_${dry_van.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.trailer_dry_van_${dry_van.suffix}`)
 			.itemInputs(
 				'16x #forge:plates/aluminium', '16x #forge:plates/aluminium', '4x #forge:frames/aluminium',
 				'2x #minecraft:doors', '8x mts:mtsofficialpack.wheellarge')
@@ -1022,7 +1022,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.circuit(20 + dry_van.alt)
 			.addMaterialInfo(true)
 
-		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.trailer_tanker_${dry_van.suffix}`)
+		event.recipes.tfg.automotive_workshop(`mts:belroftmotors.trailer_tanker_${dry_van.suffix}`)
 			.itemInputs(
 				'16x #forge:plates/aluminium', '16x #forge:plates/aluminium', '16x #forge:plates/aluminium',
 				'4x #forge:frames/aluminium', 'create:fluid_valve', '8x mts:mtsofficialpack.wheellarge')

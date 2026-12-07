@@ -114,7 +114,7 @@ const registerAdAstraRecipes = (event) => {
 
 	//#region Rover
 
-	event.recipes.gtceu.automotive_workshop('tfg:rover_soldering_alloy')
+	event.recipes.tfg.automotive_workshop('tfg:rover_soldering_alloy')
 		.itemInputs(
 			'gtceu:mv_sensor',
 			'#tfg:radios',
@@ -128,7 +128,7 @@ const registerAdAstraRecipes = (event) => {
 		.duration(400)
 		.EUt(GTValues.VA[GTValues.HV])
 			
-	event.recipes.gtceu.automotive_workshop('tfg:rover_woods_metal')
+	event.recipes.tfg.automotive_workshop('tfg:rover_woods_metal')
 		.itemInputs(
 			'gtceu:mv_sensor',
 			'#tfg:radios',

@@ -74,7 +74,7 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.HV])
 		.addMaterialInfo(true, true)
 
-	event.recipes.gtceu.automotive_workshop('ad_astra:assembler_tier_1_rocket')
+	event.recipes.tfg.automotive_workshop('ad_astra:assembler_tier_1_rocket')
 		.itemInputs(
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 16),
 			'4x ad_astra:rocket_fin',
@@ -90,7 +90,7 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.HV])
 		.addMaterialInfo(true, true)
 		
-	event.recipes.gtceu.automotive_workshop('ad_astra:assembler_tier_1_double_rocket')
+	event.recipes.tfg.automotive_workshop('ad_astra:assembler_tier_1_double_rocket')
 		.itemInputs(
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 16),
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t1'), 8),
@@ -241,7 +241,7 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.EV])
 		.addMaterialInfo(true, true)
 
-	event.recipes.gtceu.automotive_workshop('ad_astra:tier_2_rocket')
+	event.recipes.tfg.automotive_workshop('ad_astra:tier_2_rocket')
 		.itemInputs(
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 8),
@@ -258,7 +258,7 @@ function registerTFGRocketRecipes(event) {
 		.EUt(GTValues.VA[GTValues.EV])
 		.addMaterialInfo(true, true)
 		
-	event.recipes.gtceu.automotive_workshop('ad_astra:tier_2_double_rocket')
+	event.recipes.tfg.automotive_workshop('ad_astra:tier_2_double_rocket')
 		.itemInputs(
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
 			ChemicalHelper.get(TagPrefix.plateDense, TFGHelpers.getMaterial('rocket_alloy_t2'), 16),
