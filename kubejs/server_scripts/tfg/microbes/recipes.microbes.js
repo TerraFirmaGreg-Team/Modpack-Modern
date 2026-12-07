@@ -61,6 +61,16 @@ function registerTFGMicrobeRecipes(event) {
 		.category(TFGRecipeCategories.MICROBIAL_BIOREACTOR),
 	{ environment: { ph: 'acidic' }, chance: 2000 })
 
+	addTFGMicrobeInput(
+	event.recipes.gtceu.large_chemical_reactor('tfg:microbes/chalcopyrite_bioleaching')
+		.itemInputs(Item.of('gtceu:crushed_chalcopyrite_ore', 1))
+		.itemOutputs(Item.of('gtceu:copper_dust', 2))
+		.duration(20 * 5)
+		.EUt(GTValues.VA[GTValues.IV])
+		.circuit(1)
+		.category(TFGRecipeCategories.MICROBIAL_LARGE_CHEMICAL),
+	{ environment: { ph: 'acidic' }, chance: 2000 })
+
 	// Same as chalcopyrite_bioleaching but if the microbe has copper resistance can be better
 	addTFGMicrobeInput(
 	event.recipes.tfg.bioreactor('tfg:microbes/intensive_chalcopyrite_bioleaching')
