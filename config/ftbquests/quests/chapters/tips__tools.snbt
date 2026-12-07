@@ -718,7 +718,6 @@
 		}
 		{
 			dependencies: [
-				"7516BF9C12015DF3"
 				"1FF607647FA682B3"
 				"16B735F9C391D260"
 			]
@@ -757,10 +756,7 @@
 			y: 14.0d
 		}
 		{
-			dependencies: [
-				"7516BF9C12015DF3"
-				"11DE49B8724C2603"
-			]
+			dependencies: ["11DE49B8724C2603"]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.quarktech.desc}"]
 			id: "4D5B75F5270CCBD3"

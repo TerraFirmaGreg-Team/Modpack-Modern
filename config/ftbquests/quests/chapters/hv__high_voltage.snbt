@@ -2076,7 +2076,7 @@
 					id: "749C095E761D3984"
 					item: {
 						Count: 1
-						id: "gtceu:nanomuscle_helmet"
+						id: "gtceu:nano_fiber_helmet"
 						tag: { }
 					}
 					optional_task: true
@@ -2084,18 +2084,18 @@
 				}
 				{
 					id: "1AE2F78F60058530"
-					item: "gtceu:nanomuscle_chestplate"
+					item: "gtceu:nano_fiber_chestplate"
 					type: "item"
 				}
 				{
 					id: "70599E292081E8D8"
-					item: "gtceu:nanomuscle_leggings"
+					item: "gtceu:nano_fiber_leggings"
 					optional_task: true
 					type: "item"
 				}
 				{
 					id: "48E2EA53AD8336D3"
-					item: "gtceu:nanomuscle_boots"
+					item: "gtceu:nano_fiber_boots"
 					optional_task: true
 					type: "item"
 				}
@@ -2117,7 +2117,7 @@
 				id: "17EFF771844C25E6"
 				item: {
 					Count: 1
-					id: "gtceu:advanced_nanomuscle_chestplate"
+					id: "gtceu:nano_fiber_chestplate"
 					tag: { }
 				}
 				type: "item"

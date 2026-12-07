@@ -573,7 +573,7 @@
 			subtitle: "{quests.extreme_voltage.nuclear_fuel_factory.subtitle}"
 			tasks: [{
 				id: "6FF1B21AD971D795"
-				item: "gtceu:nuclear_fuel_factory"
+				item: "tfg:nuclear_fuel_factory"
 				type: "item"
 			}]
 			title: "{quests.extreme_voltage.nuclear_fuel_factory.title}"
