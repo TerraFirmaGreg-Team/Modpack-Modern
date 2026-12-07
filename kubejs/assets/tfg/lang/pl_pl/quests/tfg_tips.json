@@ -91,6 +91,7 @@
     "quests.tfg_tips.smart_item_filter.subtitle": "Puk, puk – kto tam? To MENSA!",
     "quests.tfg_tips.hazard_materials.title": "Materiały niebezpieczne",
     "quests.tfg_tips.hazard_materials.subtitle": "Ryzyko zadławienia. Nieodpowiednie dla dzieci poniżej 3 lat",
+    "quests.tfg_tips.hazard_materials.desc": "Niektóre materiały są niebezpieczne do trzymania! Przytrzymaj &dShift&r, najeżdżając kursorem na &cmateriały niebezpieczne&r, aby zobaczyć, jak mogą na ciebie wpłynąć.\n\nZdecydowanie zalecamy używanie odpowiedniego &6wyposażenia ochronnego&r, aby nie &cuszkodzić sobie narządów&r.",
     "quests.tfg_tips.face_mask.desc": "&6Maseczka&r ochroni cię przed &cwdychaniem niebezpiecznych pyłów&r. Jest dość &ałatwa do wykonania&r i powinna zapobiec zatruciu podczas pracy z &5arsenem&r.",
     "quests.tfg_tips.hazmat.title": "Kombinezon Hazmat",
     "quests.tfg_tips.hazmat.subtitle": "Jesse! JESSE!",
@@ -151,6 +152,7 @@
     "quests.tfg_tips.sleeping_bags.desc": "&dŚpiwór&r to przedmiot, który pozwala &bprzespać całą noc.&r W przeciwieństwie do łóżek śpiwór &onie ustawia&r twojego &cpunktu odrodzenia.&r",
     "quests.tfg_tips.hammocks.title": "Hamaki",
     "quests.tfg_tips.hammocks.subtitle": "Idealny dla nocnych marków",
+    "quests.tfg_tips.hammocks.desc": "&dHamak&r działa dokładnie odwrotnie niż &2śpiwór.&r Pozwala przespać dzień. Idealny do przeczekiwania długich receptur w beczkach albo przy wypalaniu węgla drzewnego.\nPodobnie jak &2śpiwory&r, &onie ustawia&r twojego &cpunktu odrodzenia.&r",
     "quests.tfg_tips.panning.title": "Płukanie",
     "quests.tfg_tips.panning.subtitle": "Ponownie doświadcz gorączki złota!",
     "quests.tfg_tips.sluice.title": "Płuczki",
@@ -324,7 +326,8 @@
     "quests.tfg_tips.tools_tips.tools.subtitle": "Wszystko może być młotkiem.",
     "quests.tfg_tips.tools_tips.markings.title": "Oznaczenia",
     "quests.tfg_tips.tools_tips.markings.subtitle": "Zgodne z normą OSHA 1910.303",
-    "quests.tfg_tips.tools_tips.markings.task": "Dowolny z #ags_modernmarkings:markings",
+    "quests.tfg_tips.tools_tips.markings.desc": "Podobnie jak &2kreda&r, &d&loznaczenia&r&r pozwalają ozdobić powierzchnie i nadać bazie bardziej klimatyczny wygląd. Wytworzysz je, wkładając barwniki do przecinarki.",
+    "quests.tfg_tips.tools_tips.markings.task": "Dowolne oznakowanie",
     "quests.tfg_tips.tools_tips.harvest_basket.title": "Koszyki zbieracza",
     "quests.tfg_tips.tools_tips.harvest_basket.subtitle": "Dla kompetytywnych piekarzy ciast.",
     "quests.tfg_tips.tools_tips.harvest_basket.task": "Dowolny #tfg:harvester",
@@ -354,5 +357,11 @@
     "quests.tfg_tips.tools_tips.swim_gear.desc": "&6Rurka do nurkowania&r zapewnia dodatkowe 15 sekund „oddechu” pod wodą, natomiast &apłetwy&r znacznie zwiększają szybkość pływania.",
     "quests.tfg_tips.compost_tumbler.subtitle": "Fuj, śmierdzi!",
     "quests.tfg_tips.flare_gun.title": "Pistolet sygnałowy",
-    "quests.tfg_tips.confetti_gun.title": "Działo konfetti"
+    "quests.tfg_tips.flare_gun.subtitle": "Pomocy, zgubiłem się!",
+    "quests.tfg_tips.flare_gun.task": "Dowolny nabój z flarą",
+    "quests.tfg_tips.confetti_gun.title": "Działo konfetti",
+    "quests.tfg_tips.confetti_gun.subtitle": "Gratulacje!",
+    "quests.tfg_tips.confetti_gun.desc": "Uczcij swoje osiągnięcia działem konfetti.",
+    "quests.tfg_tips.painting.title": "Radość malowania",
+    "quests.tfg_tips.painting.subtitle": "Namaluj kilka szczęśliwych drzewek!"
 }

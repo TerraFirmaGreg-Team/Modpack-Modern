@@ -162,7 +162,7 @@
     "quests.medium_voltage.mv_sodium_iron.title": "紅石基對甲苯磺酸 / 氯化鐵",
     "quests.medium_voltage.mv_sodium_iron.subtitle": "來把電路基板上的銅蝕刻掉吧！",
     "quests.medium_voltage.mv_sodium_iron.desc.1": "&a過硫酸鈉&r能在&3化學洗浴機&r用於&9礦石處理&r，取得各種平常無法取得的副產物。步驟雖然非必要，但收益可觀。\n\n&l等等等！別扯遠了&r － 這個任務的主要目標是……\n\n用&a過硫酸鈉&r與&a氯化鐵&r讓&9優質電路基板&r的製作划算，銀用量下降四成。\n\n之後過硫酸鈉就不能蝕刻了，因為&9陶瓷電路基板&r要改用&4紅石基對甲苯磺酸&r或&a氯化鐵&r。",
-    "quests.medium_voltage.mv_sodium_iron.desc.2": "製作&a過硫酸鈉&r會產生副產品&a鹽酸&r，這些鹽酸可以重複使用來製作&a氯化鐵&r。這應該是目前最好的做法，但決定權在你。\n\n若能被動取得海水，製作氯化鐵就會相當容易。\n\n&4紅石基對甲苯磺酸&r目前很難製作，不過要到&9IV&1 階段&r才會成為必要。想搶先一步的話，在&6HV&e 階段&r就製作也是種選擇！",
+    "quests.medium_voltage.mv_sodium_iron.desc.2": "製作&a過硫酸鈉&r會產生副產品&a鹽酸&r，這些鹽酸可以重複使用來製作&a氯化鐵&r。這應該是目前最好的做法，但決定權在你。\n\n若能被動取得海水，製作氯化鐵就會相當容易。\n\n&4紅石基對甲苯磺酸&r目前很難製作，不過要到&1IV 階段&r才會成為必要。想搶先一步的話，在&6HV&e 階段&r就製作也是種選擇！",
     "quests.medium_voltage.mv_inductor.title": "電感",
     "quests.medium_voltage.mv_inductor.subtitle": "Z = jωL",
     "quests.medium_voltage.mv_inductor.desc": "多虧了 &bMV&3 組裝機&r和&3聚乙烯&r，你現在可以製作這個電路元件了。\n\n如果你想要最便宜的配方，&a鎳鋅鐵氧體&r是最好的選擇。",
@@ -174,7 +174,7 @@
     "quests.medium_voltage.mv_best_lv.desc": "&6最好的 &7LV&6 電路&r！可以開始量產了，接下來整場遊戲都少不了它。\n\n手邊隨時備些庫存，臨時要才做可得等上一陣子。\n\n到了 &5EV&r 會解鎖更便宜的做法。",
     "quests.medium_voltage.mv_best_mv.title": "最好的 &bMV&r 電路",
     "quests.medium_voltage.mv_best_mv.subtitle": "&bMV&r 已經達到巔峰",
-    "quests.medium_voltage.mv_best_mv.desc": "&6最好的 &bMV&6 電路&r！之後整個遊戲都會一直做。\n\n最終(在 &9IV&r)會變得更便宜。",
+    "quests.medium_voltage.mv_best_mv.desc": "&6最好的 &bMV&6 電路&r！之後整個遊戲都會一直做。\n\n最終(在 &1IV&r)會變得更便宜。",
     "quests.medium_voltage.mv_second_hv.title": "更多 &6HV&r 電路",
     "quests.medium_voltage.mv_second_hv.subtitle": "&6HV&r 的苦工時間",
     "quests.medium_voltage.mv_second_hv.desc": "恭喜你完成了 &bMV 章節&r的一個重要里程碑。\n\n更好的 &6HV&r 電路，比以前&d便宜&r得多，也更容易製作。\n\n發電規模夠的話，現在就可以&a準備前往&r &6HV&r 章節了。",
@@ -238,7 +238,7 @@
     "quests.medium_voltage.mv_silicon.title": "矽粉",
     "quests.medium_voltage.mv_silicon.subtitle": "「矽」利康",
     "quests.medium_voltage.mv_silicon.desc.1": "接下來，任何電子相關的東西都少不了矽，一定要建立可靠的生產設施。\n\n取得&5矽&r，我們建議&c兩種主要方法&r，讓你有明確方向。一如往常，&a最適合你情況&r的做法由你決定。",
-    "quests.medium_voltage.mv_silicon.desc.2": "第一種方法：開採富含矽的礦石。尋找&9雲母&r或&9藍晶石&r礦脈，它們也含有&d鋁&r；也可以電解黃銅礦和雄黃礦脈中的&a沸石粉&r。\n\n第二種方法：建立成本較高、初期也較慢，但從鵝卵石生產矽在 &6HV&r 之後會成為&e最好的方法&r，還會額外產生&9氧&r！\n\n概念很簡單：把&a二氧化矽粉&r電解成氧和矽。二氧化矽粉可離心&9燧石粉&r取得，燧石粉則來自&a篩選礫石&r得到的&9燧石&r。\n\n這套設施很容易做到&a完全被動&r。試著用 &aEMI 配方樹&r工具(螢幕左下角)規劃建設，真的很有幫助！",
+    "quests.medium_voltage.mv_silicon.desc.2": "第一種方法：開採富含矽的礦石。尋找&9雲母&r或&9藍晶石&r礦脈，它們也含有&d鋁&r；也可以電解銅黃鐵礦和雄黃礦脈中的&a沸石粉&r。\n\n第二種方法：建立成本較高、初期也較慢，但從鵝卵石生產矽在 &6HV&r 之後會成為&e最好的方法&r，還會額外產生&9氧&r！\n\n概念很簡單：把&a二氧化矽粉&r電解成氧和矽。二氧化矽粉可離心&9燧石粉&r取得，燧石粉則來自&a篩選礫石&r得到的&9燧石&r。\n\n這套設施很容易做到&a完全被動&r。試著用 &aEMI 配方樹&r工具(螢幕左下角)規劃建設，真的很有幫助！",
     "quests.medium_voltage.mv_ulpic.title": "ULPIC 晶片",
     "quests.medium_voltage.mv_ulpic.subtitle": "買包洋芋片",
     "quests.medium_voltage.mv_ulpic.desc": "用藍寶石透鏡把矽晶圓雕刻成 ULPIC 晶圓。\n\n再用切割機處理成 ULPIC 晶片，這對一些多方塊結構組件很重要！\n\n具體來說，就是把電力高爐升級到 &6HV&r 能源等級所需的 &bMV&r 能源倉。",
@@ -301,5 +301,7 @@
     "quests.medium_voltage.large_steel_boiler.desc.3": "&l&3背景知識：&r&o&o在 GTm 中，大型鍋爐通常相當單純，只是燃燒燃料，沒有任何模組化設計。顯然在 TFG 中，我們想加點變化，讓它更複雜一點，但也更模組化。&r",
     "quests.medium_voltage.chameleon_spray.subtitle": "&[rainbow]彩虹的力量",
     "quests.medium_voltage.chameleon_spray.desc.1": "&6變色龍噴漆罐&r一罐就能使用所有顏色，不必隨身帶著一打噴漆罐。只要裝滿&d虹彩塗料&r，就能隨心所欲地為所有東西上色。\n\n注意，&e群巒格雷&r中有些東西能用它上色，一般噴漆罐卻不行。有哪些可能性，就讓你自己去玩、去實驗吧。\n\n它還有個巧妙的功能，能為文字套用不同字型，例如告示牌上的文字。",
-    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知識：&r&o&6格雷科技現代工具&r&o也有一個永遠不需要補充的無限&6噴漆罐&r&o。不過這個獎勵預計要在模組包後期才會取得，所以在那之前，&bPhoenix&r&o 本人實作了&6變色龍噴漆罐&r&o以及新的文字格式功能，讓你享受這個強大但更合理的噴漆罐。"
+    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知識：&r&o&6格雷科技現代工具&r&o也有一個永遠不需要補充的無限&6噴漆罐&r&o。不過這個獎勵預計要在模組包後期才會取得，所以在那之前，&bPhoenix&r&o 本人實作了&6變色龍噴漆罐&r&o以及新的文字格式功能，讓你享受這個強大但更合理的噴漆罐。",
+    "quests.medium_voltage.synthetic_leather.subtitle": "也稱為人造皮革和仿皮",
+    "quests.medium_voltage.synthetic_leather.desc": "PVC 是&6人造皮革&r的核心成分。你可能已經用不太到皮革了，但如果支線專案需要一大堆，牛又都被你吃光了，這是個選擇。\n\n取得所需化學品最簡單的方法：把煤焦油蒸餾成萘，再和硫酸反應成鄰苯二甲酸。\n\n&l&3小知識：&r&o現實中的 PVC 其實又硬又脆，要加入塑化劑(例如鄰苯二甲酸二(2-乙基己基)酯)才會變得柔軟好用。&r"
 }
