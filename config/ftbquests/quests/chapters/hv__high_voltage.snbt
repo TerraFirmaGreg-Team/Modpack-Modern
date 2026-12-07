@@ -1382,7 +1382,7 @@
 			subtitle: "{quests.high_voltage.moon_harvester.subtitle}"
 			tasks: [{
 				id: "445320F445BA829F"
-				item: "gtceu:moon_dust_harvester"
+				item: "tfg:moon_dust_harvester"
 				type: "item"
 			}]
 			title: "{quests.high_voltage.moon_harvester.title}"

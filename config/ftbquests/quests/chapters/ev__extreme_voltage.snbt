@@ -1206,13 +1206,13 @@
 			dependencies: ["24ECDF70031B39C4"]
 			description: ["{quests.extreme_voltage.ostrum_harvester.desc}"]
 			guide_page: "tfg:field_guide tfg:mars/mars 9"
-			icon: "gtceu:ostrum_harvester"
+			icon: "tfg:ostrum_harvester"
 			id: "236F53188110F6D5"
 			subtitle: "{quests.extreme_voltage.ostrum_harvester.subtitle}"
 			tasks: [
 				{
 					id: "372E90F40635AECA"
-					item: "gtceu:ostrum_harvester"
+					item: "tfg:ostrum_harvester"
 					type: "item"
 				}
 				{
