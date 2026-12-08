@@ -58,7 +58,7 @@ function registerGregpacksRecipes(event) {
         'CDC',
         'AEA'
     ], {
-        A: 'sns:leather_strips',
+        A: 'sns:leather_strip',
         C: '#forge:string',
         D: '#forge:plates/steel',
 		E: 'sns:buckle'
@@ -199,7 +199,7 @@ function registerGregpacksRecipes(event) {
 		'ABA'
 	], {
 		A: 'gtceu:niobium_titanium_single_cable',
-		B: 'gtceu:tungsten_steel_drum',
+		B: 'gtceu:luv_quantum_tank',
 		C: 'gtceu:luv_electric_pump',
 		D: 'gregpacks:luv_module_base'
 	}).id('tfg:shaped/gregpacks_fluid_module_3')
@@ -344,8 +344,8 @@ function registerGregpacksRecipes(event) {
 		A: 'gregpacks:lv_module_base',
 		B: '#create:toolboxes',
 		C: 'sns:bound_leather_strip',
-		D: 'sns:leather_strip',
-		E: '#forge:string'
+		D: '#forge:leather',
+		E: 'sns:reinforced_fiber'
 	}).id('tfg:shaped/gregpacks_toolbelt_module')
 	TFGHelpers.clearMaterialInfo('gregpacks:toolbelt_module')
 
@@ -356,8 +356,8 @@ function registerGregpacksRecipes(event) {
 	], {
 		A: 'gregpacks:lv_module_base',
 		B: '#tfc:workbenches',
-		C: '#forge:plates/steel',
-		D: '#forge:rods/steel'
+		C: 'sns:bound_leather_strip',
+		D: 'sns:reinforced_fiber'
 	}).id('tfg:shaped/gregpacks_crafting_module')
 	TFGHelpers.clearMaterialInfo('gregpacks:crafting_module')
 

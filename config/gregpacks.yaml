@@ -56,7 +56,7 @@ OmniPackBaseValues:
   elitePack:
     # Base number of slots for the Elite OmniPack
     # Default: 90
-    elitePackItemSlots: 120
+    elitePackItemSlots: 108
 
     # Base fluid capacity for the Elite OmniPack in millibuckets
     # Default: 512000
@@ -82,15 +82,15 @@ OmniPackBaseValues:
 ModuleValues:
   # Number of slots added by the Item Capacity Module I
   # Default: 9
-  itemModule1Bonus: 9
+  itemModule1Bonus: 18
 
   # Number of slots added by the Item Capacity Module II
   # Default: 18
-  itemModule2Bonus: 18
+  itemModule2Bonus: 27
 
   # Number of slots added by the Item Capacity Module III
   # Default: 27
-  itemModule3Bonus: 27
+  itemModule3Bonus: 36
 
   # Tank multiplier for the Fluid Capacity Module I
   # Default: 2.00

@@ -23,10 +23,18 @@ Because of the Quadcopter no longer being craftable, and Immersive Vehicles not 
 #### GregPacks
 Added a new backpack mod with the intention of eventually replacing Sophisticated Backpacks. Similar to vehicles, both will be present for a while before eventually dropping support for Sophisticated. In addition, the devs behind GregPacks are the same people who made GT Terminals, so we have close contact with them to fix any issues or add any features.
 
+It also has many of the same upgrades, but has more new ones that are relevant to us, such as:
+- An auto-feeding upgrade that can pull food out of lunch boxes
+- A battery upgrade that stores EU, and a tool charging upgrade
+- A toolbelt upgrade with 16 slots
+- An upgrade that can use all tools in your backpack to fix maintenance hatches
+
 We're switching away from Sophisticated Backpacks for a couple reasons:
 - Lack of compatibility with TFC size restrictions and food expiration
 - Issues with swapping GregTech tools 
 - Licensing issues
+
+Because GregPacks has a toolbelt upgrade, we will also be eventually removing the existing Toolbelt mod at the same time we remove Sophisticated Backpacks.
 #### Other Changes
 - The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
