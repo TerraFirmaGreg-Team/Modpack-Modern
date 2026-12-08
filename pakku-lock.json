@@ -8568,6 +8568,42 @@
             ]
         },
         {
+            "pakku_id": "g1OUWYTwnIxqAYz6",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "gregpacks-gtceu-modern-backpacks"
+            },
+            "name": {
+                "curseforge": "GregPacks - GTCEu Modern Backpacks"
+            },
+            "id": {
+                "curseforge": "1839447"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "gregpacks-0.2.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10133/198/gregpacks-0.2.0.jar",
+                    "id": "10133198",
+                    "parent_id": "1839447",
+                    "hashes": {
+                        "sha1": "fb6b00e283af121f292468d8886d9dec1caf264d",
+                        "md5": "abbce5b5d751c6e0ee9466dee6a7721d"
+                    },
+                    "required_dependencies": [],
+                    "size": 341121,
+                    "date_published": "2026-12-08T10:21:52.490Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "WN9DdLqsRKVeZIc9",
             "type": "MOD",
             "side": "BOTH",

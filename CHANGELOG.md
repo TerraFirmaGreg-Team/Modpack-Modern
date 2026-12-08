@@ -20,6 +20,13 @@ Because of the Quadcopter no longer being craftable, and Immersive Vehicles not 
 - All jetpacks are much better at hovering. The liquid fuel jetpack and first electric jetpack now have the same hover that the advanced nanosuit had, and the advanced electric jetpack and nanosuit now have perfect hovers.
 - Fuel consumption in all jetpacks has been doubled so they are worse at long distance travel. Remember that you can make a wireless charger to keep them charged while in your base!
 - In 0.14 we plan on making jetpacks only usable on Earth or within oxygenated areas.
+#### GregPacks
+Added a new backpack mod with the intention of eventually replacing Sophisticated Backpacks. Similar to vehicles, both will be present for a while before eventually dropping support for Sophisticated. In addition, the devs behind GregPacks are the same people who made GT Terminals, so we have close contact with them to fix any issues or add any features.
+
+We're switching away from Sophisticated Backpacks for a couple reasons:
+- Lack of compatibility with TFC size restrictions and food expiration
+- Issues with swapping GregTech tools 
+- Licensing issues
 #### Other Changes
 - The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
