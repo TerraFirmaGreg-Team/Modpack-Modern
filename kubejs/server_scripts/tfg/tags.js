@@ -429,6 +429,8 @@ const registerTFGFluidTags = (event) => {
 	})
 
 	event.add('tfg:breathable_air', 'gtceu:air')
+	event.add('tfg:compressed_air', 'tfg:compressed_argonite')
+	event.add('tfg:inert_air', 'tfg:compressed_argonite')
 
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')
