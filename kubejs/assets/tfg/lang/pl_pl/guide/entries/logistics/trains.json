@@ -15,6 +15,7 @@
     "guide.tfg.field_guide.entries.logistics.trains.pages.switches.title": "Zwrotnice kolejowe",
     "guide.tfg.field_guide.entries.logistics.trains.pages.coupler.title": "Podział wagonów",
     "guide.tfg.field_guide.entries.logistics.trains.pages.buffer.title": "Kozły oporowe",
+    "guide.tfg.field_guide.entries.logistics.trains.pages.buffer.text": "$(item)Kozły oporowe$() zapobiegają wykolejeniu $(thing)pociągów$()! Postaw je na końcu niedokończonego toru albo na skrajnych końcach torowiska, a Twój $(thing)pociąg$() nie będzie mógł się wykoleić.",
     "guide.tfg.field_guide.entries.logistics.trains.pages.36.text": "Postawiłeś pociąg w złym kierunku? Możesz wybrać go ponownie i postawić, patrząc w przeciwną stronę, żeby się odwrócił!",
     "guide.tfg.field_guide.entries.logistics.trains.pages.relations.title": "Czytaj dalej"
 }

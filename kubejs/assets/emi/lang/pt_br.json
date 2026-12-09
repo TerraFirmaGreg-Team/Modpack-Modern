@@ -719,7 +719,9 @@
 	"tooltip.emi.synfav.craft_all": "Pressione %s para fabricar todos os §9%s§r lotes",
 	"tooltip.emi.synfav.craft_some": "Pressione %s para fabricar o máximo possível",
 	"tooltip.emi.synfav.fully_craftable": "Capaz de fabricar §atodos %s§r lotes",
+	"tooltip.emi.synfav.obtained": "%s/%s obtidos",
 	"tooltip.emi.synfav.partially_craftable": "Capaz de fabricar §dalguns§r lotes",
+	"tooltip.emi.synfav.remaining": "%s restantes",
 	"tooltip.emi.synfav.uncraftable": "Incapaz de fabricar §cqualquer§r lote",
 	"tooltip.emi.unset_default": "Remover de receitas padrão",
 	"tooltip.emi.view_tree": "Ver Árvore de Receitas"

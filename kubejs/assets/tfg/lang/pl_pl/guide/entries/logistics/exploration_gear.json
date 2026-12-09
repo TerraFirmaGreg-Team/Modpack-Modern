@@ -14,6 +14,7 @@
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.flippers.text": "Noszone na stopach $(thing)płetwy$() zwiększają zwrotność i szybkość pływania pod wodą.",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.diving_suit.title": "Skafander do nurkowania",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.lava_diving_suit.title": "Skafander do nurkowania w lawie",
+    "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.lava_diving_suit.text": "$(thing)Skafander do nurkowania z niebieskiej stali$() działa podobnie do $(l:logistics/exploration_gear#diving_suit)skafandra do nurkowania$(), ale zamiast oddychania pod wodą pozwala oddychać pod lawą. Aby działał, trzeba mieć na sobie cały komplet.",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.digger_helmet.title": "Hełmy górnika",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.grappling_hook.title": "Lina z hakiem",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.harpoon.title": "Harpun",

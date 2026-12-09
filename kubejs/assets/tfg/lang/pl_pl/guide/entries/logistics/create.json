@@ -20,6 +20,7 @@
     "guide.tfg.field_guide.entries.logistics.create.pages.package_tips.title": "Wskazówki dotyczące paczek",
     "guide.tfg.field_guide.entries.logistics.create.pages.high_logistics.title": "Wyższa logistyka",
     "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.title": "Różowy kwarc",
+    "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.text": "Jedyne naturalne źródło $(item)różowego kwarcu$() na tyle dobrej jakości, by łatwo zrobić z niego $(item)soczewkę$(), znajduje się daleko, daleko na północy, w mroźnych temperaturach (poniżej $(3)-10°C$()). Wracają wspomnienia o glinie kaolinowej?",
     "guide.tfg.field_guide.entries.logistics.create.pages.a_glaciar_core.text": "$(thing)Serca lodowców$() są otoczone małymi pąkami różowego kwarcu. Można je łatwo rozpoznać na mapie.",
     "guide.tfg.field_guide.entries.logistics.create.pages.a_glaciar_core.title": "Serce lodowca",
     "guide.tfg.field_guide.entries.logistics.create.pages.37.text": "$(l:logistics/create#packager)Pakowacz$() utworzy paczkę tylko wtedy, gdy łącznik magazynowy otrzyma sygnał z $(l:logistics/create#stock_ticker)innego miejsca$() w sieci.",

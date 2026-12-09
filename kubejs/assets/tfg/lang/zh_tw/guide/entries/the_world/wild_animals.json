@@ -95,6 +95,8 @@
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.aquatic.text": "$(thing)水生動物$()是一個廣泛的類別，涵蓋多種不同的習性。牠們可能是$(thing)海岸動物$()、$(thing)魚類$()、$(thing)甲殼類$()或$(thing)大型水生生物$()",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.aquatic.title": "水生動物",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.72.text": "$(thing)海岸動物$()只在海岸生成，一天中有時在水中游泳，有時在沙灘上行走。牠們充滿好奇心，會跟著玩家走，但無法馴服。",
+    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.blue_penguin.text": "藍企鵝在寒冷的海灘生成，$(l:the_world/climate#temperature)溫度$()最高 -5°C，且$(l:the_world/climate#rainfall)降雨量$()至少 75mm。",
+    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.emperor_penguin.text": "皇帝企鵝只在最寒冷的海灘生成，$(l:the_world/climate#temperature)溫度$()最高 -14°C。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.turtle.text": "海龜喜歡溫暖的水域，在$(l:the_world/climate#temperature)溫度$()至少 21°C、$(l:the_world/climate#rainfall)降雨量$()至少 250mm 的地區生成。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fish.text": "$(thing)魚類$()是在水中游動的小型生物，大多能透過$(l:agriculture/fishing)釣魚$()捕獲，有些偏好海洋，有些偏好河流或湖泊。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fish.title": "魚類",
