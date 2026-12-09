@@ -56,6 +56,7 @@ Because GregPacks has a toolbelt upgrade, we will also be eventually removing th
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
 - Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
+- Fixed the Order Terminal causing huge client lag on large AE networks @ko-lja
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups with AE2
