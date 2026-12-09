@@ -6,6 +6,10 @@
  */
 function registerGregpacksRecipes(event) {
 
+	// TODO WHEN UPDATED 
+	if (!Platform.isLoaded("gregpacks"))
+		return;
+
 	event.remove({ mod: 'gregpacks' })
 
 	// Backpacks

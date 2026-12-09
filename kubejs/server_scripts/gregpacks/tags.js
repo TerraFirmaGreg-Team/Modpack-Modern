@@ -3,6 +3,10 @@
 
 function registerGregpacksItemTags(event) {
 
+	// TODO WHEN UPDATED 
+	if (!Platform.isLoaded("gregpacks"))
+		return;
+
 	const toolbeltAllowed = [
 		'#forge:shields',
 		'minecraft:bucket',
