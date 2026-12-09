@@ -51,6 +51,7 @@ Because GregPacks has a toolbelt upgrade, we will also be eventually removing th
 - Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
 - Fixed some tipped arrows being uncraftable, and added crafts for ones based off Salvos @Pyritie
 - Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides. Increased clothing durability to compensate @Pyritie
+- Increased spawns of red elk @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
