@@ -1,17 +1,24 @@
 {
     "guide.tfg.field_guide.entries.logistics.vehicles.name": "Pojazdy",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.title": "Narzędzia pracy",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.title": "Skaner części",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.text": "Przykładowe wnętrze samochodu, gdy trzymasz w ręce $(item)skaner części$().",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.title": "Paliwo pojazdu",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.title": "Tankowanie",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.title": "Naprawianie",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.engines.title": "Konserwacja silnika",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.recharging.title": "Ładowanie",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.instruments.title": "Instrumenty",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.paintgun.title": "Malowanie",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.key.title": "Zamykanie pojazdu",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.ticket.title": "Ładowanie pasażerów",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.automation.title": "Automatyzacja pojazdów",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.controls.title": "Sterowanie klawiaturą",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.joystick.title": "Sterowanie joystickiem",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.piloting.title": "Czas polatać!",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.in_flight.title": "W locie",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.landing.title": "Lądowanie",
-    "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.title": "Uwagi końcowe"
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.title": "Używanie latarni",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.title": "Uwagi końcowe",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.relations.title": "Czytaj dalej"
 }

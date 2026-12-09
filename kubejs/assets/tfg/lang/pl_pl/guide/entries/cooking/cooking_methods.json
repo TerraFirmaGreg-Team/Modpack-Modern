@@ -28,6 +28,7 @@
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.25.name": "Uszczelniony piec",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.25.text": "Przykład zaizolowanego pieca z wyposażeniem i wykończeniem.$(br)Uwaga: $(7)kadzie, garnki i ruszty są uznawane za bloki izolujące.$()",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.vat.title": "Kadź",
+    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.vat.text": "$(thing)Kadź$() pozwala gotować przepisy hurtowo. Ma jeden slot na przedmioty i 10 000 mB miejsca na płyny, podobnie jak beczka.$(br2)Kadź może jednocześnie przechowywać tylko jeden rodzaj płynu. Jeśli więc wykonujesz przepis, który daje płyn, a w kadzi zostanie jeszcze płyn wejściowy, zostanie on bezpowrotnie usunięty!",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.28.text": "Przykład pieca z $(l:cooking/cooking_methods#vat)kadzią$() i $(l:cooking/cooking_methods#jarring_station)stacją do napełniania słoików$().",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.jarring_station.title": "Stacja do napełniania słoików",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.electric_oven.name": "Elektryczny piec",

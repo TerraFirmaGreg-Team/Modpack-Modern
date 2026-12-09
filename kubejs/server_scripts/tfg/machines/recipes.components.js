@@ -174,7 +174,7 @@ function registerTFGElectronicComponentsRecipes(event) {
 	// Quantum Eye
 	event.replaceInput({ id: 'gtceu:assembler/field_generator_ev' }, 'minecraft:nether_star', 'gtceu:quantum_eye')
 
-	event.recipes.gtceu.shaped('gtceu:ev_field_generator', [
+	event.shaped('gtceu:ev_field_generator', [
 		'ABA',
 		'CDC',
 		'ABA'
@@ -183,7 +183,8 @@ function registerTFGElectronicComponentsRecipes(event) {
 		B: ChemicalHelper.get(TagPrefix.plateDouble, GTMaterials.Titanium, 1),
 		C: '#gtceu:circuits/ev',
 		D: 'gtceu:quantum_eye'
-	}).addMaterialInfo().id('gtceu:shaped/field_generator_ev')
+	}).id('gtceu:shaped/field_generator_ev')
+	TFGHelpers.registerMaterialInfo('gtceu:ev_field_generator', [GTMaterials.Titanium, 4, GTMaterials.UraniumTriplatinum, 8])
 
 	event.remove({ id: 'gtceu:chemical_bath/quantum_eye' })
 	event.recipes.gtceu.chemical_bath('tfg:quantum_eye')

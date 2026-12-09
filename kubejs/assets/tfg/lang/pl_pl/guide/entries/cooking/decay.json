@@ -44,6 +44,7 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.lunch_box.title": "Śniadaniówki",
     "guide.tfg.field_guide.entries.cooking.decay.pages.refrigerator.title": "Lodówki",
     "guide.tfg.field_guide.entries.cooking.decay.pages.freeze_dry.title": "Liofilizacja",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.freeze_dry.text": "$(tfg_short) umożliwia liofilizowanie wybranych produktów spożywczych w $(item)robotach kuchennych$(), co znacznie wydłuża ich trwałość. Liofilizacja nadaje cechę $(7)$(bold)liofilizowane$() z modyfikatorem 0,02.",
     "guide.tfg.field_guide.entries.cooking.decay.pages.pest.title": "Szkodniki",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cutting.title": "Odcinanie",
     "guide.tfg.field_guide.entries.cooking.decay.pages.relations.title": "Czytaj dalej"

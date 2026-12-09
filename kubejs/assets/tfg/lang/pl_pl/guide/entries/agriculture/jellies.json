@@ -5,6 +5,8 @@
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.title": "Produkty",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "Karmienie",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)Papka odżywcza$() to podstawowy pokarm wszystkich $(thing)żelków$(), wytwarzany głównie z owoców, grzybów i niektórych składników typowych dla danego wymiaru.",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)Ziołowe$() żelki pojawiają się na Ziemi w ciepłych lasach, przy $(l:the_world/climate#temperature)temperaturze$() od 1 do 10°C i $(l:the_world/climate#rainfall)opadach$() co najmniej 150 mm. Wytwarzają $(thing)kule szlamu ziołowego$().",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)Fosforowe$() żelki pojawiają się na Ziemi w zimnych lasach, przy $(l:the_world/climate#temperature)temperaturze$() od -10 do 0°C i $(l:the_world/climate#rainfall)opadach$() co najmniej 150 mm. Wytwarzają $(thing)kule szlamu fosforowego$(), a dodatkowo jedzą $(thing)zgniłe mięso$().",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)Kamienne$() żelki rzadko pojawiają się na Ziemi w jaskiniach biomów górskich. Obecnie nic nie robią.",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Czytaj dalej",
     "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)Następne strony są zbyt wyblakłe, aby je przeczytać...$()"

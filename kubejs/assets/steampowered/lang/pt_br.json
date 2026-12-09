@@ -1,11 +1,22 @@
 {
+	"block.steampowered.bronze_flywheel": "Volante de Motor a Vapor de Aço",
+	"block.steampowered.bronze_steam_engine": "Motor a Vapor de Aço",
+	"block.steampowered.cast_iron_flywheel": "Volante de Motor a Vapor de Alumínio",
+	"block.steampowered.cast_iron_steam_engine": "Motor a Vapor de Alumínio",
 	"block.steampowered.steam": "Vapor",
 	"block.steampowered.steam_flow": "Vapor",
 	"block.steampowered.steam_still": "Vapor",
+	"block.steampowered.steel_flywheel": "Volante de Motor a Vapor de Aço Inoxidável",
+	"block.steampowered.steel_steam_engine": "Motor a Vapor de Aço Inoxidável",
 	"fluid.steampowered.steam": "Vapor",
 	"item.steampowered.cast_iron_ingot": "Lingote de Ferro Fundido",
 	"item.steampowered.cast_iron_sheet": "Chapa de Ferro Fundido",
 	"item.steampowered.steel_ingot": "Lingote de Aço",
 	"item.steampowered.steel_sheet": "Chapa de Aço",
-	"steampowered.ponder.tag.steam": "Vapor"
+	"itemGroup.steampowered.base": "Create: Movido a Vapor",
+	"steampowered.ponder.steam_engine.header": "Gerando Força Rotacional utilizando o Motor a Vapor",
+	"steampowered.ponder.tag.steam": "Vapor",
+	"tooltip.steampowered.steam_engine.heating": "Status: Esquentando",
+	"tooltip.steampowered.steam_engine.not_enough_steam": "Status: Vapor Insuficiente",
+	"tooltip.steampowered.steam_engine.running": "Status: Funcionando"
 }

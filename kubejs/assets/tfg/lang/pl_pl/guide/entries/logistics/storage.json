@@ -3,6 +3,7 @@
     "guide.tfg.field_guide.entries.logistics.storage.pages.index.title": "Indeks",
     "guide.tfg.field_guide.entries.logistics.storage.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.logistics.storage.pages.chests.title": "Skrzynie",
+    "guide.tfg.field_guide.entries.logistics.storage.pages.chests.text": "W normalnej skrzyni mieści się 18 różnych przedmiotów, a w podwójnej 36. Można do niej wkładać co najwyżej $(l:game_mechanics/size_and_weight)duże$() przedmioty.$(br)Uważaj na $(thing)jedzenie$(), bo trzymane w skrzyni może zwabić gryzonie. Lepiej przechowuj je w $(item)wazach$().",
     "guide.tfg.field_guide.entries.logistics.storage.pages.3.text": "$(bold)WSKAZÓWKA$(): Skrzynie można wykonać z każdego rodzaju drewna!",
     "guide.tfg.field_guide.entries.logistics.storage.pages.crates.title": "Skrzynki",
     "guide.tfg.field_guide.entries.logistics.storage.pages.5.text": "$(bold)WSKAZÓWKA$(): Drewniane skrzynie są dość tanie i dobrze nadają się na magazyn pni.",

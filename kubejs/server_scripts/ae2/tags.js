@@ -30,6 +30,8 @@ const registerAE2ItemTags = (event) => {
 
 	event.add('tfg:reactant_fluix_quartz_exquisite', 'gtceu:exquisite_nether_quartz_gem')
 	event.add('tfg:reactant_fluix_quartz_exquisite', 'gtceu:exquisite_quartzite_gem')
+
+	event.add('tfc:usable_on_tool_rack', '#ae2:knife')
 }
 
 const registerAE2BlockTags = (event) => {

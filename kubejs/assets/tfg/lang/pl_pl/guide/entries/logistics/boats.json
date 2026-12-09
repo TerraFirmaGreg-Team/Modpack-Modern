@@ -1,7 +1,7 @@
 {
     "guide.tfg.field_guide.entries.logistics.boats.name": "Łodzie",
     "guide.tfg.field_guide.entries.logistics.boats.pages.index.title": "Indeks",
-    "guide.tfg.field_guide.entries.logistics.boats.pages.1.text": "$(li)$(bold)$(l:logistics/boats#watercraft)Łodzie$()$(li2)$(l:logistics/boats#kayak)Kajak$()$(li2)$(l:logistics/boats#canoe)Kanoe$()$(li2)$(l:logistics/boats#rowboat)Łódź wiosłowa$()$(li2)$(l:logistics/boats#sloop)Slup$()",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.1.text": "$(li)$(bold)$(l:logistics/boats#watercraft)Łodzie$()$(li2)$(l:logistics/boats#kayak)Kajak$()$(li2)$(l:logistics/boats#canoe)Kanoe$()$(li2)$(l:logistics/boats#rowboat)Łódź wiosłowa$()$(li2)$(l:logistics/boats#sloop)Slup$()$(li2)$(l:logistics/boats#vehicles)Motorówki$()",
     "guide.tfg.field_guide.entries.logistics.boats.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.logistics.boats.pages.3.text": "Świat, a nawet najbliższą okolicę, często najłatwiej przemierzać żeglownymi drogami wodnymi.",
     "guide.tfg.field_guide.entries.logistics.boats.pages.customization.title": "Personalizacja",
