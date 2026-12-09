@@ -5,6 +5,7 @@
 	"commands.ap_stairs_state_debug.wrong_block": "%s não é um bloco válido, deve ser um bloco de escada com estados adicionais.",
 	"key.additionalplacements.placement_toggle": "Alternar lógica de posicionamento",
 	"key.categories.additionalplacements": "Posicionamentos Adicionais",
+	"msg.additionalplacements.configurationerrors": "Erros adicionais de configuração de posicionamento foram detectados ao tentar conectar ao servidor.",
 	"msg.additionalplacements.disconnected": "Conflito de configuração do Posicionamentos Adicionais",
 	"msg.additionalplacements.errors.client": "Recusado pelo cliente:",
 	"msg.additionalplacements.errors.server": "Recusado pelo servidor:",
