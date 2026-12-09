@@ -14,6 +14,8 @@
   "tooltip.merequester.link": "Fabricando",
   "tooltip.merequester.link_desc": "O sistema atualmente está fabricando o item ou fluido requisitado.",
   "tooltip.merequester.locked": "Bloqueado! Requisição em progresso.",
+  "tooltip.merequester.missing": "Ingredientes Faltantes",
+  "tooltip.merequester.missing_desc": "O sistema não possui os ingredientes necessários para fabricar o item ou fluido solicitado. O processo continuará quando os ingredientes estiverem disponíveis.",
   "tooltip.merequester.requester_desc": "Mantém automaticamente itens e fluidos em estoque solicitando novas fabricações quando necessário. Precisa ser conectado a uma rede ME e pode ser acessado a partir de um terminal requisitor ME.",
   "tooltip.merequester.shift_for_more": "%s para mais detalhes",
   "tooltip.merequester.status": "Estado da requisição",

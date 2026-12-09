@@ -64,6 +64,7 @@
   "ftbchunks.gui.ally_whitelist": "Biała lista sojuszników",
   "ftbchunks.gui.change_color": "Zmień kolor",
   "ftbchunks.gui.chunk_info": "Informacje o zajmowaniu chunków",
+  "ftbchunks.gui.chunk_info.text": "Zajmowanie\nLewy przycisk;Przeciągnij, aby zająć obszar\nPrawy przycisk;Przeciągnij, aby zwolnić obszar\n\nWymuszone ładowanie\nShift + lewy przycisk;Przeciągnij, aby wymusić ładowanie obszaru\nShift + prawy przycisk;Przeciągnij, aby wyłączyć wymuszone ładowanie obszaru\nKółko myszy;Ustaw czas wygaśnięcia wymuszonego ładowania na chunku\n\nInne\nTab;Przytrzymaj, aby ukryć siatkę chunków\nAlt;Przytrzymaj, aby zobaczyć dokładne czasy zajęcia i wymuszonego ładowania",
   "ftbchunks.gui.claimed": "Zajęte",
   "ftbchunks.gui.claimed_chunks": "Zajęte chunki",
   "ftbchunks.gui.clear_deathpoints": "Wyczyść wszystkie śmierci",
