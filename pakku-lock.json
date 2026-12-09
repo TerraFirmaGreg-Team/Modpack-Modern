@@ -5377,7 +5377,6 @@
         {
             "pakku_id": "Vah9OZxH3B14hSji",
             "pakku_links": [
-                "WN9DdLqsRKVeZIc9",
                 "bf2svog06ajj5JHE"
             ],
             "type": "MOD",
@@ -8627,7 +8626,6 @@
         {
             "pakku_id": "OjpWwBZWFByz5n2A",
             "pakku_links": [
-                "WN9DdLqsRKVeZIc9",
                 "Nw8xTCQngHA15ilh"
             ],
             "type": "MOD",
@@ -8698,71 +8696,7 @@
             ]
         },
         {
-            "pakku_id": "WN9DdLqsRKVeZIc9",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "curseforge": "gregtechceu-modern",
-                "modrinth": "gregtechceu-modern"
-            },
-            "name": {
-                "curseforge": "GregTech CEu Modern",
-                "modrinth": "GregTech CEu Modern"
-            },
-            "id": {
-                "curseforge": "890405",
-                "modrinth": "7tG215v7"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "gtceu-1.20.1-7.5.3.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/7917/773/gtceu-1.20.1-7.5.3.jar",
-                    "id": "7917773",
-                    "parent_id": "890405",
-                    "hashes": {
-                        "sha1": "2e9de016b74826d43f0d4e619a755e8ec0253784",
-                        "md5": "78d93936d70c0eba394a1a70d3ba1d52"
-                    },
-                    "required_dependencies": [],
-                    "size": 18209988,
-                    "date_published": "2026-04-12T20:47:58.687Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "gtceu-1.20.1-7.5.3.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/7tG215v7/versions/yLwvjuvy/gtceu-1.20.1-7.5.3.jar",
-                    "id": "yLwvjuvy",
-                    "parent_id": "7tG215v7",
-                    "hashes": {
-                        "sha512": "0b4643f3cd1b68d2afb043a461be646b5c6c1cc04f4a3fddde3baae7e4ce2b81265453cc4794736141d65287a2b109995dd202c3d6de618f229d1f8d32e34ce8",
-                        "sha1": "2e9de016b74826d43f0d4e619a755e8ec0253784"
-                    },
-                    "required_dependencies": [],
-                    "size": 18209988,
-                    "date_published": "2026-04-12T20:48:08.842356Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "2bbRTNuLomzDpgBP",
-            "pakku_links": [
-                "WN9DdLqsRKVeZIc9"
-            ],
             "type": "MOD",
             "slug": {
                 "curseforge": "gregtech-cables"
@@ -8802,8 +8736,7 @@
         {
             "pakku_id": "OtgfNTzqVoq1a5Vi",
             "pakku_links": [
-                "NONadCSyrDp2oF0G",
-                "WN9DdLqsRKVeZIc9"
+                "NONadCSyrDp2oF0G"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -8868,9 +8801,6 @@
         },
         {
             "pakku_id": "QHcH7jVuZ4XwJ61j",
-            "pakku_links": [
-                "WN9DdLqsRKVeZIc9"
-            ],
             "type": "MOD",
             "slug": {
                 "curseforge": "gregtech-molecule-drawings"
@@ -8908,10 +8838,35 @@
             ]
         },
         {
+            "pakku_id": "OPAyBokNyAvI4xaZ",
+            "type": "MOD",
+            "slug": {
+                "github": "GregTechCEu/GregTech-Modern"
+            },
+            "name": {
+                "github": "GregTech-Modern"
+            },
+            "id": {
+                "github": "615400306"
+            },
+            "files": [
+                {
+                    "type": "github",
+                    "file_name": "gtceu-1.20.1-8.0.0-SNAPSHOT+20261206-065029-6f3f300.jar",
+                    "release_type": "release",
+                    "url": "https://github.com/GregTechCEu/GregTech-Modern/releases/download/latest-1.20.1/gtceu-1.20.1-8.0.0-SNAPSHOT+20261206-065029-6f3f300.jar",
+                    "id": "839852831",
+                    "parent_id": "615400306",
+                    "hashes": {
+                        "sha256": "c10014bff0a755ca0e0d6cdb76c89a566d2fca6388416f9b886df1ece4d7ab66"
+                    },
+                    "size": 18682376,
+                    "date_published": "2026-12-06T06:53:36Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "YXlwv3dBaimWi5Lk",
-            "pakku_links": [
-                "WN9DdLqsRKVeZIc9"
-            ],
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -16402,6 +16357,47 @@
             ]
         },
         {
+            "pakku_id": "dfa53LjFCqdsuRla",
+            "pakku_links": [
+                "UYwzsHbcjulcx9ZL"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "tmrv-updated"
+            },
+            "name": {
+                "curseforge": "TMRV Updated"
+            },
+            "id": {
+                "curseforge": "1727144"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "toomanyrecipeviewers-0.9.4-mc.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9600/340/toomanyrecipeviewers-0.9.4-mc.20.1.jar",
+                    "id": "9600340",
+                    "parent_id": "1727144",
+                    "hashes": {
+                        "sha1": "55ed018488772e208b1f0406ce883a50d8ae5eca",
+                        "md5": "1577653a8ef3d3b766ffd374344955a2"
+                    },
+                    "required_dependencies": [
+                        "580555"
+                    ],
+                    "size": 2468523,
+                    "date_published": "2026-11-13T22:01:47.523Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "wHVaxSX4iL72uvnQ",
             "pakku_links": [
                 "SqFAAFJATMkBXiCt",
@@ -16826,74 +16822,6 @@
                     "required_dependencies": [],
                     "size": 3875,
                     "date_published": "2024-05-25T08:37:44.955753Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "7Ih5IB1qKxT9FHp7",
-            "pakku_links": [
-                "UYwzsHbcjulcx9ZL"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "tmrv",
-                "modrinth": "tmrv"
-            },
-            "name": {
-                "curseforge": "TooManyRecipeViewers (TMRV)",
-                "modrinth": "TooManyRecipeViewers"
-            },
-            "id": {
-                "curseforge": "1194921",
-                "modrinth": "yFypjcfd"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "toomanyrecipeviewers-0.8.1+mc.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8145/843/toomanyrecipeviewers-0.8.1+mc.20.1.jar",
-                    "id": "8145843",
-                    "parent_id": "1194921",
-                    "hashes": {
-                        "sha1": "c83ea731d2977c178ac98502a79013bdbba916be",
-                        "md5": "9b5213d13b7217248187486cf2a7e844"
-                    },
-                    "required_dependencies": [
-                        "580555"
-                    ],
-                    "size": 1683000,
-                    "date_published": "2026-05-25T21:23:39.273Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "toomanyrecipeviewers-0.8.1+mc.20.1.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yFypjcfd/versions/OncYLjJM/toomanyrecipeviewers-0.8.1+mc.20.1.jar",
-                    "id": "OncYLjJM",
-                    "parent_id": "yFypjcfd",
-                    "hashes": {
-                        "sha512": "48f666d45e696b922048c13758fee465bf528c7a783904f3677f55d4e8744141a182596f7afd9808d8506e1d30f77ce602f4a7920fb283d04a33305b567972de",
-                        "sha1": "c83ea731d2977c178ac98502a79013bdbba916be"
-                    },
-                    "required_dependencies": [
-                        "fRiHVvU7"
-                    ],
-                    "size": 1683000,
-                    "date_published": "2026-05-25T21:23:44.541605Z"
                 }
             ]
         },
