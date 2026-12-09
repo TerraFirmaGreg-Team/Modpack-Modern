@@ -234,6 +234,7 @@
     "tfg.tooltip.recipe_condition.atmosphere": "§bAtmosphere: §r%s",
     "tfg.tooltip.recipe_condition.atmosphere.breathable_air": "§bIn oxygenated environment",
     "tfg.tooltip.recipe_condition.atmosphere.inert_air": "§aIn inert environment",
+    "tfg.tooltip.recipe_condition.atmosphere.vacuum": "§7In vacuum",
     "tfg.tooltip.recipe_condition.climate_rain": "Rainfall mm",
     "tfg.tooltip.recipe_condition.climate_temp": "Climate °C",
     "tfg.tooltip.recipe_condition.gravity": "Gravity m/s²",
