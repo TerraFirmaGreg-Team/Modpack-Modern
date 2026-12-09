@@ -379,6 +379,7 @@ function registerTFGItemSize(event) {
 	event.itemSize('tfc:thermometer', "small", "light", "tfc_thermometer");
 	event.itemSize('tfc:vane', "normal", "medium", "tfc_vane");
 	event.itemSize('create:minecart_contraption', "huge", "very_heavy", "minecart_contraption");
+    event.itemSize('firmaciv:anchor', 'huge', 'very_heavy', 'anchor')
 }
 
 //#endregion
