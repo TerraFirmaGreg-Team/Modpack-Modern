@@ -167,6 +167,12 @@ function registerTFGRocketMaterials(event) {
 		.components('5x nitrogen', '3x oxygen', '2x helium_3')
 		.color(0xa3ed95)
 
+	// Inert atmosphere fill, not breathable
+	event.create('tfg:compressed_argonite')
+		.gas()
+		.components('5x argon', '5x nitrogen')
+		.color(0x35f05a)
+
 	//#region Basalt Insulation Pannel
 
 	event.create('tfg:basalt_fiber')

@@ -2222,6 +2222,7 @@ const registerAE2Recipes = (event) => {
 		.cleanroom(CleanroomType.CLEANROOM)
 
 	// Quantum Link Chamber
+	TFGRecipeSchemaBindings.isInert(
 	event.recipes.gtceu.assembly_line('ae2:quantum_link')
 		.itemInputs(
 			'8x tfg:cryo_fluix_pearl',
@@ -2245,7 +2246,7 @@ const registerAE2Recipes = (event) => {
 		.dimension('ad_astra:moon')
 		.itemOutputs('ae2:quantum_link')
 		.duration(700)
-		.EUt(GTValues.VA[GTValues.UHV])
+		.EUt(GTValues.VA[GTValues.UHV]))
 
 	// Chemical Reactor
 	event.recipes.gtceu.chemical_reactor('ae2:fluix_pearl')
