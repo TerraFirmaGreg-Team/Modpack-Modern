@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazardous_materials.text": "一部の$(thing)鉱石$()や$(thing)粉$()、$(thing)化学物質$()は危険物質であり、インベントリ内にあるだけで$(item)デバフ$()を受けたり、最悪の場合$(item)死んでしまう$()ことがあります。所持中は$(item)ステータスエフェクト$()として画面に表示されます。$(br2)これらの影響は、$(thing)フェイスマスク$()や$(thing)ゴム手袋$()、$(thing)危険物用スーツ$()といった装備で防ぐことができます。",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.title": "予防と防護策",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title": "確保、収容、保護",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.text": "$(thing)フェイスマスク$()は、ヒ素中毒などの$(item)吸入$()系の有害効果から身を守ることができます。",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazmat.title": "防護服",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.medicine.title": "医薬品",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.title": "RadAwayᵗᵐ 錠",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.text": "これは$(item)あらゆる$()有害効果を治療できる$(item)究極$()の薬であり、$(item)放射能汚染$()の$(item)唯一有効$()治療法でもあります。ただし、その分$(thing)コストが非常に高く$()、$(thing)作成難易度も高い$()ため、$(thing)HV以上$()の機械や高価な素材が必要になります。",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.respawn.title": "救済",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.carcinogens.title": "発癌性",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.irritants.title": "発疹",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.relations.title": "関連項目"
+}

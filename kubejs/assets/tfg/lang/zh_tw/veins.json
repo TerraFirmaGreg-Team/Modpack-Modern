@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "礦脈資訊",
 	"tfg.emi.ore_veins.rock_types": "可出現的岩石種類：",
 	"tfg.emi.ore_veins.rarity": "稀有度：%d",
 	"tfg.emi.ore_veins.rarity.common": "常見",
@@ -63,7 +62,6 @@
 	"tfg.ore_patchouli_name.gold": "原生金",
 	"tfg.ore_patchouli_name.silver": "原生銀",
 	"tfg.ore_patchouli_name.iron": "隕鐵",
-	"emi.category.tfg.fluid_vein_info": "流體礦脈資訊",
 	"tfg.emi.fluid_veins.yield_range": "礦脈產量：%s 至 %s",
 	"tfg.emi.fluid_veins.depletion": "枯竭機率：%s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "每次抽取流體時，都有 %s 的機率讓礦脈從起始容量 %s 中減少 %s",

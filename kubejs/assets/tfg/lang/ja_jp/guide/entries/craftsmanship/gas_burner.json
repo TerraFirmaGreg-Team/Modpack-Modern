@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.name": "ガスバーナー",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.title": "ガスバーナー",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.text": "$(thing)ガスバーナー$()は、$(thing)油$()、$(l:cooking/alcohol)アルコール$()、$(thing)石油系燃料$()などの液体や気体を燃焼させて、$(l:game_mechanics/heating)熱$()を発生させる装置です。$(br)他の熱源とは異なり、バーナーの最高温度は $(l:craftsmanship/gas_burner#redstone)レッドストーン$() を使用して設定できます。これにより、$(l:cooking/cooking_methods)調理$() や $(l:craftsmanship/crucible)精錬$() をより精密に制御することが可能になります。$(br)ガスバーナーは、$(l:craftsmanship/charcoal_forge#bellows)ふいご$()からの空気供給によって温度が上昇することはありません。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.name": "ガスバーナー",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.text": "$(thing)ガスバーナー$()は、片側のメーターで最高温度レベルを表示します。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.title": "レッドストーンによる制御",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.text": "このデバイスには、$(bold)$(c)レッドストーン$()による様々な制御機能が存在します:$(li)信号強度を $(3)15$() に設定すると、バーナーが $(italic)点火$() されます。$(li)レッドストーン信号をすべて取り除くと、バーナーが $(italic)消火$() されます。$(li)バーナーの $(italic)最高温度$() は、$(3)3～14$() の範囲のレッドストーン信号を供給することで設定できます。$(li)コンパレータの出力には、現在の $(italic)燃料レベル$() が表示されます。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.title": "機能",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.text": "ガスバーナーへの燃料供給は、$(thing)液体パイプ$() を使用して自動的に行うか、または燃料の入った容器を手に持ちながら $(item)$(k:key.use)$() を使用して手動で行うことができます。$(br)インターフェース内には以下の情報が表示されます：$(li)設定可能な最高温度を示すバー付きの熱レベル。$(li)残り時間を表示する炎のプログレスバー。カーソルを合わせると燃料の燃焼温度が表示されます。$(li)バケツの出し入れスロットを備えた燃料タンク。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.4.text": "バーナーには多くの便利な用途があります。$(l:craftsmanship/crucible)るつぼ$()や、$(l:cooking/cooking_methods#grill) グリル$()、$(l:cooking/cooking_methods#pot)鍋$()、$(l:cooking/cooking_methods#top_oven)オーブン$()など、底面から熱を供給できるあらゆる装置に使用できるほか、熱源を必要とするCreate機械にも活用できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.5.text": "るつぼ付き$(thing)ガスバーナー$() ",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.6.text": "調理器具付き$(thing)ガスバーナー$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.7.text": "Create機械付き$(thing)ガスバーナー$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.relations.title": "関連項目"
+}

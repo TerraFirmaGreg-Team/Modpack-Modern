@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.name": "Кошик для врожаю",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.title": "Кошик для врожаю",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.text": "Створені для тих, хто має невисокий зріст — $(thing)кошики для врожаю$() є саме тим інструментом, який потрібен для збирання плодів із дерев та кущів.$(br)Щоб скористатися кошиком для врожаю, натисни $(item)$(k:key.use)$() по $(l:the_world/wild_fruits#fruit_trees)фруктовому дереві$(), $(l:the_world/wild_fruits#tall_bushes)плодовому кущу$(), $(l:agriculture/growing_crops#growing_grapes)шпалера для винограду$(), $(l:agriculture/greenhouse#bonsai_planter)лоток для бонсаю$(), $(l:agriculture/greenhouse#trellis_planter)жардиньєрка для кущів$() або $(l:agriculture/greenhouse#hanging_planter)підвісний лоток для рослин$(), і всі блоки в межах $(thing)радіуса 7 блоків$() будуть зібрані.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.1.text": "Звичайний кошик для збирання врожаю має міцність $(thing)128$(), тоді як алюмінієвий кошик не отримує жодних пошкоджень під час використання. Кошики для збирання врожаю також можна використовувати з такими пристроями, як $(thing)Create застосовувач$(), для автоматизації збору врожаю. Під час цього процесу кошики витрачатимуть свою міцність.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.title": "Кошик для врожаю",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.text": "Базовий $(item)кошик для збирання врожаю$() можна виготовити з вимоченого папірусу або твердої деревини.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.relations.title": "Докладніше"
+}

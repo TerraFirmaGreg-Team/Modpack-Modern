@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Інформація про рудні жили",
 	"tfg.emi.ore_veins.rock_types": "Зустрічається в типах порід:",
 	"tfg.emi.ore_veins.rarity": "Рідкість: %d",
 	"tfg.emi.ore_veins.rarity.common": "Звичайний",
@@ -63,7 +62,6 @@
 	"tfg.ore_patchouli_name.gold": "Самородне золото",
 	"tfg.ore_patchouli_name.silver": "Самородне срібло",
 	"tfg.ore_patchouli_name.iron": "Метеоритне залізо",
-	"emi.category.tfg.fluid_vein_info": "Інформація про рідку жилу",
 	"tfg.emi.fluid_veins.yield_range": "Вихід жили: від %s до %s",
 	"tfg.emi.fluid_veins.depletion": "Шанс вичерпання: %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "Щоразу під час видобутку рідини є %s ймовірність того, що запаси жили вичерпаються на %s з %s початкового об’єму",

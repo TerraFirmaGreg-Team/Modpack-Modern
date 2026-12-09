@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Ore Veins",
 	"tfg.emi.ore_veins.rarity": "Rareté : %d",
 	"tfg.emi.ore_veins.rarity.common": "Commun",
 	"tfg.emi.ore_veins.rarity.uncommon": "Peu commun",
@@ -46,7 +45,6 @@
 	"tfg.ore_patchouli_name.gold": "Or natif",
 	"tfg.ore_patchouli_name.silver": "Argent natif",
 	"tfg.ore_patchouli_name.iron": "Fer météorique",
-	"emi.category.tfg.fluid_vein_info": "Info sur la poche de fluide",
 	"tfg.emi.fluid_veins.yield_range": "Rendement de la poche : %s à %s",
 	"tfg.emi.fluid_veins.depletion": "Chance d'épuisement : %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "Chaque fois que le fluide est extrait, il y a %s de chances que la poche s'épuise de %s sur la capacité de départ %s",

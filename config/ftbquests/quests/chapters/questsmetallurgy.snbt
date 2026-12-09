@@ -1688,10 +1688,10 @@
 					Count: 1
 					id: "ftbfiltersystem:smart_filter"
 					tag: {
-						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:latex_logs)"
+						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:rubber_logs)"
 					}
 				}
-				title: "{quests.tasktype.item.any} #tfg:latex_logs"
+				title: "{quests.tasktype.item.any} #tfg:rubber_logs"
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.find_latex_tree.title}"
@@ -1787,7 +1787,11 @@
 			y: -2.375d
 		}
 		{
-			dependencies: ["68F1232DD918BBC2"]
+			dependencies: [
+				"68F1232DD918BBC2"
+				"7D45BFF5659DBFB8"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.create_rowboat.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/boats 32"
 			icon: "firmaciv:rowboat_icon_only"
@@ -1855,7 +1859,10 @@
 			y: -13.375d
 		}
 		{
-			dependencies: ["76F88CCE8FEF27B4"]
+			dependencies: [
+				"76F88CCE8FEF27B4"
+				"3F4231A5F725DCF1"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.sloop_under_construction_materials.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/boats 40"
@@ -3551,7 +3558,10 @@
 			y: -12.375d
 		}
 		{
-			dependencies: ["68F1232DD918BBC2"]
+			dependencies: [
+				"68F1232DD918BBC2"
+				"7D45BFF5659DBFB8"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.glider.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/exploration_gear 14"
@@ -3575,7 +3585,10 @@
 			y: -12.375d
 		}
 		{
-			dependencies: ["68F1232DD918BBC2"]
+			dependencies: [
+				"68F1232DD918BBC2"
+				"7D45BFF5659DBFB8"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.astikorcarts.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/tack"
@@ -3594,7 +3607,11 @@
 			y: -13.375d
 		}
 		{
-			dependencies: ["76F88CCE8FEF27B4"]
+			dependencies: [
+				"76F88CCE8FEF27B4"
+				"3F4231A5F725DCF1"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.hiking_boots.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/exploration_gear 1"
 			id: "0C8E678DEB92F74A"
@@ -3618,7 +3635,10 @@
 			y: -11.375d
 		}
 		{
-			dependencies: ["0C9B7745D812555A"]
+			dependencies: [
+				"0C9B7745D812555A"
+				"223D8B06DC3EF71D"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.horseshoes.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/tack 3"
@@ -3680,7 +3700,10 @@
 			y: -14.375d
 		}
 		{
-			dependencies: ["61A8220EA30E7649"]
+			dependencies: [
+				"61A8220EA30E7649"
+				"18EC4CB75BF22292"
+			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.kayak_materials.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/boats 24"
@@ -3812,6 +3835,30 @@
 			title: "{quests.metal_age.fire_box.title}"
 			x: 16.585884353741505d
 			y: -13.857482993197287d
+		}
+		{
+			dependencies: [
+				"0C9B7745D812555A"
+				"223D8B06DC3EF71D"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{quests.tfg_tips.reinforced_glider.desc}"]
+			id: "5BC1C9CB5BC35871"
+			subtitle: "{quests.tfg_tips.reinforced_glider.subtitle}"
+			tasks: [{
+				id: "212DC1DB5E46987C"
+				item: {
+					Count: 1
+					id: "hangglider:reinforced_hang_glider"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{quests.tfg_tips.reinforced_glider.title}"
+			x: 13.5d
+			y: -16.0d
 		}
 	]
 	subtitle: ["{quests.metal_age.subtitle}"]

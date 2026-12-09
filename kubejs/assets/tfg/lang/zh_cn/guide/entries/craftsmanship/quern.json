@@ -1,0 +1,18 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.quern.name": "手推磨",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text": "$(thing)手推磨$()是一种研磨物品的设备。它可以把原矿粉碎以便$(l:game_mechanics/mining#processing)加工$()，还能制作粉末、$(thing)染料$()和其他一些物品。它由$(thing)底座$()和$(thing)磨盘$()组装而成。$(br)从手推磨的顶面输入低于 32RPM 的$(thing)机械动力$()即可实现自动化。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.1.text": "手推磨的底座可以用三块$(t:#forge:smooth_stone)$(6)平滑石头$()和三块任意其他$(t:#forge:stone)$(6)石头$()合成。$(br2)原始石方块可以通过$(l:craftsmanship/anvils#raw_rock)开采$()获得，平滑方块则用$(l:craftsmanship/chisel)凿子$()加工。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "手推磨还需要一个$(thing)磨盘$()才能使用。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "对准手推磨底座的顶面按$(item)$(k:key.use)$()放上磨盘。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text": "手持需要研磨的物品对准磨盘顶部的小孔按$(item)$(k:key.use)$()放入。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text": "对准磨盘的把手按$(item)$(k:key.use)$()旋转。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text": "产品会在手推磨底座周围一圈出现。$(item)$(k:key.use)$()点击底座就能取出。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.text": "$(l:game_mechanics/mining#processing)矿石$()可以粉碎以获得更多金属。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.title": "粉碎矿石",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text": "手推磨可用于将矿粉（如 $(thing)硫磺$()）制成各种 $(thing)粉末$()。$(thing)宝石$() 也可被研磨成粉末。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.title": "粉末",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.text": "$(thing)染料$()可以从各种花朵中获取。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.title": "染料",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text": "$(thing)农作物$() 可用刀具或手推磨加工成 $(thing)谷物$()，进一步研磨可得到 $(thing)面粉$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title": "延伸阅读"
+}

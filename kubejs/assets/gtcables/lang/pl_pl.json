@@ -4,6 +4,7 @@
 	"block.gtcables.connector": "Złącze przewodów",
 	"tooltip.gtcables.length": "%s / %s m",
 	"tooltip.gtcables.loss_per_block": "§cStrata centymetr/amper:§r §c%d§7 mEU-wolt",
+	"tooltip.gtcables.selected": "Złącze początkowe: %s (Shift + PPM, żeby wyczyścić)",
 	"message.gtcables.selection_cleared": "Wyczyszczono złącze początkowe.",
 	"message.gtcables.missing_start": "Brakuje złącza początkowego. Wybierz je ponownie.",
 	"message.gtcables.same_connector": "Wybierz inne złącze.",

@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.charcoal_pit.text": "$(thing)Угольная яма$() - это способ получения $(thing)Древесного угля$(). Угольные ямы делаются из $(thing)поленниц$(). Чтобы разместить поленницу, используй $(item)$(k:key.use)$() и $(item)$(k:key.sneak)$(), держа в руках $(thing)Бревно$(). Дополнительные брёвна можно вставить внутрь, нажимая $(item)$(k:key.use)$() непосредственно, держа бревно, или нажимая $(item)$(k:key.use)$() с чем-то другим, чтобы открыть интерфейс.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.name": "Поленница",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.1.text": "Поленницы нуждаются в твёрдом блоке под ними для размещения. Они очень легковоспламеняемы.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.4.text": "Строительство одной из возможных угольных ям, по слоям.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_pit.pages.relations.title": "Читать далее"
+}

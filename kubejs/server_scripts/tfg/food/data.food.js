@@ -6,7 +6,6 @@ function registerTFGFoodData(event) {
 
 	// Load nutrient types.
 	const $Nutrient = Java.loadClass('net.dries007.tfc.common.capabilities.food.Nutrient');
-	const $INutrientExtension = Java.loadClass('su.terrafirmagreg.core.common.food.nutrient.INutrientExtension');
 
 	/**
 	 * Registers food items from the `TFG_CREATE_GENERIC_FOOD_ITEM` array. 

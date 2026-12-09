@@ -71,7 +71,7 @@ function registerTFGSoupFoodRecipes(event) {
 			'#forge:bones',
 			'gtceu:small_salt_dust',
 			'tfg:spice/bay_leaf'
-		], '#tfg:clean_water 1000', 'tfg:rich_stock 1000');
+		], null, '#tfg:clean_water 1000', 'tfg:rich_stock 1000');
 
 	// Light Stock
     global.generateMealFoodRecipes(event, [
@@ -80,7 +80,7 @@ function registerTFGSoupFoodRecipes(event) {
         '#forge:bones',
         'gtceu:small_salt_dust',
         'firmalife:spice/basil_leaves'
-    ], '#tfg:clean_water 1000', 'tfg:light_stock 1000');
+    ], null, '#tfg:clean_water 1000', 'tfg:light_stock 1000');
 
     //#endregion
     //#region Sauces

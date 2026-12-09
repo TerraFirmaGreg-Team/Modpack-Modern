@@ -1,0 +1,23 @@
+{
+	"block.createhorsepower.horse_crank": "Állati hajtókar",
+	"createhorsepower.ponder.horse_crank.header": "Állati hajtókar használata",
+	"createhorsepower.ponder.horse_crank.text_1": "Ez egy állati hajtókar",
+	"createhorsepower.ponder.horse_crank.text_2": "Ahhoz, hogy az állati hajtókart használd, először érvényes blokkra lesz szükséged alatta",
+	"createhorsepower.ponder.horse_crank.text_3": "Egyes anyagok jobbak lehet mint mások",
+	"createhorsepower.ponder.horse_crank.text_4": "Amikor egy érvényes munkást hozzá csatlakoztatnak, akkor a hajtókar nyomatékot fog létrehozni",
+	"createhorsepower.ponder.horse_crank.text_5": "A konfigurációban bármelyik mobot meghathatod, hogy munkássá alakítsd",
+	"createhorsepower.ponder.horse_crank.text_6": "A forgásierőt elvezetheted egy fogaskerékkel oldalt...",
+	"createhorsepower.ponder.horse_crank.text_7": "...vagy egy tengellyel, alatta...",
+	"createhorsepower.ponder.horse_crank.text_8": "...de nem felette",
+	"createhorsepower.ponder.tag.path_types": "Út blokkok",
+	"createhorsepower.ponder.tag.path_types.description": "Érvényes blokkok amin a dolgozó állatok járhatnak",
+	"createhorsepower.ponder.tag.viable_workers": "Érvényes dolgozók",
+	"createhorsepower.ponder.tag.viable_workers.description": "Állatok amiket használni lehet az állati hajtókar meghajtásához",
+	"entity.createhorsepower.chp_leash_knot": "(CHP) lasszócsomó",
+	"item.createhorsepower.horse_crank": "Állati hajtókar",
+	"tooltip.createhorsepower.horse_crank.alreadyHasWorker": "A hajtókarnak már van dolgozója",
+	"tooltip.createhorsepower.horse_crank.attached": "A dolgozó hozzá lett kötve",
+	"tooltip.createhorsepower.horse_crank.detached": "A dolgozó el lett oldozva",
+	"tooltip.createhorsepower.horse_crank.maximumMobs": "Csak 1 mobot lehet hozzá kötni",
+	"tooltip.createhorsepower.horse_crank.notValidWorker": "Ez a mob nem egy érvényes dolgozó"
+}

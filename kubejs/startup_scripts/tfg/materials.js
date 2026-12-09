@@ -52,8 +52,9 @@ const registerTFGMaterials = (event) => {
 
 	registerTFGEtchingMaterials(event);
 	registerTFGGarnetSandMaterials(event);
-	registerTFGBakeliteMaterials(event);
+	registerTFGPolymerMaterials(event);
 	registerTFGRefrigerantMaterials(event);
+	registerTFGWeaponryMaterials(event);
 	registerTFGCoilMaterials(event);
 	registerTFGBouleMaterials(event);
 	registerTFGRotorMaterials(event);

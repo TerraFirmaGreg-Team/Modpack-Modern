@@ -123,7 +123,7 @@ function registerTFGDairyFoodRecipes(event) {
 	// Fruit Yogurt
 	global.FOOD_FRUIT.forEach(fruit => {
 
-    	global.generateMixingFoodRecipes(event, ['tfg:food/yogurt', `2x ${fruit.id}`], null, null, 'tfg:food/fruit_yogurt', true, false, true, 1,
+    	global.generateMixingFoodRecipes(event, ['tfg:food/yogurt', `2x ${fruit.id}`], null, null, 'tfg:food/fruit_yogurt', false, true, true, 1,
 			TFC.isp.of('tfg:food/fruit_yogurt').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
 				(food) => food.hunger(4).decayModifier(1.5),
 				[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.2)]

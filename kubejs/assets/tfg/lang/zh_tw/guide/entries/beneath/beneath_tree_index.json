@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "地底樹木索引",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "地底雖然缺乏陽光，仍生長著數種樹木，大多只有這裡才有！$(br2)樹木在地底的生長方式和主世界相同，但需要 12 級光照，地底的自然光照不夠。可以利用$(l:agriculture/aqueducts)熔岩引水橋$()或其他光源解決。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "南洋杉",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)南洋杉$()$(br)只出現在$(thing)織網地窟$()生態域。$(br)$(thing)生長天數$()：5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "山毛櫸",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)山毛櫸$()$(br)出現在$(thing)荊棘林$()和$(thing)繁生岩穴$()生態域。$(br)$(thing)生長天數$()：6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "銀杏",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)銀杏$()$(br)只出現在$(thing)繁生岩穴$()生態域。$(br)$(thing)生長天數$()：7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "黃槿",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)黃槿$()$(br)只出現在$(thing)荊棘林$()生態域。$(br)$(thing)生長天數$()：5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "紅樹",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)紅樹$()$(br)只出現在$(thing)悶熱泥沼$()生態域。$(br)$(thing)生長天數$()：7$(br2)也可以$(l:the_world/earth_tree_index#mangrove)在主世界$()找到。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "延伸閱讀"
+}

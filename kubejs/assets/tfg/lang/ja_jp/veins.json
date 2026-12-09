@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "鉱脈情報",
 	"tfg.emi.ore_veins.rock_types": "含有岩石の種類:",
 	"tfg.emi.ore_veins.rarity": "レア度: 1/%d チャンク",
 	"tfg.emi.ore_veins.rarity.common": "コモン",
@@ -60,7 +59,6 @@
 	"tfg.ore_patchouli_name.gold": "自然金",
 	"tfg.ore_patchouli_name.silver": "自然銀",
 	"tfg.ore_patchouli_name.iron": "隕鉄",
-	"emi.category.tfg.fluid_vein_info": "液体脈の情報",
 	"tfg.emi.fluid_veins.yield_range": "湧出量: %s から %s",
 	"tfg.emi.fluid_veins.depletion": "枯渇率: %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "液体を採取するたびに%sの確率で湧出量が %sだけ、初期容量 %sから減少します。",

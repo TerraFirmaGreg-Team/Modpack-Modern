@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazardous_materials.text": "Kai kurios $(thing)rudos$(), $(thing)dulkes$() ir $(thing)chemines medžiagos$() yra pavojingos ir jei jas nešiojate savo inventoriuje, gali sukelti $(item)neigiamus poveikius$() ar netgi $(item)nužudyti$() Jus. Kai juos nešiojate, ekrane rodoma $(item)poveikio būsena$().$(br2)Tam tikra įranga, pavyzdžiui, $(thing)kaukės$(), $(thing)pirštinės$() ir $(thing)apsauginis kostiumas nuo pavojingų medžiagų$() gali būti naudojami šiems poveikiams neutralizuoti.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.title": "Prevencija ir gydymai",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title": "Konteineriai",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.text": "$(thing)Veido kaukė$() suteikia apsaugą nuo bet kokių $(item)Įkvepiamų$() pavojų, pavyzdžiui: arsenozės.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazmat.title": "Apsauginis kostiumas",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.medicine.title": "Medicina",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.title": "„RadAwayᵗᵐ“ tabletė",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.text": "Tai yra $(item)galutinis$() vaistas, skirtas $(item)VISIEMS$() pavojams ir yra $(item)VIENINTELIS$() veiksmingas vaistas nuo $(item)Spinduliuotės/Radiacijos$(). Tačiau tai taip pat yra $(thing)brangiausias$() ir $(thing)sunkiausiai$() pagaminamas daiktas, kuriam reikia $(thing)„HV“ pakopos įrangos ir pažangių medžiagų.\n",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.respawn.title": "Nesėkmė..."
+}

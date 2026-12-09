@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Індекс дерев Безодні",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "Попри відсутність сонячного світла, у Безодні росте кілька видів дерев, більшість із яких можна знайти лише тут!$(br2)Дерева ростуть у Безодні так само, як і в верхньому світі, але для їхнього росту потрібен рівень освітлення 12, якого не забезпечує природне освітлення Безодні. Щоб вирішити цю проблему, ти можеш використовувати $(l:agriculture/aqueducts)лавові акведуки$() або будь-яке інше доступне джерело світла.",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Араукарія",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)Араукарія$()$(br)Можна знайти лише в біомі $(thing)Павуче лігво$().$(br)$(thing)Днів росту$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Бук",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)Бук$()$(br)Можна знайти в біомах $(thing)Тернистий гай$() та $(thing)Пишна западина$().$(br)$(thing)Днів росту$(): 6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "Ґінкго",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)Ґінкго$()$(br)Можна знайти лише в біомі $(thing)Пишна западина$().$(br)$(thing)Днів росту$(): 7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Махое",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)Махое$()$(br)Можна знайти лише в біомі $(thing)Тернистий гай$().$(br)$(thing)Днів росту$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Мангрове дерево",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)Мангрове дерево$()$(br)Можна знайти лише в біомі $(thing)Вогке болото$().$(br)$(thing)Днів росту$(): 7$(br2)Також можна знайти $(l:the_world/earth_tree_index#mangrove) у звичайному світі$().",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Докладніше"
+}
