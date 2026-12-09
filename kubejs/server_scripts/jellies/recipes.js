@@ -43,9 +43,12 @@ function registerJelliesRecipes(event) {
 		.resultItem('minecraft:sugar')
 		.id('tfg:heating/glowberry_jellie')
 
-	event.recipes.tfc.pot('jellies:jellie/slime_ball/glowberry', Fluid.of('minecraft:water', 200), 100, 100)
-		.itemOutput('minecraft:sugar')
-		.id('tfg:pot/glowberry_jellie')
+	global.TFGPotRecipes(event, 'glowberry_jellie')
+		.itemInputs('jellies:jellie/slime_ball/glowberry')
+		.fluidInputs('#tfg:clean_water 200')
+		.itemOutputs('minecraft:sugar')
+		.duration(100)
+		.temperature(100);
 
 	event.smelting('minecraft:sugar', 'jellies:jellie/slime_ball/glowberry')
 		.id('tfg:smelting/glowberry_jellie')
@@ -57,9 +60,12 @@ function registerJelliesRecipes(event) {
 		.resultFluid(Fluid.of('tfg:jellie_milk', 1000))
 		.id('tfg:heating/milk_jellie')
 
-	event.recipes.tfc.pot('jellies:jellie/slime_ball/milk', Fluid.of('minecraft:water', 200), 100, 100)
-		.fluidOutput(Fluid.of('tfg:jellie_milk', 1000))
-		.id('tfg:pot/milk_jellie')
+	global.TFGPotRecipes(event, 'milk_jellie')
+		.itemInputs('jellies:jellie/slime_ball/milk')
+		.fluidInputs('#tfg:clean_water 200')
+		.fluidOutputs('tfg:jellie_milk 1000')
+		.duration(100)
+		.temperature(100);
 
 	event.recipes.gtceu.brewery('tfg:milk_slime_ball')
 		.itemInputs('jellies:jellie/slime_ball/milk')
@@ -85,9 +91,12 @@ function registerJelliesRecipes(event) {
 		.resultFluid(Fluid.of('tfc:spring_water', 1000))
 		.id('tfg:heating/spring_jellie')
 
-	event.recipes.tfc.pot('jellies:jellie/slime_ball/spring', Fluid.of('minecraft:water', 200), 100, 100)
-		.fluidOutput(Fluid.of('tfc:spring_water', 1000))
-		.id('tfg:pot/spring_jellie')
+	global.TFGPotRecipes(event, 'spring_jellie')
+		.itemInputs('jellies:jellie/slime_ball/spring')
+		.fluidInputs('#tfg:clean_water 200')
+		.fluidOutputs('tfc:spring_water 1000')
+		.duration(100)
+		.temperature(100);
 
 	event.recipes.gtceu.brewery('tfg:spring_slime_ball')
 		.itemInputs('jellies:jellie/slime_ball/spring')

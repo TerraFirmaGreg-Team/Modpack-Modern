@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazardous_materials.text": "Algunos $(thing)minerales$(), $(thing)polvos$() y $(thing)químicos$() son peligrosos y pueden causar $(item)efectos negativos$() o incluso $(item)matarte$() si son llevados en tu inventario. Cuando se transportan, se muestran en pantalla con un efecto de  $(item)estado$().$(br2)Ciertos equipos como $(thing)máscaras$(), $(thing)guantes$(), y el $(thing)traje de Hazmat$() pueden utilizarse para contrarrestar estos efectos.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.title": "Prevención y Curas",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title": "Contenedores",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.text": "La $(thing)Mascarilla$() proporciona protección contra cualquier peligro de $(item)inhalación$(), como la arsenicosis.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.hazmat.title": "Traje de residuos peligrosos",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.medicine.title": "Medicina",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.title": "La pastilla RadAway™",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.rad_away.text": "Esta es $(item)la cura definitiva$() para $(item)TODOS$() los peligros y la $(item)ÚNICA$() cura eficaz contra la $(item)radiación$(). Sin embargo, también es la más $(thing)Costosa$() y $(thing)Difícil$() de fabricar, ya que requiere $(thing)equipamiento de nivel HV$() y materiales avanzados.",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.respawn.title": "Fracaso...",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.carcinogens.title": "Carcinogenos",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.irritants.title": "Irritantes"
+}

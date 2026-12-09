@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.4.text": "Conversion du bloc brut central en enclume.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.raw_rock.title": "Obtenir de la Pierre brute",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.6.text": "Minage des six côtés d'un morceau de pierre brute. Une fois fini, le bloc central se transformera en item.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.10.text": "Tous les types d'enclumes en métal.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.tiers.text": "Les enclumes ont chacune un $(thing)niveau$(), qui définit quels types de matériaux elles peuvent travailler et souder. Une enclume peut travailler des métaux de son propre niveau et souder des métaux qui sont un niveau au-dessus. $(br)$(li)$(bold)Niveau 0$(): Enclumes en Pierre$(li)$(bold)Niveau I$(): Cuivre$(li)$(bold)Niveau II$(): Bronze au bismuth, Bronze noir, Bronze$(li)$(bold)Niveau III$(): Fer forgé$(li)$(bold)Niveau IV$(): Acier$(li)$(bold)Niveau V$(): Acier noir$(li)$(bold)Niveau VI$(): Acier rouge, Acier bleu",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.14.text": "L'interface de l'enclume.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.16.text": "Après avoir choisi de créer une pioche.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.targets.text": "Au milieu de l'écran de l'enclume se trouve une barre avec deux pointeurs colorés. Le pointeur $(2)vert$() représente votre progrès actuel du travail. Le pointeur $(4)rouge$() est l'objectif. Votre but est d'aligner le progrès avec la cible.$(br2)Pour cela, vous pouvez utiliser les boutons $(2)verts$() et $(4)rouges$(), qui servent à déplacer votre progrès d'un certain montant, selon l'action prise.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.targets.title": "Objectifs",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.working_rules.text": "Les $(thing)règles$(), sont deux des trois icônes affichées en haut de l'interface de l'enclume. Elles représentent les actions précises qui doivent être prises, à des moments précis, afin que votre travail soit un succès. Par exemple, une règle peut être \"$(2)Plier Avant-Dernier$()\", ce qui signifie que votre avant-dernière action $(bold)doit$() être \"$(2)Plier$()\".",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.working_rules.title": "Règles du Travail",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.forging_bonus.title": "Bonus de Forge",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.perfectly_forged.title": "Parfaitement Forgé"
+}

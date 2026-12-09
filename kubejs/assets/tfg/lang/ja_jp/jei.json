@@ -1,10 +1,19 @@
 {
 	"tfc.jei.flint_knapping": "火打石の手加工",
 	"tfc.jei.straw_knapping": "わらの手加工",
+	"emi.category.tfg.blaze_burner": "ブレイズバーナー燃料",
+	"emi.category.tfg.combustion_engine": "燃焼エンジン燃料",
+	"emi.category.tfg.block_interaction": "ブロック加工",
+	"emi.category.tfg.large_boiler_booster": "大型ボイラー火力ブースト",
+	"emi.category.tfg.artisan_table": "工作台",
 	"emi.category.tfg.bartering_loot": "ピグリンとの取引",
 	"emi.category.tfg.panning_loot": "ふるい",
 	"emi.category.tfg.sluicing_loot": "流し樋",
 	"emi.category.tfg.item_repair": "装備の修理",
 	"emi.category.tfg.gas_burner_fuel": "ガスバーナー燃料",
-	"emi.category.tfg.greenhouse_plantable": "温室のプランター"
+	"emi.category.tfg.greenhouse_plantable": "温室のプランター",
+	"emi.category.tfg.unpostable": "アンポスターによる育成",
+	"emi.category.tfg.field_guide": "フィールドガイドを読む",
+	"emi.category.tfg.ore_vein_info": "鉱脈情報",
+	"emi.category.tfg.fluid_vein_info": "液体脈の情報"
 }

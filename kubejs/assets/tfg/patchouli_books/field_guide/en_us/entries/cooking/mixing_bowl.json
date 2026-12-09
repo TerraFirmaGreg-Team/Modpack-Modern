@@ -1,16 +1,16 @@
 {
-    "name": "Mixing Bowl",
+    "name": "guide.tfg.field_guide.entries.cooking.mixing_bowl.name",
     "category": "tfg:cooking",
     "icon": "tfg:mixing_bowl",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "The $(thing)Mixing Bowl$() is an appliance for mixing items and fluids together. It can accept 3 input items and 2 input fluids to run recipes. Some recipes require tools or bowls which will go in their respective slots in the GUI. If a tool is required, after inserting it, $(item)$(k:key.use)$() its hitbox to start a recipe."
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.0.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "Mixing bowls support item and fluid logistics for input and output!",
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.1.text",
             "enable_visualize": false,
             "multiblocks": [
                 {
@@ -56,11 +56,11 @@
         },
         {
             "type": "patchouli:text",
-            "text": "Often recipes requiring manual mixing will have an automatic counterpart using a $(item)Mixer$() attachment. Place the mixer above the mixing bowl with a 1 block gap and power it with $(thing)Rotational Force$() to begin recipes. Sometimes mixers require a minimum rpm, or a circuit number. Set the circuit number on the side of the mixer to use it."
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.2.text"
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/decay",

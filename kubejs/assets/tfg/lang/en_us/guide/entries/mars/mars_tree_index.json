@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.name": "Mars Mushroom Index",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.0.text": "This is a list of every huge mushroom on Mars, and what climates they grow in.$(br2)Looking for particular type of mushroom stem to decorate your base? This should help you find it. The list is sorted alphabetically by stem type.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.title": "Contents",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.text": "$(li)$(bold)Large Mushrooms$()$(li2)$(l:mars/mars_tree_index#aeronos)Aeronos$()$(li2)$(l:mars/mars_tree_index#alphacene)Alphacene$()$(li2)$(l:mars/mars_tree_index#crimson)Crimson$()$(li2)$(l:mars/mars_tree_index#glacian)Glacian$()$(li2)$(l:mars/mars_tree_index#strophar)Strophar$()$(li2)$(l:mars/mars_tree_index#warped)Warped$()$(li)$(bold)$(l:mars/mars_tree_index#iodine)Iodine$()",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.title": "Aeronos",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.text": "$(bold)Aeronos Mushroom$()$(br)$(thing)Temperature$(): -100°C and above$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.title": "Alphacene",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.text": "$(bold)Alphacene Mushroom$()$(br)$(thing)Temperature$(): -85°C and above$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 3$(br2)Alphacene Mushroom Blocks can be combined with $(l:mars/mars_crops#bulbkin)Bulbkin Chunks$() to get $(item)Glowstone Dust$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.title": "Crimson",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.text": "$(bold)Crimson Mushroom$()$(br)$(thing)Temperature$(): -109 � -13°C$(br)Appears more often to the East.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#canoe)canoe$() out of Crimson Stems.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.title": "Glacian",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.text": "$(bold)Glacian Mushroom$()$(br)$(thing)Temperature$(): -107°C and below$(br)Appears both to the East and West.$(br)$(thing)Growth Days$(): 9",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.title": "Strophar",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.text": "$(bold)Strophar Mushroom$()$(br)$(thing)Temperature$(): -100°C and above$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.title": "Warped",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.text": "$(bold)Warped Mushroom$()$(br)$(thing)Temperature$(): -109 � -13°C$(br)Appears more often to the West.$(br)$(thing)Growth Days$(): 6$(br2)$(bold)Tip:$() Want to show off? You can build a $(l:logistics/boats#rowboat)Rowboat$() or $(l:logistics/boats#sloop)Sloop$() out of Warped Stems.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.title": "Iodine",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.text": "$(l:mars/mars_tree_index#crimson)Crimson$() and $(l:mars/mars_tree_index#warped)Warped$() Mushrooms can be tree tapped for $(4)Crimsene$() and $(3)Warpane$() respectively.$(br2)You'll need both to get started on producing $(thing)Iodine$(), but they don't often grow in the same place, so you might need to travel a bit. You can also obtain the saplings from the corresponding $(l:mars/mars_fauna#endermen)Endermen$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.9.text": "Mix together the Crimsene and Warpane, along with some Hydrogen, and you'll get $(item)Iodine$()!$(br2)This process is slow, but you shouldn't need a lot of it for now, and there will be better methods of obtaining Iodine on further planets.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.relations.title": "Further Reading"
+}

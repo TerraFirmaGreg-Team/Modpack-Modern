@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.quern.name": "Żarna",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "Żarna potrzebują $(thing)rozcieracza$(), aby działać.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "Najedź na górę bloku żaren i użyj $(item)$(k:key.use)$(), aby umieścić rozcieracz.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text": "Użyj $(item)$(k:key.use)$() na wierzchu rozcieracza, aby dodać przedmioty.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text": "Użyj $(item)$(k:key.use)$() na uchwycie, aby obracać rozcieraczem.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text": "Produkt powinien pojawić się na podstawie rozcieracza. Kliknij $(item)$(k:key.use)$() w dowolnym miejscu podstawy, aby go odebrać.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.text": "$(l:game_mechanics/mining#processing)Rudy$() mogą zostać pokruszone, aby otrzymać więcej metalu.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.title": "Pokruszona ruda",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text": "Żarno służy do wytwarzania różnych $(thing)proszków$() z pyłów, takich jak $(thing)siarka$(). Można w nim również zmielić $(thing)klejnoty$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.title": "Proszki",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.text": "$(thing)Barwniki$() można uzyskiwać z różnych kwiatów.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.title": "Barwniki",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text": "$(thing)Rośliny uprawne$() można przetworzyć za pomocą noża lub żaren, aby uzyskać $(thing)ziarno$(), które następnie można zmielić na $(thing)mąkę$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title": "Czytaj dalej"
+}

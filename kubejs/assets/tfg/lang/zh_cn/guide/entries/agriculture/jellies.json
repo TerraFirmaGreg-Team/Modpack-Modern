@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.jellies.name": "黏液灵",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.0.text": "$(thing)黏液灵$()是出现在各个星球和环境中的友好黏液团。 $(br2)它们有各种各样的用途，但最常见的，是产出对应类型的 $(thing)黏液球$()。 $(br2)我有没有说过它们非常友好？只要把亲密度提到足够高，它们就会成为 $(l:game_mechanics/pets)宠物$()，开开心心地跟着你到处跑！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.index.text": "$(li)$(bold)$(l:agriculture/jellies#produce)产物$()$(li)$(bold)$(l:agriculture/jellies#feeding)喂食$()$(li)$(bold)地球物种$()$(li2)$(l:agriculture/jellies#herbal)草药$()$(li2)$(l:agriculture/jellies#phosphorum)磷$()$(li2)$(l:agriculture/jellies#rock)岩石$()$(li)$(bold)幽冥之地物种$()$(li2)$(l:beneath/beneath_fauna#ice_jellie)冰$()$(li2)$(l:beneath/beneath_fauna#plant_jellie)植物$()$(li2)$(l:beneath/beneath_fauna#glowberry_jellie)发光浆果$()$(li2)$(l:beneath/beneath_fauna#spring_jellie)温泉$()$(li2)$(l:beneath/beneath_fauna#lava_jellie)熔岩$()$(li2)$(l:beneath/beneath_fauna#biotite_jellie)黑云母$()$(li2)$(l:beneath/beneath_fauna#milk_jellie)泌乳$()$(br2)$(o)（接下页……）$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.2.text": "$(li)$(bold)月球物种$()$(li2)$(l:the_moon/moon_fauna#certus_jellie)赛特斯$()$(li)$(bold)火星物种$()$(li2)$(l:mars/mars_fauna#pentetic_jellie)喷替$()$(li)$(bold)$(l:agriculture/jellies#spoiler)???$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.3.text": "$(thing)黏液灵$()是雌雄同体的，可以和任何其他 $(thing)黏液灵$()繁殖！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.title": "产出物",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)黏液灵$()非常挑剔，在非原生栖息地拒绝产出任何东西；不过在什么环境里它们都能正常繁殖。$(br2)你可以使用$(l:agriculture/animal_husbandry#feeding_trough)喂食槽$()来喂养和繁殖它们，但它们需要手动喂食（由玩家或机械手进行）才会交出任何产物。$(br2)$(#B0B0B0)$(o)又或者，它们只是想引起你的注意……",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "喂食",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)营养糊$()是所有$(thing)黏液灵$()的主食，主要由谷物、水果和一些特定维度才有的材料制成。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)草药$()黏液灵生成于主世界温暖的森林中，$(l:the_world/climate#temperature)温度$()介于 1-10°C 之间，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm。它们产出$(thing)草药黏液球$()。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)磷$()黏液灵生成于主世界寒冷的森林中，$(l:the_world/climate#temperature)温度$()介于 -10-0°C 之间，且$(l:the_world/climate#rainfall)降雨量$()至少 150mm。它们产出$(thing)磷黏液球$()，还会吃$(thing)腐肉$()。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)岩石$()黏液灵偶尔生成于主世界山地生物群系的洞穴中。目前它们没有任何作用。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "延伸阅读",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)以下几页字迹模糊，无法辨认……$()"
+}

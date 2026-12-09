@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Событие регистрации предмет-тэгов.
+ * @param {TagEvent.Item} item
  */
 ServerEvents.tags('item', event => {
 	registerAdAstraItemTags(event)
@@ -33,7 +33,9 @@ ServerEvents.tags('item', event => {
 	registerFTBQuestsItemTags(event)
 	registerGreateItemTags(event)
 	registerGTCEUItemTags(event)
+	registerImmersiveVehiclesItemTags(event)
 	registerJelliesItemTags(event)
+	registerJoyOfPaintingItemTags(event)
 	registerMacawsForTFCItemTags(event)
 	registerMinecraftItemTags(event)
 	registerModernMarkingsItemTags(event)
@@ -63,9 +65,9 @@ ServerEvents.tags('item', event => {
  * Событие регистрации блок-тэгов.
  */
 ServerEvents.tags('block', event => {
+	registerWoodStructBlockTags(event);
 	registerAdAstraBlockTags(event)
 	registerAE2BlockTags(event)
-	registerAFCBlockTags(event)
 	registerBeneathBlockTags(event)
 	registerBlockRunnerBlockTags(event)
 	registerComputerCraftBlockTags(event)
@@ -73,10 +75,10 @@ ServerEvents.tags('block', event => {
 	registerCreateDecoBlockTags(event)
 	registerDomumOrnamentumBlockTags(event)
 	registerEndermanOverhaulBlockTags(event)
-	registerEveryCompatBlockTags(event)
 	registerFirmaLifeBlockTags(event)
 	registerFowlPlayBlockTags(event)
 	registerGTCEUBlockTags(event)
+	registerImmersiveVehiclesBlockTags(event)
 	registerGTCablesBlockTags(event)
 	registerMinecraftBlockTags(event)
 	registerRailWaysBlockTags(event)
@@ -137,8 +139,10 @@ ServerEvents.tags('worldgen/biome', event => {
 })
 
 ServerEvents.tags('entity_type', event => {
+	registerWoodStructEntityTags(event);
 	registerFowlPlayEntityTags(event)
 	registerJelliesEntityTags(event)
+	registerImmersiveVehiclesEntityTags(event)
 	registerOpposingForceEntityTags(event);
 	registerTFGEntityTypeTags(event)
 	registerWABEntityTypeTags(event)
@@ -169,10 +173,8 @@ TFCEvents.data(event => {
 	registerCreateDecoData(event);
 	registerTFCDataForFirmalife(event)
 	registerTFCDataForGTCEU(event)
-	registerTFCDataForImmersiveAircraft(event);
+	registerTFCDataForImmersiveVehicles(event);
 	registerTFCDataForMinecraft(event)
-	registerTFCDataForMTS(event)
-	registerTFCDataForMTSOCP(event)
 	registerTFCDataForSophisticatedBackpacks(event)
 	registerTFCDataForTACZ(event)
 	registerTFCDataForTFC(event)
@@ -207,6 +209,7 @@ LootJS.modifiers((event) => {
 	registerSpeciesLoots(event)
 	registerTFCLoots(event)
 	registerTFGLoots(event)
+	registerWoodStructLoot(event)
 	registerWansAncientBeastsLoots(event)
 });
 
@@ -235,7 +238,6 @@ ServerEvents.recipes(event => {
 	registerAE2Recipes(event)
 	registerAFCRecipes(event)
 	registerArthropocolypseRecipes(event)
-	registerAsticorCartsRecipes(event)
 	registerAE2InsertExportCardRecipes(event)
 	registerAE2NetworkAnalyzerRecipes(event)
 	registerAE2WTLibRecipes(event)
@@ -282,7 +284,9 @@ ServerEvents.recipes(event => {
 	registerHandGliderRecipes(event)
 	registerHotOrNotRecipes(event)
 	registerImmersiveAircraftRecipes(event)
+	registerImmersiveVehiclesRecipes(event)
 	registerJelliesRecipes(event)
+	registerJoyOfPaintingRecipes(event)
 	registerMatterManipulatorRecipes(event)
 	registerMacawsForTFCRecipes(event)
 	registerMeasurementsRecipes(event)
@@ -291,8 +295,6 @@ ServerEvents.recipes(event => {
 	registerMinecraftRecipes(event)
 	registerModernMarkingRecipes(event)
 	registerMoreRedRecipes(event)
-	registerMTSRecipes(event)
-	registerMTSOCPRecipes(event)
 	registerOpposingForceRecipes(event)
 	registerPrimitiveCreaturesRecipes(event)
 	registerRailWaysRecipes(event)

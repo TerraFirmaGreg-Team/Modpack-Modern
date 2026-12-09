@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.jellies.name": "ジェリー",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.0.text": "$(thing)ジェリー$()は、さまざまな惑星や環境に現れる、親しみやすいねばねばスライムです。$(br2)用途は多岐にわたりますが、最も一般的なのは、種類に応じた$(thing)スライムボール$()を作り出すことです。$(br2)彼らがとても人懐っこいことは、もうお伝えしましたっけ？親密度を十分に高めると、$(l:game_mechanics/pets)ペット$()になって、嬉しそうにあなたの後をついて回ってくれるようになります！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.index.text": "$(li)$(bold)$(l:agriculture/jellies#produce)生産$()$(li)$(bold)$(l:agriculture/jellies#feeding)ごはん$()$(li)$(bold)地球上の種$()$(li2)$(l:agriculture/jellies#herbal)ハーブ$()$(li2)$(l:agriculture/jellies#phosphorum)燐$()$(li2)$(l:agriculture/jellies#rock)石$()$(li)$(bold)深界の種$()$(li2)$(l:beneath/beneath_fauna#ice_jellie)アイス$()$(li2)$(l:beneath/beneath_fauna#plant_jellie)プラント$()$(li2)$(l:beneath/beneath_fauna#glowberry_jellie)グロウベリー$()$(li2)$(l:beneath/beneath_fauna#spring_jellie)温泉$()$(li2)$(l:beneath/beneath_fauna#lava_jellie)マグマ$()$(li2)$(l:beneath/beneath_fauna#biotite_jellie)黒雲母$()$(li2)$(l:beneath/beneath_fauna#latex_jellie)ラテックス$()$(br2)$(o)(次のページに続く…)$()",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.3.text": "$(thing)ジェリー$()は雌雄同体であり、他のどの$(thing)ジェリー$()とも繁殖することができます！",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.title": "生産",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.produce.text": "$(thing)ジェリー$()はかなり気難しく、本来の生息地以外では何も生産してくれません。しかし、どんな環境でも問題なく繁殖します。$(br2)また、機械を嫌うため、プレイヤーが手作業で餌を与えた場合にのみ、収穫物を提供してくれます。$(br2)$(#B0B0B0)$(o)あるいは、単にかまってもらいたいだけなのかもしれません……",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "ごはん",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.text": "$(thing)Nutritional Mash$()は、すべての$(thing)ジェリー$()の主食であり、主に穀物、果物、およびディメンションごとに異なる一部の食材から作られています。$(br2)残念ながら、彼らはかなり好き嫌いが激しいため、$(thing)プレイヤー$()からしか餌を受け取らず、$(l:agriculture/animal_husbandry#feeding_trough)給餌箱$()からは食べません。$(br)$(#B0B0B0)$(o)なんで動いてるんだ……",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.herbal.text": "$(thing)Herbal$() Jelliesは、$(l:the_world/climate#temperature)気温$() 1～10°C、$(l:the_world/climate#rainfall)降水量$() 150mm以上の、地球上の温暖な森林にスポーンします。$(thing)Herbal Slime Balls$() を生産します。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.phosphorum.text": "$(thing)Phosphorum$() jelliesは、$(l:the_world/climate#temperature)気温$() -10～0°C、$(l:the_world/climate#rainfall)降水量$() 150mm以上の、地球上の寒冷な森林にスポーンします。 $(thing)Phosphorum Slime Balls$() を生産し、 $(thing)腐った肉$() を食べることもできます。",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.rock.text": "$(thing)Rock$() jelliesは、地球上の山岳バイームの洞窟内でまれにスポーンします。現在は何も生産しません",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "関連項目",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)以降のページは色あせがひどくて読めないようだ……$()"
+}

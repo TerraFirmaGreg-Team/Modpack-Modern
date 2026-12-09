@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "Добування соку",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "Деякі види дерев можна використовувати для видобування корисних рідин. Ці дерева можуть або продукувати цукрові соки, які можна концентрувати в сироп і використовувати як підсолоджувач, латекс, який можна переробити в гуму, або смолу, яка може бути перероблена у розчин, замінник воску.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "Збір кленового соку",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "Щоб добувати сік із дерева, потрібні три речі: саме дерево, сокозбірник, який потрібно викувати з мідного злитка та встановити посередині стовбура заввишки щонайменше три блоки, і діжка, яку потрібно розмістити безпосередньо під сокозбірниковим отвором. Якщо всі умови виконано, діжка одразу почне наповнюватися соком.$(br2)$(o)$(3)Для добування соку потрібно щонайменше три природно вирощені колоди.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "Дійсна конфігурація для збору латексу з сейби",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "Добування соку можна оптимізувати, дозволивши йому текти безпосередньо у відкриту грань труби для рідин.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "Нехай тече!",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "Поради щодо добування деревного соку",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)Клімат не підходить для добування соку? Спробуй посадити дерево в $(l:agriculture/greenhouse)теплиці$()! Завдяки контрольованому мікроклімату всередині сокозбірник зможе працювати незалежно від того, наскільки холодно надворі.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "Докладніше"
+}

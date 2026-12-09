@@ -1,38 +1,38 @@
 {
-    "name": "Weaving",
+    "name": "guide.tfg.field_guide.entries.agriculture.weaving.name",
     "category": "tfg:agriculture",
     "icon": "tfc:spindle",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "$(thing)Weaving$() is the process of combining different kinds of string into $(thing)Cloth$(). While the last step of weaving is done in a $(thing)Loom$(), some cloths such as $(thing)Wool$(), obtained from $(l:agriculture/animal_husbandry#wooly_animals)Wooly Animals$(), requires a $(thing)Spindle$() to obtain $(thing)Wool Yarn$() in order to be woven."
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.0.text"
         },
         {
             "type": "tfg:knapping_recipe",
             "recipe": "tfc:clay_knapping/spindle_head",
             "anchor": "spindle",
-            "text": "The $(thing)Unfired Spindle Head$() is knapped from clay. It can then be $(l:game_mechanics/heating)fired$() to make a $(thing)Spindle Head$(). To complete the spindle, craft it with a $(thing)Stick$(). Spindles can also be made from $(l:craftsmanship/metallurgy)Metal$()."
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text"
         },
         {
             "type": "patchouli:crafting",
             "anchor": "spinning",
-            "title": "Spinning",
+            "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title",
             "recipe": "tfc:kjs/damage/shapeless/wool_yarn",
-            "text": "Crafting $(thing)Wool$() with a Spindle yields $(thing)Wool Yarn$()."
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text"
         },
         {
             "type": "patchouli:crafting",
-            "title": "The Loom",
+            "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title",
             "anchor": "loom",
             "recipe": "tfc:crafting/wood/acacia_loom",
-            "text": "The loom is crafted from just $(thing)Lumber$() and a $(thing)Stick$()."
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text"
         },
         {
             "type": "tfg:loom_recipe",
             "anchor": "wool_cloth",
-            "title": "Cloth",
+            "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title",
             "recipe": "tfc:loom/wool_cloth",
-            "text": "The recipe for $(thing)Wool Cloth$() takes 16 $(thing)Wool Yarn$(). Adding to the loom is done with $(item)$(k:key.use)$(). Then, hold down $(item)$(k:key.use)$() to begin working the loom. When it is done, press $(item)$(k:key.use)$() to retrieve the item."
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text"
         },
         {
             "type": "patchouli:image",
@@ -42,12 +42,12 @@
                 "tfc:textures/gui/book/tutorial/loom_working.png",
                 "tfc:textures/gui/book/tutorial/loom_done.png"
             ],
-            "text": "The stages of the loom working.",
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text",
             "border": true
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:agriculture/growing_crops",
@@ -62,6 +62,7 @@
     "read_by_default": true,
     "sortnum": 9,
     "extra_recipe_mappings": {
+        "tag:forge:cloth": 0,
         "tag:tfg:tools/spindles": 1,
         "tag:forge:string": 2,
         "tag:tfc:looms": 3

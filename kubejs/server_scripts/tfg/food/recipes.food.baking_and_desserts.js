@@ -443,81 +443,27 @@ function registerTFGBakingAndDessertFoodRecipes(event) {
 	global.FOOD_FRUIT.forEach(fruit => {
 
 		// Smoothie from yogurt.
-		event.recipes.tfc.advanced_shapeless_crafting(
-			TFC.itemStackProvider.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
+    	global.generateMixingFoodRecipes(event, [`2x ${fruit.id}`, 'tfg:food/yogurt', 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
+			TFC.isp.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
 				(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-				[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
-			),
-			[
-				TFC.ingredient.notRotten(fruit.id),
-				TFC.ingredient.notRotten(fruit.id),
-				TFC.ingredient.notRotten('tfg:food/yogurt'),
-				TFC.ingredient.notRotten('firmalife:ice_shavings'),
-				'#forge:tools/mortars'
-			]
-		).id(`tfg:crafting/smoothie/${fruit.name}`);
-
-		global.processorRecipe(event, `smoothie/${fruit.name}`, 60, GTValues.VA[GTValues.ULV], {
-			itemInputs: [`2x ${fruit.id}`, 'tfg:food/yogurt', 'firmalife:ice_shavings'],
-			itemOutputs: ['tfg:food/smoothie'],
-			circuit: 4,
-			itemOutputProvider: TFC.isp.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
-				(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-				[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
-			)
-		});
+				[(portion) => portion.nutrientModifier(1.2).saturationModifier(2.5)]
+			), `smoothie/${fruit.name}`);
 
 	});
 
 	// Smoothie from fruit yogurt.
-	event.recipes.tfc.advanced_shapeless_crafting(
+	global.generateMixingFoodRecipes(event, ['tfg:food/fruit_yogurt', 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
 		TFC.itemStackProvider.of('tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
 			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
 			[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
-		),
-		[
-			TFC.ingredient.notRotten('tfg:food/fruit_yogurt'),
-			TFC.ingredient.notRotten('firmalife:ice_shavings'),
-			'#forge:tools/mortars'
-		],
-		'tfg:food/fruit_yogurt'
-	).id('tfg:crafting/smoothie/fruit_yogurt');
-
-	global.processorRecipe(event, 'smoothie/fruit_yogurt', 60, GTValues.VA[GTValues.ULV], {
-		itemInputs: ['tfg:food/fruit_yogurt', 'firmalife:ice_shavings'],
-		itemOutputs: ['tfg:food/smoothie'],
-		circuit: 4,
-		itemOutputProvider: TFC.itemStackProvider.of('tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
-			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-			[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
-		)
-	});
+		), 'smoothie/fruit_yogurt');
 
 	// Smoothie from fruit juice.
-	event.recipes.tfc.advanced_shapeless_crafting(
+	global.generateMixingFoodRecipes(event, ['tfg:food/juice', 'tfg:food/yogurt', '2x firmalife:ice_shavings'], null, null, '2x tfg:food/smoothie', false, true, true, 4,
 		TFC.itemStackProvider.of('2x tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
 			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
 			[(portion) => portion.nutrientModifier(1).saturationModifier(1.1)]
-		),
-		[
-			TFC.ingredient.notRotten('tfg:food/juice'),
-			TFC.ingredient.notRotten('tfg:food/yogurt'),
-			TFC.ingredient.notRotten('firmalife:ice_shavings'),
-			TFC.ingredient.notRotten('firmalife:ice_shavings'),
-			'#forge:tools/mortars'
-		],
-		'tfg:food/juice'
-	).id('tfg:crafting/smoothie/fruit_juice');
-
-	global.processorRecipe(event, 'smoothie/fruit_juice', 60, GTValues.VA[GTValues.ULV], {
-		itemInputs: ['tfg:food/juice', 'tfg:food/yogurt', '2x firmalife:ice_shavings'],
-		itemOutputs: ['2x tfg:food/smoothie'],
-		circuit: 4,
-		itemOutputProvider: TFC.itemStackProvider.of('2x tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
-			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-			[(portion) => portion.nutrientModifier(1).saturationModifier(1.1)]
-		)
-	});
+		), 'smoothie/fruit_juice');
 	
 	global.washingHelper(event, 'tfg:food/smoothie', 'tfc:empty_jar');
 

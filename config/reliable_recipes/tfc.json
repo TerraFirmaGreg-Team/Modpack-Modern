@@ -25,5 +25,13 @@
 			"tfc:crafting/vanilla/disc_pigstep",
 			"tfc:crafting/vanilla/disc_relic"
 		]
+	},
+	{
+		"action": "remove_recipe",
+		"type": [
+			"tfc:simple_pot",
+			"tfc:soup_pot",
+			"tfc:jam_pot"
+		]
 	}
 ]

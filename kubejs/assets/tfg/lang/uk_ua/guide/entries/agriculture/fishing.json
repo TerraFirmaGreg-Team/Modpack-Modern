@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.fishing.name": "Рибальство",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.intro.text": "$(thing)Риболовля$() - це спосіб полювання на рибу, яка плаває в річках, озерах і океанах. Вудки повинні бути з наживкою на гачку. Риба намагається з'їсти наживку, і іноді їй це вдається. Витягнути рибу - вимагає праці, але з гачками вищого рівня це стає легше.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.1.text": "Спочатку тобі потрібно викувати рибальський гачок на $(l:craftsmanship/anvils)ковадлі$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.title": "Вудка",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.text": "Вудка споряджена рибальським гачком.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.3.text": "Вудка не дуже корисна без наживки. $(t:#tfc:small_fishing_bait)$(6)Наживку$() можна додати до вудки на верстаку. Щоб ловити звичайну рибу, тобі потрібні $(thing)насіння$() або $(thing)молюски$(). Щоб ловити $(t:#tfc:large_fishing_bait)$(6)велику рибу$(), як-от $(thing)дельфінів$() та $(thing)косаток$(), тобі знадобляться $(item)тріска$(), $(item)лосось$(), $(item)тропічна риба$() або $(item)синьозябровий окунь$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.4.text": "Щоб закинути поплавець, натисни $(item)$(k:key.use)$(). Дочекайся, поки риба помітить гачок і клюне. Після цього натисни $(item)$(k:key.use)$(), щоб витягнути її. Під час цього шкала над панеллю швидкого доступу заповнюватиметься. Якщо тягнути надто швидко, риба втече разом із наживкою. Під час кожної риболовлі є шанс, що риба з’їсть наживку. Щоб упіймати рибу, витягни її на сушу та вбий інструментом або спіймай за допомогою $(l:agriculture/fishing#fishing_net)рибальської сітки$(). Щоб було зручніше, ти можеш тримати вудку у другій руці.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.5.text": "Покажчик риболовлі замінює панель досвіду",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.title": "Рибальські сітки",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.text": "Набридло полювати на рибу зі списом? Або втрачати слизький улов під час риболовлі? Створи $(thing)рибальську сітку$(), щоб виловлювати свою вечерю.$(br)Щоб скористатися рибальською сіткою, натисни $(item)$(k:key.use)$() по рибі, щоб спіймати її та помістити до свого інвентарю. Рибальські сітки різних рівнів працюють однаково, але мають різну міцність.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.title": "Дерев'яна рибальська сітка",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.text": "Базова $(item)дерев’яна рибальська сітка$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.relations.title": "Докладніше"
+}

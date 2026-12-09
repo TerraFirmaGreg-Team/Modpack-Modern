@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.1.text": "Sıcaklık (°C)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.2.text": "Yağış Miktarı (mm)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.basil.text": "$(thing)Yaban Fesleğeni$(), 12-25°C sıcaklık ve 300-500 mm yağış arasında yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.bay.text": "$(thing)Yaban Defnesi$() 8 ile 14°C sıcaklık ve 25 ila 225 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cardamom.text": "$(thing)Yaban Kakulesi$() 18 ile 30°C sıcaklık ve 350 ila 500 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cilantro.text": "$(thing)Yaban Kişnişi$() 5 ile 15°C sıcaklık ve 0 ila 150 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cumin.text": "$(thing)Yaban Kimyonu$() 6 ile 20°C sıcaklık ve 50 ila 250 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.oregano.text": "$(thing)Yaban Kekiği$() 5 ile 13°C sıcaklık ve 50 ila 150 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.pimento.text": "$(thing)Yaban Yenibaharı$() 15 ile 30°C sıcaklık ve 200 ila 450 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.vanilla.text": "$(thing)Yaban Vanilyası$() 18 ile 30°C sıcaklık ve 200 ila 500 mm yağış alan yerlerde yetişir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.seed_ball.text": "$(item)Tohum Topları$(), farklı çim türlerini dikmek için kullanılabilir. Bu, üssünüzü inşaat için temizledikten sonra işe yarayabilir. Tohum topunun tarifi $(item)Kompost$() ve 4 adet $(thing)Tohum$() gerektirir.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.butterfly_grass.text": "Bir kelebek otu bitkisi.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.34.text": "Kelebek otu zamanla olgunlaşır. Biri olgunlaştığında, etrafındaki bloklara yayılma veya yeni bir şeye dönüşme ihtimali vardır. Başka bir çim bloğu tarafından yayılan kelebek otu blokları artık yayılmaz.$(br)Kelebek otu başka bir çime dönüştükten sonra onu $(item)Makas$() ile toplayabilirsiniz."
+}

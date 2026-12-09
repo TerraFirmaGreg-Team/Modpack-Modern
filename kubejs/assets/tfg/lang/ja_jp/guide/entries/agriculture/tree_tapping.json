@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "樹液採取の仕方",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "一部の樹木からは、有用な素材となる樹液を採取することができます。具体的には、豊富な糖分を含みシロップに濃縮して甘味料として使用できる樹液や、ゴムの素材となるラテックス、ワックスの代用品になる樹脂になる樹液などがあります。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "カエデのツリータップ",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "木から樹液を採取するには、3つのものが必要です。まず樹液採取できる木、次に銅インゴットを鍛造して作るツリータップ、そして採取した樹液を受け止めるための樽です。ツリータップは高さ3ブロック以上の幹の中央部分に設置し、樽はその真下に上向きで設置する必要があります。条件が整っていれば、樽に少しずつ樹液が溜まり始めます。$(br2)$(o)$(3)樹液を採取するには、少なくとも3本の自然に成長した原木が必要です。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "カポックからラテックスを採取するための樹液採取構成の例",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "樹液を液体パイプの開いた面に直接流すことで樹液採取を最適化できます。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "流れるようにしよう！",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "樹液採取のヒント",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)樹液採取に適さない気候ですか？ それなら、木を $(l:agriculture/greenhouse)温室$() に置いてみてはいかがでしょうか！ 温室内の環境は管理されているため、外がどんなに寒くても、木から樹液を採取することができます。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "関連項目"
+}

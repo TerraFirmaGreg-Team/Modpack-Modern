@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.logistics.navigation.name": "Nawigacja",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.title": "Mini-mapa",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.map.title": "Pełna mapa",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.navigation.title": "Nawigacja",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.longitude.title": "Długość geograficzna",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.timepiece.title": "Chronometr",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.latitude.title": "Szerokość geograficzna",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.sextant.title": "Sekstans",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.altitude.title": "Wysokość",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.barometer.title": "Barometr",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.barometer.text": "Gdy wytworzysz barometr, trzymaj go w ręce i naciśnij $(item)$(k:key.use)$(), aby odczytać wysokość. Pamiętaj, że mierzona wysokość jest odległością od poziomu morza.",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.footnotes.title": "Przypisy",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.footnotes.text": "Ponieważ odległość będzie mierzona w stopniach, warto znać przelicznik na bloki. Każde 90 stopni odpowiada 20 000 blokom, a jeden stopień to około 222 bloki.$(br2)W $(tfg) kompasy zawsze wskazują północ.",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.relations.title": "Czytaj dalej"
+}

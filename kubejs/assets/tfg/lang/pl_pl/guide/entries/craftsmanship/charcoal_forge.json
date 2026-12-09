@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.name": "Kuźnia i miechy",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.name": "Kuźnia węglowa",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.text": "Kompletna struktura kuźni węglowej, gotowa do zapalenia.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.3.name": "Schemat komina",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.3.text": "Aby komin został uznany za prawidłowy, co najmniej jeden z bloków niebieskiego barwionego szkła musi mieć bezpośredni dostęp do nieba oraz połączenie z paleniskiem.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.the_forge_s_interface.title": "Interfejs kuźni.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.the_forge_s_interface.text": "$(bold)WSKAZÓWKA:$() Możesz uzupełnić paliwo w kuźni, rzucając na nią np. węgiel drzewny za pomocą $(item)$(k:key.drop)$().",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.title": "Miechy",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.title": "Wskazówki dotyczące automatyzacji",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.10.text": "Szukasz czegoś bardziej imponującego albo chcesz przenieść kuźnię do środka? Sprawdź $(l:beneath/beneath_mechanics#hellforge)piekielną kuźnię$()!",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.relations.title": "Czytaj dalej"
+}
