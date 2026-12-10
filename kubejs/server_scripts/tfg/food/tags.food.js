@@ -210,6 +210,19 @@ function registerTFGFoodItemTags(event) {
 	});
 
 	/**
+	 * @type {string[]} - List of item IDs that can be used as general spice herbs.
+	 */
+	const herbs = [
+		'tfg:spice/bay_leaf',
+		'tfg:spice/cilantro_leaves',
+		'tfg:spice/oregano_leaves',
+		'firmalife:spice/basil_leaves'
+	];
+	herbs.forEach(item => {
+		event.add('tfg:foods/spices/herbs', item);
+	});
+
+	/**
 	 * @type {string[]} - List of item tags and item IDs that are allowed to be used in oatmeal.
 	 */
 	const usable_in_oatmeal = [
@@ -285,9 +298,22 @@ function registerTFGFoodItemTags(event) {
 	const usable_in_savory_pie = [
 		'#tfc:foods/meats',
 		'#tfc:foods/vegetables',
+		'#tfg:foods/cheeses'
 	];
 	usable_in_savory_pie.forEach(item => {
 		event.add('tfg:foods/usable_in_savory_pie', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in a savory pie */
+	const usable_in_moqueca = [
+		'#minecraft:fishes',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/banana',
+	];
+	usable_in_moqueca.forEach(item => {
+		event.add('tfg:foods/usable_in_moqueca', item);
 	});
 
 	event.add('tfg:foil_packs', 'tfg:foil_pack');
