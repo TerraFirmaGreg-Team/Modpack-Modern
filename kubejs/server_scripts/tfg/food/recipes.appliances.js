@@ -44,6 +44,10 @@ function registerTFGAppliancesRecipes(event) {
 			`tfg:baking_dish_${color}`,
 			`tfg:baking_dish_${color}_unfired`
 		).id(`tfg:smelting/baking_dish_${color}`);
+
+		// Inventory Clearing
+		event.shapeless(`tfg:baking_dish_${color}`, [`tfg:baking_dish_${color}`])
+			.id(`tfg:shapeless/clearing/baking_dish_${color}`);
 	});
 
 	// Bleaching
@@ -60,6 +64,10 @@ function registerTFGAppliancesRecipes(event) {
 	event.recipes.tfc.heating('tfg:baking_dish_unfired', 1399)
 		.resultItem('tfg:baking_dish_ceramic')
 		.id('tfg:heating/baking_dish_unfired');
+		
+	// Inventory Clearing
+	event.shapeless('tfg:baking_dish_ceramic', ['tfg:baking_dish_ceramic'])
+		.id('tfg:shapeless/clearing/baking_dish_ceramic');
 
 	// Recyling
 	const bakingDishes = Ingredient.of('#tfg:baking_dishes').itemIds.toArray().map(String);
@@ -104,6 +112,10 @@ function registerTFGAppliancesRecipes(event) {
 		.duration(40)
 		.EUt(GTValues.VA[GTValues.ULV])
 		.addMaterialInfo(false);
+		
+	// Inventory Clearing
+	event.shapeless('tfg:copper_pot', ['tfg:copper_pot'])
+		.id('tfg:shapeless/clearing/copper_pot');
 		
 	// Melting
 	addTFCMelting(event, 'tfg:copper_pot', GTMaterials.Copper, 144 * 8, 'copper_pot');
@@ -172,6 +184,10 @@ function registerTFGAppliancesRecipes(event) {
 		.itemOutputs('tfg:mixing_bowl')
 		.duration(40)
 		.EUt(GTValues.VA[GTValues.ULV]);
+		
+	// Inventory Clearing
+	event.shapeless('tfg:mixing_bowl', ['tfg:mixing_bowl'])
+		.id('tfg:shapeless/clearing/mixing_bowl');
 
 	// Recycling
 	TFGHelpers.registerMaterialInfo('tfg:mixing_bowl', [GTMaterials.Wood, 10, GTMaterials.Copper, 0.5]);
@@ -230,6 +246,10 @@ function registerTFGAppliancesRecipes(event) {
 		'tfg:ceramic_pot',
 		'tfc:ceramic/unfired_pot'
 	).id('tfg:smelting/unfired_pot_to_ceramic_pot');
+		
+	// Inventory Clearing
+	event.shapeless('tfg:ceramic_pot', ['tfg:ceramic_pot'])
+		.id('tfg:shapeless/clearing/ceramic_pot');
 
 	// Recycling
 	TFGHelpers.registerMaterialInfo('tfc:ceramic/unfired_pot', [GTMaterials.Clay, 5]);
