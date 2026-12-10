@@ -79,7 +79,7 @@ function registerTFGEarlyGasRecipes(event) {
 
 	// Charcoal
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_charcoal')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_charcoal')
 		.itemInputs(Item.of('minecraft:charcoal', 40))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.outputFluids(Fluid.of('gtceu:coal_tar', 500), Fluid.of('tfg:syngas', 4400), Fluid.of('tfg:raw_aromatic_mix', 4000))
@@ -87,7 +87,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.circuit(1)
 		.EUt(GTValues.VHA[GTValues.MV])
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_charcoal_hydrogen')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_charcoal_hydrogen')
 		.itemInputs(Item.of('minecraft:charcoal', 40))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.perTick(true)
@@ -100,7 +100,7 @@ function registerTFGEarlyGasRecipes(event) {
 
 	// Lignite
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_lignite')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_lignite')
 		.itemInputs(Item.of('tfc:ore/lignite', 10))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.outputFluids(Fluid.of('gtceu:coal_tar', 1000), Fluid.of('tfg:syngas', 6400), Fluid.of('tfg:raw_aromatic_mix', 4000))
@@ -108,7 +108,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.circuit(1)
 		.EUt(GTValues.VHA[GTValues.MV])
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_lignite_hydrogen')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_lignite_hydrogen')
 		.itemInputs(Item.of('tfc:ore/lignite', 10))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.perTick(true)
@@ -121,7 +121,7 @@ function registerTFGEarlyGasRecipes(event) {
 
 	// Bituminous Coal
 		
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_bituminous')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_bituminous')
 		.itemInputs(Item.of('tfc:ore/bituminous_coal', 10))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.outputFluids(Fluid.of('gtceu:coal_tar', 1000), Fluid.of('tfg:syngas', 9600), Fluid.of('tfg:raw_aromatic_mix', 4000))
@@ -129,7 +129,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.circuit(1)
 		.EUt(GTValues.VHA[GTValues.MV])
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_bituminous_hydrogen')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_bituminous_hydrogen')
 		.itemInputs(Item.of('tfc:ore/bituminous_coal', 10))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.perTick(true)
@@ -142,7 +142,7 @@ function registerTFGEarlyGasRecipes(event) {
 
 	// Coke
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_coke')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_coke')
 		.itemInputs(Item.of('gtceu:coke_gem', 8))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.outputFluids(Fluid.of('gtceu:coal_tar', 2000), Fluid.of('tfg:syngas', 12800), Fluid.of('tfg:raw_aromatic_mix', 4000))
@@ -150,7 +150,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.circuit(1)
 		.EUt(GTValues.VHA[GTValues.MV])
 	
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_coke_hydrogen')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_coke_hydrogen')
 		.itemInputs(Item.of('gtceu:coke_gem', 8))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.perTick(true)
@@ -163,7 +163,7 @@ function registerTFGEarlyGasRecipes(event) {
 
 	// Anthracite
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_anthracite')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_anthracite')
 		.itemInputs(Item.of('beneath:cursecoal', 5))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.outputFluids(Fluid.of('gtceu:coal_tar', 2000), Fluid.of('tfg:syngas', 12800), Fluid.of('tfg:raw_aromatic_mix', 4000))
@@ -171,7 +171,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.circuit(1)
 		.EUt(GTValues.VHA[GTValues.MV])
 	
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:raw_aromatic_mix_anthracite_hydrogen')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:raw_aromatic_mix_anthracite_hydrogen')
 		.itemInputs(Item.of('beneath:cursecoal', 5))
 		.inputFluids(Fluid.of('gtceu:creosote', 4000))
 		.perTick(true)
@@ -371,7 +371,7 @@ function registerTFGEarlyGasRecipes(event) {
 		.duration(20*14)
 		.EUt(GTValues.VA[GTValues.MV])
 
-	event.recipes.gtceu.coal_liquefaction_tower('tfg:leachate')
+	event.recipes.tfg.coal_liquefaction_tower('tfg:leachate')
 		.itemInputs(Item.of('tfg:clean_powder_dust', 1))
 		.inputFluids(Fluid.of('gtceu:diluted_hydrochloric_acid', 1000))
 		.outputFluids(Fluid.of('tfg:leachate', 1000))

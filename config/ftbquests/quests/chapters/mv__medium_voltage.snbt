@@ -1761,7 +1761,7 @@
 			subtitle: "{quests.medium_voltage.coal_tower.subtitle}"
 			tasks: [{
 				id: "348CD63DC537BB9A"
-				item: "gtceu:coal_liquefaction_tower"
+				item: "tfg:coal_liquefaction_tower"
 				type: "item"
 			}]
 			x: -3.0d

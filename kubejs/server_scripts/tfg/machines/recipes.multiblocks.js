@@ -148,7 +148,7 @@ function registerTFGMultiblockRecipes(event) {
 			'4x #forge:rotors/black_steel',
 			'4x gtceu:ev_electric_pump',
 			'4x #forge:gears/desh')
-		.itemOutputs('gtceu:ostrum_harvester')
+		.itemOutputs('tfg:ostrum_harvester')
 		.duration(400)
 		.EUt(GTValues.VA[GTValues.EV])
 		.circuit(2)
@@ -161,7 +161,7 @@ function registerTFGMultiblockRecipes(event) {
 			'4x #forge:rotors/stainless_steel',
 			'4x gtceu:hv_electric_pump',
 			'4x #forge:gears/rocket_alloy_t1')
-		.itemOutputs('gtceu:moon_dust_harvester')
+		.itemOutputs('tfg:moon_dust_harvester')
 		.duration(400)
 		.EUt(GTValues.VA[GTValues.HV])
 		.circuit(2)
@@ -246,7 +246,7 @@ function registerTFGMultiblockRecipes(event) {
 		C: '#gtceu:circuits/ev'
 	}).addMaterialInfo().id('tfg:shaped/nuclear_turbine')
 
-	event.recipes.gtceu.shaped('gtceu:coal_liquefaction_tower', [
+	event.recipes.gtceu.shaped('tfg:coal_liquefaction_tower', [
 		'ABA',
 		'CDC',
 		'EFE'
