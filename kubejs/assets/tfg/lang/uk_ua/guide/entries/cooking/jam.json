@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.cooking.jam.name": "Приготування варення",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.index.text": "$(li)$(bold)$(l:cooking/jam#jarring_station)Станція консервації$()$(li)$(bold)$(l:cooking/jam#shelves)Полиці для банок$()$(li)$(bold)$(l:cooking/jam#jarbnets)Шафка$()",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.title": "Консервування варення",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.text": "$(thing)Банки$() використовуються для тривалого зберігання фруктів у вигляді варення. Банки починаються як $(thing)порожні банки$(), які отримують за допомогою $(thing)склоробства$(). Потім до них додається $(thing)кришка для банки$(), утворюючи $(thing)порожню банку з кришкою$().$(br)У казані зварити $(thing)цукор$() із 2–4 шматочками $(thing)фруктів$(). Коли рецепт буде готовий, натисни $(item)$(k:key.use)$() з порожньою банкою з кришкою в руці, щоб створити $(thing)запечатану банку варення$().",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.title": "Автоматизація приготування варення",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.text": "Варення також можна виробляти у великих кількостях у $(l:cooking/cooking_methods#vat)чані$() за допомогою $(l:cooking/cooking_methods#jarring_station)станції консервації$(). Завантажуй інгредієнти в чан, використовуй редстоун, щоб закрити його, а потім забирай готові продукти зі станції консервації.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.title": "Розпечатання",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.text": "Спочатку розпечатай банку в сітці створення, щоб використовувати її в рецептах. Кришку повернути неможливо. Розпечатана банка зберігається лише кілька днів!",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.title": "Полиці для банок",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.text": "$(thing)Полиці для банок$() можна прикріплювати до суцільних стін. Їх можна встановлювати безпосередньо або натисканням по вже встановленому блоці банок. Верхня частина полиці для банок вважається суцільною поверхнею, на яку можна ставити предмети, інші банки або блоки.$(br)Банки можна розміщувати на будь-яких суцільних поверхнях за допомогою $(item)$(k:key.use)$(). Один блок може містити чотири банки будь-якого типу.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.title": "Шафи",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.text": "Шафка — це декоративний блок для зберігання $(item)банок$(), $(item)свічок$() і $(item)глечиків$(). Її можна відкривати та закривати, натискаючи по ній порожньою рукою з утримуваною клавішею $(item)$(k:key.sneak)$(). Якщо всередині є свічки, їх можна запалити, щоб вони давали невелику кількість світла.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.relations.title": "Докладніше"
+}

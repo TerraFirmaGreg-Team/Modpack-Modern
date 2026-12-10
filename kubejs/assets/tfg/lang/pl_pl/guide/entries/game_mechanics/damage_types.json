@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "Rodzaje obrażeń",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "Kłute",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "Obrażenia $(thing)sieczne$() są zadawane przez bronie z długimi ostrymi krawędziami, takie jak $(thing)siekiery$() i $(thing)miecze$(), a także duże $(l:the_world/wild_animals#predators)drapieżniki$(), jak niedźwiedzie i pumy. $(thing)Creepery$() są podatne na obrażenia sieczne.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "Sieczne",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.title": "Obuchowe",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.title": "Pancerz",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "W przypadku $(thing)kolorowej stali$() $(thing)niebieska stal$() lepiej chroni przed obrażeniami $(thing)obuchowymi$(), natomiast $(thing)czerwona stal$() lepiej chroni przed obrażeniami $(thing)kłutymi$().",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "Czytaj dalej"
+}

@@ -1,19 +1,66 @@
 {
-    "name": "Mixing Bowl",
+    "name": "guide.tfg.field_guide.entries.cooking.mixing_bowl.name",
     "category": "tfg:cooking",
-    "icon": "firmalife:mixing_bowl",
+    "icon": "tfg:mixing_bowl",
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "The mixing bowl is a way of mixing items and fluids together in a friendly way. In order to operate a mixing bowl $(item)$(k:key.use)$() on one with a $(thing)Spoon$() to add it to the bowl. The spoon will remain in the bowl and not degrade in durability."
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.0.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.1.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            " "
+                        ],
+                        [
+                            " "
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:mixing_bowl"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "B"
+                        ],
+                        [
+                            " "
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:mixing_bowl",
+                        "B": "greate:andesite_alloy_mechanical_mixer"
+                    }
+                }
+            ]
         },
         {
             "type": "patchouli:text",
-            "text": "To use a mixing bowl add in your ingredients and $(item)$(k:key.use)$() it to begin mixing. Mixing bowls can take up to $(6)5 item inputs$() and $(3)1 fluid input$(). Recipes need $(n)exact quantities$() of items to be performed. If a recipe outputs a fluid any excess input fluids will be voided, so be careful!"
+            "text": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.2.text"
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/decay",
@@ -24,5 +71,8 @@
         }
     ],
     "read_by_default": true,
-    "sortnum": 13
+    "sortnum": 5,
+    "extra_recipe_mappings": {
+        "tfg:mixing_bowl": 0
+    }
 }

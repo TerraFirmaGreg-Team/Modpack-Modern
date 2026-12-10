@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "Patyki i kamienie",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "W $(tfg) pierwsze, co możesz zdobyć, to patyki, gałęzie, krzemień i kamienie. Leżą porozrzucane na ziemi niemal w każdym klimacie. Aby je podnieść, użyj $(item)$(k:key.use)$() lub je zniszcz.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "Przykład",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "Garstka powszechnych patyków i kamieni.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "Interfejs ciosania.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "Ostrze noża wykonane z różnych typów kamienia.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "Łupanie krzemienia",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.7.text": "Wszystkie kamienne głowice narzędzi można połączyć z patykiem, gałęzią, kością lub innym prętem, aby złożyć narzędzie.$(br2)Kamiennym nożem można zebrać $(thing)słomę$(), niszcząc trawy.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.8.text": "$(thing)Siekier$() można używać do ścinania całych drzew, łącznie z kłodami i liśćmi. Siekiery są wymagane do pozyskania $(l:the_world/wild_fruits#fruit_trees)sadzonek drzew owocowych$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "$(thing)Łopat$() można używać do kopania bloków gleby. Mogą być również użyte do tworzenia $(thing)ścieżek$() przez $(item)użycie$() ich na $(thing)ziemi$() lub $(thing)trawie$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "$(thing)Motyki$() są przydatne przy $(l:agriculture/growing_crops)rolnictwie$(), ale można je również wykorzystać do ścinania liści i innych roślin, tak jak noże.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "$(thing)Młotów$() można używać jako broni $(l:game_mechanics/damage_types)obuchowej$(), ale ich ważniejszym zastosowaniem jest $(l:craftsmanship/anvils)kucie$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "Wreszcie, $(thing)oszczep$() może być użyta jako prymitywna broń miotana lub można jej użyć jako broni $(l:game_mechanics/damage_types)kłutej$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "Czytaj dalej"
+}

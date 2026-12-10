@@ -3,6 +3,7 @@
 
 /** @param {Internal.TFCDataEventJS} event */
 function registerTFCDataForTFG(event) {
+	registerWoodStructData(event);
 	registerTFGHeatData(event);
 	registerTFGItemSize(event);
 	registerTFGSupportData(event);
@@ -24,8 +25,16 @@ function registerTFGHeatData(event) {
 
 	global.MINECRAFT_DYE_NAMES.forEach((color) => {
 		event.itemHeat(`tfg:decorative_vase/unfired/${color}`, 1, null, null);
+		event.itemHeat(`tfg:baking_dish_${color}_unfired`, 1, null, null);
 	});
 	event.itemHeat("tfg:decorative_vase/unfired", 1, null, null);
+	event.itemHeat('tfg:baking_dish_unfired', 1, null, null);
+	event.itemHeat('tfg:skillet', 11, 921, 1228);
+	event.itemHeat('tfg:fire_box', 2.85, 924, 1232);
+	event.itemHeat('tfg:fire_box_top_oven', 2.85, 924, 1232);
+	event.itemHeat('tfg:copper_pot', 2.85, 648, 864);
+	event.itemHeat('tfg:condenser', 2.85, 648, 864);
+	event.itemHeat('tfg:ceramic_pot', 1, null, null);
 
 	event.itemHeat('tfg:unfired_rod_mold', 1.0, null, null);
 	event.itemHeat('tfg:unfired_spindle_head_mold', 1.0, null, null);
@@ -74,10 +83,13 @@ function registerTFGItemSize(event) {
 	global.MINECRAFT_DYE_NAMES.forEach((color) => {
 		event.itemSize(`tfg:decorative_vase/${color}`, "normal", "medium", `decorative_vase/${color}`);
 		event.itemSize(`tfg:decorative_vase/unfired/${color}`, "normal", "medium", `decorative_vase/unfired/${color}`);
+		event.itemSize(`tfg:baking_dish_${color}_unfired`, 'huge', 'heavy', `baking_dish_${color}_unfired`);
 	});
 	event.itemSize("tfg:decorative_vase", "normal", "medium", "decorative_vase");
 	event.itemSize("tfg:decorative_vase/unfired", "normal", "medium", "decorative_vase/unfired");
+	event.itemSize('tfg:baking_dish_unfired', 'huge', 'heavy', 'baking_dish_unfired');
 	event.itemSize("#tfg:rope_ladders", "normal", "light", "rope_ladders");
+	event.itemSize('tfc:ceramic/unfired_pot', 'huge', 'heavy', 'unfired_pot');
 
 	event.itemSize("tfg:fishing_net/wood", "large", "medium", "wood_fishing_net");
 	event.itemSize("tfg:fishing_net/brass", "large", "medium", "brass_fishing_net");
@@ -334,37 +346,12 @@ function registerTFGItemSize(event) {
 	event.itemSize("tfg:universal_compost_browns_bag", "tiny", "light");
 	event.itemSize("tfg:universal_compost_greens_bag", "tiny", "light");
 
-
-	//Crafting Station
-	global.TFG_NEW_WOOD_TYPES.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
-	global.WAB_WOOD.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
-	global.AD_ASTRA_WOOD.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
-	global.BENEATH_WOOD_TYPES.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
-	global.AFC_WOOD_TYPES.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
-	global.TFC_WOOD_TYPES.forEach(wood => { 
-		event.itemSize(`tfg:wood/crafting_station/${wood.name}`, "large", "heavy", `${wood.name}_crafting_station`);
-	})
-
 	event.itemSize('tfc:anemometer', "normal", "medium", "tfc_anemometer");
 	event.itemSize('tfc:calendar_clock', "normal", "medium", "tfc_calendar_clock");
 	event.itemSize('tfc:thermometer', "small", "light", "tfc_thermometer");
 	event.itemSize('tfc:vane', "normal", "medium", "tfc_vane");
 	event.itemSize('create:minecart_contraption', "huge", "very_heavy", "minecart_contraption");
+    event.itemSize('firmaciv:anchor', 'huge', 'very_heavy', 'anchor')
 }
 
 //#endregion
@@ -387,16 +374,6 @@ function registerTFGSupportData(event) {
 			event.support(`${rock.support}_horizontal`, 2, 2, 4, `${rockId}_support`);
 		}
 	}
-
-	global.AD_ASTRA_WOOD.forEach((wood) => {
-		event.support(`tfg:${wood.name}_support_horizontal`, 2, 2, 4, `${wood.name}_support`);
-	});
-	global.WAB_WOOD.forEach((wood) => {
-		event.support(`tfg:wood/support/${wood.name}_horizontal`, 2, 2, 4, `${wood.name}_support`);
-	});
-	global.TFG_NEW_WOOD_TYPES.forEach((wood) => {
-		event.support(`tfg:wood/support/${wood.name}_horizontal`, 2, 2, 4, `${wood.name}_support`);
-	});
 }
 
 //#endregion

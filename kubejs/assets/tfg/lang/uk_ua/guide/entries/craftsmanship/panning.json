@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.panning.name": "Просіювання та мийний жолоб",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.title": "Просіювання",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.text": "$(thing)Просіювання$() — це спосіб отримання порошків певних самородних руд під час пошуку в річках та інших водоймах.$(br2)Для просіювання використовуються $(t:#tfc:ore_deposits)$(6)родовища руди$(), які знаходяться в ділянках гравію на дні озер і річок.$(br2)Щоб розпочати просіювання , тобі знадобиться $(item)пусте решето$().",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "Глину можна $(l:craftsmanship/pottery)оббити$(), надавши їй форми миски, як показано вище.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.2.text": "Після того як миску було $(thing)оббито$(), її потрібно $(l:game_mechanics/heating)обпалити$(), щоб отримати $(thing)керамічну миску$().$(br2)Наступне, що тобі потрібно знайти, — це якесь $(t:#tfc:ore_deposits)$(6)родовище руди$(). Родовища руди можуть містити кілька різних видів руди: самородну мідь, самородне срібло, самородне золото та каситерит.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "Приклад родовища",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "Родовища руди в гравії.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.4.text": "Тепер ти можеш почати просіювання!$(br2)$(bold)1.$() Тримаючи миску в руці, використай $(item)$(k:key.use)$() на блоці з родовищем руди.$(br2)$(bold)2.$() Стоячи у воді та тримаючи миску в руці, утримуй $(item)$(k:key.use)$(), щоб почати просіювання.$(br2)$(bold)3.$() Через кілька миттєвостей, якщо тобі пощастить, у твоєму інвентарі може з’явитися трохи порошку руди.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "Мийний жолоб",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)Мийний жолоб$() — це пристрій, який автоматично переробляє $(thing)родовища руди$(), даючи ті самі результати, що й $(l:craftsmanship/panning#panning)просвіювання$(), але з дещо вищою ймовірністю отримання здобичі.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.7.text": "При встановленні, жолоб займає два блоки. Вода повинна протікати через верхню частину жолобу та виходити знизу. Він може працювати, коли видно, що через нього тече вода. Вода, що надходить у жолоб, має бути останнім блоком водного потоку. Під днищем жолобу має бути порожній блок, куди потрапляє вода.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "Правильно встановлений мийний жолоб",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.9.text": "Щоб скористатися мийним жолобом, кинь предмети у потік води та дай їм пливсти. Вони з'являться у жолобі. Через деякий час, є ймовірність того, що вимиті предмети випадуть на дно.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "Мийний жолоб, в якому вимивається пісок",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.text": "Просіювання та використання мийного жолоба можуть дати кілька можливих предметів: $(thing)порошки руди$(), $(thing)маленькі купки порошку руди$(), $(thing)уламки породи$() та $(thing)самоцвіти$().$(br)Ймовірності отримання певних предметів можна переглянути, відкривши родовище руди в $(emi).",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "Очікувані продукти",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.relations.title": "Докладніше"
+}

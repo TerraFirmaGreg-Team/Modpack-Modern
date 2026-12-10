@@ -510,7 +510,10 @@
 			"tfc:bucket/metal/blue_steel",
 			"tfc:bucket/metal/red_steel",
 
-			"tfc:powder/sulfur"
+			"tfc:powder/sulfur",
+
+			"tfc:ceramic/pot",
+			"tfc:pot"
 		]
 	}
 ]

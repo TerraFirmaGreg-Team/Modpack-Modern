@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "树汁采集",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "某些树木可以被采集以获取有用的流体。这些树木可产出含糖树液（可浓缩为糖浆用作甜味剂）、乳胶（可加工成橡胶）或树脂（可加工成松香作为蜡替代品）。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "获取枫树树汁",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "采集树汁需要三样东西：树本身；树汁导管，必须用铜锭锻造，并放在至少三格高的树干正中；以及一个大桶，必须朝上放在导管正下方。条件合适的话，你的大桶会立刻开始积攒树汁。$(br2)$(o)$(3)采汁需要至少三根自然生长的原木。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "一个有效的配置：用于从木棉树中提取乳胶",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "让树汁直接流进流体管道的开口，可以进一步优化采集。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "让它流淌吧！",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "树汁采集提示",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)气候不适合采集树汁？试试把你的树种到 $(l:agriculture/greenhouse)温室$()里！受控的内部环境能让树汁导管无论外面多冷都能产出树液。",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "延伸阅读"
+}

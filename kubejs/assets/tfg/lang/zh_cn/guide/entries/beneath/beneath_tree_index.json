@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "幽冥之地树木图鉴",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "尽管没有阳光，幽冥之地仍生长着几种树木，其中大部分只能在这里找到！$(br2)树木在幽冥之地的生长方式和主世界一样，但需要 12 级光照，而幽冥之地的自然光照达不到。要解决这个问题，可以利用$(l:agriculture/aqueducts)岩浆引水桥$()或其他可用的光源。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "南洋杉",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)南洋杉$()$(br)仅出现在$(thing)蛛网巢穴$()生物群系。$(br)$(thing)生长天数$()：5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "山毛榉",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)山毛榉$()$(br)出现在$(thing)荆棘林地$()和$(thing)繁茂空谷$()生物群系。$(br)$(thing)生长天数$()：6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "银杏",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)银杏$()$(br)仅出现在$(thing)繁茂空谷$()生物群系。$(br)$(thing)生长天数$()：7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "高槿",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)高槿$()$(br)仅出现在$(thing)荆棘林地$()生物群系。$(br)$(thing)生长天数$()：5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "红树林",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)红树林$()$(br)仅出现在$(thing)闷热泥沼$()生物群系。$(br)$(thing)生长天数$()：7$(br2)也可以$(l:the_world/earth_tree_index#mangrove)在主世界$()找到。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "延伸阅读"
+}

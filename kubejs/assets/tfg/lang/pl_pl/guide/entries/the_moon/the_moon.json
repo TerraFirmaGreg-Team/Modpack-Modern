@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.the_moon.name": "Tworzenie bazy księżycowej",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.flags.title": "Instalator flagi",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.flags.text": "Przedstaw się Księżycowi, umieszczając na nim flagę z dowolnym wybranym przez siebie obrazem!",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.gases.title": "Gazy do oddychania",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.helium_3.title": "Hel-3",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.fluid_rig.title": "Wiertnica",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.fluid_rig.text": "Użycie $(item)wiertnicy$() jest prostsze, ale nie daje żadnych przydatnych produktów ubocznych.$(br2)Na Księżycu występują też zwykłe złoża płynnego $(thing)helu$() i $(thing)argonu$().",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.rover.title": "Łazik",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.solar_panels.title": "Panele słoneczne",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.lsa.title": "Duży zespół paneli słonecznych",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.13.text": "Użyj $(l:craftsmanship/building_tools#terminals)terminalu$(), aby łatwo zbudować multiblok.",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.turbine_rotor.title": "Wirnik turbiny",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.18.text": "$(item)Kratka wentylacyjna$() jest traktowana jak pełny blok, ale przepuszcza powietrze zdatne do oddychania, nie powodując zaburzeń.",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.sliding_doors.title": "Drzwi przesuwne",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.painting.text": "$(item)Kosmiczne obrazy$() świetnie nadają się do ozdobienia bazy motywami kosmicznymi. A jeśli tęsknisz za domem, możesz powiesić sobie wielki obraz Ziemi.",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.death.title": "Śmierć poza ziemią",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.relations.title": "Czytaj dalej"
+}

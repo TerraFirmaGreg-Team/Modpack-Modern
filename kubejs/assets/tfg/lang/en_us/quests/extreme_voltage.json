@@ -208,10 +208,6 @@
     "quests.extreme_voltage.liquid_air.subtitle": "So many gases",
     "quests.extreme_voltage.liquid_air.desc": "Distilling &bLiquid Air&r is a core mechanic in &6GregTech&r to obtain an &oinfinite supply&r of certain rare gases.\n\nEarth Air Distillation is a good way to get your hands on &bArgon&r, &6Oxygen&r, &eHelium&r, &3Nitrogen&r and &aCarbon Dioxide&r.",
 
-    "quests.extreme_voltage.liquid_mars_air.title": "Martian Air",
-    "quests.extreme_voltage.liquid_mars_air.subtitle": "Even more gases",
-    "quests.extreme_voltage.liquid_mars_air.desc": "Distilling &bLiquid Air&r is a core mechanic in &6GregTech&r to obtain an &linfinite supply&r of certain rare materials. Since you can’t obtain Nether Air or Ender Air in TFG, we provide an alternative with &cMartian Air&r.\n\nIt’s highly rich in &bArgon&r and &aCarbon Dioxide&r, but it can also yield rare gases such as &eNeon&r, &3Krypton&r, and &9Xenon&r, all unavailable elsewhere.\n\nNote that future updates may move around some of these Noble Gases as we finish more planets. Always remember to check the &6changelogs&r for updates!",
-
     "quests.extreme_voltage.epoxy.title": "Epoxy",
     "quests.extreme_voltage.epoxy.subtitle": "Artificial Resin",
     "quests.extreme_voltage.epoxy.desc.1": "&aEpoxy&r is the foundation for all future Circuit Boards in the game!\n\n&9&lNote:&r This Quest is quite complicated, so tackle everything else before trying to make Epoxy. You'll need all the help you can get!",
@@ -391,5 +387,5 @@
     "quests.space_survival.mineral_rich_wool.desc": "Once your Sniffers or Wraptors are familiar enough, you can shear them for mineral-rich tufts of fur or feathers. (This can be automated with a Deployer holding Shears.)\n\nThese can be melted down in an EBF for an infinite and cheap source of Alkaline Earth Silicate, and are also a required component of &6Bio-AES Reinforced R-Polyurethane Foam.",
 
     "quests.extreme_voltage.higgs_emitter.subtitle": "Artificial gravity",
-    "quests.extreme_voltage.higgs_emitter.desc": "The &6Higgs Emitter&r allows you to create artificial earth gravity in a radius around itself. The area size scales off of the multiblock's energy hatch tier.\n\n&cWarning:&r Make sure to have a Zip Gun on you if you want to create a Zero-G environment."
+    "quests.extreme_voltage.higgs_emitter.desc": "The &6Gravitron Emitter&r allows you to create artificial earth gravity in a radius around itself. The area size scales off of the multiblock's energy hatch tier.\n\n&cWarning:&r Make sure to have a Zip Gun on you if you want to create a Zero-G environment."
 }

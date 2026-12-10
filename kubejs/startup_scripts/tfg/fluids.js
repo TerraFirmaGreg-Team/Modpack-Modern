@@ -71,4 +71,9 @@ const registerTFGFluids = (event) => {
 		.bucketColor(0xba68c8)
 		.noBlock();
 
+	// Vehicle fluid
+	event.create('tfg:universal_vehicle_fuel')
+		.thinTexture(0xf2dca0)
+		.bucketColor(0xf2dca0)
+		.noBlock();
 };

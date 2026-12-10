@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.name": "Argila & Cerâmica",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.index.text": "$(li)$(bold)$(l:craftsmanship/pottery#clay)Argila$()$(li2)$(l:craftsmanship/pottery#vessel)Recipientes$()$(li2)$(l:craftsmanship/pottery#jug)Jarros$()$(li2)$(l:craftsmanship/pottery#mold)Moldes$()$(li)$(bold)$(l:craftsmanship/pottery#kaolin_clay)Argila de Caulim$()$(li2)$(l:craftsmanship/pottery#kaolinite_powder)Pó de Caulinita$()$(li)$(bold)$(l:craftsmanship/pottery#fire_clay)Argila Refratária$()",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.title": "Argila",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.text": "$(thing)Argila$() é um material incrivelmente útil e equilibrado que pode ser usado para cerâmica. Pode ser um desafio para localizar a princípio. A argila é geralmente escondida pela grama, mas geralmente é encontrada em dois locais. Em áreas com pelo menos 175mm $(l:the_world/climate#rainfall)Chuvas anuais$(), argila pode ser encontrada em patches em todo o lugar, geralmente marcada pela presença de certos $(thing)Plantas$().",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "Indicadores de argila",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.text": "Argila, com as plantas que podem indicar sua presença.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.3.text": "$(thing)Athyrium longe$(), $(thing)Cannaa$(), $(thing)Goldenrod$(), $(thing)Grama de pampas$(), $(thing)Perovskia$(), e $(thing)Canna de água$() Todos indicam a presença de argila nas proximidades. A argila também pode ser encontrada em depósitos menores próximos a fontes de água, como rios, lagos ou lagoas.$(br2)Como nas rochas, a argila pode ser usada para formar novos itens. Requer cinco argila na sua mão para remar. Ao contrário das rochas, se você cometer um erro, poderá simplesmente fechar o knapping interface, remodelar seu barro e tente novamente.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.4.text": "A Interface de Lascagem.",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.vessel.title": "Recipiente Pequeno",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.jug.title": "Jarro",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold.title": "Moldes",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.mold_types.title": "Tipos de Moldes",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.kaolin_clay.title": "Argila de Caulim",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.13.text": "Se você vir a flor, mas não houver argila na superfície, cave mais fundo!",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.title": "Argila Refratária",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.text": "Há poucos usos para a argila refratária, mas todos são importantes. A argila refratária é uma variante mais resistente da argila com melhor resistência ao calor. Ela é usada para fazer coisas que precisam ficar muito quentes!",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.relations.title": "Leitura Complementar"
+}

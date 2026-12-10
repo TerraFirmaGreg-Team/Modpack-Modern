@@ -111,8 +111,7 @@ const registerAFCRecipes = (event) => {
 		.EUt(20)
 
 	//#endregion
-
-	// Из бревна капока / Logs Centrifuge
+	//#region Logs Centrifuge
 
 	event.recipes.gtceu.centrifuge('maple_syrup_log_separation')
 		.itemInputs('#tfc:maple_logs')
@@ -131,86 +130,6 @@ const registerAFCRecipes = (event) => {
 		.outputFluids(Fluid.of('gtceu:methane', 60), Fluid.of('afc:birch_syrup', 50))
 		.duration(20 * 20)
 		.EUt(GTValues.VA[GTValues.MV])
-
-	//#endregion
-
-	// Maple, Birch concentrates
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:birch_sap', 1000))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:birch_sap_concentrate', 500))
-		.length(600)
-		.id('tfg:vat/birch_sap_to_concentrate')
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:maple_sap', 1000))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:maple_sap_concentrate', 500))
-		.length(600)
-		.id('tfg:vat/maple_sap_to_concentrate')
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:birch_sap', 1000), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:birch_sap_concentrate', 500))
-		.id('tfg:pot/birch_sap_to_concentrate')
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:maple_sap', 1000), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:maple_sap_concentrate', 500))
-		.id('tfg:pot/maple_sap_to_concentrate')
-
-	//#endregion
-
-	// Concentrate to Syrup
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:birch_sap_concentrate', 1000), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:birch_syrup', 500))
-		.id('tfg:pot/birch_concentrate_to_syrup')
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:maple_sap_concentrate', 1000), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:maple_syrup', 500))
-		.id('tfg:pot/maple_concentrate_to_syrup')
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:birch_sap_concentrate', 500), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:birch_syrup', 250))
-		.id('tfg:pot/birch_concentrate_to_syrup_half')
-
-	event.recipes.tfc.pot(['minecraft:stick'], Fluid.of('afc:maple_sap_concentrate', 500), 30 * 20, 650)
-		.itemOutput('minecraft:stick')
-		.fluidOutput(Fluid.of('afc:maple_syrup', 250))
-		.id('tfg:pot/maple_concentrate_to_syrup_half')
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:birch_sap_concentrate', 1000))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:birch_syrup', 500))
-		.length(600)
-		.id('tfg:vat/birch_concentrate_to_syrup')
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:maple_sap_concentrate', 1000))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:maple_syrup', 500))
-		.length(600)
-		.id('tfg:vat/maple_concentrate_to_syrup')
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:birch_sap_concentrate', 500))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:birch_syrup', 250))
-		.length(600)
-		.id('tfg:vat/birch_concentrate_to_syrup_half')
-
-	event.recipes.firmalife.vat()
-		.inputs('minecraft:stick', Fluid.of('afc:maple_sap_concentrate', 500))
-		.outputItem('minecraft:stick')
-		.outputFluid(Fluid.of('afc:maple_syrup', 250))
-		.length(600)
-		.id('tfg:vat/maple_concentrate_to_syrup_half')
 
 	//#endregion
 
@@ -254,13 +173,4 @@ const registerAFCRecipes = (event) => {
 		.inputFluid(Fluid.of('afc:birch_syrup', 100))
 		.outputItem('afc:birch_sugar')
 		.id('tfg:barrel/birch_syrup_to_sugar')
-
-	global.AFC_SAPLINGS.forEach(wood => {
-		event.shaped(`4x afc:wood/fallen_leaves/${wood.sapling}`,[
-			'AA',
-			'AA'
-		], {
-			A: `afc:wood/leaves/${wood.sapling}`
-		}).id(`tfg:shaped/afc/${wood.sapling}_leaves_to_fallen_leaves`);
-	});
 }

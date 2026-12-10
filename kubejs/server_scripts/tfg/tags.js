@@ -1,16 +1,7 @@
 ﻿"use strict";
 
-const forEachTFGRopeLadderVariant = (callback) => {
-	global.TFG_NEW_WOOD_TYPES.forEach(wood => callback(`tfg:wood/rope_ladder/${wood.name}`))
-	global.WAB_WOOD.forEach(wood => callback(`tfg:wood/rope_ladder/${wood.name}`))
-	global.AD_ASTRA_WOOD.forEach(wood => callback(`tfg:wood/rope_ladder/${wood.name}`))
-	global.BENEATH_WOOD_TYPES.forEach(wood => callback(`tfg:wood/rope_ladder/${wood}`))
-	global.AFC_WOOD_TYPES.forEach(wood => callback(`tfg:wood/rope_ladder/${wood}`))
-	global.TFC_WOOD_TYPES.forEach(wood => callback(`tfg:wood/rope_ladder/${wood}`))
-}
-
 const registerTFGItemTags = (event) => {
-
+	registerWoodStructItemTags(event);
 	registerTFGTrimItemTags(event)
 	registerTFGFacadeWhitelistItemTags(event)
 	registerTFGStoneItemTags(event)
@@ -34,10 +25,6 @@ const registerTFGItemTags = (event) => {
 	event.add("curios:face", "tfg:snorkel")
 	event.add("curios:clothes_socks", "tfg:flippers")
 	event.add("curios:clothes_socks", "tfg:snowshoes")
-
-	forEachTFGRopeLadderVariant(ropeLadder => {
-		event.add('tfg:rope_ladders', ropeLadder)
-	})
 
 	// Disable auto generation for Vintage Recipes
 
@@ -91,9 +78,17 @@ const registerTFGItemTags = (event) => {
 	event.add('forge:screws/any_bronze', '#forge:screws/bismuth_bronze')
 	event.add('forge:screws/any_bronze', '#forge:screws/black_bronze')
 
-	event.add('forge:rings/any_bronze', '#forge:rings/bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/bismuth_bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/black_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bismuth_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/black_bronze')
+
+	event.add('tfg:any_bronze_ring', '#forge:rings/bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/bismuth_bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/black_bronze')
+
+	event.add('tfg:any_bronze_foil', '#forge:foils/bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/bismuth_bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/black_bronze')
 
 	// Steam Bloomery
     event.add("tfg:bloomery_basic_fuels", "minecraft:charcoal");
@@ -167,12 +162,6 @@ const registerTFGItemTags = (event) => {
 
 	event.add('forge:torches', 'tfc:torch')
 	
-	global.TFC_WOOD_TYPES.forEach(wood => {
-		event.add('c:hidden_from_recipe_viewers', `railways:track_incomplete_tfc_${wood}`)
-		event.add('c:hidden_from_recipe_viewers', `railways:track_incomplete_tfc_${wood}_narrow`)
-		event.add('c:hidden_from_recipe_viewers', `railways:track_incomplete_tfc_${wood}_wide`)	
-	})
-	
 	const OTHER_TRACKS = [
 		"blackstone", "tieless", "acacia",
 		"birch",      "cherry",  "jungle",
@@ -235,7 +224,7 @@ const registerTFGItemTags = (event) => {
 	// links and headstocks
 
 	const TRAIN_LINKS_AND_HEADSTOCKS = [
-	"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
+		"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
 	]
 
 	TRAIN_LINKS_AND_HEADSTOCKS.forEach(type => {
@@ -273,6 +262,9 @@ const registerTFGItemTags = (event) => {
 	event.add('tfg:cloth_blocks', 'minecraft:white_wool')
 	event.add('minecraft:brick', 'tfg:stone_brick')
 
+	event.add('tfg:drinking_vessels', 'tfg:electric_flask')
+	event.add('tfc:usable_on_tool_rack', 'tfg:electric_flask')
+
 	// Wireless Charger Booster
 
 	event.add('tfg:wireless_charger/boosted', 'gtceu:nano_fiber_chestplate')
@@ -301,13 +293,6 @@ const registerTFGBlockTags = (event) => {
 	event.add('gtceu:mineable/pickaxe_or_wrench', 'tfg:reflector')
 	event.add('gtceu:mineable/pickaxe_or_wrench', 'tfg:machine_casing_aluminium_plated_steel')
 	event.add('gtceu:mineable/pickaxe_or_wrench', 'tfg:machine_casing_power_casing')
-
-	forEachTFGRopeLadderVariant(ropeLadder => {
-		event.add('tfg:rope_ladders', ropeLadder)
-		event.add('create:copycat_deny', ropeLadder)
-		event.add('minecraft:fall_damage_resetting', ropeLadder)
-		event.add('minecraft:climbable', ropeLadder)
-	})
 
 	event.add('minecraft:mineable/pickaxe', 'tfg:mars_ice')
 	event.add('minecraft:ice', 'tfg:mars_ice')
@@ -442,8 +427,13 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:warming_drinks', 'tfc:spring_water')
 
 	global.BREATHABLE_COMPRESSED_AIRS.forEach(x => {
-		event.add('tfg:breathable_compressed_air', x)
+		event.add('tfg:compressed_air', x)
+		event.add('tfg:breathable_air', x)
 	})
+
+	event.add('tfg:breathable_air', 'gtceu:air')
+	event.add('tfg:compressed_air', 'tfg:compressed_argonite')
+	event.add('tfg:inert_air', 'tfg:compressed_argonite')
 
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')

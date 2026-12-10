@@ -1,0 +1,20 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.name": "Nawozy",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.intro.title": "Nawożenie",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.compost.title": "Kompost",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.compost.text": "Kompost powstaje w $(l:agriculture/composting)kompostowniku$(). $(br)$(li)$(b)Azot: 40$()$(li)$(6)Fosfor: 20$()$(li)$(d)Potas: 40$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.bone_meal.title": "Mączka kostna",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.bone_meal.text": "Mączka kostna jest wykonana z pokruszonych kości. $(br)$(li)$(6)Fosfor: 10$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.saltpeter.title": "Saletra potasowa",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.saltpeter.text": "Saletra jest wydobywana z rudy. $(br)$(li)$(b)Azot: 10$()$(li)$(d)Potas: 40$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.guano.title": "Guano",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.guano.text": "Guano można znaleźć głęboko pod ziemią oraz na żwirowych wybrzeżach. $(br)$(li)$(b)Azot: 80$()$(li)$(6)Fosfor: 50$()$(li)$(d)Potas: 10$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.wood_ash.title": "Popiół drzewny",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.wood_ash.text": "Popiół drzewny uzyskuje się, niszcząc ogniska. Wrzucenie pochodni do wody również może wytworzyć popiół. $(br)$(li)$(6)Fosfor: 10$()$(li)$(d)Potas: 30$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.sylvite.title": "Sylwin",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.sylvite.text": "Sylwin jest wydobywany z rudy. $(br)$(li)$(d)Potas: 50$()",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.pure_fertilizers.title": "Czyste nawozy",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.fertilizer.title": "Nawóz",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.relations.title": "Czytaj dalej"
+}

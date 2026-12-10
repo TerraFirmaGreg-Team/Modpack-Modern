@@ -40,12 +40,11 @@ function registerTFGMarsIodineRecipes(event) {
 		.duration(20 * 60)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	event.recipes.firmalife.vat()
-		.inputs('tfg:dry_ice', Fluid.of('tfg:crimsene', 200))
-		.outputItem('tfg:crimsene_gem')
-		.length(300)
-		.temperature(100)
-		.id('tfg:vat/crimsene')
+	global.TFGPotRecipes(event, 'crimsene')
+		.itemInputs('tfg:dry_ice')
+		.fluidInputs('tfg:crimsene 200')
+		.itemOutputs('tfg:crimsene_gem')
+		.duration(300);
 
 	event.recipes.gtceu.autoclave('tfg:warpane')
 		.inputFluids(Fluid.of('tfg:warpane', 144), Fluid.of('gtceu:liquid_carbon_dioxide', 1000))
@@ -54,12 +53,11 @@ function registerTFGMarsIodineRecipes(event) {
 		.duration(20 * 60)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	event.recipes.firmalife.vat()
-		.inputs('tfg:dry_ice', Fluid.of('tfg:warpane', 200))
-		.outputItem('tfg:warpane_gem')
-		.length(300)
-		.temperature(100)
-		.id('tfg:vat/warpane')
+	global.TFGPotRecipes(event, 'warpane')
+		.itemInputs('tfg:dry_ice')
+		.fluidInputs('tfg:warpane 200')
+		.itemOutputs('tfg:warpane_gem')
+		.duration(300);
 
 	event.recipes.gtceu.macerator('tfg:crimsene')
 		.itemInputs('#forge:gems/crimsene')
@@ -75,24 +73,19 @@ function registerTFGMarsIodineRecipes(event) {
 
 	event.recipes.gtceu.mixer('tfg:mars_sap')
 		.itemInputs('#forge:dusts/warpane', '#forge:dusts/crimsene')
-		.inputFluids(Fluid.of('gtceu:hydrochloric_acid', 1000), Fluid.of('gtceu:krypton', 500))
-		.itemOutputs('#forge:dusts/mycelienzene')
+		.inputFluids(Fluid.of('gtceu:hydrochloric_acid', 1000), Fluid.of('gtceu:hydrogen', 500))
+		.outputFluids(Fluid.of('tfg:mycelienzene', 1000))
 		.duration(30 * 20)
 		.EUt(GTValues.VA[GTValues.EV])
 
-	event.recipes.deafission.fission_reactor_processing('tfg:mars_sap')
-		.itemInputs('#forge:dusts/mycelienzene')
-		.outputFluids(Fluid.of('tfg:cooked_mycelienzane', 1000))
-		.blastFurnaceTemp(100)
-		.duration(30 * 10)
-
-	event.recipes.gtceu.centrifuge('mars_sap_separation')
-		.inputFluids(Fluid.of('tfg:cooked_mycelienzane', 2000))
+	event.recipes.gtceu.distillation_tower('mars_sap_separation')
+		.inputFluids(Fluid.of('tfg:mycelienzene', 2000))
 		.outputFluids(
 			Fluid.of('tfg:iodomethane', 1000),
 			Fluid.of('tfg:trideuteroiodomethane', 1000),
-			Fluid.of('gtceu:krypton', 1000),
-			Fluid.of('gtceu:diluted_hydrochloric_acid', 4000))
+			Fluid.of('gtceu:diluted_hydrochloric_acid', 4000),
+			Fluid.of('gtceu:deuterium', 1000))
+		.disableDistilleryRecipes(true)
 		.duration(20 * 20)
 		.EUt(GTValues.VA[GTValues.EV])
 

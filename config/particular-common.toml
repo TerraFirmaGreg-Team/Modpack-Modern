@@ -41,13 +41,13 @@
 		#Enable snow falling off leaves that have snow on top or while it is snowing
 		leafSnow = true
 		#Enable visible breath from players and mobs in cold places
-		coldBreath = false
+		coldBreath = true
 		#Enable dust kicked up when running or landing on loose ground such as sand, dirt, gravel and snow
 		footstepDust = true
 		#Enable pollen drifting off flowers during the day
 		pollen = true
 		#Enable spores drifting off moss and mushrooms
-		spores = false
+		spores = true
 		#Enable glowing embers rising from campfires and spitting from lit furnaces
 		embers = true
 		#Enable bushes tumbling across dry sandy biomes
@@ -221,6 +221,8 @@
 			#Multiplier for the number of embers
 			#Range: 0.0 ~ 3.0
 			emberAmount = 1.0
+			#Extra blocks that give off embers like a campfire. Use a block id or a #tag. Blocks with a lit state only give off embers while lit. Example: "tfc:firepit", "#mymod:forges"
+			emberBlocks = ["tfc:firepit", "tfc:grill", "firmalife:cured_oven_bottom", "firmalife:insulated_oven_bottom", "firmalife:cured_rustic_oven_bottom", "firmalife:insulated_rustic_oven_bottom", "firmalife:cured_tile_oven_bottom", "firmalife:insulated_tile_oven_bottom", "firmalife:cured_stone_oven_bottom", "firmalife:insulated_stone_oven_bottom", "tfc:molten"]
 
 		[general.advancedSettings.rainbowSettings]
 			#How long a rainbow stays in the sky, in seconds
@@ -270,3 +272,4 @@
 			shakeIntensity = 1.0
 			#Sounds that shake the camera. Format: "soundId|intensity|durationTicks|radius". Example: "minecraft:entity.generic.explode|0.8|12|16"
 			shakeSounds = ["minecraft:entity.warden.roar|0.6|70|24", "minecraft:entity.warden.sonic_boom|1.0|15|24", "minecraft:entity.ravager.roar|0.5|25|12", "minecraft:entity.ender_dragon.growl|0.4|40|48", "minecraft:entity.generic.explode|0.8|12|16", "minecraft:entity.dragon_fireball.explode|0.5|12|16"]
+

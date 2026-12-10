@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.name": "月球作物",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.title": "紫颂果",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.text": "$(bold)生物群系$()：$(l:the_moon/moon_biomes#forest)紫颂森林$()、$(l:the_moon/moon_biomes#thicket)紫颂灌木丛$()$(br2)紫颂植株会长成高大的形态。敲掉茎干不会掉落任何东西，敲掉顶部的紫颂花则能得到紫颂果或紫颂花。$(br)紫颂果可以直接食用补充$(thing)水果$()营养，也可以烹饪成$(item)爆裂紫颂果$()食用，还能蒸馏成$(thing)氮$()。$(br)",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.1.text": "$(thing)紫颂花$() 也可以通过手动种在沙砾或沙子上生长。",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.title": "紫颂制品",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.text": "建立可再生的$(item)紫颂果$()来源对长期月球生存至关重要。它们是$(item)氮$()唯一可靠的来源，也可以蒸馏成生物质来获取$(item)碳$()。",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.relations.title": "延伸阅读"
+}

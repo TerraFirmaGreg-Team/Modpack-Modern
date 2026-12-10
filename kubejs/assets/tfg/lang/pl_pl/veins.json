@@ -1,5 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Informacje o żyle rudy",
 	"tfg.emi.ore_veins.rock_types": "Można znaleźć w skałach:",
 	"tfg.emi.ore_veins.rarity": "Rzadkość: %d",
 	"tfg.emi.ore_veins.rarity.common": "Powszechne",
@@ -63,7 +62,6 @@
 	"tfg.ore_patchouli_name.gold": "Złoto rodzime",
 	"tfg.ore_patchouli_name.silver": "Srebro rodzime",
 	"tfg.ore_patchouli_name.iron": "Żelazo meteorytowe",
-	"emi.category.tfg.fluid_vein_info": "Informacje o żyle płynu",
 	"tfg.emi.fluid_veins.yield_range": "Produkcja: %s do %s",
 	"tfg.emi.fluid_veins.depletion": "Szansa na wyczerpanie: %s",
 	"tfg.emi.fluid_veins.depletion.tooltip": "Przy każdym wydobyciu płynu istnieje %s szansy, że złoża wyczerpie się o %s z początkowych %s.",

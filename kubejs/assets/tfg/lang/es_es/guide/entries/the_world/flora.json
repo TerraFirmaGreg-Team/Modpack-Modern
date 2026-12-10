@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.1.text": "Temperatura (ºC)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.wild_spice_ranges.strings.2.text": "Precipitación (mm)",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.basil.text": "La $(thing)Albahaca Silvestre$() crece entre los 12 y 25 °C, y una precipitación entre 300 y 500 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.bay.text": "El $(thing)Laurel Silvestre$() crece entre los 8 y 14 °C, y una precipitación entre 25 y 225 mm. ",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cardamom.text": "El $(thing)Cardamomo Silvestre$() crece entre los 18 y 30 °C, y una precipitación entre 350 y 500 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cilantro.text": "El $(thing)Cilantro Silvestre$() crece entre los 5 y 15 °C, y una precipitación entre 0 y 150 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.cumin.text": "El $(thing)Comino Silvestre$() crece entre los 6 y 20 °C, y una precipitación entre 50 y 250 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.oregano.text": "El $(thing)Orégano Silvestre$() crece entre los 5 y 13 °C, y una precipitación entre 50 y 150 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.pimento.text": "$(thing)Los pimientos salvajes$() crecen entre 15 y 30º C, con una precipitación entre 200 y 450 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.vanilla.text": "La $(thing)Vainilla Silvestre$() crece entre 18 y 30 °C, y una precipitación entre 200 y 500 mm.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.seed_ball.text": "$(item)Las bolas de semillas$() pueden ser usadas para plantar diferentes tipos de césped. Esto puede ser útil después de despejar tu base para construir. La recepta para la bola de semillas necesita $(item)Abonot$() y 4 $(thing)Semillas$().",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.butterfly_grass.text": "Una planta de césped de mariposa.",
+    "guide.tfg.field_guide.entries.the_world.flora.pages.34.text": "La hierba de mariposa madurará con el tiempo. Cuando uno alcance la madurez, tiene la posibilidad de propagarse a los bloques de alrededor, o convertirse en algo nuevo. Los bloques de césped que han sido propagados por otro bloque de césped ya no se propagan.$(br)Después de que el césped de mariposa se convierta en otra hierba, puedes recogerlos con $(item)Tijeras()."
+}

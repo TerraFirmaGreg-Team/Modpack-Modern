@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.name": "火星蘑菇索引",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.0.text": "這份清單列出火星上所有巨型蘑菇及其生長氣候。$(br2)想找特定蘑菇柄來裝飾基地？這份清單能幫上忙，依菇柄種類的字母順序排列。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.title": "目錄",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.text": "$(li)$(bold)大型蕈菇$()$(li2)$(l:mars/mars_tree_index#aeronos)艾羅諾斯$()$(li2)$(l:mars/mars_tree_index#alphacene)史蘊$()$(li2)$(l:mars/mars_tree_index#crimson)緋紅$()$(li2)$(l:mars/mars_tree_index#glacian)霜原$()$(li2)$(l:mars/mars_tree_index#strophar)斯特羅法$()$(li2)$(l:mars/mars_tree_index#warped)扭曲$()$(li)$(bold)$(l:mars/mars_tree_index#iodine)碘$()",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.title": "艾羅諾斯",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.text": "$(bold)艾羅諾斯蕈菇$()$(br)$(thing)溫度$()：-100°C 以上$(br)較常出現在東方。$(br)$(thing)生長天數$()：7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.title": "史蘊",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.text": "$(bold)史蘊蘑菇$()$(br)$(thing)溫度$()：-85°C 以上$(br)東方和西方都會出現。$(br)$(thing)生長天數$()：3$(br2)史蘊蘑菇方塊可以與$(l:mars/mars_crops#bulbkin)球莖南瓜塊$()組合，取得$(item)螢石粉$()。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.title": "緋紅",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.text": "$(bold)緋紅蕈菇$()$(br)$(thing)溫度$()：-109 — -13°C$(br)較常出現在東方。$(br)$(thing)生長天數$()：6$(br2)$(bold)提示：$()想炫耀一下嗎？你可以用緋紅蕈柄建造$(l:logistics/boats#canoe)獨木舟$()。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.title": "霜原",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.text": "$(bold)霜原蕈菇$()$(br)$(thing)溫度$()：-107°C 以下$(br)東方和西方都會出現。$(br)$(thing)生長天數$()：9",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.title": "斯特羅法",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.text": "$(bold)斯特羅法蕈菇$()$(br)$(thing)溫度$()：-100°C 以上$(br)較常出現在西方。$(br)$(thing)生長天數$()：7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.title": "扭曲",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.text": "$(bold)扭曲蕈菇$()$(br)$(thing)溫度$()：-109 — -13°C$(br)較常出現在西方。$(br)$(thing)生長天數$()：6$(br2)$(bold)提示：$()想炫耀一下嗎？你可以用扭曲蕈柄建造$(l:logistics/boats#rowboat)划艇$()或$(l:logistics/boats#sloop)單桅縱帆船$()。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.title": "碘",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.text": "$(l:mars/mars_tree_index#crimson)緋紅$()和$(l:mars/mars_tree_index#warped)扭曲$()蕈菇可分別採集出$(4)緋紅烯$()和$(3)扭曲烷$()。$(br2)生產$(thing)碘$()需要兩者，但它們不常長在同一處，可能得四處走走。也可以從對應的$(l:mars/mars_fauna#endermen)終界使者$()身上取得菌苗。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.9.text": "將緋紅烯、扭曲烷與火星空氣蒸餾所得的氪(可循環使用)混合，再加上$(l:mars/fission)裂變反應爐$()的熱量，就能得到$(item)碘$()！$(br2)這個過程很慢，但目前應該用不了多少，之後在更遠的行星上會有更好的取得方法。",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.relations.title": "延伸閱讀"
+}

@@ -1,5 +1,7 @@
 {
 	customChickenModel: false,
+	ambientBirdsSpawnCap: 15,
+	birdsSpawnCap: 20,
 	blueJaySpawnWeight: 20,
 	blueJayMinGroupSize: 1,
 	blueJayMaxGroupSize: 1,

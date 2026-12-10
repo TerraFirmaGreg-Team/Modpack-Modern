@@ -1,25 +1,25 @@
 {
-    "name": "Cooking Methods",
+    "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.name",
     "category": "tfg:cooking",
     "icon": "tfc:grill",
     "pages": [
         {
             "type": "patchouli:text",
-            "title": "Index",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.index.title",
             "anchor": "index",
-            "text": "$(li)$(bold)$(l:cooking/cooking_methods#firepit)Firepit$()$(li2)$(l:cooking/cooking_methods#grill)Grill$()$(li2)$(l:cooking/cooking_methods#pot)Pot$()$(li)$(bold)$(l:cooking/cooking_methods#oven)Ovens$()$(li2)$(l:cooking/cooking_methods#vat)Vat$()$(li2)$(l:cooking/cooking_methods#jarring_station)Jarring Station$()$(li)$(bold)$(l:cooking/cooking_methods#electric_oven)Electric Oven$()$(li)$(bold)$(l:cooking/cooking_methods#food_processor)Food Processor$()"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.index.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "intro",
-            "title": "Introduction",
-            "text": "Food is one of the most important elements to the mechanics of $(tfg). You will need to cook food to make it safe to eat and to boost its $(l:cooking/food_and_water#nutrients)Nutritional Properties$().$(br2)Some methods of cooking even offer benefits such as reduced decay times."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.intro.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.intro.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "firepit",
-            "title": "Firepit",
-            "text": "A $(item)Firepit$() is likely the first cooking method you will have access to. It is capable of cooking only one item at a time and uses logs as fuel."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.firepit.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.firepit.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -36,15 +36,15 @@
                     "X": "tfc:firepit[lit=true]"
                 }
             },
-            "name": "A Firepit",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.3.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
             "anchor": "grill",
-            "title": "Grill",
-            "text": "A $(thing)Grill$() is an item that can be added to a $(item)Firepit$(), $(item)Oven$(), or $(l:craftsmanship/gas_burner)Gas Burner$() to cook foods more efficiently. The grill is able to cook five items at once, and also gives these items the $(thing)Wood Grilled$() trait when cooking food, which provides a minor buff to the item's $(l:cooking/decay)expiration date$(). In order to create a firepit with grill, first create a $(l:craftsmanship/firepit)Firepit$(), then use a $(thing)Wrought Iron Grill$() on the firepit."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.grill.title",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.grill.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -61,15 +61,15 @@
                     "X": "tfc:grill[lit=true]"
                 }
             },
-            "name": "A Firepit with Grill",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.5.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
-            "title": "Cooking Pot",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.pot.title",
             "anchor": "pot",
-            "text": "A $(thing)Pot$() is an item that can be added to the $(item)Firepit$(), $(item)Oven$(), or $(l:craftsmanship/gas_burner)Gas Burner$() to cook new types of food and also produce some other useful items.$(br2)In order to create a firepit with a pot, first create a $(l:craftsmanship/firepit)Firepit$(), then use a $(thing)Ceramic Pot$() on the firepit."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.pot.text"
         },
         {
             "type": "patchouli:multiblock",
@@ -83,80 +83,87 @@
                     ]
                 ],
                 "mapping": {
-                    "X": "tfc:pot[lit=true]"
+                    "X": "tfg:ceramic_pot[lit=true,firepit=true]"
                 }
             },
-            "name": "A Firepit with a Pot",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.7.name",
             "text": "",
             "enable_visualize": false
         },
         {
             "type": "patchouli:text",
-            "text": "The pot contains five item slots and holds up to $(thing)1000 mB$() of any fluid.$(br2)In order to cook something in the pot, first the fluid must be added by using any type of fluid container, such as a bucket, on the pot. Then add items and light the pot. It will begin boiling for a while until the recipe is completed."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.8.text"
         },
         {
             "type": "patchouli:image",
             "images": [
-                "tfc:textures/gui/book/gui/pot.png"
+                "tfg:textures/gui/field_guide/ceramic_pot.png"
             ],
-            "text": "The pot interface, actively boiling and making a type of soup.",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.9.text",
             "border": false
         },
         {
-            "type": "patchouli:spotlight",
-            "anchor": "soup",
-            "item": "tfc:food/fruit_soup",
-            "title": "Soup Recipes",
-            "link_recipes": false,
-            "text": "Soup is made from 3-5 $(thing)fruits$(), $(thing)vegetables$(), or $(thing)meats$() in a pot of $(thing)water$(). When the recipe is done, the water in the pot will turn red. $(item)$(k:key.use)$() with a $(l:cooking/bowls)bowl$() to retrieve it. Soup combines multiple nutrients into a single meal."
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.title",
+            "anchor": "heat_sources",
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.heat_sources.text"
         },
         {
             "type": "patchouli:spotlight",
-            "item": "tfc:bucket/red_dye",
-            "title": "Simple Recipes",
+            "anchor": "gas_burner",
+            "item": "tfg:gas_burner",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.title",
             "link_recipes": false,
-            "text": "Other pot recipes transform the items and fluid in the pot into something else. For example, boiling five $(thing)ash$() in $(thing)water$() makes $(thing)lye$()."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.gas_burner.text"
         },
         {
-            "title": "Ovens",
+            "type": "patchouli:spotlight",
+            "anchor": "fire_box",
+            "item": "tfg:fire_box",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box.text"
+        },
+        {
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.title",
             "anchor": "oven",
             "type": "patchouli:text",
-            "text": "$(thing)Ovens$() are a great way of cooking lots of food in a way that improves their shelf life. Oven-baked food decays at 90% of the rate of regular food. Ovens are a multiblock structure consisting of a $(thing)Bottom Oven$(), $(thing)Top Oven$(), and $(thing)Chimneys$(). These blocks start off as clay, and must be $(thing)Cured$() by raising their temperature to a certain amount for long enough."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Ovens are insulated with $(thing)$(t:#firmalife:oven_insulation)Bricks$(), other oven blocks, or anything that can insulate a Forge. This means you can use stone blocks if you want!$(br2)$(l:game_mechanics/heating#tongs)Tongs$() or $(item)Mittens$() are a safe way to remove hot items from an Oven. Just $(item)$(k:key.use)$() on it while holding it to retrieve items. Otherwise, you may get burned!$(br2)$(item)Oven Appliances$() extend oven functionality."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.13.text"
         },
         {
             "type": "patchouli:text",
-            "title": "Oven Building",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_building.title",
             "anchor": "oven_building",
-            "text": "The $(thing)Oven$() first consists of the Top Oven placed on top of the Bottom Oven. All sides of each oven part, besides the front face, should then be covered with $(thing)$(t:#firmalife:oven_insulation)Oven Insulation$() blocks. Placing a stack of three chimneys directly behind the oven causes the smoke from the oven to travel up and out of it, preventing fires. If you don't do this, smoke will quickly fill up your house and fire may spread from the oven!"
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_building.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "bottom_oven",
-            "text": "The Bottom Oven is used to hold fuel, which may only be logs. Press $(item)$(k:key.use)$() to add them. The bottom oven is also the part of the oven which may be lit with a $(thing)Firestarter$() or other tool. It will transfer generated heat to the top oven or appliances.$(br2)The bottom oven must be insulated to maintain heat."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.bottom_oven.text"
         },
         {
             "type": "patchouli:text",
             "anchor": "top_oven",
-            "text": "The Top Oven contains the items that are being cooked. It will draw heat from the Bottom Oven and slowly release it over time. Press $(item)$(k:key.use)$() with an item to insert. Remember to use $(thing)Tongs$() or $(thing)Mittens$() to remove the items after.$(br2)The top oven needs insulation to reach higher temperatures. But it is not always recommended since some items like bread can burn to ash if left at high heat."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.top_oven.text"
         },
         {
             "type": "patchouli:text",
-            "text": "Pots and Grills can be placed on top of a $(thing)Bottom Oven$(). These devices will get heat automatically from the bottom oven. The pot is only able to be used for making soup. It cannot execute regular pot recipes."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.17.text"
         },
         {
             "type": "patchouli:text",
-            "title": "Oven Curing",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.title",
             "anchor": "oven_curing",
-            "text": "Curing Oven blocks is easy, but requires patience. Simply start running your Bottom Oven as you would normally, and then wait. If an oven block is above $(t:Dark Red **)$(4)600$()°C for about 80 seconds, it will cure itself and any oven blocks around it. The curing effect will pass all the way up chimneys nearby."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.text"
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Uncured Oven",
-            "text": "Ovens should first be assembed $(n)uncured$(). You can customize the appliances and size.",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.text",
             "enable_visualize": true,
             "multiblock": {
                 "pattern": [
@@ -198,10 +205,10 @@
                     ]
                 ],
                 "mapping": {
-                    "0": "firmalife:stovetop_pot",
+                    "0": "tfg:ceramic_pot",
                     "1": "firmalife:oven_bottom[facing=south]",
                     "T": "firmalife:oven_top[facing=south]",
-                    "V": "firmalife:vat",
+                    "V": "tfg:copper_pot",
                     "G": "firmalife:stovetop_grill",
                     "E": "#forge:stone_bricks",
                     "C": "firmalife:oven_chimney"
@@ -210,8 +217,8 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Cured Oven",
-            "text": "Example oven structure after curing.",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -253,14 +260,14 @@
                     ]
                 ],
                 "mapping": {
-                    "0": "firmalife:stovetop_pot",
+                    "0": "tfg:ceramic_pot",
                     "1": "firmalife:cured_oven_bottom[facing=south,logs=4,lit=true]",
                     "2": "firmalife:cured_oven_bottom[facing=south,logs=3,lit=true]",
                     "3": "firmalife:cured_oven_bottom[facing=south,logs=2,lit=true]",
                     "4": "firmalife:cured_oven_bottom[facing=south,logs=1,lit=true]",
                     "5": "firmalife:cured_oven_bottom[facing=south,lit=false]",
                     "T": "firmalife:cured_oven_top[facing=south]",
-                    "V": "firmalife:vat",
+                    "V": "tfg:copper_pot",
                     "G": "firmalife:stovetop_grill",
                     "E": "#forge:stone_bricks",
                     "C": "firmalife:cured_oven_chimney"
@@ -270,33 +277,33 @@
         {
             "type": "patchouli:crafting",
             "recipe": "firmalife:crafting/oven_insulation",
-            "text": "Crafting oven insulation for your Bottom Oven allows you to remove the need for insulating it on the sides and back. It does not remove the need for the chimney or to insulate top ovens. Use $(item)$(k:key.use)$() to apply it."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.21.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Aesthetics",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.title",
             "anchor": "countertop",
             "item": "firmalife:brick_countertop,firmalife:rustic_countertop,firmalife:tile_countertop,firmalife:stone_countertop,firmalife:rustic_finish,firmalife:tile_finish,firmalife:stone_finish",
-            "text": "$(thing)Countertops$() and $(thing)Finishes$() are aesthetic blocks that count as oven parts. Finishes are applied with $(item)$(k:key.use)$(). Only $(n)brick$() oven blocks may take on finishes. Stone finish can't be applied to brick. Use $(item)Sealed bricks$() to match the look."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Oven Hopper",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.title",
             "anchor": "oven_hopper",
             "item": "firmalife:oven_hopper",
-            "text": "The $(thing)Oven Hopper$() will input logs into any Bottom Oven that it is facing. It holds 16 logs (4 stacks of 4, like a log pile), and its inventory is fed by dropping items in the top. Item pipes are capable of doing the same thing, but they cannot act as insulation."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.text"
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Ashtray",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.ashtray.title",
             "anchor": "ashtray",
             "item": "firmalife:ashtray",
-            "text": "The $(thing)Ashtray$() collects $(thing)Wood Ash$() when placed below a $(thing)Bottom Oven Block$(). There is a 0.5 chance it gains ash when fuel is consumed. Ash is extracted with $(item)$(k:key.use)$() or hoppers, and inserted via $(item)$(k:key.attack)$() it."
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.ashtray.text"
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Insulated Oven",
-            "text": "Example of an insulated oven with appliances and a finish.$(br)Note: $(7)Vats, pots and grills count as insulating blocks.$()",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.name",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.26.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -315,7 +322,7 @@
                         "   "
                     ],
                     [
-                        "JV ",
+                        " V ",
                         "FT ",
                         "H3 ",
                         "FT ",
@@ -337,15 +344,14 @@
                     ]
                 ],
                 "mapping": {
-                    "3": "firmalife:stovetop_pot",
+                    "3": "tfg:ceramic_pot",
                     "1": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=4,lit=true]",
                     "2": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=3,lit=true]",
                     "0": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=2,lit=true]",
                     "4": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=1,lit=true]",
                     "5": "firmalife:insulated_rustic_oven_bottom[facing=south,lit=false]",
                     "T": "firmalife:cured_rustic_oven_top[facing=south]",
-                    "V": "firmalife:vat",
-                    "J": "firmalife:jarring_station[facing=south]",
+                    "V": "tfg:copper_pot",
                     "A": "firmalife:ashtray[stage=5]",
                     "B": "firmalife:ashtray[stage=4]",
                     "C": "firmalife:ashtray[stage=3]",
@@ -358,94 +364,564 @@
             }
         },
         {
-            "type": "patchouli:spotlight",
-            "title": "Vat",
-            "anchor": "vat",
-            "item": "firmalife:vat",
-            "text": "The $(thing)Vat$() produces boiling recipes in bulk. It has one slot for items, and 10,000mB of fluid space, similar to a barrel.$(br2)Vats can only hold one fluid type at a time. So, if you make a recipe that outputs fluids while still having leftover fluid inputs it will void those inputs!"
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.title",
+            "anchor": "appliances",
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.appliances.text"
         },
         {
-            "type": "patchouli:text",
-            "text": "To use a vat, $(item)$(k:key.use)$() it with fluids and items to add them to the inventory. With an empty hand and $(item)$(k:key.sneak)$() held, click to seal and unseal the vat. A vat will not boil until it is sealed.$(br)Vats should be placed above a $(thing)Bottom Oven$(). If the vat overflowed on completion of the recipe, it will not boil!$(br2)Vats can be automatically opened and closed with $(thing)Redstone$(), and interact with $(item)pipes$() or a $(item)Mechanical Arm$()."
+            "type": "patchouli:spotlight",
+            "anchor": "fire_box_top_oven",
+            "item": "tfg:fire_box_top_oven",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.fire_box_top_oven.text"
         },
         {
             "type": "tfg:multimultiblock",
-            "text": "Example of an oven with a $(l:cooking/cooking_methods#vat)Vat$() and $(l:cooking/cooking_methods#jarring_station)Jarring Station$().",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.29.text",
+            "enable_visualize": false,
             "multiblocks": [
                 {
                     "pattern": [
                         [
-                            "H ",
-                            "  "
+                            "A"
                         ],
                         [
-                            "H ",
-                            "  "
+                            "B"
                         ],
                         [
-                            "HV",
-                            " J"
-                        ],
-                        [
-                            "H1",
-                            "  "
-                        ],
-                        [
-                            "  ",
-                            " 0"
+                            "0"
                         ]
                     ],
                     "mapping": {
-                        "1": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=4,lit=true]",
-                        "V": "firmalife:vat[sealed=true]",
-                        "J": "firmalife:jarring_station[facing=west]",
-                        "H": "firmalife:cured_rustic_oven_chimney"
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:fire_box"
                     }
                 },
                 {
                     "pattern": [
                         [
-                            "H ",
-                            "  "
+                            "A"
                         ],
                         [
-                            "H ",
-                            "  "
+                            "B"
                         ],
                         [
-                            "HV",
-                            " J"
-                        ],
-                        [
-                            "H1",
-                            "  "
-                        ],
-                        [
-                            "  ",
-                            " 0"
+                            "0"
                         ]
                     ],
                     "mapping": {
-                        "1": "firmalife:insulated_rustic_oven_bottom[facing=south,logs=4,lit=true]",
-                        "V": "firmalife:vat[sealed=false]",
-                        "J": "firmalife:jarring_station[facing=west]",
-                        "H": "firmalife:cured_rustic_oven_chimney"
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:gas_burner"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "firmalife:cured_rustic_oven_bottom"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.30.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:fire_box"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:gas_burner",
+                        "C": "tfg:copper_pot"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "tfg:skillet"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.31.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "A"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            "D",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:fire_box",
+                        "D": "minecraft:hopper"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "C"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            "D",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "tfg:gas_burner",
+                        "C": "tfg:copper_pot",
+                        "D": "minecraft:hopper"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "C"
+                        ],
+                        [
+                            "A",
+                            "A"
+                        ],
+                        [
+                            "D",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:fire_box_top_oven",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "tfg:skillet",
+                        "D": "minecraft:hopper"
                     }
                 }
             ]
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Jarring Station",
-            "anchor": "jarring_station",
-            "item": "firmalife:jarring_station",
-            "text": "The $(thing)Jarring Station$() is used to automatically fill $(6)$(t:Empty Jar with Lid)Jars$() with the $(l:cooking/cooking_methods#vat)Vat$(). The jarring station has a spout on one side that should point to the vat.$(br)When the vat produces jam, it will automatically fill the jars with it and seal them."
+            "anchor": "copper_pot",
+            "item": "tfg:copper_pot",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.copper_pot.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.33.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "C"
+                        ],
+                        [
+                            " "
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:fire_box",
+                        "C": "greate:andesite_alloy_mechanical_mixer"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "C"
+                        ],
+                        [
+                            " "
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:gas_burner",
+                        "C": "greate:andesite_alloy_mechanical_press"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "C"
+                        ],
+                        [
+                            " "
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "vintageimprovements:vacuum_chamber"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " "
+                        ],
+                        [
+                            "C"
+                        ],
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "firmalife:insulated_tile_oven_bottom",
+                        "C": "tfg:condenser[facing=east]"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "patchouli:spotlight",
+            "anchor": "condenser",
+            "item": "tfg:condenser",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.condenser.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.35.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:fire_box",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            "D",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:gas_burner",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "tfg:condenser[facing=east]"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "patchouli:spotlight",
+            "anchor": "skillet",
+            "item": "tfg:skillet",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.skillet.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.37.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:skillet",
+                        "B": "tfg:fire_box"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:skillet",
+                        "B": "tfg:gas_burner"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "B"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:skillet",
+                        "B": "firmalife:cured_rustic_oven_bottom"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "patchouli:spotlight",
+            "anchor": "baking_dish",
+            "item": "tag:tfg:baking_dishes",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.baking_dish.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.39.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:baking_dish_red[sealed=false]"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            "A"
+                        ],
+                        [
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:baking_dish_red[sealed=true]"
+                    }
+                }
+            ]
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Electric Oven",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.electric_oven.name",
             "anchor": "electric_oven",
-            "text": "The $(item)Electric Oven$() is a machine added by $(tfg) to automatically cook food items using $(thing)EU$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.electric_oven.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -463,9 +939,9 @@
         },
         {
             "type": "patchouli:multiblock",
-            "name": "Food Processor",
+            "name": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.food_processor.name",
             "anchor": "food_processor",
-            "text": "The $(item)Food Processor$() is another machine added by $(tfg_short) to automatically create meals or process food ingredients using $(thing)EU$().",
+            "text": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.food_processor.text",
             "enable_visualize": false,
             "multiblock": {
                 "pattern": [
@@ -483,11 +959,12 @@
         },
         {
             "type": "patchouli:relations",
-            "title": "Further Reading",
+            "title": "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.relations.title",
             "anchor": "relations",
             "entries": [
                 "tfg:cooking/food_and_water",
                 "tfg:cooking/decay",
+                "tfg:craftsmanship/gas_burner",
                 "tfg:the_world/wild_animals"
             ]
         }
@@ -496,32 +973,35 @@
     "sortnum": 4,
     "extra_recipe_mappings": {
         "tfc:wrought_iron_grill": 4,
-        "tfc:pot": 6,
         "tfc:ceramic/unfired_pot": 6,
-        "tfc:ceramic/pot": 6,
-        "firmalife:oven_insulation": 21,
-        "firmalife:rustic_finish": 22,
-        "firmalife:tile_finish": 22,
-        "firmalife:stone_finish": 22,
-        "firmalife:oven_hopper": 23,
-        "firmalife:ashtray": 24,
-        "firmalife:vat": 26,
-        "firmalife:jarring_station": 29,
-        "tfg:lv_food_oven": 30,
-        "tfg:mv_food_oven": 30,
-        "tfg:hv_food_oven": 30,
-        "tfg:ev_food_oven": 30,
-        "tfg:iv_food_oven": 30,
-        "tfg:luv_food_oven": 30,
-        "tfg:zpm_food_oven": 30,
-        "tfg:uv_food_oven": 30,
-        "tfg:lv_food_processor": 31,
-        "tfg:mv_food_processor": 31,
-        "tfg:hv_food_processor": 31,
-        "tfg:ev_food_processor": 31,
-        "tfg:iv_food_processor": 31,
-        "tfg:luv_food_processor": 31,
-        "tfg:zpm_food_processor": 31,
-        "tfg:uv_food_processor": 31
+        "tfg:ceramic_pot": 6,
+        "tfg:fire_box": 13,
+        "firmalife:oven_insulation": 22,
+        "firmalife:rustic_finish": 23,
+        "firmalife:tile_finish": 23,
+        "firmalife:stone_finish": 23,
+        "firmalife:oven_hopper": 24,
+        "firmalife:ashtray": 25,
+        "tfg:fire_box_top_oven": 28,
+        "tfg:copper_pot": 32,
+        "tfg:condenser": 34,
+        "tfg:skillet": 36,
+        "tag:tfg:baking_dishes": 38,
+        "tfg:lv_food_oven": 40,
+        "tfg:mv_food_oven": 40,
+        "tfg:hv_food_oven": 40,
+        "tfg:ev_food_oven": 40,
+        "tfg:iv_food_oven": 40,
+        "tfg:luv_food_oven": 40,
+        "tfg:zpm_food_oven": 40,
+        "tfg:uv_food_oven": 40,
+        "tfg:lv_food_processor": 41,
+        "tfg:mv_food_processor": 41,
+        "tfg:hv_food_processor": 41,
+        "tfg:ev_food_processor": 41,
+        "tfg:iv_food_processor": 41,
+        "tfg:luv_food_processor": 41,
+        "tfg:zpm_food_processor": 41,
+        "tfg:uv_food_processor": 41
     }
 }

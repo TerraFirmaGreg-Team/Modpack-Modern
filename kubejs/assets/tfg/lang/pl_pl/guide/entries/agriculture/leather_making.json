@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.leather_making.name": "Wytwarzanie skóry",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.raw_hide.title": "Surowa skóra",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.soaking.text": "Najpierw surowe skóry trzeba $(thing)namoczyć$(), aby je oczyścić i usunąć zbędne śmieci przed dalszą obróbką. W tym celu należy zamknąć $(thing)surową skórę$() w $(l:craftsmanship/barrels#limewater)beczce z wodą wapienną$() na co najmniej osiem godzin.",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.scraping.title": "Skrobanie",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.5.text": "Po całkowitym oskrobaniu skóry można ją zniszczyć i podnieść jako $(thing)oskrobaną skórę$().",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.preparing.text": "Po oskrobanium, $(thing)skóry$() należy zamknąć w $(l:craftsmanship/barrels)beczce$() z $(thing)wodą$() na co najmniej osiem godzin, aby po raz ostatni oczyścić je przed garbowaniem.",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.pineapple_leather.title": "Alternatywy do skóry",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.relations.title": "Czytaj dalej"
+}

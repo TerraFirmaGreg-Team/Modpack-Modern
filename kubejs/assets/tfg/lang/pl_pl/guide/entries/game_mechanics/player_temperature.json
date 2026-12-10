@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.name": "Temperatura gracza",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.contents.title": "Zawartość",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.text": "Strzałka w środku wskazuje, czy twoja temperatura wzrasta czy spada.",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.title": "HUD paska skrótów",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.what_affects_it.title": "Co ma na to wpływ?",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.food.title": "Jedzenie i picie",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.food.text": "Niektóre $(l:cooking)potrawy$() i $(l:cooking/drinks)napoje$() mogą wywoływać efekty wpływające na temperaturę gracza. Są to:$(li)$(l:game_mechanics/mob_effects#cooling)Chłodzenie$()$(li)$(l:game_mechanics/mob_effects#warming)Ogrzewanie$()$(li)$(l:game_mechanics/mob_effects#freezing)Zamrożenie$()$(li)$(l:game_mechanics/mob_effects#blazing)Pieczenie$()$(br2)Wypicie $(l:cooking/drinks#spring_water)wody źródlanej$() ogrzeje cię, a $(l:cooking/drinks#ice_slush)płynnego lodu$() ochłodzi.",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.clothing.title": "Ubrania",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.house_tester.title": "Zamknięte przestrzenie",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.turbine_rotor.title": "Wirnik turbiny",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.16.text": "W razie potrzeby możesz rozszerzyć pompę ciepła na 10 rur!",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.relations.title": "Czytaj dalej"
+}

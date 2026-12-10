@@ -55,9 +55,6 @@ const registerTFCRecipes = (event) => {
 		.id('greate:pressing/flux')
 
 	// Salt Water
-	event.recipes.tfc.pot([], Fluid.of('tfc:salt_water', 625), 300, 100)
-		.itemOutput('gtceu:small_salt_dust')
-		.id('tfg:tfc/pot/salt')
 
 	generateMixerRecipe(event, ['#forge:dusts/salt'], "#tfg:clean_water 1000",
 		[], 2, Fluid.of('tfc:salt_water', 1000), 40, 7, 64, 'tfg:tfc/salt_water')
@@ -125,6 +122,20 @@ const registerTFCRecipes = (event) => {
 	generateMixerRecipe(event, '#forge:dusts/sodium_hydroxide', "#tfg:clean_water 1000",
 		[], null, Fluid.of('tfc:lye', 1000), 100, 2, 64, 'lye_from_sodium_hydroxide')
 
+	global.TFGPotRecipes(event, 'lye_from_wood_ash')
+		.itemInputs('tfc:powder/wood_ash')
+		.fluidInputs('#tfg:clean_water 200')
+		.fluidOutputs('tfc:lye 200')
+		.duration(200)
+		.temperature(100);
+
+	global.TFGPotRecipes(event, 'lye_from_sodium_hydroxide')
+		.itemInputs('#forge:dusts/sodium_hydroxide')
+		.fluidInputs('#tfg:clean_water 1000')
+		.fluidOutputs('tfc:lye 1000')
+		.duration(200)
+		.temperature(100);
+
 	event.recipes.gtceu.distillery('lye_to_sodium_hydroxide')
 		.inputFluids('tfc:lye 1000')
 		.itemOutputs('gtceu:sodium_hydroxide_dust')
@@ -184,12 +195,6 @@ const registerTFCRecipes = (event) => {
 	]).id('tfc:shapeless/jar_lid')
 
 	event.replaceInput({ mod: 'tfc' }, 'minecraft:sugar', '#tfg:sugars')
-
-	event.replaceInput(
-		{ type: 'tfc:pot_jam' },
-		'#tfg:sugars',
-		'#tfc:sweetener'
-	)
 
 	// jute net -> burlap net
 	event.replaceInput({ id: 'tfc:crafting/jute_net' }, 'tfc:jute_fiber', '#tfg:burlap_fiber')
@@ -287,15 +292,6 @@ const registerTFCRecipes = (event) => {
 	event.shapeless('4x tfc:kaolin_clay', ['tfc:white_kaolin_clay'])
 	event.shapeless('4x tfc:kaolin_clay', ['tfc:pink_kaolin_clay'])
 	event.shapeless('4x tfc:kaolin_clay', ['tfc:red_kaolin_clay'])
-
-	global.TFC_WOOD_TYPES.forEach(element => {
-		event.shaped(`4x tfc:wood/fallen_leaves/${element}`,[
-			'AA',
-			'AA'
-		], {
-			A: `tfc:wood/leaves/${element}`
-		}).id(`tfg:shaped/tfc/${element}_leaves_to_fallen_leaves`);
-	});
 	
 	/**
 	 * @property {string[]} krummholz_types - List of krummholz wood types.
