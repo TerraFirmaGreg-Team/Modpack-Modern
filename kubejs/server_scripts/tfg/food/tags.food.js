@@ -186,6 +186,19 @@ function registerTFGFoodItemTags(event) {
 	cheeses.forEach(item => {
 		event.add('tfg:foods/cheeses', item);
 	});
+	
+	/**
+	 * List of raw noodles.
+	 * @type {string[]}
+	 */
+	const rawNoodles = [
+		'firmalife:food/raw_egg_noodles',
+		'firmalife:food/raw_rice_noodles',
+		'tfg:food/raw_alkali_noodles',
+	];
+	rawNoodles.forEach(item => {
+		event.add('tfg:foods/raw_noodles', item);
+	});
 
 	/**
 	 * @type {string[]} - List of item IDs that can be used as burger meats.
@@ -304,7 +317,7 @@ function registerTFGFoodItemTags(event) {
 		event.add('tfg:foods/usable_in_savory_pie', item);
 	});
 
-	/** @type {{String[]}} List of items that can go in a savory pie */
+	/** @type {{String[]}} List of items that can go in moqueca */
 	const usable_in_moqueca = [
 		'#minecraft:fishes',
 		'#tfc:foods/vegetables',
@@ -314,6 +327,49 @@ function registerTFGFoodItemTags(event) {
 	];
 	usable_in_moqueca.forEach(item => {
 		event.add('tfg:foods/usable_in_moqueca', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in pho */
+	const usable_in_pho = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'tfc:food/cooked_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/lemon',
+		'firmalife:food/pineapple',
+		'tfg:food/date',
+	];
+	usable_in_pho.forEach(item => {
+		event.add('tfg:foods/usable_in_pho', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in ramen */
+	const usable_in_ramen = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'tfc:food/cooked_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/cattail_root',
+		'tfc:food/taro_root',
+		'tfg:roasted_sunflower_seeds',
+		'betterend:amber_root_product',
+		'tfc:food/plum',
+	];
+	usable_in_ramen.forEach(item => {
+		event.add('tfg:foods/usable_in_ramen', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in curry */
+	const usable_in_curry = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'#tfc:foods/apples',
+		'firmalife:food/dark_chocolate',
+	];
+	usable_in_curry.forEach(item => {
+		event.add('tfg:foods/usable_in_curry', item);
 	});
 
 	event.add('tfg:foil_packs', 'tfg:foil_pack');

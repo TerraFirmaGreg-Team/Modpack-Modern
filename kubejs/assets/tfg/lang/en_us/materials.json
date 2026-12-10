@@ -212,6 +212,8 @@
 	"material.tfg.sodium_dihydrogen_citrate": "Sodium Dihydrogen Citrate",
 	"material.tfg.light_stock": "Light Stock",
 	"material.tfg.seafood_stock": "Seafood Stock",
+	"material.tfg.pho_broth": "Phở Broth",
+	"material.tfg.ramen_broth": "Ramen Broth",
 	"material.tfg.rich_stock": "Rich Stock",
 	"material.tfg.brown_gravy": "Brown Gravy",
 	"material.tfg.cultured_milk": "Cultured Milk",
@@ -501,5 +503,10 @@
 	"material.tfg.enriched_cr_y_residue": "Enriched Chromium-Yttrium Residue",
 	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",
 
-	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate"
+	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate",
+
+	"material.tfg.rdx": "RDX",
+	"material.tfg.methylene_dinitrate": "Methylene Dinitrate",
+	"material.tfg.ammonium_nitrate": "Ammonium Nitrate",
+	"material.tfg.hexamine": "Hexamine"
 }

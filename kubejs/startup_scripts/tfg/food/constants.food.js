@@ -365,6 +365,32 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		tags: ['tfc:foods/vegetables', 'forge:mushrooms']
 	},
 	// #endregion
+	// #region Ingredients
+	// Raw Alkali Noodles
+	{
+		id: 'tfg:food/raw_alkali_noodles',
+		texture: 'tfg:item/food/raw_alkali_noodles',
+		nutrition: {
+			decay: 0.25,
+			grain: 1,
+			saturation: 2
+		}
+	},
+	// Curry Roux
+	{
+		id: 'tfg:food/curry_roux',
+		texture: 'tfg:item/food/curry_roux',
+		nutrition: {
+			decay: 0.3,
+			vegetables: 1,
+			spicy: 1,
+			dairy: 0.3,
+			grain: 0.3,
+			saturation: 1
+		},
+		inedible: true
+	},
+	// #endregion
 	// #region Meals
 	// Meal Bag
 	{
@@ -804,7 +830,6 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 	{
 		id: 'tfg:food/rice_curry',
 		texture: 'tfg:item/food/rice_curry',
-		drinkable: true,
 		size: {
 			volume: 'very_small',
 			weight: 'medium'

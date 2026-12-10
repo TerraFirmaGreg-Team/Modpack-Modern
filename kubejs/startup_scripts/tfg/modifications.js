@@ -18,4 +18,12 @@ function registerTFGItemModifications(event) {
         });
     });
 
+    // Prevent food items from being edible.
+    event.modify([
+        'firmalife:food/raw_rice_noodles',
+        'firmalife:food/raw_egg_noodles',
+    ], item => {
+        item.foodProperties = null;
+    });
+
 };

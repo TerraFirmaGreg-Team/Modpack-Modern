@@ -248,6 +248,24 @@ function registerTFGFoodData(event) {
 		});
 	});
 
+	// Ramen Broth
+	event.drinkable('tfg:ramen_broth', (data) => {
+		data.thirst(4);
+		data.effect("tfc:thirst", (effect) => {
+			effect.chance(0.3);
+			effect.duration(20*5);
+		});
+	});
+
+	// Pho Broth
+	event.drinkable('tfg:pho_broth', (data) => {
+		data.thirst(4);
+		data.effect("tfc:thirst", (effect) => {
+			effect.chance(0.3);
+			effect.duration(20*5);
+		});
+	});
+
 	// Brown Gravy
 	event.drinkable('tfg:brown_gravy', (data) => {
 		data.thirst(2);

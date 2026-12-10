@@ -246,6 +246,14 @@ function registerTFGAppliancesRecipes(event) {
 		'tfg:ceramic_pot',
 		'tfc:ceramic/unfired_pot'
 	).id('tfg:smelting/unfired_pot_to_ceramic_pot');
+
+	// Forming Press
+	event.recipes.gtceu.forming_press('tfg:unfired_pot')
+		.notConsumable('tfg:bell_casting_mold')
+		.itemInputs('5x minecraft:clay_ball')
+		.itemOutputs('tfc:ceramic/unfired_pot')
+		.duration(120)
+		.EUt(GTValues.VA[GTValues.ULV]);
 		
 	// Inventory Clearing
 	event.shapeless('tfg:ceramic_pot', ['tfg:ceramic_pot'])

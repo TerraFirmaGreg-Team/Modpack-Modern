@@ -1,7 +1,7 @@
 "use strict";
 
 /**
- * This file is for recipes related to pizzas and pastas.
+ * This file is for recipes related to pizzas and pasta/noodle dishes.
  */
 function registerTFGPizzaAndPastaFoodRecipes(event) {
 
@@ -71,9 +71,100 @@ function registerTFGPizzaAndPastaFoodRecipes(event) {
 		itemOutputs: ['2x firmalife:food/raw_rice_noodles'],
 		itemOutputProvider: TFC.isp.of('2x firmalife:food/raw_rice_noodles').copyOldestFood()
 	});
+
+	// Alkali Noodles
+	event.recipes.tfg.copper_pot()
+		.itemInputs('tfc:food/wheat_dough', 'gtceu:small_salt_dust')
+		.fluidInputs('tfc:lye 200')
+		.itemOutputs(TFC.isp.of('2x tfg:food/raw_alkali_noodles').copyOldestFood())
+		.catalyst('gtceu:wire_extruder_mold', 0)
+		.duration(400)
+		.attachment('press', x => x)
+		.id('tfg:copper_pot/raw_alkali_noodles');
+
+	global.processorRecipe(event, 'raw_alkali_noodles', 50, 8, {
+		notConsumable: ['gtceu:wire_extruder_mold'],
+		itemInputs: ['tfc:food/wheat_dough', 'gtceu:small_salt_dust'],
+		fluidInputs: ['tfc:lye 200'],
+		itemOutputs: ['2x tfg:food/raw_alkali_noodles'],
+		itemOutputProvider: TFC.isp.of('2x tfg:food/raw_alkali_noodles').copyOldestFood()
+	});
 	
 	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_egg_noodles', 'firmalife:food/cooked_pasta', true, true, true)
 	global.generateWaterBoilingFoodRecipes(event, 'firmalife:food/raw_rice_noodles', 'firmalife:food/cooked_rice_noodles', true, true, true)
+
+	//#endregion
+	//#region Noodle Soups
+
+	// Pho
+	const phoMulti = 1.7;
+	let phoISPOutput = TFC.isp.of('3x tfg:food/pho').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(phoMulti).decayModifier(Math.round((3.5 / phoMulti) * 10) / 10).warming(8 * phoMulti)
+				.vegetables(1).protein(1).fulfilling(5)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * phoMulti)
+			.saturationModifier(0.85 * phoMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'pho')
+		.itemInputs('5x #tfg:foods/usable_in_pho', 'firmalife:spice/basil_leaves', 'firmalife:food/raw_rice_noodles')
+		.fluidInputs('tfg:pho_broth 250')
+		.itemOutputs(phoISPOutput)
+		.catalyst('3x #tfc:bowls')
+		.tool('tfg:ladle')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'pho', 500, 8, {
+		circuit: 21,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'5x #tfg:foods/usable_in_pho', 'firmalife:spice/basil_leaves', 'firmalife:food/raw_rice_noodles'
+		],
+		fluidInputs: ['tfg:pho_broth 250'],
+		itemOutputs: ['3x tfg:food/pho'],
+		itemOutputProvider: phoISPOutput
+	});
+
+	// Ramen
+	const ramenMulti = 1.7;
+	let ramenISPOutput = TFC.isp.of('3x tfg:food/ramen').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(ramenMulti).decayModifier(Math.round((3.5 / ramenMulti) * 10) / 10).warming(8 * ramenMulti)
+				.vegetables(1).protein(1).fulfilling(5)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * ramenMulti)
+			.saturationModifier(0.85 * ramenMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'ramen')
+		.itemInputs('5x #tfg:foods/usable_in_ramen', 'tfg:food/raw_alkali_noodles')
+		.fluidInputs('tfg:ramen_broth 250')
+		.itemOutputs(ramenISPOutput)
+		.catalyst('3x #tfc:bowls')
+		.tool('tfg:ladle')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'ramen', 500, 8, {
+		circuit: 21,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'5x #tfg:foods/usable_in_ramen', 'tfg:food/raw_alkali_noodles'
+		],
+		fluidInputs: ['tfg:ramen_broth 250'],
+		itemOutputs: ['3x tfg:food/ramen'],
+		itemOutputProvider: ramenISPOutput
+	});
 
 	//#endregion
 	//#region Pasta

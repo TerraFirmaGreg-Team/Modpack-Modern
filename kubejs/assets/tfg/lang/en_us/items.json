@@ -578,6 +578,7 @@
 
     "item.tfg.electric_flask": "Electric Flask",
     "item.tfg.electric_flask.filled": "%s Electric Flask",
+    "item.tfg.hexotol": "Hexotol",
 
     "item.tfg.baking_dish_unfired": "Unfired Baking Dish",
     "item.tfg.baking_dish_brown_unfired": "Brown Unfired Baking Dish",
@@ -602,6 +603,9 @@
     "item.tfg.whisk": "Whisk",
     "item.tfg.spatula": "Spatula",
     "item.tfg.ladle": "Ladle",
+
+    "item.tfg.food.raw_alkali_noodles": "Raw Alkali Noodles",
+    "item.tfg.food.curry_roux": "Curry Roux",
 
     "item.tfg.food.clear_soup": "Clear Soup",
     "item.tfg.food.cream_soup": "Cream Soup",

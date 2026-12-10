@@ -39,7 +39,7 @@ function registerTFGSoupFoodRecipes(event) {
 
 		let ispOutput = TFC.isp.of(`3x tfg:food/${soup.type}`).simpleModifier('tfg:add_bowl').meal(
 			(food) => {
-				food.hunger(4).water(1).saturation(soup.multi).decayModifier(Math.round((3.5 / soup.multi) * 10) / 10).warming(8 * soup.multi)
+				food.hunger(4).water(20).saturation(soup.multi).decayModifier(Math.round((3.5 / soup.multi) * 10) / 10).warming(8 * soup.multi)
 				if (soup.type === 'light_soup' || soup.type === 'rich_soup') {
 					food.vegetables(0.2).protein(0.2).hearty(2)
 				}
@@ -77,7 +77,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const bisqueMulti = 1.6;
 	let bisqueISPOutput = TFC.isp.of('3x tfg:food/bisque').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(bisqueMulti).decayModifier(Math.round((3.5 / bisqueMulti) * 10) / 10).warming(8 * bisqueMulti)
+			food.hunger(4).water(20).saturation(bisqueMulti).decayModifier(Math.round((3.5 / bisqueMulti) * 10) / 10).warming(8 * bisqueMulti)
 				.vegetables(0.25).protein(0.25).dairy(0.25).fulfilling(3)
 		},
 		[(base) => {
@@ -114,7 +114,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const fishStewMulti = 1.6;
 	let fishStewISPOutput = TFC.isp.of('3x tfg:food/fishermans_stew').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(fishStewMulti).decayModifier(Math.round((3.5 / fishStewMulti) * 10) / 10).warming(8 * fishStewMulti)
+			food.hunger(4).water(20).saturation(fishStewMulti).decayModifier(Math.round((3.5 / fishStewMulti) * 10) / 10).warming(8 * fishStewMulti)
 				.vegetables(0.25).protein(0.25).dairy(0.5).quenching(6)
 		},
 		[(base) => {
@@ -153,7 +153,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const borschtMulti = 1.5;
 	let borschtISPOutput = TFC.isp.of('3x tfg:food/borscht').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(borschtMulti).decayModifier(Math.round((3.5 / borschtMulti) * 10) / 10).warming(8 * borschtMulti)
+			food.hunger(4).water(20).saturation(borschtMulti).decayModifier(Math.round((3.5 / borschtMulti) * 10) / 10).warming(8 * borschtMulti)
 				.vegetables(0.25).protein(0.25).bolstering(3)
 		},
 		[(base) => {
@@ -188,7 +188,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const coldBorschtMulti = 1.6;
 	let coldBorschtISPOutput = TFC.isp.of('3x tfg:food/cold_borscht').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(coldBorschtMulti).decayModifier(Math.round((3.5 / coldBorschtMulti) * 10) / 10).cooling(8 * coldBorschtMulti)
+			food.hunger(4).water(20).saturation(coldBorschtMulti).decayModifier(Math.round((3.5 / coldBorschtMulti) * 10) / 10).cooling(8 * coldBorschtMulti)
 				.vegetables(0.25).protein(0.25).bolstering(3)
 		},
 		[(base) => {
@@ -223,7 +223,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const chowderMulti = 1.5;
 	let chowderISPOutput = TFC.isp.of('3x tfg:food/chowder').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(chowderMulti).decayModifier(Math.round((3.5 / chowderMulti) * 10) / 10).warming(8 * chowderMulti)
+			food.hunger(4).water(20).saturation(chowderMulti).decayModifier(Math.round((3.5 / chowderMulti) * 10) / 10).warming(8 * chowderMulti)
 				.dairy(0.5).hearty(3)
 		},
 		[(base) => {
@@ -258,7 +258,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const frenchOnionSoupMulti = 1.5;
 	let frenchOnionSoupISPOutput = TFC.isp.of('3x tfg:food/french_onion_soup').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(frenchOnionSoupMulti).decayModifier(Math.round((3.5 / frenchOnionSoupMulti) * 10) / 10).warming(8 * frenchOnionSoupMulti)
+			food.hunger(4).water(20).saturation(frenchOnionSoupMulti).decayModifier(Math.round((3.5 / frenchOnionSoupMulti) * 10) / 10).warming(8 * frenchOnionSoupMulti)
 				.vegetables(0.25).protein(0.25).fulfilling(4)
 		},
 		[(base) => {
@@ -293,7 +293,7 @@ function registerTFGSoupFoodRecipes(event) {
 	const moquecaMulti = 1.5;
 	let moquecaISPOutput = TFC.isp.of('3x tfg:food/moqueca').simpleModifier('tfg:add_bowl').meal(
 		(food) => {
-			food.hunger(4).water(1).saturation(moquecaMulti).decayModifier(Math.round((3.5 / moquecaMulti) * 10) / 10).warming(8 * moquecaMulti)
+			food.hunger(4).water(20).saturation(moquecaMulti).decayModifier(Math.round((3.5 / moquecaMulti) * 10) / 10).warming(8 * moquecaMulti)
 				.dairy(1.0).hearty(3).quenching(6)
 		},
 		[(base) => {
@@ -338,9 +338,91 @@ function registerTFGSoupFoodRecipes(event) {
 			(food) => food.hunger(4).water(5).saturation(1).decayModifier(1.4).grain(0.8).dairy(1.5),
 			[(portion) => portion.nutrientModifier(0.7).saturationModifier(0.7)]
 	));
+	
+	//#endregion
+	//#region Curry
+
+    // Curry Roux
+	global.TFGPotRecipes(event, 'curry_roux')
+		.itemInputs('beneath:ghost_pepper', 'tfg:spice/cardamom_pods', 'tfg:spice/cumin_seeds', 'gtceu:small_salt_dust', 'firmalife:food/butter', '#tfc:foods/flour')
+		.fluidInputs('#tfg:clean_water 500')
+		.itemOutputs(TFC.isp.of('3x tfg:food/curry_roux').resetFood())
+		.catalyst(['tfc:ceramic/ingot_mold', 'tfc:ceramic/fire_ingot_mold', 'gtceu:ingot_casting_mold'])
+		.catalystChance(0)
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'curry_roux', 500, 8, {
+		notConsumable: ['tfc:ceramic/ingot_mold', 'tfc:ceramic/fire_ingot_mold', 'gtceu:ingot_casting_mold'],
+		itemInputs: [
+			'beneath:ghost_pepper', 'tfg:spice/cardamom_pods', 'tfg:spice/cumin_seeds', 'gtceu:small_salt_dust', 'firmalife:food/butter', '#tfc:foods/flour'
+		],
+		fluidInputs: ['#tfg:clean_water 500'],
+		itemOutputs: ['3x tfg:food/curry_roux'],
+		itemOutputProvider: TFC.isp.of('3x tfg:food/curry_roux').resetFood()
+	});
+
+	// Rice Curry
+	const curryBases = ['water', 'stock', 'coconut'];
+	const riceCurryMulti = 1.2;
+	curryBases.forEach(base => {
+		// Base Fluid
+		let curryFluid = '#tfg:clean_water 250'
+		if (base === 'stock') {
+			curryFluid = '#tfg:stocks 250'
+		}
+		if (base === 'coconut') {
+			curryFluid = 'firmalife:coconut_milk 250'
+		}
+
+		// ISP
+		let riceCurryISPOutput = TFC.isp.of('3x tfg:food/rice_curry').simpleModifier('tfg:add_bowl').meal(
+			(food) => {
+				food.hunger(4).water(10).saturation(riceCurryMulti).decayModifier(Math.round((3.5 / riceCurryMulti) * 10) / 10).warming(8 * riceCurryMulti)
+				if (base === 'stock') {
+					food.vegetables(0.2).protein(0.2)
+				}
+				if (base === 'coconut') {
+					food.dairy(0.2)
+				}
+			},
+			[(roux) => {
+				roux.ingredient('tfg:food/curry_roux')
+				.nutrientModifier(0.75 * riceCurryMulti)
+				.saturationModifier(0.75 * riceCurryMulti)
+				.waterModifier(0.75)
+			},(base) => {
+				base
+				.nutrientModifier(0.4 * riceCurryMulti)
+				.saturationModifier(0.4 * riceCurryMulti)
+				.waterModifier(0.4)
+			}]
+		);
+
+		// Recipes
+		global.TFGPotRecipes(event, `rice_curry/${base}`)
+			.itemInputs('3x #tfg:foods/usable_in_curry', 'tfg:food/curry_roux', 'tfc:food/cooked_rice')
+			.fluidInputs(curryFluid)
+			.itemOutputs(riceCurryISPOutput)
+			.catalyst('3x #tfc:bowls')
+			.tool('tfg:spoon')
+			.duration(400)
+			.temperature(300);
+
+		global.processorRecipe(event, `rice_curry/${base}`, 400, 8, {
+			circuit: 21,
+			itemInputs: [
+				'3x #tfc:bowls',
+				'3x #tfg:foods/usable_in_curry', 'tfg:food/curry_roux', 'tfc:food/cooked_rice'
+			],
+			fluidInputs: [curryFluid],
+			itemOutputs: ['3x tfg:food/rice_curry'],
+			itemOutputProvider: riceCurryISPOutput
+		});
+	})
 
 	//#endregion
-    //#region Stocks
+    //#region Stocks/Broths
 
     // Rich Stock
     global.generateMealFoodRecipes(event, [
@@ -372,6 +454,25 @@ function registerTFGSoupFoodRecipes(event) {
 			'gtceu:small_salt_dust',
 			'tfg:spice/cilantro_leaves'
 		], null, '#tfg:clean_water 1000', 'tfg:seafood_stock 1000',
+		null, true, true, null, null, 800
+	);
+
+	// Ramen Broth
+    global.generateMealFoodRecipes(event, [
+			'2x #forge:mushrooms',
+			'tfc:food/onion',
+			'2x #forge:bones'
+		], null, ['#tfg:stocks 1000', '#tfg:clean_water 1000'], 'tfg:ramen_broth 2000',
+		null, true, true, null, null, 800
+	);
+
+	// Pho Broth
+    global.generateMealFoodRecipes(event, [
+			'2x #tfg:foods/spices',
+			'tfc:food/onion',
+			'#tfc:sweetener',
+			'2x #forge:bones'
+		], null, ['#tfg:stocks 1000', '#tfg:clean_water 1000'], 'tfg:pho_broth 2000',
 		null, true, true, null, null, 800
 	);
 

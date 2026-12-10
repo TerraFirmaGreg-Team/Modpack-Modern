@@ -196,6 +196,11 @@ global.TFGPotRecipes = function(event, id) {
 			b.duration(v);
 			return this;
 		},
+		catalystChance: function(v) {
+			a.catalystChance(v);
+			b.catalystChance(v);
+			return this;
+		},
 		temperature: function(v) {
 			a.temperature(v);
 			b.temperature(v);
@@ -265,6 +270,11 @@ global.TFGMixingBowlRecipes = function(event, id, circuit) {
 		duration: function(v) {
 			spoonRecipe.duration(v);
 			mixerRecipe.duration(v);
+			return this;
+		},
+		catalystChance: function(v) {
+			a.catalystChance(v);
+			b.catalystChance(v);
 			return this;
 		},
 		temperature: function(v) {

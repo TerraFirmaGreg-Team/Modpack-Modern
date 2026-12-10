@@ -322,59 +322,78 @@ const registerTFGFluidTags = (event) => {
 	registerTFGAquaponicsFluidTags(event)
 	registerTFGPrimitiveFluidTags(event)
 
-	event.add('tfg:clean_water', 'minecraft:water')
-	event.add('tfg:clean_water', 'tfc:river_water')
-	event.add('tfg:clean_water', 'tfc:spring_water')
+	const drinkables = [
+		'tfg:semiheavy_ammoniacal_water',
+		'tfg:muddy_water',
+		'tfg:semiheavy_water',
+		'tfg:proto_growth_medium',
+		'tfg:brown_gravy',
+		'tfg:rich_stock',
+		'tfg:light_stock',
+		'tfg:seafood_stock',
+		'tfg:pho_broth',
+		'tfg:ramen_broth',
+		'gtceu:ethanol',
+		'gtceu:methanol',
+		'gtceu:concrete',
+		'rnr:concrete'
+	];
 
-	event.add('tfg:water_boiler', 'minecraft:water')
-	event.add('tfg:water_boiler_t2', 'gtceu:distilled_water')
+	event.add('tfc:drinkables', drinkables);
+	event.add('tfc:any_drinkables', drinkables);
 
-	event.add('tfc:any_water', 'tfg:semiheavy_ammoniacal_water')
-	event.add('tfc:hydrating', 'tfg:semiheavy_ammoniacal_water')
-	event.add('tfc:drinkables', 'tfg:semiheavy_ammoniacal_water')
-	event.add('tfc:any_drinkables', 'tfg:semiheavy_ammoniacal_water')
-	event.add('tfc:ingredients', 'tfg:semiheavy_ammoniacal_water')
-	event.add('minecraft:water', 'tfg:semiheavy_ammoniacal_water')
-	
-	event.add('tfc:any_water', 'tfg:muddy_water')
-	event.add('tfc:hydrating', 'tfg:muddy_water')
-	event.add('tfc:drinkables', 'tfg:muddy_water')
-	event.add('tfc:any_drinkables', 'tfg:muddy_water')
-	event.add('minecraft:water', 'tfg:muddy_water')
+	event.add('tfg:clean_water', [
+		'minecraft:water',
+		'tfc:river_water',
+		'tfc:spring_water'
+	]);
 
-	event.add('tfc:any_water', 'tfg:semiheavy_water')
-	event.add('tfc:hydrating', 'tfg:semiheavy_water')
-	event.add('tfc:drinkables', 'tfg:semiheavy_water')
-	event.add('tfc:any_drinkables', 'tfg:semiheavy_water')
-	event.add('tfc:ingredients', 'tfg:semiheavy_water')
-	event.add('minecraft:water', 'tfg:semiheavy_water')
+	event.add('tfg:water_boiler', 'minecraft:water');
+	event.add('tfg:water_boiler_t2', 'gtceu:distilled_water');
 
-	event.add('tfc:drinkables', 'tfg:proto_growth_medium')
-	event.add('tfc:any_drinkables', 'tfg:proto_growth_medium')
+	event.add('tfc:any_water', [
+		'tfg:semiheavy_ammoniacal_water',
+		'tfg:muddy_water',
+		'tfg:semiheavy_water'
+	]);
 
-	event.add('tfc:drinkables', 'tfg:brown_gravy')
-	event.add('tfc:any_drinkables', 'tfg:brown_gravy')
+	event.add('tfc:hydrating', [
+		'tfg:semiheavy_ammoniacal_water',
+		'tfg:muddy_water',
+		'tfg:semiheavy_water'
+	]);
 
-	event.add('minecraft:water', 'tfg:rich_stock')
-	event.add('tfc:drinkables', 'tfg:rich_stock')
-	event.add('tfc:any_drinkables', 'tfg:rich_stock')
+	event.add('tfc:ingredients', [
+		'tfg:semiheavy_ammoniacal_water',
+		'tfg:semiheavy_water'
+	]);
 
-	event.add('minecraft:water', 'tfg:light_stock')
-	event.add('tfc:drinkables', 'tfg:light_stock')
-	event.add('tfc:any_drinkables', 'tfg:light_stock')
+	event.add('minecraft:water', [
+		'tfg:semiheavy_ammoniacal_water',
+		'tfg:muddy_water',
+		'tfg:semiheavy_water',
+		'tfg:rich_stock',
+		'tfg:light_stock',
+		'tfg:seafood_stock',
+		'tfg:pho_broth',
+		'tfg:ramen_broth'
+	]);
 
-	event.add('minecraft:water', 'tfg:seafood_stock')
-	event.add('tfc:drinkables', 'tfg:seafood_stock')
-	event.add('tfc:any_drinkables', 'tfg:seafood_stock')
+	event.add('tfg:stocks', [
+		'tfg:rich_stock',
+		'tfg:light_stock',
+		'tfg:seafood_stock'
+	]);
 
-	event.add('tfc:drinkables', 'gtceu:ethanol')
-	event.add('tfc:any_drinkables', 'gtceu:ethanol')
-	event.add('tfc:drinkables', 'gtceu:methanol')
-	event.add('tfc:any_drinkables', 'gtceu:methanol')
-	event.add('tfc:drinkables', 'gtceu:concrete')
-	event.add('tfc:any_drinkables', 'gtceu:concrete')
-	event.add('tfc:drinkables', 'rnr:concrete')
-	event.add('tfc:any_drinkables', 'gtceu:concrete')
+	event.add('tfg:broths', [
+		'tfg:pho_broth',
+		'tfg:ramen_broth'
+	]);
+
+	event.add('tfg:any_stocks', [
+		'#tfg:stocks',
+		'#tfg:broths'
+	]);
 
 	global.ALCOHOLS.forEach(alcohol => {
 
