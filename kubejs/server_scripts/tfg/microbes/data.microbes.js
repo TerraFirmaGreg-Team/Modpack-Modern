@@ -61,10 +61,10 @@ const TFG_MICROBE_MEDIUM_OVERRIDES = {
 
 const TFG_MICROBE_ENVIRONMENTS = {
 	temperature: {
-		cold:    { tolerated: ['psychrophile'],                    apply: r => r.addCondition(TFGConditions.climateAvgTemperatureLessThan(-5)) },
-		ambient: { tolerated: ['mesophile'],                       apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(-5, 30)) },
-		warm:    { tolerated: ['mesophile', 'thermophile'],        apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(30, 60)) },
-		hot:     { tolerated: ['thermophile', 'hyperthermophile'], apply: r => r.addCondition(TFGConditions.climateAvgTemperatureRange(60, 110)) },
+		cold:    { tolerated: ['psychrophile'],                    apply: r => r.addCondition(TFGConditions.temperatureLessThan(-5)) },
+		ambient: { tolerated: ['psychrophile', 'mesophile'],       apply: r => r.addCondition(TFGConditions.temperatureRange(-5, 30)) },
+		warm:    { tolerated: ['mesophile', 'thermophile'],        apply: r => r.addCondition(TFGConditions.temperatureRange(30, 80)) },
+		hot:     { tolerated: ['thermophile', 'hyperthermophile'], apply: r => r.addCondition(TFGConditions.temperatureRange(80, 120)) },
 	},
 	ph: {
 		acidic:   { tolerated: ['acidophile'],  apply: r => r.inputFluids(Fluid.of('gtceu:sulfuric_acid', 5000)) },
@@ -72,11 +72,10 @@ const TFG_MICROBE_ENVIRONMENTS = {
 		alkaline: { tolerated: ['alkaliphile'], apply: r => r.itemInputs('gtceu:sodium_hydroxide_dust') },
 	},
 	oxygen: {
-		aerobic:      { tolerated: ['obligate_aerobe', 'facultative'], apply: r => r.addCondition(TFGConditions.oxygenated(true)) },
+		aerobic:      { tolerated: ['obligate_aerobe', 'facultative'],   apply: r => r.addCondition(TFGConditions.atmosphere('#tfg:breathable_air')) },
 		facultative:  { tolerated: ['facultative'] },
-		// Cleanroom atmospheres for later
-		microaerobic: { tolerated: ['microaerophile', 'facultative'] },
-		anaerobic:    { tolerated: ['obligate_anaerobe', 'facultative'] },
+		microaerobic: { tolerated: ['microaerophile', 'facultative'],    apply: r => r.addCondition(TFGConditions.atmosphere('#tfg:microaerobic_air')) },
+		anaerobic:    { tolerated: ['obligate_anaerobe', 'facultative'], apply: r => r.addCondition(TFGConditions.atmosphere('#tfg:anoxic_air')) },
 	},
 }
 

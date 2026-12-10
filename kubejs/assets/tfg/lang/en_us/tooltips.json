@@ -231,7 +231,7 @@
     "tfg.tooltip.fake_nutrition_info": "§7Nutrition:",
     "tfg.tooltip.cheese_slice_microplastics": "§b- Microplastics: 1.9",
 
-    "tfg.tooltip.recipe_condition.atmosphere": "§bAtmosphere: §r%s",
+    "tfg.tooltip.recipe_condition.atmosphere": "§zAtmosphere: §r%s",
     "tfg.tooltip.recipe_condition.atmosphere.breathable_air": "§bIn oxygenated environment",
     "tfg.tooltip.recipe_condition.atmosphere.inert_air": "§aIn inert environment",
     "tfg.tooltip.recipe_condition.atmosphere.vacuum": "§7In vacuum",
@@ -243,6 +243,7 @@
     "tfg.tooltip.recipe_condition.light_level": "Light level >= %s",
     "tfg.tooltip.recipe_condition.pressure": "Pressure kPa",
     "tfg.tooltip.recipe_condition.temperature": "Temperature °C",
+    "tfg.tooltip.recipe_condition.range": "%s to %s",
 
     "tfg.tooltip.recipe_condition.animal_present.any": "Requires any TFC animal ready to produce",
     "tfg.tooltip.recipe_condition.animal_present.dairy": "Requires a dairy animal ready to be milked",

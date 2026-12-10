@@ -17,7 +17,7 @@ function registerTFGMicrobeRecipes(event) {
 		id: 'regeneration',
 		filter: m => true,
 		medium: true,
-		category: TFGRecipeCategories.MICROBIAL_BIOREACTOR,
+		category: TFGRecipeCategories.MICROBE_REGENERATION,
 		build: (m, id) => {
 				const form = TFG_MICROBE_GROWTH_FORMS[m.growthForm]
 				const size = TFG_MICROBE_CELL_SIZES[m.cellSize]

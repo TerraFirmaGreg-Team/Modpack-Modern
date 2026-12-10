@@ -34,13 +34,13 @@
     "tfg.microbe.trait.pili": "Pili",
     "tfg.microbe.trait.none": "Non-motile",
 
-    "tfg.microbe.resistance.streptomycin": "Resistant to streptomycin",
-    "tfg.microbe.resistance.penicillin": "Resistant to penicillin",
-    "tfg.microbe.resistance.tetracycline": "Resistant to tetracycline",
-    "tfg.microbe.resistance.copper": "Resistant to copper",
-    "tfg.microbe.resistance.arsenic": "Resistant to arsenic",
-    "tfg.microbe.resistance.mercury": "Resistant to mercury",
-    "tfg.microbe.resistance.silver": "Resistant to silver",
+    "tfg.microbe.resistance.streptomycin": "Streptomycin",
+    "tfg.microbe.resistance.penicillin": "Penicillin",
+    "tfg.microbe.resistance.tetracycline": "Tetracycline",
+    "tfg.microbe.resistance.copper": "Copper",
+    "tfg.microbe.resistance.arsenic": "Arsenic",
+    "tfg.microbe.resistance.mercury": "Mercury",
+    "tfg.microbe.resistance.silver": "Silver",
 
     "tfg.microbe.modified_strain": "Modified strain",
 
@@ -57,9 +57,9 @@
 	"material.tfg.streptomyces": "Streptomyces",
 
     "tfg.microbe.label.species": "Species: %s",
-    "tfg.microbe.label.temperature": "Temp: %s",
+    "tfg.microbe.label.temperature": "°C: %s",
     "tfg.microbe.label.ph": "pH: %s",
-    "tfg.microbe.label.oxygen": "Oxygen: %s",
+    "tfg.microbe.label.oxygen": "O₂: %s",
     "tfg.microbe.label.cell_size": "Cell Size: %s",
     "tfg.microbe.label.growth_form": "Growth Form: %s",
     "tfg.microbe.label.motility": "Motility: %s",
