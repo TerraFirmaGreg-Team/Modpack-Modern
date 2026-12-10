@@ -79,6 +79,22 @@
 	"tfc.recipe.barrel.tfg.barrel.dyeing.charger_armor_orange": "Dyeing",
 	"tfc.recipe.barrel.tfg.barrel.dyeing.charger_armor_red": "Dyeing",
 	"tfc.recipe.barrel.tfg.barrel.dyeing.charger_armor_brown": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.black_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.gray_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.light_gray_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.white_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.pink_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.magenta_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.purple_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.blue_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.light_blue_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.cyan_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.green_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.lime_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.yellow_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.orange_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.red_toolbox": "Dyeing",
+	"tfc.recipe.barrel.minecraft.barrel.create.brown_toolbox": "Dyeing",
 	"tfc.recipe.barrel.tfg.corrode_weathered_treated_wood_greenhouse_wall": "Weathering",
 	"tfc.recipe.barrel.tfg.corrode_weathered_treated_wood_greenhouse_panel_wall": "Weathering",
 	"tfc.recipe.barrel.tfg.corrode_weathered_treated_wood_greenhouse_panel_roof": "Weathering",
@@ -266,5 +282,5 @@
 	"tfg.grapplemod.upgrades.angle": "Increases the §lHorizontal Angle§r for throwing your §lDouble Hooks§r by 5°, up to 90°.\nOnly accessible with a §lDouble Hook§r installed.",
 	"tfg.grapplemod.downgrades.angle": "Decreases the §lHorizontal Angle§r for throwing your §lDouble Hooks§r by 5°, down to 5°°.\nOnly accessible with a §lDouble Hook§r installed.",
 
-    "tfg.recipe.gas_burner_fuel": "Gas Burner Fuel"
+	"tfg.recipe.gas_burner_fuel": "Gas Burner Fuel"
 }
