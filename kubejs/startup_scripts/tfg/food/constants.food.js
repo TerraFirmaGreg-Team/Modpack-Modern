@@ -700,6 +700,118 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		mealType: 'dynamic_bowl',
 		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
 	},
+	{
+		id: 'tfg:food/fishermans_stew',
+		texture: 'tfg:item/food/fishermans_stew',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/bisque',
+		texture: 'tfg:item/food/bisque',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/borscht',
+		texture: 'tfg:item/food/borscht',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/cold_borscht',
+		texture: 'tfg:item/food/cold_borscht',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/chowder',
+		texture: 'tfg:item/food/chowder',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/french_onion_soup',
+		texture: 'tfg:item/food/french_onion_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/moqueca',
+		texture: 'tfg:item/food/moqueca',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	// Noodle Dishes
+	{
+		id: 'tfg:food/pho',
+		texture: 'tfg:item/food/pho',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/ramen',
+		texture: 'tfg:item/food/ramen',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:dynamic_bowl_items']
+	},
+	// Rice Dishes
+	{
+		id: 'tfg:food/rice_curry',
+		texture: 'tfg:item/food/rice_curry',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:dynamic_bowl_items']
+	},
 	// #endregion
 ]);
 
