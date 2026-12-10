@@ -143,8 +143,11 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		id: 'tfg:lentil_product',
 		texture: 'tfg:item/lentil_product',
 		nutrition: {
-			decay: 1
-		}
+			vegetables: 2,
+			saturation: 1.5,
+			decay: 0.8
+		},
+		inedible: true
 	},{
 		id: 'tfg:food/cooked_lentil',
 		texture: 'tfg:item/food/cooked_lentil',
@@ -195,8 +198,11 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		id: 'tfg:cassava_product',
 		texture: 'tfg:item/cassava_product',
 		nutrition: {
-			decay: 0.8
-		}
+			decay: 0.8,
+			vegetables: 2,
+			saturation: 2
+		},
+		inedible: true
 	},{
 		id: 'tfg:food/cooked_cassava',
 		texture: 'tfg:item/food/cooked_cassava',
@@ -212,8 +218,12 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		id: 'tfg:beans_product',
 		texture: 'tfg:item/beans_product',
 		nutrition: {
-			decay: 0.8
-		}
+			decay: 0.8,
+			vegetables: 0.5,
+			saturation: 1,
+			protein: 1
+		},
+		inedible: true
 	},{
 		id: 'tfg:food/cooked_beans',
 		texture: 'tfg:item/food/cooked_beans',
@@ -389,6 +399,27 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 			saturation: 1
 		},
 		inedible: true
+	},
+	// Jar of Eggs
+	{
+		id: 'tfg:food/jar_of_eggs',
+		texture: 'tfg:item/food/jar_of_eggs',
+		nutrition: {
+			decay: 1.5,
+			water: 30,
+			protein: 4.5,
+			dairy: 0.9,
+			saturation: 4
+		},
+		drinkable: true,
+		size: {
+			volume: 'small',
+			weight: 'medium'
+		},
+		returnItem: 'tfc:empty_jar',
+		effect: [
+			{id: 'minecraft:nausea', duration: 200, strength: 0, probability: 0.5}
+		]
 	},
 	// #endregion
 	// #region Meals
@@ -795,6 +826,50 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 	{
 		id: 'tfg:food/moqueca',
 		texture: 'tfg:item/food/moqueca',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/egg_drop_soup',
+		texture: 'tfg:item/food/egg_drop_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/egg_noodle_soup',
+		texture: 'tfg:item/food/egg_noodle_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/miso_soup',
+		texture: 'tfg:item/food/miso_soup',
+		drinkable: true,
+		size: {
+			volume: 'very_small',
+			weight: 'medium'
+		},
+		mealType: 'dynamic_bowl',
+		tags: ['tfc:soups', 'tfc:dynamic_bowl_items']
+	},
+	{
+		id: 'tfg:food/chili',
+		texture: 'tfg:item/food/chili',
 		drinkable: true,
 		size: {
 			volume: 'very_small',
@@ -1235,9 +1310,6 @@ global.TFG_FOOD_COOKING = /** @type {FoodCooking[]} */ ([
 	{ input: 'wan_ancient_beasts:raw_ancient_meat', output: 'wan_ancient_beasts:cooked_ancient_meat' },
 	{ input: 'tfg:food/raw_stickastackatick', output: 'tfg:food/cooked_stickastackatick' },
 	{ input: 'tfg:food/raw_burger_patty', output: 'tfg:food/cooked_burger_patty' },
-	{ input: 'tfg:lentil_product', output: 'tfg:food/cooked_lentil' },
-	{ input: 'tfg:cassava_product', output: 'tfg:food/cooked_cassava' },
-	{ input: 'tfg:beans_product', output: 'tfg:food/cooked_beans' },
 	{ input: 'arthropocolypse:ice_crawler_meat', output: 'arthropocolypse:cooked_ice_crawler_meat' },
 	{ input: 'opposing_force:terror_leg', output: 'opposing_force:fried_terror_leg' }
 ]);

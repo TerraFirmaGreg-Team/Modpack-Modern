@@ -174,7 +174,7 @@ function registerTFGSoupFoodRecipes(event) {
 		.temperature(300);
 
 	global.processorRecipe(event, 'borscht', 500, 8, {
-		circuit: 21,
+		circuit: 22,
 		itemInputs: [
 			'3x #tfc:bowls',
 			'2x #tfc:foods/usable_in_soup', '2x tfc:food/beet', 'tfg:spice/bay_leaf'
@@ -209,7 +209,7 @@ function registerTFGSoupFoodRecipes(event) {
 		.temperature(300);
 
 	global.processorRecipe(event, 'cold_borscht', 500, 8, {
-		circuit: 21,
+		circuit: 22,
 		itemInputs: [
 			'3x #tfc:bowls',
 			'2x #tfc:foods/usable_in_soup', '2x tfc:food/beet', 'tfg:spice/bay_leaf'
@@ -322,6 +322,146 @@ function registerTFGSoupFoodRecipes(event) {
 		fluidInputs: ['tfg:palm_oil 50', 'firmalife:coconut_milk 250'],
 		itemOutputs: ['3x tfg:food/moqueca'],
 		itemOutputProvider: moquecaISPOutput
+	});
+
+	// Miso Soup
+	const misoSoupMulti = 1.4;
+	let misoSoupISPOutput = TFC.isp.of('3x tfg:food/miso_soup').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(misoSoupMulti).decayModifier(Math.round((2.0 / misoSoupMulti) * 10) / 10).warming(8 * misoSoupMulti)
+				.vegetables(0.75).protein(1.25)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * misoSoupMulti)
+			.saturationModifier(0.85 * misoSoupMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'miso_soup')
+		.itemInputs('3x #tfg:foods/usable_in_miso_soup', '2x firmalife:food/soybean_paste')
+		.fluidInputs('tfg:seafood_stock 250')
+		.itemOutputs(misoSoupISPOutput)
+		.catalyst('3x #tfc:bowls')
+		.tool('firmalife:spoon')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'miso_soup', 500, 8, {
+		circuit: 22,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'4x #tfg:foods/usable_in_miso_soup', 'firmalife:food/soybean_paste'
+		],
+		fluidInputs: ['tfg:seafood_stock 250'],
+		itemOutputs: ['3x tfg:food/miso_soup'],
+		itemOutputProvider: misoSoupISPOutput
+	});
+
+	// Egg Drop Soup
+	const eggDropSoupMulti = 1.4;
+	let eggDropSoupISPOutput = TFC.isp.of('3x tfg:food/egg_drop_soup').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(eggDropSoupMulti).decayModifier(Math.round((2.0 / eggDropSoupMulti) * 10) / 10).warming(8 * eggDropSoupMulti)
+				.vegetables(0.25).protein(0.25)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * eggDropSoupMulti)
+			.saturationModifier(0.85 * eggDropSoupMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'egg_drop_soup')
+		.itemInputs('3x #tfg:foods/usable_in_miso_soup', '1x tfg:food/jar_of_eggs')
+		.fluidInputs('tfg:light_stock 250')
+		.itemOutputs(eggDropSoupISPOutput, 'tfc:empty_jar')
+		.catalyst('3x #tfc:bowls')
+		.tool('firmalife:spoon')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'egg_drop_soup', 500, 8, {
+		circuit: 22,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'3x #tfg:foods/usable_in_miso_soup', '1x tfg:food/jar_of_eggs'
+		],
+		fluidInputs: ['tfg:light_stock 250'],
+		itemOutputs: ['3x tfg:food/egg_drop_soup', 'tfc:empty_jar'],
+		itemOutputProvider: eggDropSoupISPOutput
+	});
+
+	// Egg Noodle Soup
+	const eggNoodleSoupMulti = 1.5;
+	let eggNoodleSoupISPOutput = TFC.isp.of('3x tfg:food/egg_noodle_soup').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(eggNoodleSoupMulti).decayModifier(Math.round((3.5 / eggNoodleSoupMulti) * 10) / 10).warming(8 * eggNoodleSoupMulti)
+				.vegetables(0.25).protein(0.25).hearty(3)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * eggNoodleSoupMulti)
+			.saturationModifier(0.85 * eggNoodleSoupMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'egg_noodle_soup')
+		.itemInputs('4x #tfg:foods/usable_in_egg_noodle_soup', 'firmalife:food/raw_egg_noodles', 'tfg:spice/bay_leaf')
+		.fluidInputs('tfg:light_stock 250')
+		.itemOutputs(eggNoodleSoupISPOutput)
+		.catalyst('3x #tfc:bowls')
+		.tool('firmalife:spoon')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'egg_noodle_soup', 500, 8, {
+		circuit: 22,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'4x #tfg:foods/usable_in_egg_noodle_soup', 'firmalife:food/raw_egg_noodles', 'tfg:spice/bay_leaf'
+		],
+		fluidInputs: ['tfg:light_stock 250'],
+		itemOutputs: ['3x tfg:food/egg_noodle_soup'],
+		itemOutputProvider: eggNoodleSoupISPOutput
+	});
+
+	// Chili
+	const chiliMulti = 1.5;
+	let chiliISPOutput = TFC.isp.of('3x tfg:food/chili').simpleModifier('tfg:add_bowl').meal(
+		(food) => {
+			food.hunger(4).water(20).saturation(chiliMulti).decayModifier(Math.round((3.5 / chiliMulti) * 10) / 10).warming(8 * chiliMulti)
+				.vegetables(0.25).protein(0.25).bolstering(4)
+		},
+		[(base) => {
+			base
+			.nutrientModifier(0.85 * chiliMulti)
+			.saturationModifier(0.85 * chiliMulti)
+			.waterModifier(0.85)
+		}]
+	);
+
+	global.TFGPotRecipes(event, 'chili')
+		.itemInputs('3x #tfg:foods/usable_in_savory_pie', 'tfg:food/cooked_beans', 'firmalife:food/tomato_sauce', '2x #tfg:spices')
+		.fluidInputs('tfg:rich_stock 250')
+		.itemOutputs(chiliISPOutput)
+		.catalyst('3x #tfc:bowls')
+		.tool('firmalife:spoon')
+		.duration(500)
+		.temperature(300);
+
+	global.processorRecipe(event, 'chili', 500, 8, {
+		circuit: 22,
+		itemInputs: [
+			'3x #tfc:bowls',
+			'3x #tfg:foods/usable_in_savory_pie', 'tfg:food/cooked_beans', 'firmalife:food/tomato_sauce', '2x #tfg:spices'
+		],
+		fluidInputs: ['tfg:rich_stock 250'],
+		itemOutputs: ['3x tfg:food/chili'],
+		itemOutputProvider: chiliISPOutput
 	});
 
 	//#endregion

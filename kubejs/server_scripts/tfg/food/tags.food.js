@@ -372,6 +372,27 @@ function registerTFGFoodItemTags(event) {
 		event.add('tfg:foods/usable_in_curry', item);
 	});
 
+	/** @type {{String[]}} List of items that can go in miso soup */
+	const usable_in_miso_soup = [
+		'#forge:mushrooms',
+		'firmalife:food/tofu',
+		'tfc:food/dried_kelp',
+		'tfc:food/dried_seaweed',
+		'tfc:food/onion',
+	];
+	usable_in_miso_soup.forEach(item => {
+		event.add('tfg:foods/usable_in_miso_soup', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in egg noodle soup */
+	const usable_in_egg_noodle_soup = [
+		'#tfg:foods/makes_light_stock',
+		'#tfc:foods/vegetables'
+	];
+	usable_in_egg_noodle_soup.forEach(item => {
+		event.add('tfg:foods/usable_in_egg_noodle_soup', item);
+	});
+
 	event.add('tfg:foil_packs', 'tfg:foil_pack');
 	event.add('tfg:foil_packs', 'tfg:clean_foil_pack')
 
