@@ -66,7 +66,10 @@
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.step_4.text": "必要な加工操作が分かったので、次は「目標進行度」と「必要工程値」から算出した値に進行度を合わせます。目標進行度が83のツルハシの頭の場合、進行度を89にする必要があります。そのため、（縮める × 5）→ 曲げる → 穴をあける、の順に加工します。$(br2)進行度が目的の値に達したら、あとは必要な加工操作を順番に行うだけです。ツルハシの頭の場合は、引き延ばす → 曲げる → 穴をあける、となります。これで、完璧に鍛造されたアイテムの完成です！",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.51.text": "未加工のインゴット → 目的の進行度に到達 → アイテムに必要な加工操作を実行。",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.examples.title": "その他の例",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.examples.text": "板や棒など、ほかのアイテムでもこの工程を確認してみましょう。繰り返しになりますが、目標進行度はワールドのシード値によって異なるため、あなたのワールドでは異なる値になります。$(br)板の目標進行度：$(bold)111$()$(br)必要な加工操作：叩く × 3、順不同。$(br)「必要工程値」：-3 × 3 = -9$(br)算出した値：111 + 9 = 120。$(br)目的の進行度に到達する操作：（縮める × 5）→（押し広げる × 2）→（穴をあける × 2）$(br)アイテムの完成：120 -（軽く叩く × 3）== $(bold)111$()。両方の条件を満たしました。",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.53.text": "棒の目標進行度：$(bold)78$()$(br)必要な加工操作：引き延ばす → 引き延ばす → 曲げる$(br)「必要工程値」：(-15 × 2) + 7 = -23$(br)算出した値：78 + 23 = 101。$(br)目的の進行度に到達する操作：（縮める × 5）→（曲げる × 3）$(br)アイテムの完成：101 - 15 - 15 + 7 = 78。",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.other_tidbits.title": "補足",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.other_tidbits.text": "必要工程の中に空欄がある場合、その枠はなんでもありです。どの工程であっても条件を満たせます。$(br2)もし計算を間違えてしまっても心配はいりません。アイテムを溶かして再びインゴットとして鋳造すれば、「鍛造途中」状態がリセットされます。これにより、完璧な鍛造に再挑戦できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.55.text": "ここまで読んだあなたはもう鍛造の達人です！もしもクリエイティブモードのワールドでこのガイドの手順を試してみたくなった場合は、執筆時に使用したシード値 $(bold)-7291708953208913102$() を使用しましょう！",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.relations.title": "関連項目"
 }

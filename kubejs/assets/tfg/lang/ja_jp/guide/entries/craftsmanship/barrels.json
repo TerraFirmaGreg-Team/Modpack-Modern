@@ -17,13 +17,13 @@
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.dyeing.title": "染色",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.dyeing.text": "樽にはアイテムを$(thing)染色$()および$(thing)漂白$()する機能があります。カーペット、ろうそく、$(l:craftsmanship/building_materials#alabaster)雪花石膏$()など、色をつけられるほとんどのものは、染料の樽に密封することで染色されるか、灰汁の樽に密封することで漂白されます。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.preservation.title": "保存",
-    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.preservation.text": "樽は$(thing)酢$()にアイテムを保存できます。酢は$(thing)果物$()を$(thing)酒$()入りの樽に密封して作られます。このプロセスがどのように機能するかについては、関連する$(l:cooking/decay#vinegar)こちら$()を参照してください。",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.preservation.text": "樽では、$(thing)酢$()に漬けることでアイテムを保存できます。酢は、$(thing)酒類$()の入った樽に$(thing)果物$()を入れ、密閉することで作られます。詳しい作り方については、該当する$(l:cooking/decay#vinegar)ページ$()を参照してください。$(br2)注：$(l:cooking/decay#cellar)貯蔵庫$()に設置された樽は、貯蔵庫内のほかの保存容器と同様に、保存効果にボーナスが適用されます！",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.12.text": "ブロックの側面に対して配置された樽は垂直な樽と同じように機能しますが、配置には制限があります。たとえば、上に別の横向きの樽を置くには、$(item)$(k:key.use)$()を使用して$(thing)バレルラック$()を追加する必要があります。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.13.name": "横向きの樽",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.13.text": "横向きの樽は$(thing)蛇口$()の見た目で密閉状態を確認できます。蛇口が横向きの場合は密閉されています。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.14.text": "密封されていない横向き樽は、蛇口の下に置かれた開いた樽(およびその他の液体容器)に液体を自動的に排出します。液体を排出できるようにするには、蛇口がある正面は空気ブロックでなければなりません。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.15.text": "横向きの樽の蛇口から液体が排出される。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.redstone.title": "レッドストーン",
-    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.redstone.text": "樽は $(thing)レッドストーン$() を使って自動化できます。樽にレッドストーン信号を流すと、樽が密閉されます。密閉されていない樽には、開いた面から液体やアイテムを投入・取り出すことができます。封印された樽は、$(thing)ピストン$() や $(thing)からくり$() を使って安全に移動させることができます。$(l:logistics/redstone_devices#clock)精密時計$() を使用すると、樽のレシピが完了したことを検知し、信号を出力することができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.redstone.text": "樽は $(thing)レッドストーン$() を使って自動化できます。樽にレッドストーン信号を流すと、樽が密閉されます。密閉されていない樽には、開いた面から液体やアイテムを投入・取り出すことができます。密閉した樽は、$(thing)ピストン$() や $(thing)からくり$() を使って安全に移動させることができます。$(l:logistics/redstone_devices#clock)精密時計$() を使用すると、樽のレシピが完了したことを検知し、信号を出力することができます。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.relations.title": "関連項目"
 }

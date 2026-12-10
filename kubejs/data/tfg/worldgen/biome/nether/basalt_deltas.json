@@ -97,8 +97,8 @@
 		"creature": [
 			{
 				"type": "beneath:red_elk",
-				"maxCount": 6,
-				"minCount": 4,
+				"maxCount": 5,
+				"minCount": 1,
 				"weight": 100
 			}
 		],

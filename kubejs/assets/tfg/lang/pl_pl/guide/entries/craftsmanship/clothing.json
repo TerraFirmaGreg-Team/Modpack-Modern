@@ -13,6 +13,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.cloth.title": "Ubrania z tkanin",
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.hides.title": "Skóry zwierząt",
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.fully_insulated.title": "Pełna izolacja",
+    "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.fully_insulated.text": "Niektóre zaawansowane zbroje zapewniają też $(thing)pełną izolację$() od otoczenia, przez co $(l:game_mechanics/player_temperature)temperatura twojej postaci$() nie spada poniżej 5°C ani nie wzrasta powyżej 25°C.",
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.table.strings.0.text": "Typ ubrania",
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.table.strings.1.text": "Wytrzymałość",
     "guide.tfg.field_guide.entries.craftsmanship.clothing.pages.table.strings.2.text": "Ciepło",

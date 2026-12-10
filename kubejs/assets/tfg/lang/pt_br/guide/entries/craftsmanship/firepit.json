@@ -1,8 +1,11 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "Pits de fogo",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)Fogo$() é um importante avanço tecnológico. Para criar incêndio, você precisará de um $(thing)Acendedor$(). Para usar, basta segurar $(item)$(k:key.use)$() no chão. Depois de alguns momentos, fumaça e fogo serão criados. Pode levar algumas tentativas para acender com sucesso.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.title": "Fogueira",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.name": "Fogo!",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "Se você tiver sucesso, uma fogueira será criada.",
-    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "A tela da Fogueira",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "A Tela da Fogueira",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.6.text": "Muitos itens úteis podem ser feitos em uma fogueira aquecendo -os. Os paus podem ser aquecidos, onde eles produzirão dois $(thing)Torches$(). Observe que as tochas acabarão por queimar e precisam ser re-ilegais usando um $(thing)Acendedor$(), ou usando outro $(thing)Tocha$() neles.",
-    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "A fogueira, with either a grill or pot added."
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "A fogueira, with either a grill or pot added.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.relations.title": "Leitura complementar"
 }

@@ -48,5 +48,8 @@
     },
     "net.dries007.tfc.client.screen.BarrelScreen": {
         "ignore": true
+    },
+    "su.terrafirmagreg.core.client.screen.ae2.WOTScreen": {
+        "ignore": true
     }
 }
