@@ -132,6 +132,11 @@ function registerGregpacksItemTags(event) {
 		event.add('gregpacks:toolbelt_allowed', `gtceu:${color}_dye_spray_can`)
 	});
 
-	event.add('gtceu:extruder_molds', 'gregpacks:module_extruder_mold')
-	event.add('gtceu:casting_molds', 'gregpacks:module_casting_mold')
+	event.add('gregpacks:backpack_not_allowed', '#mts:all_vehicles')
+	event.add('gregpacks:backpack_not_allowed', '#immersive_aircraft:aircraft')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_1_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_2_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_1_double_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_2_double_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_1_rover')
 }

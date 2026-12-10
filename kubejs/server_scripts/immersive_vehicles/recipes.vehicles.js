@@ -7,28 +7,30 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	event.recipes.create.mechanical_crafting('mts:automotives.biplane', [
 		'    C    ',
 		'ADDBEBDDA',
-		'  ADHDA  ',
-		'  GBDBG  ',
-		'    D    ',
-		'   BAB   ',
-		'   DFD   ',
-		'    A    '
+		'AADIHIDAA',
+		'  GBFBG  ',
+		'    I    ',
+		'   BDB   ',
+		'   DID   ',
+		'   ADA   '
 	], {
 		A: 'firmaciv:small_triangular_sail',
-		B: '#forge:plates/black_steel',
+		B: 'create:shadow_steel_casing',
 		C: 'mts:mtsofficialpack.propellersmall3blade',
 		D: 'create:brass_casing',
 		E: 'tfg:generators/steel_combustion_engine',
-		F: 'create:fluid_tank',
+		F: 'gtceu:steel_drum',
 		G: 'mts:mtsofficialpack.wheelmedium',
-		H: '#create:seats'
+		H: '#create:seats',
+		I: 'gtceu:ulv_machine_casing'
 	}).id('mts:automotives.biplane');
 
 	event.recipes.gtceu.automotive_workshop('mts:automotives.biplane')
 		.itemInputs(
-			'10x create:brass_casing', '6x firmaciv:small_triangular_sail', '6x #forge:plates/black_steel',
+			'10x create:brass_casing', '8x firmaciv:small_triangular_sail', '6x create:shadow_steel_casing',
 			'2x mts:mtsofficialpack.wheelmedium', 'tfg:generators/steel_combustion_engine', '#create:seats',
-			'create:fluid_tank', 'mts:mtsofficialpack.propellersmall3blade')
+			'4x gtceu:ulv_machine_casing', 'gtceu:steel_drum', 'mts:mtsofficialpack.propellersmall3blade',
+			'2x #forge:cloth')
 		.itemOutputs('mts:automotives.biplane')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(60 * 20)
@@ -50,7 +52,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'4x #gtceu:batteries/lv', '4x #forge:single_cables/tin', '#forge:rotors/cobalt_brass',
 				'gtceu:bronze_gearbox')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 8 * 144), 
+				Fluid.of('gtceu:tin', 8 * 144), 
 				Fluid.of(`tfc:${bell.dye}_dye`, 8 * 144))
 			.itemOutputs(`mts:mtsofficialpack.bell47g${bell.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -82,7 +84,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'#forge:rotors/magnalium', '4x #forge:rods/long/aluminium', '4x #gtceu:batteries/mv', 
 				'8x #forge:single_cables/copper', 'gtceu:steel_gearbox')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 10 * 144),
+				Fluid.of('gtceu:tin', 10 * 144),
 				Fluid.of('gtceu:polyethylene', 5 * 144),
 				Fluid.of(`tfc:${bell.dye}_dye`, 8 * 144))
 			.itemOutputs(`mts:mtsofficialpack.bell206_${bell.suffix}`)
@@ -106,7 +108,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'6x #forge:frames/invar', '6x #forge:single_cables/tin',
 				'gtceu:bronze_gearbox')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 10 * 144),
+				Fluid.of('gtceu:tin', 10 * 144),
 				Fluid.of(`tfc:${pzlp11.dye}_dye`, 10 * 144))
 			.itemOutputs(`mts:mtsofficialpack.pzlp11${pzlp11.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -130,7 +132,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'10x #forge:double_plates/invar', '8x #forge:single_cables/tin',
 				'2x gtceu:bronze_gearbox')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 14 * 144),
+				Fluid.of('gtceu:tin', 14 * 144),
 				Fluid.of(`tfc:${pzl37.dye}_dye`, 14 * 144))
 			.itemOutputs(`mts:mtsofficialpack.pzl37los${pzl37.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -306,12 +308,11 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	];
 	fiskers.forEach(fisker => {
 		event.recipes.gtceu.automotive_workshop(`mts:belroftmotors.fisker_type_a_${fisker.suffix}`)
-			.itemInputs('mts:belroftmotors.engine_tuna', '6x #forge:glass', '2x #forge:frames/invar',
-				'8x #forge:plates/invar', '#gtceu:circuits/lv', 'create:controls',
+			.itemInputs('mts:belroftmotors.engine_tuna', '5x #forge:glass', '2x #forge:frames/invar',
+				'8x #forge:plates/invar', '#gtceu:circuits/ulv', 'create:controls',
 				'2x #gtceu:batteries/lv', '4x #forge:single_cables/tin', 'mts:belroftmotors.tuna_propeller')
 			.inputFluids(
-				Fluid.of('gtceu:rubber', 16 * 144), 
-				Fluid.of('gtceu:soldering_alloy', 4 * 144), 
+				Fluid.of('gtceu:rubber', 8 * 144),
 				Fluid.of(`tfc:${fisker.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.fisker_type_a_${fisker.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -319,6 +320,29 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 			.circuit(4 + fisker.alt)
 			.addMaterialInfo(true)
 	})
+
+	event.recipes.create.mechanical_crafting('mts:belroftmotors.fisker_type_a_white', [
+		' BBB ',
+		'BHGHB',
+		'JIFIJ',
+		'JDCDJ',
+		'JDCDJ',
+		'JDKDJ',
+		' DAD ',
+		'  E  '
+	], {
+		A: 'mts:belroftmotors.engine_tuna',
+		B: '#forge:glass',
+		C: '#forge:frames/invar',
+		D: '#forge:plates/invar',
+		E: 'mts:belroftmotors.tuna_propeller',
+		F: '#gtceu:circuits/ulv',
+		G: 'create:controls',
+		H: '#gtceu:batteries/lv',
+		I: '#forge:double_cables/tin',
+		J: '#forge:ingots/rubber',
+		K: TFC.ingredient.fluid(TFC.fluidStackIngredient('tfc:white_dye', 6 * 144))
+	}).id('mts:mechanical_crafting/fisker_type_a_white')
 
 	const corallums = [
 		{ suffix: 'black', dye: 'black', alt: 0 },
@@ -356,8 +380,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'gtceu:computer_monitor_cover', '4x #gtceu:batteries/mv', '8x #forge:single_cables/copper',
 				'2x mts:belroftmotors.barracuda_propeller')
 			.inputFluids(
-				Fluid.of('gtceu:polyethylene', 16 * 144), 
-				Fluid.of('gtceu:soldering_alloy', 6 * 144), 
+				Fluid.of('gtceu:polyethylene', 12 * 144),
 				Fluid.of(`tfc:${corallum.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.corallum_${corallum.suffix}`)
 			.EUt(GTValues.VHA[GTValues.MV])
@@ -397,8 +420,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'2x gtceu:computer_monitor_cover', '4x #gtceu:batteries/hv', '8x #forge:single_cables/gold',
 				'3x mts:belroftmotors.barracuda_propeller')
 			.inputFluids(
-				Fluid.of('gtceu:polyvinyl_chloride', 16 * 144), 
-				Fluid.of('tfg:woods_metal', 6 * 144), 
+				Fluid.of('gtceu:polyvinyl_chloride', 16 * 144),
 				Fluid.of(`tfc:${starfish.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.starfish_${starfish.suffix}`)
 			.EUt(GTValues.VHA[GTValues.HV])
@@ -426,14 +448,14 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		G: 'create:blaze_burner',
 		H: '#forge:shafts',
 		I: 'create:fluid_tank',
-		J: '#forge:plates/black_steel',
+		J: 'create:shadow_steel_casing',
 		K: '#tfg:smokestacks'
 	}).id('mts:automotives.boilerbox');
 
 	event.recipes.gtceu.automotive_workshop('mts:automotives.boilerbox')
 		.itemInputs(
 			'6x create:brass_casing', '2x create:flywheel', '2x mts:mtsofficialpack.wheelmedium',
-			'6x #forge:plates/black_steel', '#create:seats', '3x #forge:glass_panes', 
+			'6x create:shadow_steel_casing', '#create:seats', '3x #forge:glass_panes', 
 			'steampowered:bronze_steam_engine', 'create:blaze_burner', '6x #forge:shafts',
 			'2x create:fluid_tank', '#tfg:smokestacks')
 		.itemOutputs('mts:automotives.boilerbox')
@@ -461,7 +483,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'4x #forge:plates/invar', '#forge:frames/invar', '2x mts:mtsofficialpack.headlight',
 				'4x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 6 * 144),
+				Fluid.of('gtceu:tin', 6 * 144),
 				Fluid.of(`tfc:${quad.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:mtsofficialpack.quad_${quad.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -492,7 +514,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'4x #forge:plates/invar', '#forge:frames/invar', '2x mts:mtsofficialpack.headlight', 
 				'2x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 6 * 144),
+				Fluid.of('gtceu:tin', 6 * 144),
 				Fluid.of(`tfc:${silver.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.silver_${silver.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -528,7 +550,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'8x #forge:plates/invar', '2x #forge:frames/invar',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 8 * 144),
+				Fluid.of('gtceu:tin', 8 * 144),
 				Fluid.of(`tfc:${brotchen.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.brotchen_${brotchen.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -559,7 +581,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'10x #forge:plates/invar', '2x #forge:frames/invar',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 8 * 144),
+				Fluid.of('gtceu:tin', 8 * 144),
 				Fluid.of(`tfc:${bullfrog.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:belroftmotors.bullfrog_${bullfrog.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -593,7 +615,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'8x #forge:plates/invar', 'mts:mtsofficialpack.scoutbedpickup',
 				'4x mts:mtsofficialpack.headlight', '4x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 8 * 144),
+				Fluid.of('gtceu:tin', 8 * 144),
 				Fluid.of(`tfc:${scout.dye}_dye`, 6 * 144))
 			.itemOutputs(`mts:mtsofficialpack.scout_${scout.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -623,7 +645,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 				'12x #forge:plates/invar', '4x #forge:frames/invar',
 				'6x mts:mtsofficialpack.headlight', '6x #forge:springs/steel')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 10 * 144),
+				Fluid.of('gtceu:tin', 10 * 144),
 				Fluid.of(`tfc:${brigadier.dye}_dye`, 8 * 144))
 			.itemOutputs(`mts:mtsofficialpack.gmcbrig_${brigadier.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -886,7 +908,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 
 	event.recipes.gtceu.automotive_workshop('mts:mtsofficialpack.brigbedbox')
 		.itemInputs('16x #forge:plates/steel', '2x #forge:frames/steel', '2x #minecraft:doors')
-		.inputFluids(Fluid.of('gtceu:soldering_alloy', 4 * 144))
+		.inputFluids(Fluid.of('gtceu:tin', 4 * 144))
 		.itemOutputs('mts:mtsofficialpack.brigbedbox')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)
@@ -934,7 +956,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.brigbedtanker_${tanker.suffix}`)
 			.itemInputs('16x #forge:plates/steel', '16x #forge:plates/steel', '2x #forge:frames/steel', 'create:fluid_valve')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 4 * 144),
+				Fluid.of('gtceu:tin', 4 * 144),
 				Fluid.of(`tfc:${tanker.dye}_dye`, 4 * 144))
 			.itemOutputs(`mts:mtsofficialpack.brigbedtanker_${tanker.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -953,7 +975,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 		event.recipes.gtceu.automotive_workshop(`mts:mtsofficialpack.brigbedtransport${transport.suffix}`)
 			.itemInputs('2x #forge:frames/steel', '2x #forge:plates/steel', '6x #forge:cloth')
 			.inputFluids(
-				Fluid.of('gtceu:soldering_alloy', 4 * 144),
+				Fluid.of('gtceu:tin', 4 * 144),
 				Fluid.of(`tfc:${transport.dye}_dye`, 4 * 144))
 			.itemOutputs(`mts:mtsofficialpack.brigbedtransport${transport.suffix}`)
 			.EUt(GTValues.VHA[GTValues.LV])
@@ -963,7 +985,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	
 	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.boat_trailer')
 		.itemInputs('8x #forge:rods/steel', '2x #forge:rods/long/steel', '2x #forge:plates/steel')
-		.inputFluids(Fluid.of('gtceu:soldering_alloy', 2 * 144))
+		.inputFluids(Fluid.of('gtceu:tin', 2 * 144))
 		.itemOutputs('mts:belroftmotors.boat_trailer')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)
@@ -972,7 +994,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	
 	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.trailer_cars')
 		.itemInputs('8x #forge:rods/steel', '4x #forge:rods/long/steel', '4x #forge:plates/steel')
-		.inputFluids(Fluid.of('gtceu:soldering_alloy', 4 * 144))
+		.inputFluids(Fluid.of('gtceu:tin', 4 * 144))
 		.itemOutputs('mts:belroftmotors.trailer_cars')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)
@@ -981,7 +1003,7 @@ function registerImmersiveVehiclesVehicleRecipes(event) {
 	
 	event.recipes.gtceu.automotive_workshop('mts:belroftmotors.trailer_trucks')
 		.itemInputs('8x #forge:rods/steel', '6x #forge:rods/long/steel', '6x #forge:plates/steel')
-		.inputFluids(Fluid.of('gtceu:soldering_alloy', 6 * 144))
+		.inputFluids(Fluid.of('gtceu:tin', 6 * 144))
 		.itemOutputs('mts:belroftmotors.trailer_trucks')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)

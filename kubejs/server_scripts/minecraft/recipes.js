@@ -1000,7 +1000,7 @@ const registerMinecraftRecipes = (event) => {
 		' B ',
 		' C '
 	], {
-		A: '#tfg:feathers',
+		A: '#forge:feathers',
 		B: '#forge:rings',
 		C: '#forge:rods/wooden'
 	}).id('minecraft:brush')
@@ -1020,7 +1020,7 @@ const registerMinecraftRecipes = (event) => {
 		' B ',
 		' C '
 	], {
-		A: '#tfg:feathers',
+		A: '#forge:feathers',
 		B: '#forge:string',
 		C: '#forge:rods/wooden'
 	}).id('tfg:shaped/brush_from_feathers_string')

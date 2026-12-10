@@ -10,48 +10,96 @@ function registerGregpacksRecipes(event) {
 
 	// Backpacks
 
-	// TODO: primitive
+	event.shaped('gregpacks:primitive_omnipack', [
+		'BAB',
+		'DED',
+		'DCD'
+	], {
+		A: 'minecraft:name_tag',
+		B: 'sns:reinforced_fabric',
+		C: '#forge:cloth',
+		D: 'sns:bound_leather_strip',
+		E: 'sns:pack_frame'
+	}).id('tfg:shaped/primitive_omnipack')
 
 	event.shaped('gregpacks:basic_omnipack', [
 		'AEA',
-		'B B',
+		'BFB',
 		'CAD'
 	], {
 		A: '#forge:plates/red_steel',
 		B: '#gtceu:batteries/lv',
 		C: 'gtceu:steel_drum',
 		D: 'gtceu:steel_crate',
-		E: '#gtceu:circuits/ulv'
-	}).id('tfg:shaped/basic_omnipack')
+		E: '#gtceu:circuits/ulv',
+		F: 'gregpacks:primitive_omnipack'
+	})
+	.modifyResult((grid, result) => {
+		let orig = grid.find(Item.of('gregpacks:primitive_omnipack'));
+		if (orig.nbt != null) {
+			result = result.withNBT(orig.nbt);
+		}
+		return result;
+	})
+	.id('tfg:shaped/basic_omnipack')
 	TFGHelpers.clearMaterialInfo('gregpacks:basic_omnipack')
 
 	event.shaped('gregpacks:advanced_omnipack', [
 		'AEA',
-		'B B',
+		'BFB',
 		'CAD'
 	], {
 		A: '#forge:plates/stainless_steel',
 		B: '#gtceu:batteries/hv',
 		C: 'gtceu:stainless_steel_drum',
 		D: 'gtceu:stainless_steel_crate',
-		E: '#gtceu:circuits/hv'
-	}).id('tfg:shaped/advanced_omnipack')
+		E: '#gtceu:circuits/hv',
+		F: 'gregpacks:basic_omnipack'
+	})
+	.modifyResult((grid, result) => {
+		let orig = grid.find(Item.of('gregpacks:basic_omnipack'));
+		if (orig.nbt != null) {
+			result = result.withNBT(orig.nbt);
+		}
+		return result;
+	})
+	.id('tfg:shaped/advanced_omnipack')
 	TFGHelpers.clearMaterialInfo('gregpacks:advanced_omnipack')
 
 	event.shaped('gregpacks:elite_omnipack', [
 		'AEA',
-		'B B',
+		'BFB',
 		'CAD'
 	], {
 		A: '#forge:plates/tungsten_steel',
 		B: 'gtceu:iv_vanadium_battery',
 		C: 'gtceu:tungsten_steel_drum',
 		D: 'gtceu:tungsten_steel_crate',
-		E: '#gtceu:circuits/iv'
-	}).id('tfg:shaped/elite_omnipack')
+		E: '#gtceu:circuits/iv',
+		F: 'gregpacks:advanced_omnipack'
+	})
+	.modifyResult((grid, result) => {
+		let orig = grid.find(Item.of('gregpacks:advanced_omnipack'));
+		if (orig.nbt != null) {
+			result = result.withNBT(orig.nbt);
+		}
+		return result;
+	})
+	.id('tfg:shaped/elite_omnipack')
 	TFGHelpers.clearMaterialInfo('gregpacks:elite_omnipack')
 
 	// Module bases
+
+	event.shaped('gregpacks:lv_module_base', [
+        'ACA',
+        'CDC',
+        'AEA'
+    ], {
+        A: '#forge:cloth',
+        C: '#forge:string',
+        D: '#forge:plates/steel',
+		E: 'sns:buckle'
+    }).id('tfg:shaped/gregpacks_lv_module_base_cloth')
 
 	event.shaped('gregpacks:lv_module_base', [
         'ACA',
@@ -69,11 +117,22 @@ function registerGregpacksRecipes(event) {
         'CDC',
         'AEA'
     ], {
-        A: '#tfg:rubber_foils',
+        A: '#forge:foils/bakelite',
         C: '#forge:string',
         D: '#forge:plates/steel',
 		E: 'sns:buckle'
-    }).id('tfg:shaped/gregpacks_lv_module_base_rubber')
+    }).id('tfg:shaped/gregpacks_lv_module_base_bakelite')
+
+    event.shaped('gregpacks:lv_module_base', [
+        'ACA',
+        'CDC',
+        'AEA'
+    ], {
+        A: '#forge:foils/polyethylene',
+        C: '#forge:string',
+        D: '#forge:plates/steel',
+		E: 'sns:buckle'
+    }).id('tfg:shaped/gregpacks_lv_module_base_pe')
 	TFGHelpers.registerMaterialInfo('gregpacks:lv_module_base', [GTMaterials.Steel, 1])
 
 	event.shaped('gregpacks:mv_module_base', [
@@ -407,6 +466,17 @@ function registerGregpacksRecipes(event) {
 	}).id('tfg:shaped/gregpacks_maintenance_module')
 	TFGHelpers.clearMaterialInfo('gregpacks:maintenance_module')
 
+	event.shaped('gregpacks:oversize_module', [
+		'ADA',
+		'CBC',
+		'ADA'
+	], {
+		A: 'gtceu:copper_single_cable',
+		B: 'gregpacks:mv_module_base',
+		C: 'gtceu:mv_electric_piston',
+		D: '#gtceu:circuits/mv'
+	}).id('tfg:shaped/gregpacks_oversize_module')	
+	TFGHelpers.clearMaterialInfo('gregpacks:oversize_module')
 
 	// Unused
 	TFGHelpers.clearMaterialInfo('gregpacks:jetpack_module_1')

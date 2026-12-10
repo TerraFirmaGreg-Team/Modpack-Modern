@@ -9,7 +9,7 @@ const registerViaRomanaRecipes = (event) => {
   event.shapeless('via_romana:charting_map', [
     'minecraft:map',
     '#forge:dyes/black',
-    '#tfg:feathers',
+    '#forge:feathers',
     '#forge:string'
   ]).id('via_romana:charting_map')
 }

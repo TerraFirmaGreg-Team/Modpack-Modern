@@ -50,15 +50,16 @@ Because GregPacks has a toolbelt upgrade, we will also be eventually removing th
 - Metal foils are now also craftable on an anvil @Pyritie
 - Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
 - Fixed some tipped arrows being uncraftable, and added crafts for ones based off Salvos @Pyritie
-- Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides. Increased clothing durability to compensate @Pyritie
+- Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides @Pyritie
 - Increased spawns of red elk @Pyritie
+- Changed the recipe of the house tester to be more accessible @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
 - Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
-- Fixed the Order Terminal causing huge client lag on large AE networks @ko-lja
+- Fixed the Order Terminal causing huge client lag on large AE networks (#5374) @ko-lja
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups with AE2

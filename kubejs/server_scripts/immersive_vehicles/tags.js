@@ -473,6 +473,37 @@ function registerImmersiveVehiclesItemTags(event) {
 	starfish.forEach(s => {
 		event.add('mts:starfish', `mts:belroftmotors.starfish_${s}`)
 	})
+
+	event.add('mts:all_vehicles', [
+		'#mts:bell206',
+		'#mts:bell47g',
+		'#mts:comanche',
+		'#mts:e500',
+		'#mts:firetruck',
+		'#mts:fordmustang69',
+		'#mts:gmcbrig',
+		'#mts:merc230',
+		'#mts:pzl37los',
+		'#mts:pzlp11',
+		'#mts:quad',
+		'#mts:scout',
+		'#mts:skyhawk',
+		'#mts:trimotor',
+		'#mts:vulcanair',
+		'#mts:brigtrailers',
+		'#mts:adventure',
+		'#mts:bullfrog',
+		'#mts:citadel',
+		'#mts:corallum',
+		'#mts:fisker',
+		'#mts:dry_van',
+		'#mts:tanker',
+		'#mts:keeper',
+		'#mts:brotchen',
+		'#mts:silver',
+		'#mts:paragon',
+		'#mts:starfish'
+	]);
 }
 
 function registerImmersiveVehiclesBlockTags(event) {

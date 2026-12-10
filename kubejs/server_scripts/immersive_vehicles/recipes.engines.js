@@ -23,13 +23,26 @@ function registerImmersiveVehiclesEnginesRecipes(event) {
 		.addMaterialInfo(true)
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_tuna')
-		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')
+		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '4x #forge:foils/invar', '4x #tfg:rubber_rings', '#tfg:rubber_belts')
 		.inputFluids(Fluid.of('gtceu:lubricant', 2000))
 		.itemOutputs('mts:belroftmotors.engine_tuna')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(20 * 20)
 		.circuit(3)
 		.addMaterialInfo(true)
+
+	event.recipes.create.mechanical_crafting('mts:belroftmotors.engine_tuna', [
+		'DCD',
+		'ACA',
+		'CBC',
+		'DED'
+	], {
+		A: 'mts:mtsofficialpack.sparkplug',
+		B: 'gtceu:lv_electric_piston',
+		C: '#forge:foils/invar',
+		D: '#tfg:rubber_rings',
+		E: '#tfg:rubber_belts'
+	}).id('mts:mechanical_crafting/engine_tuna')
 
 	event.recipes.gtceu.assembler('mts:belroftmotors.engine_mahogany')
 		.itemInputs('2x mts:mtsofficialpack.sparkplug', 'gtceu:lv_electric_piston', '8x #forge:foils/invar', '8x #tfg:rubber_rings', '#tfg:rubber_belts')

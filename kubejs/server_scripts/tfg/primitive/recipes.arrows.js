@@ -42,11 +42,11 @@ function registerTFGArrowRecipes(event) {
 		.EUt(GTValues.VA[GTValues.ULV])
 
 	// Feathers
-	event.shapeless('4x tfg:fletching', ['#tfg:feathers', '#forge:tools/knives'])
+	event.shapeless('4x tfg:fletching', ['#forge:feathers', '#forge:tools/knives'])
 		.id('tfg:shapeless/fletching')
 
 	event.recipes.gtceu.cutter('tfg:assembler/fletching')
-		.itemInputs('1x #tfg:feathers')
+		.itemInputs('1x #forge:feathers')
 		.itemOutputs('4x tfg:fletching')
 		.duration(20)
 		.EUt(GTValues.VA[GTValues.ULV])

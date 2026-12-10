@@ -78,6 +78,27 @@ OmniPackBaseValues:
     # Default: 4
     elitePackChargingSlots: 4
 
+  # Primitive OmniPack Base Values
+  # The Primitive OmniPack has no fluid or EU storage
+  primitivePack:
+    # Show the Primitive OmniPack in the creative tab, EMI and JEI
+    # Packs that already exist keep working when this is false
+    # Default: false
+    primitivePackEnabled: true
+
+    # Base number of slots for the Primitive OmniPack (1 or more)
+    # Default: 27
+    primitivePackItemSlots: 27
+
+    # Number of upgrade slots on the Primitive OmniPack (1 or more)
+    # Default: 4
+    primitivePackUpgradeSlots: 4
+
+    # Comma-separated list of module IDs the Primitive OmniPack can't take, e.g. "charging_module_1, jetpack_module_1"
+    # Use the registry names (the part after gregpacks:). Unknown IDs will be logged as warnings.
+    # Default: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+    primitivePackBlockedModules: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+
 # Config options for Upgrade Modules
 ModuleValues:
   # Number of slots added by the Item Capacity Module I

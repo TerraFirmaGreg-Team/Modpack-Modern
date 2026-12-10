@@ -66,6 +66,13 @@ function registerImmersiveVehiclesRecipes(event) {
 			.duration(50)
 			.EUt(GTValues.VA[GTValues.ULV])
 
+		event.recipes.vintageimprovements.pressurizing(
+			Fluid.of('tfg:universal_vehicle_fuel', fuel.eut * 2), Fluid.of(fuel.fluid, 100))
+			.secondaryFluidOutput(0)
+			.heated()
+			.processingTime(50 * global.VINTAGE_IMPROVEMENTS_DURATION_MULTIPLIER)
+			.id(`tfg:vi/pressurizing/${fuel.name}_to_vehicle_fuel`)
+
 		//if (fuel.makes_boosted) {
 		//	event.recipes.gtceu.brewery(`tfg:${fuel.name}_to_boosted_vehicle_fuel`)
 		//		.inputFluids(Fluid.of(fuel.fluid, 100))
