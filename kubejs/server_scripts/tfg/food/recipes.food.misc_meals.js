@@ -45,17 +45,15 @@ function registerTFGMiscMealFoodRecipes(event) {
 	});
 
 	// Poutine
-	global.processorRecipe(event, 'poutine', 20*10, GTValues.VA[GTValues.LV], {
-		itemInputs: [
-			'4x tfg:food/cooked_fries',
-			'#tfg:foods/cheese_curds',
-			'2x #tfc:bowls'
-		],
-		fluidInputs: ['tfg:brown_gravy 50'],
-		itemOutputs: ['2x tfg:food/poutine'],
-		itemOutputProvider: TFC.isp.of('2x tfg:food/poutine').simpleModifier('tfg:add_bowl').meal(
-            (food) => food.hunger(4).water(5).saturation(1).decayModifier(1).grain(1).protein(0.5).dairy(1.5).warming(5),
-			[(portion) => portion.nutrientModifier(0.8).saturationModifier(1)]
-		)
-	});
+	global.generateMealFoodRecipes(event, [
+		'4x tfg:food/cooked_fries',
+		'#tfg:foods/cheese_curds',
+	], '2x #tfc:bowls', 'tfg:brown_gravy 100', null, '2x tfg:food/poutine',
+	true, true,
+	TFC.isp.of('2x tfg:food/poutine').simpleModifier('tfg:add_bowl').meal(
+		(food) => food.hunger(4).water(5).saturation(1.5).decayModifier(1).grain(1).protein(0.5).dairy(1.5).warming(5),
+		[(portion) => portion.nutrientModifier(0.8).saturationModifier(1)]
+	),
+	null, 200, 0
+	);
 };

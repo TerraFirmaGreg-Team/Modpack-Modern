@@ -119,6 +119,20 @@ global.cookingRecipe = (event, id, input, out, fluid, isFirmaDynamic) => {
 //#region Proxys
 
 /**
+ * Converts proxy arguments to a JS Array.
+ */
+function forwardVarargs(target, methodName, argsObj) {
+	if (!argsObj || argsObj.length === 0 || argsObj[0] == null) {
+		return;
+	}
+	if (argsObj.length === 1) {
+		target[methodName](argsObj[0]);
+	} else {
+		target[methodName](Array.prototype.slice.call(argsObj));
+	}
+}
+
+/**
  * Proxy for generating Copper Pot and Ceramic Pot recipes at the same time.
  * 
  * Example:
@@ -138,15 +152,60 @@ global.cookingRecipe = (event, id, input, out, fluid, isFirmaDynamic) => {
 global.TFGPotRecipes = function(event, id) {
 	let a = event.recipes.tfg.ceramic_pot().id(`tfg:ceramic_pot/${global.linuxUnfucker(id)}`);
 	let b = event.recipes.tfg.copper_pot().id(`tfg:copper_pot/${global.linuxUnfucker(id)}`);
+
 	return {
-		itemInputs: function(v) { a.itemInputs(v); b.itemInputs(v); return this; },
-		itemOutputs: function(v) { a.itemOutputs(v); b.itemOutputs(v); return this; },
-		fluidInputs: function(v) { a.fluidInputs(v); b.fluidInputs(v); return this; },
-		fluidOutputs: function(v) { a.fluidOutputs(v); b.fluidOutputs(v); return this; },
-		catalyst: function(v) { a.catalyst(v); b.catalyst(v); return this; },
-		tool: function(v) { a.tool(v); b.tool(v); return this; },
-		duration: function(v) { a.duration(v); b.duration(v); return this; },
-		temperature: function(v) { a.temperature(v); b.temperature(v); return this; }
+		itemInputs: function() {
+			forwardVarargs(a, 'itemInputs', arguments);
+			forwardVarargs(b, 'itemInputs', arguments);
+			return this;
+		},
+		itemOutputs: function() {
+			forwardVarargs(a, 'itemOutputs', arguments);
+			forwardVarargs(b, 'itemOutputs', arguments);
+			return this;
+		},
+		fluidInputs: function() {
+			forwardVarargs(a, 'fluidInputs', arguments);
+			forwardVarargs(b, 'fluidInputs', arguments);
+			return this;
+		},
+		fluidOutputs: function() {
+			forwardVarargs(a, 'fluidOutputs', arguments);
+			forwardVarargs(b, 'fluidOutputs', arguments);
+			return this;
+		},
+		itemOutputProvider: function(v) {
+			if (v != null) {
+				a.itemOutputProvider(v);
+				b.itemOutputProvider(v);
+			}
+			return this;
+		},
+		catalyst: function(v) {
+			a.catalyst(v);
+			b.catalyst(v);
+			return this;
+		},
+		tool: function(v) {
+			a.tool(v);
+			b.tool(v);
+			return this;
+		},
+		duration: function(v) {
+			a.duration(v);
+			b.duration(v);
+			return this;
+		},
+		catalystChance: function(v) {
+			a.catalystChance(v);
+			b.catalystChance(v);
+			return this;
+		},
+		temperature: function(v) {
+			a.temperature(v);
+			b.temperature(v);
+			return this;
+		}
 	};
 };
 
@@ -168,8 +227,6 @@ global.TFGPotRecipes = function(event, id) {
  * @param {Number|null} circuit Circuit number for the mixer attachment, can be null, defaults to null.
  */
 global.TFGMixingBowlRecipes = function(event, id, circuit) {
-	let mixerCircuit = circuit != null ? circuit : null;
-
 	let spoonRecipe = event.recipes.tfg.mixing_bowl()
 		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/spoon`)
 		.tool('firmalife:spoon');
@@ -177,34 +234,30 @@ global.TFGMixingBowlRecipes = function(event, id, circuit) {
 	let mixerRecipe = event.recipes.tfg.mixing_bowl()
 		.id(`tfg:mixing_bowl/${global.linuxUnfucker(id)}/mixer`)
 		.attachment('mixer', x => {
-			if (mixerCircuit != null) {
+			if (circuit != null) {
 				x.circuit(circuit);
 			}
 		});
 
 	return {
 		itemInputs: function() {
-			spoonRecipe.itemInputs.apply(spoonRecipe, arguments);
-			mixerRecipe.itemInputs.apply(mixerRecipe, arguments);
+			forwardVarargs(spoonRecipe, 'itemInputs', arguments);
+			forwardVarargs(mixerRecipe, 'itemInputs', arguments);
 			return this;
 		},
 		itemOutputs: function() {
-			spoonRecipe.itemOutputs.apply(spoonRecipe, arguments);
-			mixerRecipe.itemOutputs.apply(mixerRecipe, arguments);
+			forwardVarargs(spoonRecipe, 'itemOutputs', arguments);
+			forwardVarargs(mixerRecipe, 'itemOutputs', arguments);
 			return this;
 		},
 		fluidInputs: function() {
-			if (arguments[0] != null) {
-				spoonRecipe.fluidInputs.apply(spoonRecipe, arguments);
-				mixerRecipe.fluidInputs.apply(mixerRecipe, arguments);
-			}
+			forwardVarargs(spoonRecipe, 'fluidInputs', arguments);
+			forwardVarargs(mixerRecipe, 'fluidInputs', arguments);
 			return this;
 		},
 		fluidOutputs: function() {
-			if (arguments[0] != null) {
-				spoonRecipe.fluidOutputs.apply(spoonRecipe, arguments);
-				mixerRecipe.fluidOutputs.apply(mixerRecipe, arguments);
-			}
+			forwardVarargs(spoonRecipe, 'fluidOutputs', arguments);
+			forwardVarargs(mixerRecipe, 'fluidOutputs', arguments);
 			return this;
 		},
 		itemOutputProvider: function(v) {
@@ -217,6 +270,11 @@ global.TFGMixingBowlRecipes = function(event, id, circuit) {
 		duration: function(v) {
 			spoonRecipe.duration(v);
 			mixerRecipe.duration(v);
+			return this;
+		},
+		catalystChance: function(v) {
+			a.catalystChance(v);
+			b.catalystChance(v);
 			return this;
 		},
 		temperature: function(v) {
@@ -883,7 +941,13 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 	genPotRecipe = genPotRecipe !== false;
 	genProcessorRecipe = genProcessorRecipe !== false;
 	let recipeDuration = duration ? duration : 200;
-	let recipeTemp = temp ? temp : 200;
+	let recipeTemp = null;
+	if (temp === undefined) {
+		recipeTemp = 200;
+	}
+	if (temp > 0) {
+		recipeTemp = temp;
+	}
 
 	if (typeof inputItems === 'string') inputItems = [inputItems];
 
@@ -929,7 +993,7 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 		let potInputFluids = typeof inputFluids === 'string' ? [inputFluids] : (inputFluids || []);
 		let potOutputFluids = typeof outputFluids === 'string' ? [outputFluids] : (outputFluids || []);
 
-		let recipe = global.TFGPotRecipes(event, id).duration(recipeDuration).temperature(recipeTemp);
+		let recipe = global.TFGPotRecipes(event, id).duration(recipeDuration);
 		let outputItemsData;
 
 		if (potInputItems.length > 6) throw new Error(`Too many input items for generateMixingFoodRecipes recipe ID: 'tfg:mixing_bowl/${id}/${spoonSuffix}'`);
@@ -940,7 +1004,8 @@ global.generateMealFoodRecipes = function(event, inputItems, catalyst, inputFlui
 		if (potInputItems.length > 0) recipe.itemInputs(potInputItems);
 		if (potInputFluids.length > 0) recipe.fluidInputs(potInputFluids);
 		if (potOutputFluids.length > 0) recipe.fluidOutputs(potOutputFluids);
-		if (catalyst > 0) recipe.catalyst(catalyst);
+		if (recipeTemp) recipe.temperature(recipeTemp);
+		if (catalyst) recipe.catalyst(catalyst);
 		if (potOutputItems.length > 0) {
 			if (outputProvider) {
 				outputItemsData = outputProvider;

@@ -1,0 +1,10 @@
+{
+  "ingredient": {
+    "item": "firmalife:food/butter"
+  },
+  "category": "other",
+  "hunger": 4,
+  "saturation": 1,
+  "dairy": 0.3,
+  "decay_modifier": 1.2
+}

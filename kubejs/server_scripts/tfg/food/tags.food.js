@@ -96,6 +96,17 @@ function registerTFGFoodItemTags(event) {
 	});
 
 	/**
+	 * List of items that can make seafood stock.
+	 * @type {string[]}
+	 */
+	const makesSeafoodStock = [
+		'#minecraft:fishes',
+	];
+	makesSeafoodStock.forEach(item => {
+		event.add('tfg:foods/makes_seafood_stock', item);
+	});
+
+	/**
 	 * List of items that can make rich stock.
 	 * @type {string[]}
 	 */
@@ -175,6 +186,19 @@ function registerTFGFoodItemTags(event) {
 	cheeses.forEach(item => {
 		event.add('tfg:foods/cheeses', item);
 	});
+	
+	/**
+	 * List of raw noodles.
+	 * @type {string[]}
+	 */
+	const rawNoodles = [
+		'firmalife:food/raw_egg_noodles',
+		'firmalife:food/raw_rice_noodles',
+		'tfg:food/raw_alkali_noodles',
+	];
+	rawNoodles.forEach(item => {
+		event.add('tfg:foods/raw_noodles', item);
+	});
 
 	/**
 	 * @type {string[]} - List of item IDs that can be used as burger meats.
@@ -199,6 +223,19 @@ function registerTFGFoodItemTags(event) {
 	});
 
 	/**
+	 * @type {string[]} - List of item IDs that can be used as general spice herbs.
+	 */
+	const herbs = [
+		'tfg:spice/bay_leaf',
+		'tfg:spice/cilantro_leaves',
+		'tfg:spice/oregano_leaves',
+		'firmalife:spice/basil_leaves'
+	];
+	herbs.forEach(item => {
+		event.add('tfg:foods/spices/herbs', item);
+	});
+
+	/**
 	 * @type {string[]} - List of item tags and item IDs that are allowed to be used in oatmeal.
 	 */
 	const usable_in_oatmeal = [
@@ -215,9 +252,7 @@ function registerTFGFoodItemTags(event) {
 	 */
 	const citrus_fruits = [
 		'tfc:food/orange',
-		'tfc:jar/orange_unsealed',
 		'tfc:food/lemon',
-		'tfc:jar/lemon_unsealed',
 		'minecraft:glow_berries'
 	];
 	citrus_fruits.forEach(item => {
@@ -276,9 +311,86 @@ function registerTFGFoodItemTags(event) {
 	const usable_in_savory_pie = [
 		'#tfc:foods/meats',
 		'#tfc:foods/vegetables',
+		'#tfg:foods/cheeses'
 	];
 	usable_in_savory_pie.forEach(item => {
 		event.add('tfg:foods/usable_in_savory_pie', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in moqueca */
+	const usable_in_moqueca = [
+		'#minecraft:fishes',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/banana',
+	];
+	usable_in_moqueca.forEach(item => {
+		event.add('tfg:foods/usable_in_moqueca', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in pho */
+	const usable_in_pho = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'tfc:food/cooked_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/lemon',
+		'firmalife:food/pineapple',
+		'tfg:food/date',
+	];
+	usable_in_pho.forEach(item => {
+		event.add('tfg:foods/usable_in_pho', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in ramen */
+	const usable_in_ramen = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'tfc:food/boiled_egg',
+		'tfc:food/cooked_egg',
+		'firmalife:food/pickled_egg',
+		'tfc:food/cattail_root',
+		'tfc:food/taro_root',
+		'tfg:roasted_sunflower_seeds',
+		'betterend:amber_root_product',
+		'tfc:food/plum',
+	];
+	usable_in_ramen.forEach(item => {
+		event.add('tfg:foods/usable_in_ramen', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in curry */
+	const usable_in_curry = [
+		'#tfc:foods/meats',
+		'#tfc:foods/vegetables',
+		'#tfc:foods/apples',
+		'firmalife:food/dark_chocolate',
+	];
+	usable_in_curry.forEach(item => {
+		event.add('tfg:foods/usable_in_curry', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in miso soup */
+	const usable_in_miso_soup = [
+		'#forge:mushrooms',
+		'firmalife:food/tofu',
+		'tfc:food/dried_kelp',
+		'tfc:food/dried_seaweed',
+		'tfc:food/onion',
+	];
+	usable_in_miso_soup.forEach(item => {
+		event.add('tfg:foods/usable_in_miso_soup', item);
+	});
+
+	/** @type {{String[]}} List of items that can go in egg noodle soup */
+	const usable_in_egg_noodle_soup = [
+		'#tfg:foods/makes_light_stock',
+		'#tfc:foods/vegetables'
+	];
+	usable_in_egg_noodle_soup.forEach(item => {
+		event.add('tfg:foods/usable_in_egg_noodle_soup', item);
 	});
 
 	event.add('tfg:foil_packs', 'tfg:foil_pack');

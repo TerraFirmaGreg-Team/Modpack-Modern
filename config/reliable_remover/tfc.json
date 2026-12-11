@@ -513,7 +513,13 @@
 			"tfc:powder/sulfur",
 
 			"tfc:ceramic/pot",
-			"tfc:pot"
+			"tfc:pot",
+
+			"tfc:food/grain_soup",
+			"tfc:food/fruit_soup",
+			"tfc:food/vegetables_soup",
+			"tfc:food/protein_soup",
+			"tfc:food/dairy_soup"
 		]
 	}
 ]
