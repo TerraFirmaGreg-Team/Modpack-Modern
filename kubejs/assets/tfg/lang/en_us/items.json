@@ -603,5 +603,13 @@
 
     "item.tfg.whisk": "Whisk",
     "item.tfg.spatula": "Spatula",
-    "item.tfg.ladle": "Ladle"
+    "item.tfg.ladle": "Ladle",
+
+    "item.tfg.cold_crucible": "Cold Crucible",
+    "item.tfg.zirconia_boule": "Zirconia Boule",
+    "item.tfg.zirconia_wafer": "Zirconia Wafer",
+
+	"material.tfg.yttrium_oxide": "Yttria",
+	"material.tfg.yttria_stabilized_zirconia": "Yttria-Stabilized Zirconia"
+    
 }

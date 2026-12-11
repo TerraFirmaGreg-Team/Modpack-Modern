@@ -64,6 +64,37 @@ function registerTFGBouleRecipes(event) {
 		.duration(20 * 20)
 		.EUt(GTValues.VA[GTValues.LV])
 
+	event.recipes.gtceu.assembler('tfg:cold_crucible')
+		.itemInputs('tfg:quartz_crucible', '8x #forge:small_fluid_pipes/copper', '8x #forge:foils/annealed_copper', '4x #forge:double_wires/rtm_alloy')
+		.inputFluids('minecraft:water 1000')
+		.itemOutputs('tfg:cold_crucible')
+		.duration(30 * 20)
+		.EUt(GTValues.VA[GTValues.EV])
+
+	// Yttrium for Zirconia Boule
+
+	event.recipes.gtceu.chemical_reactor('tfg:yttrium_oxide')
+		.itemInputs('2x #forge:dusts/yttrium')
+		.inputFluids('gtceu:oxygen 3000')
+		.itemOutputs('5x #forge:dusts/yttrium_oxide')
+		.duration(8 * 20)
+		.EUt(GTValues.VA[GTValues.HV])
+
+	event.recipes.gtceu.mixer('tfg:yttria_stabilized_zirconia')
+		.itemInputs(Item.of('tfg:zirconium_oxide_dust', 11), Item.of('tfg:yttrium_oxide_dust', 1))
+		.itemOutputs(Item.of('tfg:yttria_stabilized_zirconia_dust', 12))
+		.duration(20 * 15)
+		.EUt(GTValues.VA[GTValues.EV])
+
+	// Zirconia Wafer
+
+	event.recipes.gtceu.cutter('tfg:zirconia_wafer')
+		.itemInputs('tfg:zirconia_boule')
+		.itemOutputs('32x tfg:zirconia_wafer')
+		.cleanroom(CleanroomType.CLEANROOM)
+		.duration(60 * 20)
+		.EUt(GTValues.VA[GTValues.EV])
+
 	// Boules
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:silicon_boule')
@@ -99,27 +130,38 @@ function registerTFGBouleRecipes(event) {
 		.addData("ebf_temp", 2484)
 		.EUt(GTValues.VA[GTValues.HV])
 
+	event.recipes.tfg.high_temperature_precision_fabricator('tfg:zirconia_boule')
+		.chancedInput('tfg:cold_crucible', 1000) // 10% chance
+		.itemInputs('8x tfg:silicon_seed_crystal', '2x #forge:small_dusts/zirconium', '#tfg:precision_fabricator_holder_rods')
+		.inputFluids(Fluid.of('tfg:polysilicon', 64 * 144), 'tfg:yttria_stabilized_zirconia 16000', 'gtceu:helium 8000')
+		.itemOutputs('tfg:zirconia_boule')
+		.circuit(4)
+		.cleanroom(CleanroomType.CLEANROOM)
+		.duration(800 * 20)
+		.addData("ebf_temp", 4500)
+		.EUt(GTValues.VA[GTValues.IV])
+
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:naquadah_boule')
-		.chancedInput('tfg:quartz_crucible', 5000) // 50% chance
-		.itemInputs('8x tfg:silicon_seed_crystal', '#forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
+		.chancedInput('tfg:cold_crucible', 2000) // 20% chance
+		.itemInputs('16x tfg:silicon_seed_crystal', '#forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 128 * 144), 'gtceu:naquadah 144', 'gtceu:argon 8000')
 		.itemOutputs('gtceu:naquadah_boule')
-		.circuit(4)
+		.circuit(5)
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(750 * 20)
 		.addData("ebf_temp", 5400)
-		.EUt(GTValues.VA[GTValues.EV])
+		.EUt(GTValues.VA[GTValues.LuV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:neutronium_boule')
-		.chancedInput('tfg:quartz_crucible', 9900) // 99% chance
-		.itemInputs('tfg:silicon_seed_crystal', '2x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
+		.chancedInput('tfg:cold_crucible', 5000) // 50% chance
+		.itemInputs('32x tfg:silicon_seed_crystal', '2x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 256 * 144), Fluid.of('gtceu:neutronium', 144 * 4), 'gtceu:xenon 8000')
 		.itemOutputs('gtceu:neutronium_boule')
-		.circuit(5)
+		.circuit(6)
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(900 * 20)
 		.addData("ebf_temp", 6484)
-		.EUt(GTValues.VA[GTValues.IV])
+		.EUt(GTValues.VA[GTValues.ZPM])
 
 	event.remove({ id: 'gtceu:electric_blast_furnace/silicon_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/phosphorus_boule' })

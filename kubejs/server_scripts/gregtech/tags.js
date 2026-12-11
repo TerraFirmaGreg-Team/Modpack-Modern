@@ -182,6 +182,7 @@ function registerGTCEUItemTags(event) {
     const wafers = [
         'gtceu:silicon_wafer',
         'gtceu:phosphorus_wafer',
+        'tfg:zirconia_wafer',
         'gtceu:naquadah_wafer',
         'gtceu:neutronium_wafer'
     ];

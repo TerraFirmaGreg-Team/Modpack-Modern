@@ -65,5 +65,13 @@ function registerTFGZirconiumRecipes(event) {
 		.duration(10 * 20)
 		.EUt(GTValues.VA[GTValues.HV])
 
+	event.recipes.gtceu.chemical_reactor('tfg:zirconium_oxide')
+		.itemInputs('5x #forge:dusts/zirconium_tetrachloride')
+		.inputFluids('minecraft:water 2000')
+		.itemOutputs('3x #forge:dusts/zirconium_oxide')
+		.outputFluids('gtceu:hydrochloric_acid 4000')
+		.duration(10 * 20)
+		.EUt(GTValues.VA[GTValues.HV])
+
 	// #endregion
 }

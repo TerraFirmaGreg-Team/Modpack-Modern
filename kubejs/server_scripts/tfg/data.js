@@ -105,6 +105,7 @@ function registerTFGItemSize(event) {
 
 	event.itemSize("tfg:railgun_ammo_shell", "large", "light", "railgun_ammo_shell");
 	event.itemSize("tfg:quartz_crucible", "large", "very_heavy", "quartz_crucible");
+	event.itemSize("tfg:cold_crucible", "large", "very_heavy", "cold_crucible");
 
 	event.itemSize("tfg:harvest_basket", "large", "medium", "harvest_basket");
 	event.itemSize("tfg:aluminium_harvest_basket", "large", "medium", "aluminium_harvest_basket");

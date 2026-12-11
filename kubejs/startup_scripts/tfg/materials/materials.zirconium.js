@@ -42,4 +42,21 @@ function registerTFGZirconiumMaterials(event) {
 		.components('1x zirconium', '2x boron')
 		.flags(GTMaterialFlags.GENERATE_PLATE, GTMaterialFlags.GENERATE_FOIL)
 
+	event.create('tfg:zirconium_oxide')
+		.dust()
+		.color(0xF4F1E8)
+		.secondaryColor(0xC9C2B2)
+		.iconSet(GTMaterialIconSet.FINE)
+		.components('1x zirconium', '2x oxygen')
+		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+
+	event.create('tfg:yttria_stabilized_zirconia')
+		.dust()
+		.liquid(new GTFluidBuilder().temperature(2988))
+		.color(0xFFF8EC)
+		.secondaryColor(0xB8D4E0)
+		.iconSet(GTMaterialIconSet.BRIGHT)
+		.components('11x tfg:zirconium_oxide', '1x tfg:yttrium_oxide')
+		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+
 }

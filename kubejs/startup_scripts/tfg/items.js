@@ -107,4 +107,11 @@ const registerTFGItems = (event) => {
 	event.create('tfg:synthetic_leather')
 		.tag('forge:leather')
 		.tag('tfc:any_knapping')
+
+	// New Boule
+
+	event.create('tfg:zirconia_boule')
+	
+	event.create('tfg:zirconia_wafer')
+
 }

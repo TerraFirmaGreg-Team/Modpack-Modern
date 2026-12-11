@@ -39,4 +39,13 @@ function registerTFGBouleMaterials(event) {
 		.dust()
 		.components('1x silicon')
 		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+
+	event.create('tfg:yttrium_oxide')
+		.dust()
+		.color(0xF7F7F0)
+		.secondaryColor(0xD8E0E8)
+		.iconSet(GTMaterialIconSet.FINE)
+		.components('2x yttrium', '3x oxygen')
+		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+
 }
