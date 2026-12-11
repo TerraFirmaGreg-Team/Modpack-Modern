@@ -346,6 +346,9 @@
     "tooltip.tfg.chameleon_spray_can.features.mass_paint_line2": "   §7chain-paint connected surfaces of the same type.",
     "tooltip.tfg.chameleon_spray_can.features.discount": "   §aEnjoys a %1$d%% fluid discount during bulk operations.",
 
+    "tfg.predicate_error.dynamic_tank.too_large": "The tank interior can't be larger than %s blocks on any side",
+    "tfg.tooltip.machine.dynamic_tank": "Stores %s mB per block of interior space, up to %s blocks on each side",
+
     "tfg.tooltip.machine.wireless_charger.short_range": "§7Super Charged mode: §f%s§7 block radius, 8A",
     "tfg.tooltip.machine.wireless_charger.long_range": "§7Long Range mode: §f%s§7 block radius, 1A",
     "tfg.tooltip.machine.wireless_charger.usage": "§7Use a §bScrewdriver§7 to switch modes",
