@@ -6082,7 +6082,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "EuphoriaPatcher-1.11.6-r5.10.1-forge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
                     "mc_versions": [
                         "1.13",
                         "18w30a",
@@ -6598,41 +6598,41 @@
                         "26.3-rc-2",
                         "26.3-rc-3",
                         "26.3",
-                        "26.4",
-                        "26.4-rc-2",
-                        "26.4-rc-1",
-                        "26.4-pre-3",
-                        "26.4-pre-2",
-                        "26.4-pre-1",
-                        "26.4-snapshot-10",
-                        "26.4-snapshot-9",
-                        "26.4-snapshot-8",
-                        "26.4-snapshot-7",
-                        "26.4-snapshot-6",
-                        "26.4-snapshot-5",
-                        "26.4-snapshot-4",
-                        "26.4-snapshot-3",
+                        "26.4-snapshot-1",
                         "26.4-snapshot-2",
-                        "26.4-snapshot-1"
+                        "26.4-snapshot-3",
+                        "26.4-snapshot-4",
+                        "26.4-snapshot-5",
+                        "26.4-snapshot-6",
+                        "26.4-snapshot-7",
+                        "26.4-snapshot-8",
+                        "26.4-snapshot-9",
+                        "26.4-snapshot-10",
+                        "26.4-pre-1",
+                        "26.4-pre-2",
+                        "26.4-pre-3",
+                        "26.4-rc-1",
+                        "26.4-rc-2",
+                        "26.4"
                     ],
                     "loaders": [
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/WuoSKWmG/EuphoriaPatcher-1.11.6-r5.10.1-forge.jar",
-                    "id": "WuoSKWmG",
+                    "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EgFskvwn/EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
+                    "id": "EgFskvwn",
                     "parent_id": "4H6sumDB",
                     "hashes": {
-                        "sha512": "01de58311af359cf6e4085adc6d788605270b59bd92ce02ce166694609006e472d753d122b872ebc5d2f93561ce36a64d5f3542a4a151120bb977c46f29fc3af",
-                        "sha1": "b8bb341fd78621ec0982f0a0c73ecab4a22c00d4"
+                        "sha512": "de81cbf8ab08c48685b87b04d799bf0163cbd7127dc14f9180a9f272b6265e0d868b84987e374664de8cdfbefbb53a57a70fb271301c7bc0d8453cc570ca1eca",
+                        "sha1": "826e543ce03380c52c41db348430bc1bc3384cf2"
                     },
                     "required_dependencies": [],
-                    "size": 4113974,
-                    "date_published": "2026-12-07T19:23:22.573076Z"
+                    "size": 4113295,
+                    "date_published": "2026-12-10T22:49:09.035818Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "EuphoriaPatcher-1.11.6-r5.10.1-forge.jar",
+                    "file_name": "EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.5",
@@ -6646,16 +6646,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10119/827/EuphoriaPatcher-1.11.6-r5.10.1-forge.jar",
-                    "id": "10119827",
+                    "url": "https://edge.forgecdn.net/files/10204/696/EuphoriaPatcher-1.11.7-r5.10.1-forge.jar",
+                    "id": "10204696",
                     "parent_id": "915902",
                     "hashes": {
-                        "sha1": "b8bb341fd78621ec0982f0a0c73ecab4a22c00d4",
-                        "md5": "680a96c614e3a68cf8a3903e4f1fab0f"
+                        "sha1": "826e543ce03380c52c41db348430bc1bc3384cf2",
+                        "md5": "a7fb851ab2400be457a05a63ef136815"
                     },
                     "required_dependencies": [],
-                    "size": 4113974,
-                    "date_published": "2026-12-07T19:23:24.313Z"
+                    "size": 4113295,
+                    "date_published": "2026-12-10T22:49:09.253Z"
                 }
             ]
         },
@@ -8601,7 +8601,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "gregpacks-0.2.0.jar",
+                    "file_name": "gregpacks-0.2.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8609,16 +8609,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10133/198/gregpacks-0.2.0.jar",
-                    "id": "10133198",
+                    "url": "https://edge.forgecdn.net/files/10181/258/gregpacks-0.2.1.jar",
+                    "id": "10181258",
                     "parent_id": "1839447",
                     "hashes": {
-                        "sha1": "fb6b00e283af121f292468d8886d9dec1caf264d",
-                        "md5": "abbce5b5d751c6e0ee9466dee6a7721d"
+                        "sha1": "a7da706775a8329fc22842aa2e799612dd2b4818",
+                        "md5": "d60e5d84c57fc849ea5b68265367a4eb"
                     },
                     "required_dependencies": [],
-                    "size": 341121,
-                    "date_published": "2026-12-08T10:21:52.490Z"
+                    "size": 374850,
+                    "date_published": "2026-12-10T02:41:51.577Z"
                 }
             ]
         },
@@ -14720,7 +14720,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.25.2280.jar",
+                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -14729,22 +14729,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/l3aQXtJq/sophisticatedbackpacks-1.20.1-3.26.25.2280.jar",
-                    "id": "l3aQXtJq",
+                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/lLy4en5X/sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
+                    "id": "lLy4en5X",
                     "parent_id": "TyCTlI4b",
                     "hashes": {
-                        "sha512": "fc222bc5bf22f7d5e834898dd387d6eedf79eebbadf1b4c0a3a7ea4f2f88b31c0c65883ebf5eb55a8c9e3ee9565948793735b49f97ed45f9bd0e31a1e9068fed",
-                        "sha1": "c95352b7e0a52336c58dff31af281488d577982e"
+                        "sha512": "19b2ba3fccfaad74119e35d0075f8c4a71c14c98ebcca6ca3dfaa7e658187aa4761d80d6e53a2bb431d16b608469650db99ec1063b6676b564da0fa7a24e56bd",
+                        "sha1": "7fda4592ffdb9999b4c783272e16ea033237d55e"
                     },
                     "required_dependencies": [
                         "nmoqTijg"
                     ],
-                    "size": 1350444,
-                    "date_published": "2026-12-09T08:15:19.712097Z"
+                    "size": 1350454,
+                    "date_published": "2026-12-09T23:36:14.221180Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.25.2280.jar",
+                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -14753,18 +14753,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10158/187/sophisticatedbackpacks-1.20.1-3.26.25.2280.jar",
-                    "id": "10158187",
+                    "url": "https://edge.forgecdn.net/files/10178/459/sophisticatedbackpacks-1.20.1-3.26.26.2283.jar",
+                    "id": "10178459",
                     "parent_id": "422301",
                     "hashes": {
-                        "sha1": "6012f040d6b2bd3773d3522469a5a54bcf224724",
-                        "md5": "6192d2351c30f3326e72305b6d0836bd"
+                        "sha1": "8ad83514cd77e5b7531adbef8882df172ed3e19b",
+                        "md5": "1c41cbd572e1d33e10bddb77e2c69afe"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 1350443,
-                    "date_published": "2026-12-09T08:13:45.713Z"
+                    "size": 1350454,
+                    "date_published": "2026-12-09T23:30:43.077Z"
                 }
             ]
         },

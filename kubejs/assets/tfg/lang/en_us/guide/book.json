@@ -1,4 +1,5 @@
 {
+    "tfg.field_guide.name": "Field Guide",
     "guide.tfg.field_guide.book.name": "Field Guide",
     "guide.tfg.field_guide.book.landing_text": "Welcome to $(bold)$(#ff0fb7)TerraFirma$(#595959)Greg$()!$(br)This guide will be one of your main sources of information as you play, please take the time to read through it.$(br)$(bold)Web Version$():$(li)$(l:https://wiki.terrafirmagreg.team/modern/field-guide/en_us/)Online Field Guide$().$(br2)$(bold)TIP$(): Click on the $(italic)Entry Index$() and $(d)start typing to search$()."
 }
