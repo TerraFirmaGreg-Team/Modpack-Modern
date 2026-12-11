@@ -1,5 +1,8 @@
 {
+	"aci.util.missing": "Não implementado: %s",
+	"aci.util.tag": "Tag: %s",
 	"aci.enum.mob_category.ambient": "Ambiente",
+	"aci.enum.mob_category.axolotls": "Axolotes",
 	"aci.enum.mob_category.creature": "Criatura",
 	"aci.enum.mob_category.monster": "Monstro",
 	"aci.number.otherwise": "caso contrário %s",

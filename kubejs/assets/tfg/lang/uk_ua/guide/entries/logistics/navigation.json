@@ -1,6 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.navigation.name": "Навігація",
-    "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.title": "Мінікарта",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.title": "Мінімапа",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.text": "Мінікарта з’явиться у верхньому куті екрана. Типово вона зображатиме:$(li)Твої координати.$(li)Час доби.$(li)Пору року та дату.$(li)Точки маршруту.$(li)Сутності.$(br)Ти можеш налаштувати параметри мінімапи за допомогою $(item)$(k:gui.xaero_open_settings)$().",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.map.title": "Повна карта",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.map.text": "Повну карту можна відкрити, натиснувши $(item)$(k:gui.xaero_open_map)$().$(br)$(bold)ПОРАДА$(): Ти можеш створювати окремі набори точок маршруту у менеджері точок, щоб упорядковувати їх. Точки маршруту можна створювати під час гри, натиснувши $(item)$(k:gui.xaero_new_waypoint)$(). На карті також можна переглядати ділянки, на які заявлено права. Вони корисні в багатокористувацькій грі та дають змогу примусово завантажувати регіони. Ділянки можна заявляти через менеджер заявлених ділянок у верхньому лівому куті інвентарю.",

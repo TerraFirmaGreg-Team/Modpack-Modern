@@ -1,6 +1,15 @@
 {
     "guide.tfg.field_guide.entries.agriculture.fishing.name": "Pesca",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.intro.text": "$(thing)A Pesca$() é uma forma de caçar os peixes que nadam em rios, lagos e oceanos. As Varas de Pesca devem ser iscadas e lançadas. Os peixes tentam comer a isca e, às vezes, conseguem. Recolher um peixe exige esforço, e fica mais fácil com anzóis de melhor qualidade.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.1.text": "Primeiro, você tem que forjar um anzol em uma $(l:craftsmanship/anvils)Bigorna$().",
     "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.title": "Vara de Pesca",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.text": "A Vara de Pesca é feita com um anzol.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.3.text": "Varas de Pesca não são úteis sem isca. $(t:#tfc:small_fishing_bait)$(6)Isca$() pode ser adicionada às varas em uma mesa de trabalho. Para pescar peixes normais, você precisa de $(thing)Sementes$() ou $(thing)Mariscos$(). Para pescar $(t:#tfc:large_fishing_bait)$(6)peixes maiores$(), como $(thing)Golfinhos$() e $(thing)Orcas$(), você precisa de $(item)bacalhau$(), $(item)salmão$(), $(item)peixe tropical$() ou $(item)bluegills$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.4.text": "Para soltar a bóia, use $(item)$(k:key.use)$(). Espere um peixe avistar o anzol e mordê-lo. Então, use $(item)$(k:key.use)$() para puxá-lo. Conforme você faz isso, o medidor na barra de pesca irá se encher. Puxe muito rápido e o peixe escapará com a isca. Cada vez que você pesca, há uma chance do peixe comer a isca. Para pegar o peixe, puxe-o para a terra e mate-o com uma ferramenta ou pegue-o com uma $(l:agriculture/fishing#fishing_net)Rede de Pesca$(). Você pode segurar a Vara de Pesca na mão esquerda para facilitar.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.5.text": "A barra de pesca substitui a barra de experiência quando está ativa.",
     "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.title": "Redes de Pesca",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.text": "Cansado de caçar peixes com lanças? Ou de perder uma presa molenga enquanto pesca? Crie uma $(thing)Rede de Pesca$() para fisgar seu jantar.$(br)Para usar uma Rede de Pesca, $(item)$(k:key.use)$() em um peixe para capturá-lo e adicioná-lo ao seu inventário. Redes de tiers diferentes funcionam da mesma forma, mas têm durabilidade diferente.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.title": "Rede de Pesca de Madeira",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.text": "Uma simples $(item)Rede de Pesca de Madeira$().",
     "guide.tfg.field_guide.entries.agriculture.fishing.pages.relations.title": "Leitura Complementar"
 }

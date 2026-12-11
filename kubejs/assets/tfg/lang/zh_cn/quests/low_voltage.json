@@ -125,7 +125,7 @@
 	"quests.low_voltage.lv_battery.task": "任何LV电池",
 	"quests.low_voltage.lv_battery_preparation.title": "电池准备！",
 	"quests.low_voltage.lv_battery_preparation.subtitle": "电池很棒！",
-	"quests.low_voltage.lv_battery_preparation.desc": "制作一些电池合金，用于制造电池外壳。\n\n锑可在&6辉锑矿&r中找到，请查阅你的群峦传说野外指南获取更多矿物分布信息。\n\n&9注意：&r本任务&l不包含&r功能性电池制作——请向下查看相关任务。",
+	"quests.low_voltage.lv_battery_preparation.desc": "制作一些电池合金，用于制造电池外壳。\n\n锑可在&6辉锑矿&r中找到，请查阅EMI获取更多矿物分布信息。\n\n&9注意：&r本任务&l不包含&r功能性电池制作——请向下查看相关任务。",
 	"quests.low_voltage.lv_battery_buffer_4x.title": "电池箱",
 	"quests.low_voltage.lv_battery_buffer_4x.subtitle": "若你不想建造大量发电机，这能派上用场。",
 	"quests.low_voltage.lv_battery_buffer_4x.desc.1": "电池箱本身不具备功能，但当其内部存储槽放置电池后，便可作为能量缓存装置使用。\n\n该设备中&d每块电池&r可处理&92安培输入&r和&91安培输出&r。带点状标记的面为输出面，其余各面均作为输入面。\n\n&6同时可为内部存放的EU与RF工具进行充电&r。\n\n若你尚未实现无限电力，此设备实属必备设施。获取&e任何&r型号的&7LV&r电池箱即可完成本任务，不过16槽位版本在当前阶段可能性能过剩。",

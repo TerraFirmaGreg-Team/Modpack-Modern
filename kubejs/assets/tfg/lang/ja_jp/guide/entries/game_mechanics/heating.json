@@ -1,4 +1,17 @@
 {
-    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.text": "アイテムの温度は色で表され、次の値によって変化します:$(br2)$(7)$(bold)あたたかい$(): 1 - 80°C$(br)$(7)$(bold)熱い$(): 80 - 210°C$(br)$(7)$(bold)とても熱い$(): 210 - 480°C$(br)$(4)$(bold)ぼんやりした赤色$(): 480 - 580°C$(br)$(bold)$(4)暗い赤色$(): 580 - 730°C$(br)$(c)$(bold)明るい赤色$(): 730 - 930°C$(br)$(6)$(bold)橙色$(): 930 - 1100°C$(br)$(e)$(bold)$(t:黄色)黄色$(): 1100 - 1300°C$(br)$(e)$(t:白みがかった黄色)$(bold)白みがかった黄色$(): 1300 - 1400°C$(br)$(d)$(bold)$(t:白色)白色$(): 1400 - 1500°C$(br)$(d)$(bold)$(t:眩しい白色)眩しい白色$():>1500°C",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.name": "アイテムの加熱",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.0.text": "アイテムは加熱することで、別のアイテムや、液体に変換できます。アイテムは、$(l:craftsmanship/firepit)焚き火$()、$(l:craftsmanship/pit_kiln)穴窯$()、または$(l:craftsmanship/charcoal_forge)木炭炉$()など、さまざまな方法で加熱できます。それらはすべて同じように機能し、中にアイテムを置くとそのアイテムは徐々に熱くなり始めます。温度についてはアイテムのツールチップに表示されます。",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.title": "目次",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.text": "$(li)$(bold)$(l:game_mechanics/heating#temps)温度の表$()$(li)$(bold)対策$()$(li2)$(l:game_mechanics/heating#tongs)トング$()$(li2)$(l:game_mechanics/heating#cloth)ミトンと鍋つかみ$()$(li2)$(l:game_mechanics/heating#equipment)そのほかの装備$()",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.temps.text": "アイテムの温度は色で表され、次の値によって変化します:$(br2)$(7)$(bold)あたたかい$(): 1 - 80°C$(br)$(7)$(bold)熱い$(): 80 - 210°C$(br)$(7)$(bold)とても熱い$(): 210 - 480°C$(br)$(4)$(bold)ぼんやりした赤色$(): 480 - 580°C$(br)$(bold)$(4)暗い赤色$(): 580 - 730°C$(br)$(c)$(bold)明るい赤色$(): 730 - 930°C$(br)$(6)$(bold)橙色$(): 930 - 1100°C$(br)$(e)$(bold)$(t:黄色)黄色$(): 1100 - 1300°C$(br)$(e)$(t:白みがかった黄色)$(bold)白みがかった黄色$(): 1300 - 1400°C$(br)$(d)$(bold)$(t:白色)白色$(): 1400 - 1500°C$(br)$(d)$(bold)$(t:眩しい白色)眩しい白色$():>1500°C",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.tongs.title": "トング",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.tongs.text": "高温のアイテムは、素手で持つには熱すぎます！アイテムの温度が $(t:Configurable in tfchotornot-common.toml)$(4)ぼんやりした赤色 *$() 以上に達すると、$(c)熱すぎて持てない$() ようになります！火傷を防ぐためには、$(thing)オフハンド$() に $(item)トング$() を装備しておく必要があります。これは、$(item)青氷$()などの一部の$(3)非常に冷たい$()アイテムについても同様です。",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.4.text": "$(bold)注：$() トングを使っても、インベントリ内の熱いものや冷たいものを保持していると、$(l:game_mechanics/player_temperature)プレイヤーの体温$()に影響が出ます。",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.metal_tong_parts.title": "金属製のトングパーツ",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.metal_tong_parts.text": "$(item)木製のトング$()は簡単に作れますが、耐久性が低いです。アップグレードを検討しましょう！$(br)$(item)金属製のトング$()は耐久性がはるかに高く、修理も可能です。$(br)なお、どのトングも、インベントリに熱いアイテムが入っている間は耐久性が減少します。アイテムの数が多いほど、耐久性の減少量も大きくなります。$(item)$(k:key.drop)$()で水に投げ込むと、素早く冷ますことができます！",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.cloth.title": "布による代替",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.cloth.text": "また、 $(item)ミトン$() と $(item)鍋つかみ$() は、 それぞれ$(l:agriculture/leather_making)革$() と $(l:agriculture/weaving)布$()から作ることができます。",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.equipment.title": "その他の装備",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.equipment.text": "最後に、身に着けるだけで熱いアイテムから安全に身を守ってくれる装備があります。例えば、$(item)青鋼のチェストプレート$()は、高温のアイテムから身を守ってくれます。",
     "guide.tfg.field_guide.entries.game_mechanics.heating.pages.relations.title": "関連項目"
 }

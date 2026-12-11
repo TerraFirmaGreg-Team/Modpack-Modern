@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "Kudumine",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.0.text": "$(thing)Kudumine$() on protsess, mille käigus ühendatakse erinevat tüüpi nöörid ja lõngad $(thing)riideks$(). Kui kudumise viimane etapp tehakse $(thing)kangaspuul$(), siis mõned kangad, näiteks $(l:agriculture/animal_husbandry#wooly_animals)villaloomadelt$() saadav $(thing)vill$(), vajavad enne kudumist $(thing)kedervart$(), et kedrata sellest $(thing)villast lõnga$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text": "$(thing)Põletamata kedervarre ketas$() voolitakse savist. Seejärel saab selle $(l:game_mechanics/heating)põletada$(), et valmistada $(thing)kedervarre ketas$(). Kedervarre lõpuleviimiseks ühenda see $(thing)kepiga$(). Kedervarsi saab valmistada ka $(l:craftsmanship/metallurgy)metallist$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "Ketramine",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text": "$(thing)Villa$() ja kedervarre kombineerimine annab $(thing)villast lõnga$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "Kangaspuu",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "Kangaspuu meisterdatakse vaid $(thing)saematerjalist$() ja $(thing)kepist$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Kangas",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "$(thing)Villase kanga$() valmistamiseks kulub 16 $(thing)villast lõnga$(). Lõnga lisamine kangaspuule toimub klahviga $(item)$(k:key.use)$(). Seejärel hoia all klahvi $(item)$(k:key.use)$(), et alustada kangaspuul kudumist. Kui töö on valmis, vajuta klahvi $(item)$(k:key.use)$(), et ese kätte saada.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Kangaspuu tööetapid.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Lisalugemist"
+}
