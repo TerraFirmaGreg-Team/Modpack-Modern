@@ -1531,6 +1531,7 @@
 			dependency_requirement: "one_completed"
 			description: ["{quests.transport.workshop.desc}"]
 			disable_toast: true
+			guide_page: "tfg:field_guide tfg:logistics/roads 12"
 			icon: "tfg:automotive_workshop"
 			id: "5BD8697CD77C4FC1"
 			shape: "octagon"
@@ -2816,6 +2817,7 @@
 		{
 			dependencies: ["5BD8697CD77C4FC1"]
 			description: ["{quests.transport.universal_fuel.desc}"]
+			guide_page: "tfg:field_guide tfg:logistics/vehicles 6"
 			hide_dependent_lines: true
 			icon: "tfg:universal_vehicle_fuel_bucket"
 			id: "7DDC516E3CDFFC1B"

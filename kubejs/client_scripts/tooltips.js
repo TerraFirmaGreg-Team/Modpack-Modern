@@ -175,7 +175,7 @@ const registerTooltips = (event) => {
 		text.add(2, Text.translate('tfg.tooltip.machine.heat_battery_2'));
 		text.add(3, Text.translate('tfg.tooltip.machine.heat_battery_3'));
 	})
-	event.addAdvanced(['tfg:high_temp_precision_fabricator'], (item, advanced, text) => {
+	event.addAdvanced(['tfg:automotive_workshop'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.machine.automotive_workshop_1'));
 		text.add(2, Text.translate('tfg.tooltip.machine.automotive_workshop_2'));
 		text.add(3, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
