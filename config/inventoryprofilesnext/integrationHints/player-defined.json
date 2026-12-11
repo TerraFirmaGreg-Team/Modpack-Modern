@@ -51,5 +51,11 @@
     },
     "su.terrafirmagreg.core.client.screen.ae2.WOTScreen": {
         "ignore": true
+    },
+    "com.astrogreg.gregpacks.common.data.inventory.OmniPackScreen": {
+        "ignore": true
+    },
+    "com.astrogreg.gregpacks.common.data.inventory.OmniPackMenu": {
+        "ignore": true
     }
 }
