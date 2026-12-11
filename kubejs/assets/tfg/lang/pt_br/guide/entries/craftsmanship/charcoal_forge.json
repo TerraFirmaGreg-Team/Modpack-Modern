@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.name": "Forjas & Foles",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.name": "Uma Forja de Carvão",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.text": "Uma estrutura completa de forja, pronta para ser acesa.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.2.text": "Uma forja precisa de uma chaminé para funcionar. O bloco diretamente acima da Forja deve ser ar ou um $(l:craftsmanship/crucible)Crisol$(). Além disso, ou o bloco diretamente acima, ou um dos oito blocos vizinhos deste $(italic)deve conseguir ver o céu!$()$(br2)Um$(l:craftsmanship/charcoal_forge#bellows)Fole$() pode ser colocado um bloco acima e adjacente à Forja, para aumentar a temperatura máxima que ela pode atingir. Mas isso não é estritamente necessário.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.3.name": "Diagrama de Chaminé",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.the_forge_s_interface.title": "A Interface da Forja.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.the_forge_s_interface.text": "$(bold)DICA:$() Você pode jogar combustível como carvão vegetal diretamente no topo da forja com $(item)$(k:key.drop)$() para reabastecê-la.",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.title": "Foles",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.title": "Dicas de Automação",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.10.text": "Procurando algo um pouco mais impressionante, ou quer trazer sua forja para dentro de casa? Confira a $(l:beneath/beneath_mechanics#hellforge)Forja Infernal$()!",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.relations.title": "Leitura Complementar"
+}

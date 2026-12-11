@@ -1,0 +1,22 @@
+{
+	"behavior.item_magnet.disabled": "§cTrường Trọng Lực đã tắt",
+	"behavior.item_magnet.enabled": "§cTrường Trọng Lực đã bật",
+	"behavior.portable_scanner.amp_per_sec": "Trung bình (tính giây cuối): %s A",
+	"behavior.portable_scanner.bedrock_fluid.amount": "Chất lỏng trong mỏ: %s %s - %s%%",
+	"behavior.portable_scanner.bedrock_fluid.amount_unknown": "Chất lỏng trong mỏ: %s%%",
+	"behavior.portable_scanner.bedrock_fluid.nothing": "Chất lỏng trong mỏ: §6Không có§r",
+	"behavior.portable_scanner.block_hardness": "Độ cứng: %s Kháng nổ: %s",
+	"behavior.portable_scanner.block_name": "Tên: %s MetaData: %s",
+	"behavior.portable_scanner.debug_cpu_load": "Mức tải trung bình của CPU là ~%sns trên %s tick với thời gian tệ nhất là %sns.",
+	"behavior.portable_scanner.debug_cpu_load_seconds": "Bây giờ là %s giây.",
+	"behavior.portable_scanner.debug_lag_count": "Xảy ra %s Cảnh báo Lag Spike (bất cứ thứ gì tải lâu hơn %sms) trên máy chủ.",
+	"behavior.portable_scanner.energy_container_storage": "Mức năng lượng: %s EU / %s EU",
+	"behavior.portable_scanner.eu_per_sec": "Trung bình(tính giây cuối): %s EU/t",
+	"behavior.portable_scanner.mode.caption": "Chế độ hiển thị: %s",
+	"behavior.portable_scanner.mode.show_all_info": "Hiển thị tất cả thông tin",
+	"behavior.portable_scanner.mode.show_block_info": "Hiển thị thông tin khối",
+	"behavior.portable_scanner.mode.show_electrical_info": "Hiển thị thông tin điện",
+	"behavior.portable_scanner.mode.show_environmental_info": "Hiển thị thông tin môi trường",
+	"behavior.portable_scanner.mode.show_machine_info": "Hiển thị thông tin máy",
+	"behavior.portable_scanner.mode.show_recipe_info": "Hiển thị thông tin công thức"
+}

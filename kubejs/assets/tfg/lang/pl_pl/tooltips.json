@@ -132,6 +132,7 @@
     "tfg.tooltip.machine.heat_pump_2": "§7Im większy obszar, tym więcej energii potrzebuje. Dość pobłażliwie ocenia, co jest „szczelne”.",
     "tfg.tooltip.machine.heat_pump_3": "§7Strona z kontrolerem powinna być skierowana do wewnątrz, a wydech na zewnątrz i zawierać wirnik turbiny.",
     "tfg.tooltip.machine.rotor_vent": "Wymaga wirnika turbiny, ale nie zużywa jego wytrzymałości. Efektywność obniża zużycie cieczy wejściowej (mB/t), a moc zmniejsza koszt energii (EU/t).",
+    "tfg.tooltip.machine.automotive_workshop_1": "§7Garaż do pojazdów§r",
     "tfg.tooltip.rotor_vent.header": "We włazie wydechowym zmniejsza o:",
     "tfg.tooltip.rotor_vent.energy": "Zużycie energii: %s",
     "tfg.tooltip.rotor_vent.consumption": "Zużycie zasobów: %s",

@@ -1,4 +1,9 @@
 {
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Índice de Árvores do Abaixo",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "Apesar da falta de luz solar, várias espécies de árvores crescem no Abaixo, a maior parte das quais só podem ser encontradas aqui!$(br2)Árvores crescem no Abaixo da mesma forma que no mundo superior, mas necessitam de um nível de luz de 12, que não é fornecido pela luz natural do Abaixo. Para resolver este problema, você pode utilizar $(l:agriculture/aqueducts)Aquedutos de Lava$() ou qualquer outra fonte de luz disponível.",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Araucária",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Faia",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Mahoe",
     "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Mangue",
     "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Leitura Complementar"
 }

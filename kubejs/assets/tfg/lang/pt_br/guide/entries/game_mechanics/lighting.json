@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.name": "Fontes de Luz",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.index.text": "$(li)$(bold)$(l:game_mechanics/lighting#torches)Tochas$()$(li)$(bold)$(l:game_mechanics/lighting#candles)Velas$()$(li)$(bold)$(l:game_mechanics/lighting#jack_o_lanterns)Abóboras de Halloween$()$(li)$(bold)$(l:game_mechanics/lighting#lamps)Lampiões$()$(li)$(bold)$(l:game_mechanics/lighting#portable_light)Luzes Portáteis$()$(li)$(bold)$(l:game_mechanics/lighting#permanent_light)Luz Permanente$()",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.index.title": "Índice",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.intro.title": "Introdução",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.torches.title": "Tochas",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.candles.title": "Velas",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.jack_o_lanterns.title": "Abóboras de Halloween",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.lamps.title": "Lampiões",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.portable_light.title": "Luz Portátil",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.permanent_light.title": "Luz Permanente",
+    "guide.tfg.field_guide.entries.game_mechanics.lighting.pages.relations.title": "Leitura Complementar"
+}
