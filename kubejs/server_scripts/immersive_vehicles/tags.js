@@ -2,6 +2,7 @@
 
 function registerImmersiveVehiclesItemTags(event) {
 	event.add('c:hidden_from_recipe_viewers', 'mts:mts.y2kbutton')
+	event.add('c:hidden_from_recipe_viewers', 'mts:mts.creative_lockpick')
 
 	event.add('automotives:dashornaments', 'mts:mtsofficialpack.mirrorornament')
 	event.add('tfc:usable_on_tool_rack', 'mts:automotives.ratchet')

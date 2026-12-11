@@ -826,13 +826,13 @@
 				"{quests.gregtech_energy.large_solar.desc.2}"
 			]
 			guide_page: "tfg:field_guide tfg:the_moon/the_moon 13"
-			icon: "gtceu:large_solar_panel"
+			icon: "tfg:large_solar_panel"
 			id: "0585527D1854628B"
 			subtitle: "{quests.gregtech_energy.large_solar.subtitle}"
 			tasks: [{
 				disable_toast: true
 				id: "198E956830F835B2"
-				item: "gtceu:large_solar_panel"
+				item: "tfg:large_solar_panel"
 				type: "item"
 			}]
 			x: -6.0d
@@ -1168,7 +1168,7 @@
 			subtitle: "{quests.gregtech_energy.large_solar_t2.subtitle}"
 			tasks: [{
 				id: "149BF93064D121D3"
-				item: "gtceu:large_solar_panel_tier2"
+				item: "tfg:large_solar_panel_tier2"
 				type: "item"
 			}]
 			x: -6.0d
@@ -1185,7 +1185,7 @@
 			subtitle: "{quests.gregtech_energy.large_solar_t3.subtitle}"
 			tasks: [{
 				id: "612817A7FA759E03"
-				item: "gtceu:large_solar_panel_tier3"
+				item: "tfg:large_solar_panel_tier3"
 				type: "item"
 			}]
 			x: -6.0d

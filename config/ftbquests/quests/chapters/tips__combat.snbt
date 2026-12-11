@@ -2119,24 +2119,24 @@
 					id: "7B7EA0F053B3AEE1"
 					item: {
 						Count: 1
-						id: "gtceu:quarktech_helmet"
+						id: "gtceu:quark_matter_helmet"
 						tag: { }
 					}
 					type: "item"
 				}
 				{
 					id: "405F5ABCC38AA72F"
-					item: "gtceu:quarktech_chestplate"
+					item: "gtceu:quark_matter_chestplate"
 					type: "item"
 				}
 				{
 					id: "6958328DC7894D83"
-					item: "gtceu:quarktech_leggings"
+					item: "gtceu:quark_matter_leggings"
 					type: "item"
 				}
 				{
 					id: "3B48D555A95A0A1F"
-					item: "gtceu:quarktech_boots"
+					item: "gtceu:quark_matter_boots"
 					type: "item"
 				}
 			]
@@ -2159,7 +2159,7 @@
 				id: "1030632768ACC9D9"
 				item: {
 					Count: 1
-					id: "gtceu:advanced_quarktech_chestplate"
+					id: "gtceu:quark_matter_chestplate"
 					tag: { }
 				}
 				type: "item"

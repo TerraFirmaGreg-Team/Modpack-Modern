@@ -116,7 +116,7 @@
         },
         {
             "type": "patchouli:spotlight",
-            "item": "gtceu:moon_dust_harvester",
+            "item": "tfg:moon_dust_harvester",
             "anchor": "harvester",
             "text": "guide.tfg.field_guide.entries.the_moon.moon_biomes.pages.harvester.text"
         },
@@ -174,7 +174,7 @@
                 ],
                 "mapping": {
                     "0": "minecraft:air",
-                    "X": "gtceu:moon_dust_harvester[facing=east]",
+                    "X": "tfg:moon_dust_harvester[facing=east]",
                     "A": "tfg:casings/machine_casing_iron_desh",
                     "B": "gtceu:nonconducting_casing",
                     "D": "tfg:casings/machine_casing_vacuum_engine_intake",

@@ -49,6 +49,13 @@ function registerTFGSpaceSuitRecipes(event) {
 		.duration(100)
 		.EUt(GTValues.VA[GTValues.HV])
 
+	event.recipes.tfg.gas_pressurizer('compressed_argonite')
+		.inputFluids(Fluid.of('gtceu:argon', 5000), Fluid.of('gtceu:nitrogen', 5000))
+		.outputFluids(Fluid.of('tfg:compressed_argonite', 1000))
+		.circuit(1)
+		.duration(100)
+		.EUt(GTValues.VA[GTValues.HV])
+
 	//#region space suits
 
 	event.recipes.gtceu.forming_press('space_suit_fabric')

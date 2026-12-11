@@ -136,4 +136,6 @@ key_key.mute_microphone:key.keyboard.unknown:NONE
 key_desc.seasonhud.keybind.options:key.keyboard.unknown
 key_tfcgenviewer.key.open_viewer:key.keyboard.k:SHIFT
 key_key.additionalplacements.placement_toggle:key.keyboard.l
-
+key_key.gregpacks.open_omnipack:key.keyboard.b
+key_key.gregpacks.toggle_jetpack:key.keyboard.unknown
+key_key.gregpacks.toolbelt:key.keyboard.x

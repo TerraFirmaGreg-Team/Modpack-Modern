@@ -1,7 +1,12 @@
 {
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.index.title": "目次",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sandworm.title": "サンドワーム",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sandworm.text": "$(thing)サンドワーム$()は、プレイヤーの足音に反応して警戒態勢に入ります。砂漠に他の生き物がほとんど生息していないのは、奴らがいるからです。$(br)",
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.shai_hulud.title": "SHAI-HULUD",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.shai_hulud.text": "$(thing)サンドワーム$()は、倒すべきボスというよりは環境上の脅威に近い存在です。そのため、生き延びるための最善の策は「逃げること」です！頭部に$(thing)爆発ダメージ$()を何度か与えることができれば、攻撃を止めてくれるでしょう…… しばらくの間は。",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.5.text": "幸いなことに、サンドワームがダメージを与えるのはエンティティ（生物やオブジェクト）に対してのみで、建造物には影響しません。また、サンドワームは$(thing)地面を移動するプレイヤー$()にのみ反応するため、地面から離れていれば襲われることはありません。大気が非常に薄いため、飛行機やハンググライダーは使えませんが、$(l:mars/mars_fauna#soarer)他にも移動手段は存在します$()……",
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sniffer.title": "スニッファー",
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sniffer.text": "$(thing)スニッファー$()は、-30～-102°Cの環境に生息する家畜化可能な動物です。産卵には$(item)大型の巣$()が必要で、毛を刈ると$(item)スニッファーの毛$()が得られます。卵は調理したり、$(item)クリーム$()を抽出したりすることができます。火星産の作物なら何でも食べます。",
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.7.text": "スニッファー。",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.relations.title": "関連項目"
 }
