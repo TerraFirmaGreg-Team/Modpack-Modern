@@ -224,7 +224,7 @@ const registerTFGItemTags = (event) => {
 	// links and headstocks
 
 	const TRAIN_LINKS_AND_HEADSTOCKS = [
-	"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
+		"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
 	]
 
 	TRAIN_LINKS_AND_HEADSTOCKS.forEach(type => {
@@ -261,6 +261,9 @@ const registerTFGItemTags = (event) => {
 	event.add('tfc:usable_on_tool_rack', '#tfg:asphalt_road_stencils')
 	event.add('tfg:cloth_blocks', 'minecraft:white_wool')
 	event.add('minecraft:brick', 'tfg:stone_brick')
+
+	event.add('tfg:drinking_vessels', 'tfg:electric_flask')
+	event.add('tfc:usable_on_tool_rack', 'tfg:electric_flask')
 
 	// Wireless Charger Booster
 
@@ -426,8 +429,13 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:warming_drinks', 'tfc:spring_water')
 
 	global.BREATHABLE_COMPRESSED_AIRS.forEach(x => {
-		event.add('tfg:breathable_compressed_air', x)
+		event.add('tfg:compressed_air', x)
+		event.add('tfg:breathable_air', x)
 	})
+
+	event.add('tfg:breathable_air', 'gtceu:air')
+	event.add('tfg:compressed_air', 'tfg:compressed_argonite')
+	event.add('tfg:inert_air', 'tfg:compressed_argonite')
 
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')

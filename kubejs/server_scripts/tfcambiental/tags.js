@@ -23,4 +23,19 @@ function registerTFCAmbientalItemTags(event) {
     hides.forEach(hide => {
         event.add('tfc_textile:animal_furs', hide);
     })
+
+    
+    event.add('tfc_textile:cooling_animal_furs', "tfc_textile:crocodile_leather");
+    event.add('tfc_textile:cooling_animal_furs', "tfc_textile:tiger_fur");
+    event.add('tfc_textile:cooling_animal_furs', "tfc_textile:lion_fur");
+
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:direwolf_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:panther_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:cougar_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:black_bear_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:grizzly_bear_fur");
+
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:caribou_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:sabertooth_fur");
+    event.add('tfc_textile:warming_animal_furs', "tfc_textile:polar_bear_fur");
 }

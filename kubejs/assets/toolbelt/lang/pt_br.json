@@ -1,0 +1,15 @@
+{
+	"item.toolbelt.belt": "Cinto de Ferramentas",
+	"item.toolbelt.pouch": "Bolsa de Cinto",
+	"key.toolbelt.category": "Cinto de Ferramentas",
+	"key.toolbelt.cycle.left": "Ferramenta à Esquerda",
+	"key.toolbelt.cycle.right": "Ferramenta à Direita",
+	"key.toolbelt.open": "Trocar Ferramenta",
+	"key.toolbelt.slot": "Abrir Inventário do Cinto",
+	"text.toolbelt": "Cinto de Ferramentas",
+	"text.toolbelt.empty": "VAZIO",
+	"text.toolbelt.extract": "EXTRAIR",
+	"text.toolbelt.insert": "INSERIR",
+	"text.toolbelt.swap": "TROCAR",
+	"text.toolbelt.tooltip": "Melhorias: %s (%s espaços)"
+}

@@ -34,6 +34,7 @@
 	"sodium.options.gui_scale.tooltip": "Ustawia maksymalną skalę interfejsu użytkownika. Wybranie opcji „auto” powoduje, że zawsze używana jest największa dostępna skala.",
 	"sodium.options.leaves_quality.name": "Liście",
 	"sodium.options.leaves_quality.tooltip": "Kontroluje jakość liści.",
+	"sodium.options.mipmap_levels.tooltip": "Kontroluje liczbę mipmap używanych przez tekstury modeli bloków. Wyższe wartości poprawiają wygląd odległych bloków, ale mogą obniżyć wydajność przy paczkach zasobów z wieloma animowanymi teksturami.",
 	"sodium.options.pages.advanced": "Zaawansowane",
 	"sodium.options.pages.performance": "Wydajność",
 	"sodium.options.pages.quality": "Jakość",

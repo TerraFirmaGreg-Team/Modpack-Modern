@@ -125,7 +125,7 @@
                     ]
                 ],
                 "mapping": {
-                    "X": "gtceu:ostrum_harvester[facing=east]",
+                    "X": "tfg:ostrum_harvester[facing=east]",
                     "0": "tfg:spice",
                     "G": "tfg:spice",
                     "A": "gtceu:secure_maceration_casing",

@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.cooking.bowls.name": "Miski",
     "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.title": "Proszki",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.text": "Miska mieści do 16 sztuk jednego rodzaju proszku. Aby go włożyć, użyj $(item)$(k:key.use)$(), trzymając proszek w ręce. Aby go wyjąć, użyj $(item)$(k:key.use)$() pustą ręką.$(br2)Przytrzymanie $(item)$(k:key.sneak)$() pozwala wyjąć całą zawartość miski naraz.",
     "guide.tfg.field_guide.entries.cooking.bowls.pages.3.text": "Jeśli w misce jest sól, kliknij ją nieposolonym surowym mięsem, aby je posolić. Działa to tak samo jak połączenie mięsa z solą w siatce wytwarzania ekwipunku."
 }

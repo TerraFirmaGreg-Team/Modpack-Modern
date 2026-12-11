@@ -43,121 +43,9 @@ const registerTooltips = (event) => {
 
 	//#region Multiblock Controler Tooltip
 
-	event.addAdvanced(['tfg:electric_greenhouse'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.electric_greenhouse_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.electric_greenhouse_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.customize_greenhouse'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:growth_chamber'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.growth_chamber_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.growth_chamber_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:evaporation_tower'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.evaporation_tower_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.evaporation_tower_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:bioreactor'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.bioreactor_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.bioreactor_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:cooling_tower'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.cooling_tower_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.cooling_tower_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.perfect_overclock'));
-		text.add(4, Text.translate('tfg.tooltip.machine.subtick'));
-		text.add(5, Text.translate('tfg.tooltip.machine.one_energy_hatch'));
-	})
-	event.addAdvanced(['gtceu:moon_dust_harvester'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.moon_dust_harvester_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.moon_dust_harvester_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.coil_energy_discount'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['gtceu:ostrum_harvester'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.ostrum_harvester_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.ostrum_harvester_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.coil_energy_discount'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:ostrum_linear_accelerator'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.ostrum_linear_accelerator_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.ostrum_linear_accelerator_2'));
-		text.add(3, Text.translate('gtceu.tooltip.machine.ostrum_linear_accelerator_3'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:heat_exchanger'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.heat_exchanger_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.heat_exchanger_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.perfect_overclock'));
-		text.add(4, Text.translate('tfg.tooltip.machine.subtick'));
-		text.add(5, Text.translate('tfg.tooltip.machine.one_energy_hatch'));
-	})
-	event.addAdvanced(['gtceu:nuclear_fuel_factory'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.nuclear_fuel_factory_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.nuclear_fuel_factory_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.coil_speed_discount'));
-		text.add(4, Text.translate('tfg.tooltip.machine.one_energy_hatch'));
-	})
-	event.addAdvanced(['tfg:steam_bloomery'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.steam_bloomery_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.steam_bloomery_2'));
-		text.add(3, Text.translate('gtceu.tooltip.machine.steam_bloomery_3'));
-		text.add(4, Text.translate('gtceu.tooltip.machine.steam_parallel'));
-	})
-	event.addAdvanced(['tfg:steam_thermal_centrifuge'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.machine.lv_thermal_centrifuge.tooltip'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.steam_parallel'));
-	})
-	event.addAdvanced(['tfg:steam_fuser'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.machine.hp_steam_alloy_smelter.tooltip'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.steam_parallel'));
-	})
-	event.addAdvanced(['tfg:steam_squasher'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.machine.hp_steam_compressor.tooltip'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.steam_parallel'));
-	})
-	event.addAdvanced(['tfg:steam_presser'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.machine.hp_steam_forge_hammer.tooltip'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.steam_parallel'));
-	})
 	event.addAdvanced(['gtceu:large_chemical_reactor'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.machine.perfect_overclock'));
 		text.add(2, Text.translate('tfg.tooltip.machine.subtick'));
-	})
-	event.addAdvanced(['gtceu:coal_liquefaction_tower'], (item, advanced, text) => {
-		text.add(1, Text.translate('gtceu.tooltip.machine.coal_liquefaction_tower_1'));
-		text.add(2, Text.translate('gtceu.tooltip.machine.coal_liquefaction_tower_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.coil_speed_discount'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:hydroponics_facility'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.hydroponics_facility_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.hydroponics_facility_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.parallel'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:pisciculture_fishery'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.pisciculture_fishery_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.pisciculture_fishery_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.parallel'));
-		text.add(4, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
-	})
-	event.addAdvanced(['tfg:smr_generator'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.smt_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.smt_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.smt_3'));
-	})
-	event.addAdvanced(['tfg:high_temp_precision_fabricator'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.high_temp_precision_fabricator_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.high_temp_precision_fabricator_2'));
-		text.add(3, Text.translate('gtceu.machine.electric_blast_furnace.tooltip.0'));
-		text.add(4, Text.translate('gtceu.machine.electric_blast_furnace.tooltip.1'));
-		text.add(5, Text.translate('gtceu.machine.electric_blast_furnace.tooltip.2'));
-		text.add(6, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
 	})
 	event.addAdvanced(['deafission:fission_reactor_mk1'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.machine.fission_reactor_mk1_1'));
@@ -166,15 +54,6 @@ const registerTooltips = (event) => {
 	event.addAdvanced(['deafission:fission_reactor_smr1'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.machine.small_fission_reactor_mk1_1'));
 		text.add(2, Text.translate('tfg.tooltip.machine.small_fission_reactor_mk1_2'));
-	})
-	event.addAdvanced(['tfg:nuclear_turbine'], (item, advanced, text) => {
-		text.add(1, Text.translate("tfg.tooltip.component.nuclear_turbine_1"));
-		text.add(2, Text.translate("tfg.tooltip.component.nuclear_turbine_2"));
-	})
-	event.addAdvanced(['tfg:heat_battery_mk1'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.machine.heat_battery_1'));
-		text.add(2, Text.translate('tfg.tooltip.machine.heat_battery_2'));
-		text.add(3, Text.translate('tfg.tooltip.machine.heat_battery_3'));
 	})
 
 	event.addAdvanced(['tfg:asphalt_rubble'], (item, advanced, text) => {
@@ -298,18 +177,6 @@ const registerTooltips = (event) => {
 		text.add(1, Text.translate('tfg.tooltip.solar_panel.single'))
 	})
 
-	event.addAdvanced(['gtceu:large_solar_panel'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.solar_panel.large_tier1'))
-	})
-
-	event.addAdvanced(['gtceu:large_solar_panel_tier2'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.solar_panel.large_tier2'))
-	})
-
-	event.addAdvanced(['gtceu:large_solar_panel_tier3'], (item, advanced, text) => {
-		text.add(1, Text.translate('tfg.tooltip.solar_panel.large_tier3'));
-		text.add(2, Text.translate('tfg.tooltip.machine.parallel'))
-	})
 
 	// Mars Animals
 	event.addAdvanced(['species:petrified_egg'], (item, advanced, text) => {

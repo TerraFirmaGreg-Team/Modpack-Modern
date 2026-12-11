@@ -25,42 +25,39 @@ function registerTFGSpaceRecipes(event) {
 	})
 
 	// Air collector
-
+/*
 	event.recipes.gtceu.gas_collector('tfg:nether')
 		.circuit(2)
 		.outputFluids(Fluid.of('gtceu:air', 10000))
 		.dimension('minecraft:the_nether')
+		.addCondition(TFGConditions.atmosphere('gtceu:air'))
 		.duration(200)
 		.EUt(16)
 
-	function requiresNotOxygenation(recipe) {
-		TFGRecipeSchemaBindings.isOxygenated(recipe, false)
-	}
-	
-	requiresNotOxygenation(
 	event.recipes.gtceu.gas_collector('tfg:moon')
 		.circuit(3)
 		.outputFluids(Fluid.of('gtceu:argon', 1))
 		.dimension('ad_astra:moon')
+		.addCondition(TFGConditions.atmosphere('gtceu:argon'))
 		.duration(20*60*30)
-		.EUt(16))
+		.EUt(16)
 
-	requiresNotOxygenation(
 	event.recipes.gtceu.gas_collector('tfg:mars')
 		.circuit(4)
 		.outputFluids(Fluid.of('tfg:mars_air', 10000))
 		.dimension('ad_astra:mars')
+		.addCondition(TFGConditions.atmosphere('tfg:mars_air'))
 		.duration(2000)
-		.EUt(16))
+		.EUt(16)
 
-	requiresNotOxygenation(
 	event.recipes.gtceu.gas_collector('tfg:venus')
 		.circuit(5)
 		.outputFluids(Fluid.of('tfg:venus_air', 10000))
 		.dimension('ad_astra:venus')
+		.addCondition(TFGConditions.atmosphere('tfg:venus_air'))
 		.duration(200)
-		.EUt(16))
-
+		.EUt(16)
+*/
 
 	// Aqueous accumulator -- use adjacentFluids (plural) to avoid rhino ambiguous method issues
 	

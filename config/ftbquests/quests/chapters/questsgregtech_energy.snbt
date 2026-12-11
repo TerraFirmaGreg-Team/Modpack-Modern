@@ -218,7 +218,7 @@
 				}
 				{
 					id: "112BFFB80D7CF7C6"
-					item: "gtceu:coal_liquefaction_tower"
+					item: "tfg:coal_liquefaction_tower"
 					optional_task: true
 					type: "item"
 				}
@@ -523,7 +523,7 @@
 			id: "2A44178E39B92518"
 			tasks: [{
 				id: "34A7B232B41B32C6"
-				item: "gtceu:large_solar_panel"
+				item: "tfg:large_solar_panel"
 				type: "item"
 			}]
 			x: 0.0d
@@ -535,7 +535,7 @@
 			id: "30144ACC662A08C9"
 			tasks: [{
 				id: "6E9636F50C98B28B"
-				item: "gtceu:large_solar_panel_tier2"
+				item: "tfg:large_solar_panel_tier2"
 				type: "item"
 			}]
 			x: 5.0d
@@ -683,7 +683,7 @@
 			subtitle: "{quests.gregtech_energy.large_solar_t3.subtitle}"
 			tasks: [{
 				id: "3CC94F902F037357"
-				item: "gtceu:large_solar_panel_tier3"
+				item: "tfg:large_solar_panel_tier3"
 				type: "item"
 			}]
 			x: 10.0d

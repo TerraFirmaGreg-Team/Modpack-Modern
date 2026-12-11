@@ -65,29 +65,13 @@ const registerSNSRecipes = (event) => {
 				'BCB',
 				' BE'
 			], {
-				A: '#tfg:burlap_fiber',
+				A: '#forge:string',
 				B: 'sns:leather_strip',
 				C: 'sns:unfinished_leather_sack',
-				//D: 'minecraft:name_tag',
 				E: '#tfc:sewing_needles'
 			}
 		)
 	).id('sns:crafting/leather_sack')
-	
-	/*event.recipes.tfc.damage_inputs_shaped_crafting(
-		event.shaped('sns:leather_sack', [
-				' A ',
-				'BCB',
-				'DBE'
-			], {
-				A: '#forge:rope',
-				B: 'sns:leather_strip',
-				C: 'sns:unfinished_leather_sack',
-				D: 'minecraft:name_tag',
-				E: '#tfc:sewing_needles'
-			}
-		)
-	).id('sns:crafting/leather_sack_coil')*/
 	
 	event.recipes.tfc.damage_inputs_shaped_crafting(
 		event.shaped('sns:ore_sack', [

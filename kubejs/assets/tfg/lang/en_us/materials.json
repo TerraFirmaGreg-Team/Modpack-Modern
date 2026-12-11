@@ -49,6 +49,7 @@
 	"material.tfg.compressed_heliox_3": "Compressed Heliox-3",
 	"material.tfg.compressed_trimix": "Compressed 50/30/20 Trimix",
 	"material.tfg.compressed_trimix_3": "Compressed 50/30/20 Trimix-3",
+	"material.tfg.compressed_argonite": "Compressed Argonite",
 
 	"material.gtceu.lactose": "Lactose",
 
@@ -500,5 +501,10 @@
 	"material.tfg.enriched_cr_y_residue": "Enriched Chromium-Yttrium Residue",
 	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",
 
-	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate"
+	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate",
+
+	"material.tfg.rdx": "RDX",
+	"material.tfg.methylene_dinitrate": "Methylene Dinitrate",
+	"material.tfg.ammonium_nitrate": "Ammonium Nitrate",
+	"material.tfg.hexamine": "Hexamine"
 }

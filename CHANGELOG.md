@@ -24,6 +24,21 @@ Because of the Quadcopter no longer being craftable, and Immersive Vehicles not 
 - All jetpacks are much better at hovering. The liquid fuel jetpack and first electric jetpack now have the same hover that the advanced nanosuit had, and the advanced electric jetpack and nanosuit now have perfect hovers.
 - Fuel consumption in all jetpacks has been doubled so they are worse at long distance travel. Remember that you can make a wireless charger to keep them charged while in your base!
 - In 0.14 we plan on making jetpacks only usable on Earth or within oxygenated areas.
+#### GregPacks
+Added a new backpack mod with the intention of eventually replacing Sophisticated Backpacks. Similar to vehicles, both will be present for a while before eventually dropping support for Sophisticated. In addition, the devs behind GregPacks are the same people who made GT Terminals, so we have close contact with them to fix any issues or add any features.
+
+It also has many of the same upgrades, but has more new ones that are relevant to us, such as:
+- An auto-feeding upgrade that can pull food out of lunch boxes
+- A battery upgrade that stores EU, and a tool charging upgrade
+- A toolbelt upgrade with 16 slots
+- An upgrade that can use all tools in your backpack to fix maintenance hatches
+
+We're switching away from Sophisticated Backpacks for a couple reasons:
+- Lack of compatibility with TFC size restrictions and food expiration
+- Issues with swapping GregTech tools 
+- Licensing issues
+
+Because GregPacks has a toolbelt upgrade, we will also be eventually removing the existing Toolbelt mod at the same time we remove Sophisticated Backpacks.
 #### Other Changes
 - The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
@@ -39,12 +54,15 @@ Because of the Quadcopter no longer being craftable, and Immersive Vehicles not 
 - Metal foils are now also craftable on an anvil @Pyritie
 - Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
 - Fixed some tipped arrows being uncraftable, and added crafts for ones based off Salvos @Pyritie
+- Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides. Increased clothing durability to compensate @Pyritie
+- Increased spawns of red elk @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
 - Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
+- Fixed the Order Terminal causing huge client lag on large AE networks @ko-lja
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups with AE2

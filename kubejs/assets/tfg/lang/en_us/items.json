@@ -263,6 +263,7 @@
     "item.tfg.compressed_heliox_3_bucket": "Heliox-3 Bucket",
     "item.tfg.compressed_trimix_bucket": "50/30/20 Trimix Bucket",
     "item.tfg.compressed_trimix_3_bucket": "50/30/20 Trimix-3 Bucket",
+    "item.tfg.compressed_argonite_bucket": "Argonite Bucket",
     "item.tfg.heavy_ammoniacal_water_bucket": "Heavy Ammoniacal Water Bucket",
     "item.tfg.semiheavy_ammoniacal_water_bucket": "Semiheavy Ammoniacal Water Bucket",
     "item.tfg.muddy_water_bucket": "Stagnant Water Bucket",
@@ -578,6 +579,7 @@
 
     "item.tfg.electric_flask": "Electric Flask",
     "item.tfg.electric_flask.filled": "%s Electric Flask",
+    "item.tfg.hexotol": "Hexotol",
 
     "item.tfg.baking_dish_unfired": "Unfired Baking Dish",
     "item.tfg.baking_dish_brown_unfired": "Brown Unfired Baking Dish",

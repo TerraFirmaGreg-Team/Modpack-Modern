@@ -8,7 +8,7 @@ function registerTFGMarsOstrumRecipes(event) {
 
 	// Ostrum Harvester
 
-	event.recipes.gtceu.ostrum_harvester(`tfg:ostrum_harvesting`)
+	event.recipes.tfg.ostrum_harvester(`tfg:ostrum_harvesting`)
 		.perTick(true)
 		.inputFluids('gtceu:drilling_fluid 4')
 		.perTick(false)
