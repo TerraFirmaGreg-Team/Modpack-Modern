@@ -369,14 +369,14 @@ function registerImmersiveVehiclesGunsRecipes(event) {
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(200)
 	
-	event.recipes.gtceu.assembler('mts:mtsofficialpack_basicbomb_LV')
+	event.recipes.gtceu.assembler('mts:mtsofficialpack_basicbomb_lv')
 		.itemInputs('2x #minecraft:buttons', '4x #forge:normal_fluid_pipes/steel', '2x #forge:plates/steel', '3x minecraft:tnt')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 288))
 		.itemOutputs('2x mts:mtsofficialpack.basicbomb')
 		.EUt(GTValues.VHA[GTValues.LV])
 		.duration(300)
 	
-	event.recipes.gtceu.assembler('mts:mtsofficialpack_basicbomb_MV')
+	event.recipes.gtceu.assembler('mts:mtsofficialpack_basicbomb_mv')
 		.itemInputs('#minecraft:buttons', '2x #forge:normal_fluid_pipes/steel', '#forge:plates/steel', '5x tfg:hexotol')
 		.inputFluids(Fluid.of('gtceu:soldering_alloy', 144))
 		.itemOutputs('mts:mtsofficialpack.basicbomb')
