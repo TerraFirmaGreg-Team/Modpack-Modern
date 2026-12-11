@@ -224,7 +224,7 @@ const registerTFGItemTags = (event) => {
 	// links and headstocks
 
 	const TRAIN_LINKS_AND_HEADSTOCKS = [
-	"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
+		"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
 	]
 
 	TRAIN_LINKS_AND_HEADSTOCKS.forEach(type => {
@@ -261,6 +261,9 @@ const registerTFGItemTags = (event) => {
 	event.add('tfc:usable_on_tool_rack', '#tfg:asphalt_road_stencils')
 	event.add('tfg:cloth_blocks', 'minecraft:white_wool')
 	event.add('minecraft:brick', 'tfg:stone_brick')
+
+	event.add('tfg:drinking_vessels', 'tfg:electric_flask')
+	event.add('tfc:usable_on_tool_rack', 'tfg:electric_flask')
 }
 
 //#region Blocks

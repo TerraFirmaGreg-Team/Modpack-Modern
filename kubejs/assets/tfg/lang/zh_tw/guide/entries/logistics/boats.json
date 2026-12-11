@@ -2,7 +2,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.name": "船",
     "guide.tfg.field_guide.entries.logistics.boats.pages.index.text": "$(li)$(bold)$(l:logistics/boats#intro)航行資訊$()$(li2)$(l:logistics/boats#customization)自訂$()$(li2)$(l:logistics/boats#boat_items)船作為物品$()$(li2)$(l:logistics/boats#animals)運送動物$()$(li2)$(l:logistics/boats#paddles)槳與船槳$()$(li2)$(l:logistics/boats#cleats)纜樁與拴繩$()$(li2)$(l:logistics/boats#anchors)錨與絞盤$()$(li2)$(l:logistics/boats#sails)帆$()$(li2)$(l:logistics/boats#sailing)航行$()$(li2)$(l:logistics/boats#painting)油漆與染色$()$(li2)$(l:logistics/boats#damage)損壞與修理$()",
     "guide.tfg.field_guide.entries.logistics.boats.pages.index.title": "索引",
-    "guide.tfg.field_guide.entries.logistics.boats.pages.1.text": "$(li)$(bold)$(l:logistics/boats#watercraft)船隻$()$(li2)$(l:logistics/boats#kayak)皮划艇$()$(li2)$(l:logistics/boats#canoe)獨木舟$()$(li2)$(l:logistics/boats#rowboat)划艇$()$(li2)$(l:logistics/boats#sloop)單桅縱帆船$()",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.1.text": "$(li)$(bold)$(l:logistics/boats#watercraft)船隻$()$(li2)$(l:logistics/boats#kayak)皮划艇$()$(li2)$(l:logistics/boats#canoe)獨木舟$()$(li2)$(l:logistics/boats#rowboat)划艇$()$(li2)$(l:logistics/boats#sloop)單桅縱帆船$()$(li2)$(l:logistics/boats#vehicles)汽艇$() ",
     "guide.tfg.field_guide.entries.logistics.boats.pages.intro.title": "簡介",
     "guide.tfg.field_guide.entries.logistics.boats.pages.intro.text": "製作和使用船可能比你習慣的複雜一些，但打造出完美的船隻、揚帆出海的感覺無可比擬。仔細閱讀本手冊，學習雕刻、合成、建造、划船、操槳、駕駛和隨心自訂的所有細節吧。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.3.text": "無論環遊世界還是在附近走走，通常都是走可通航的水道最方便。",
@@ -78,5 +78,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.title": "火炮",
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.text": "火炮！誰不想要火炮？這些強大的海戰武器可以放在單桅縱帆船或陸地上，是摧毀敵船的最佳方式，對船造成的傷害遠超其他手段。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.52.text": "發射火炮還需要用雙重鍛鐵錠鍛造的炮彈，以及火藥、粗紙和打火石。介面上會顯示火炮狀態。按 $(item)$(k:key.use)$() 可將炮口向上調整，蹲下按 $(item)$(k:key.use)$() 則向下調整。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.title": "汽艇",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.text": "到了 $(7)LV$() 就能製作$(thing)汽艇$()。汽艇以$(item)燃料$()驅動，可以載多名乘客和貨物。詳情請見$(l:logistics/vehicles)載具$()條目。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.relations.title": "延伸閱讀"
 }

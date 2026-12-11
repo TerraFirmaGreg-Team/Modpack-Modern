@@ -105,7 +105,7 @@
         {
             "type": "patchouli:spotlight",
             "anchor": "jetpacks",
-            "item": "gtceu:liquid_fuel_jetpack,gtceu:electric_jetpack,gtceu:advanced_electric_jetpack",
+            "item": "tfg:liquid_fuel_jetpack,gtceu:electric_jetpack,gtceu:advanced_electric_jetpack",
             "title": "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.jetpacks.title",
             "text": "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.jetpacks.text"
         },
@@ -158,7 +158,7 @@
         "species:harpoon": 11,
         "hangglider:hang_glider": 14,
         "hangglider:reinforced_hang_glider": 14,
-        "gtceu:liquid_fuel_jetpack": 15,
+        "tfg:liquid_fuel_jetpack": 15,
         "gtceu:electric_jetpack": 15,
         "gtceu:advanced_electric_jetpack": 15
     }
