@@ -29,5 +29,6 @@
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.silicosis.title": "Krzemica",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.radioactive_materials.title": "Materiały radioaktywne",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.radioactive_materials_2.title": "Materiały radioaktywne",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.radioactive_materials_2.text": "Pełną ochronę przed promieniowaniem zapewnia tylko $(l:game_mechanics/hazards#hazmat)kombinezon Hazmat$() oraz niektóre zaawansowane pancerze.$(br)Jeśli jednak zostaniesz napromieniowany, wyleczy cię wyłącznie $(l:game_mechanics/hazards#rad_away)pigułka RadAway™$().",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.relations.title": "Czytaj dalej"
 }

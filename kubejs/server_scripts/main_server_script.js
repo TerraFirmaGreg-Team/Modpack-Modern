@@ -33,6 +33,7 @@ ServerEvents.tags('item', event => {
 	registerFTBQuestsItemTags(event)
 	registerGreateItemTags(event)
 	registerGTCEUItemTags(event)
+	registerGregpacksItemTags(event)
 	registerImmersiveVehiclesItemTags(event)
 	registerJelliesItemTags(event)
 	registerJoyOfPaintingItemTags(event)
@@ -189,6 +190,7 @@ TFCEvents.data(event => {
 	registerArthropocolypseTFCData(event)
 	registerAliencraftTFCData(event)
 	registerOpposingForceTFCData(event)
+	registerGregpacksData(event)
 })
 
 /**
@@ -281,6 +283,7 @@ ServerEvents.recipes(event => {
 	registerGTCEUTerminalRecipes(event)
 	registerGTCablesRecipes(event)
 	registerGTModernUtilitiesRecipes(event)
+	registerGregpacksRecipes(event)
 	registerHandGliderRecipes(event)
 	registerHotOrNotRecipes(event)
 	registerImmersiveAircraftRecipes(event)
@@ -293,6 +296,7 @@ ServerEvents.recipes(event => {
 	registerMegaCellsRecipes(event)
 	registerMERequesterRecipes(event)
 	registerMinecraftRecipes(event)
+	registerMineColoniesRecipes(event)
 	registerModernMarkingRecipes(event)
 	registerMoreRedRecipes(event)
 	registerOpposingForceRecipes(event)

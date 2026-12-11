@@ -98,6 +98,9 @@ const registerGTCEURecipes = (event) => {
 
 	event.shapeless('gtceu:item_voiding_cover', ['gtceu:item_detector_cover', 'gtceu:brass_normal_item_pipe'])
 		.id('tfg:shapeless/cover_item_voiding')
+	event.shapeless('gtceu:item_voiding_cover', ['gtceu:item_detector_cover', 'ae2:ender_dust'])
+		.id('tfg:shapeless/cover_item_voiding_2')
+	TFGHelpers.registerMaterialInfo('gtceu:item_voiding_cover', [GTMaterials.Iron, 1, GTMaterials.Steel, 1, GTMaterials.Gold, 1])
 
 	event.shapeless('gtceu:advanced_fluid_voiding_cover', ['gtceu:fluid_voiding_cover', '#gtceu:circuits/mv'])
 		.id('tfg:shapeless/cover_fluid_voiding_advanced')

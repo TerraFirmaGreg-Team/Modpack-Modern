@@ -104,19 +104,33 @@ function registerFowlPlayEntityTags(event) {
 }
 
 function registerFowlPlayBiomeTags(event) {
-	// TODO: change these tags so only geese are in lakes, and only gulls are in oceans/shores
-	event.add('fowlplay:spawns_blue_jays', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_cardinals', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_chickadees', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_crows', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_geese', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_gulls', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_hawks', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_penguins', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_pigeons', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_ravens', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_robins', '#tfg:overworld_biomes')
-	event.add('fowlplay:spawns_sparrows', '#tfg:overworld_biomes')
+	const normalBirds = [
+		'fowlplay:spawns_blue_jays',
+		'fowlplay:spawns_cardinals',
+		'fowlplay:spawns_chickadees',
+		'fowlplay:spawns_crows',
+		'fowlplay:spawns_hawks',
+		'fowlplay:spawns_pigeons',
+		'fowlplay:spawns_ravens',
+		'fowlplay:spawns_robins',
+		'fowlplay:spawns_sparrows'
+	];
+	normalBirds.forEach(tag => {
+		event.add(tag, '#tfg:earth/is_normal');
+		event.add(tag, '#tfg:earth/is_mountain');
+		event.add(tag, '#tfg:earth/is_swamp');
+		event.add(tag, '#tfg:earth/is_volcanic');
+		event.add(tag, '#tfg:earth/is_sandstone');
+	})
+
+	event.add('fowlplay:spawns_gulls', '#tfg:earth/is_ocean')
+	event.add('fowlplay:spawns_gulls', '#tfg:earth/is_salt_water')
+
+	event.add('fowlplay:spawns_penguins', '#tfg:earth/is_cold')
+	event.add('fowlplay:spawns_penguins', '#tfg:earth/is_ocean')
+	event.add('fowlplay:spawns_penguins', '#tfg:earth/is_salt_water')
+
+	event.add('fowlplay:spawns_geese', '#tfg:earth/is_fresh_water')
 
 	event.removeAll('fowlplay:spawns_ducks')
 }

@@ -1,45 +1,7 @@
 const registerGTCEuRecipeTypes = (event) => {
-	const $EnergyIO = Java.loadClass("com.gregtechceu.gtceu.api.capability.recipe.IO")
-
-	event.create('large_solar_panel')
-		.category('generator')
-		.setEUIO($EnergyIO.OUT)
-		.setMaxIOSize(2, 0, 2, 1)
-		.setProgressBar(GTGuiTextures.PROGRESS_ARROW)
-		.setSound(GTSoundEntries.COOLING)
-
-	event.create('large_solar_panel_tier2')
-		.category('generator')
-		.setEUIO($EnergyIO.OUT)
-		.setMaxIOSize(2, 0, 2, 1)
-		.setProgressBar(GTGuiTextures.PROGRESS_ARROW)
-		.setSound(GTSoundEntries.COOLING)
-
-	event.create('large_solar_panel_tier3')
-		.category('generator')
-		.setEUIO($EnergyIO.OUT)
-		.setMaxIOSize(2, 0, 2, 1)
-		.setProgressBar(GTGuiTextures.PROGRESS_ARROW)
-		.setSound(GTSoundEntries.COOLING)
-	/*
-		event.create('nuclear_fuel_factory')
-			.category('nuclear_fuel_factory')
-			.setEUIO($EnergyIO.IN)
-			.setMaxIOSize(6, 1, 1, 1)
-			.setSlotOverlay(false, false, GuiTextures.ATOMIC_OVERLAY_1)
-			.setProgressBar(GuiTextures.PROGRESS_BAR_LATHE, FillDirection.LEFT_TO_RIGHT)
-			.setSound(GTSoundEntries.CUT)
-	*/
-	/*
-	event.create('heat_exchanger')
-		.category('heat_exchanger')
-		.setEUIO($EnergyIO.IN)
-		.setMaxIOSize(1, 0, 3, 3)
-		.setSlotOverlay(false, false, GuiTextures.ATOMIC_OVERLAY_1)
-		.setProgressBar(GuiTextures.PROGRESS_BAR_GAS_COLLECTOR, FillDirection.LEFT_TO_RIGHT)
-		.setSound(GTSoundEntries.TURBINE)
-	*/
 	/* Just keeping it in case we got mod issues
+		const $EnergyIO = Java.loadClass("com.gregtechceu.gtceu.api.capability.recipe.IO")
+
 		event.create('fission_reactor')
 			.category('fission_reactor')
 			.setEUIO($EnergyIO.IN)
@@ -48,28 +10,5 @@ const registerGTCEuRecipeTypes = (event) => {
 			.setProgressBar(GuiTextures.PROGRESS_BAR_FUSION, FillDirection.LEFT_TO_RIGHT)
 			.setSound(GTSoundEntries.ARC)
 	*/
-	event.create('ostrum_harvester')
-		.category('ostrum_harvester')
-		.setEUIO($EnergyIO.IN)
-		.setMaxIOSize(0, 1, 1, 0)
-		//.setSlotOverlay(false, false, GTGuiTextures.EXTRACTOR_OVERLAY)
-		.setProgressBar(GTGuiTextures.PROGRESS_GAS_COLLECTOR)
-		.setSound(GTSoundEntries.TURBINE)
-
-	event.create('moon_dust_harvester')
-		.category('moon_dust_harvester')
-		.setEUIO($EnergyIO.IN)
-		.setMaxIOSize(1, 1, 0, 0)
-		//.setSlotOverlay(false, false, GTGuiTextures.DUST_OVERLAY)
-		.setProgressBar(GTGuiTextures.PROGRESS_GAS_COLLECTOR)
-		.setSound(GTSoundEntries.TURBINE)
-
-	event.create('coal_liquefaction_tower')
-		.category('coal_liquefaction_tower')
-		.setEUIO($EnergyIO.IN)
-		.setMaxIOSize(2, 0, 3, 3)
-		//.setSlotOverlay(false, false, GTGuiTextures.HEATING_OVERLAY_1)
-		.setProgressBar(GTGuiTextures.PROGRESS_CRACKING)
-		.setSound(GTSoundEntries.COMBUSTION)
 
 }

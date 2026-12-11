@@ -4,5 +4,8 @@
 	"entity.sandworm_mod.worm_chain": "Verme-da-Areia",
 	"entity.sandworm_mod.worm_head_segment": "Cabeça de Verme-da-Areia",
 	"entity.sandworm_mod.worm_segment": "Corpo de Verme-da-Areia",
-	"item.sandworm_mod.sandworm_tooth": "Dente de Verme-da-Areia"
+	"item.sandworm_mod.sandworm_tooth": "Dente de Verme-da-Areia",
+	"msg.sandworm_mod.spawn": "§4ESTÁ CHEGANDO!!!",
+	"msg.sandworm_mod.stage_1": "§eO Verme-da-Areia sente você...",
+	"msg.sandworm_mod.stage_2": "§cO Verme-da-Areia despertará em breve!"
 }

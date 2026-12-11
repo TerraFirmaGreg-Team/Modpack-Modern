@@ -129,8 +129,8 @@
 	"material.tfg.aniline": "Anilina",
 	"material.tfg.dimethyl_carbonate": "Węglan dimetylu",
 	"material.tfg.methyl_phenylcarbamate": "N-fenylokarbaminian metylu",
-	"material.tfg.methylene_diphenyl_dicarbamate": "4,4'-dikarbaminian metylenodifenylu",
-	"material.tfg.methylene_diphenyl_diisocyanate": "4,4'-diizocyjanian metylenodifenylu",
+	"material.tfg.methylene_diphenyl_dicarbamate": "Dikarbaminian 4,4'-metylenodifenylu",
+	"material.tfg.methylene_diphenyl_diisocyanate": "Diizocyjanian 4,4'-metylenodifenylu",
 	"material.tfg.tmos": "Tetrametylosilan",
 	"material.tfg.silica_gel": "Żel krzemionkowy",
 	"material.tfg.soaked_silica_gel": "Żel krzemionkowy nasączony acetonem",
@@ -435,5 +435,10 @@
 	"material.tfg.inert_slag": "Żużel obojętny",
 	"material.tfg.garnet_residual_slag": "Żużel odpadowy granatu",
 	"material.tfg.enriched_cr_y_residue": "Wzbogacony osad chromu-itru",
-	"material.tfg.cr_y_residue": "Osad chromu-itru"
+	"material.tfg.cr_y_residue": "Osad chromu-itru",
+	"material.tfg.diethylhexyl_phthalate": "Ftalan bis(2-etyloheksylu)",
+	"material.tfg.rdx": "Heksogen",
+	"material.tfg.methylene_dinitrate": "Diazotan metylenu",
+	"material.tfg.ammonium_nitrate": "Azotan amonu",
+	"material.tfg.hexamine": "Urotropina"
 }
