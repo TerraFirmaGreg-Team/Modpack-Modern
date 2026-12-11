@@ -636,7 +636,7 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		},
 		mealType: 'dynamic',
 		returnItem: 'tfc:empty_jar',
-		tags: ['tfg:dynamic_color']
+		tags: ['tfg:dynamic_color', 'tfg:dynamic_name']
 	},
 	// Juice
 	{
@@ -650,7 +650,21 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		},
 		returnItem: 'tfc:empty_jar',
 		mealType: 'dynamic',
-		tags: ['tfg:dynamic_color']
+		tags: ['tfg:dynamic_color', 'tfg:dynamic_name']
+	},
+	// Fruitade
+	{
+		id: 'tfg:food/fruitade',
+		texture: 'tfg:item/food/fruitade',
+		drinkable: true,
+		alwaysEdible: true,
+		size: {
+			volume: 'small',
+			weight: 'medium'
+		},
+		returnItem: 'tfc:empty_jar',
+		mealType: 'dynamic',
+		tags: ['tfg:dynamic_color', 'tfg:dynamic_name']
 	},
 	// Fruit Yogurt
 	{
@@ -663,7 +677,7 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		},
 		mealType: 'dynamic',
 		returnItem: 'tfc:empty_jar',
-		tags: ['tfg:dynamic_color']
+		tags: ['tfg:dynamic_color', 'tfg:dynamic_name']
 	},
 	// Yogurt
 	{
@@ -687,7 +701,7 @@ global.TFG_CREATE_GENERIC_FOOD_ITEM = /** @type {TFGCreateGenericFoodItem[]} */ 
 		texture: 'tfg:item/food/freeze_dried_fruit',
 		mealType: 'dynamic',
 		returnItem: 'tfg:used_foil_pack',
-		tags: ['tfg:dynamic_color', 'tfg:space_food', 'tfg:foods/microplastics']
+		tags: ['tfg:dynamic_color', 'tfg:dynamic_name', 'tfg:space_food', 'tfg:foods/microplastics']
 	},
 	// Coconuts
 	{
