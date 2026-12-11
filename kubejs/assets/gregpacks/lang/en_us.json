@@ -121,7 +121,7 @@
 	"item.gregpacks.omnipack.tooltip.slots": "§6Item Slots:§r %s",
 	"item.gregpacks.omnipack.tooltip.upgrades": "§aMax Upgrades:§r %s",
 	"item.gregpacks.oversize_module": "Oversize Module",
-	"item.gregpacks.oversize_module.tooltip": "An upgrade module that allows your Backpack to hold Huge items",
+	"item.gregpacks.oversize_module.tooltip": "An upgrade module that allows your Backpack to hold Huge items (except vehicles)",
 	"item.gregpacks.processing_module": "Processing Module",
 	"item.gregpacks.processing_module.tooltip": "An upgrade module that can be combined with singleblock machines for portable processing in your Backpack",
 	"item.gregpacks.stone_cutter_module.tooltip": "An upgrade module that adds a stonecutter interface to your Backpack",

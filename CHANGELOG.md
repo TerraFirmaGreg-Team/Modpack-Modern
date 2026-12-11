@@ -3,6 +3,9 @@
 ## Unreleased
 ### Changes
 ### Bug fixes
+- Fixed only being able to use chemical dyes with the paint palette @Pyritie
+- Fixed not being able to craft Hexotl
+- Removed usual sorting buttons from Gregpacks because they were also sorting the modules and causing the toolbelt to void its items 
 
 ## [0.13.20] - 11-12-2026
 ### Immersive Vehicles
