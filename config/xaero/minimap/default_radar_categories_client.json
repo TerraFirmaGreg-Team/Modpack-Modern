@@ -109,7 +109,7 @@
 				{
 					"hardInclude": "nothing",
 					"includeList": [
-						"tfc:bison",
+						"tfg:bison",
 						"tfc:black_bear",
 						"tfc:boar",
 						"tfc:cougar",
@@ -172,7 +172,7 @@
 					"includeListInSuperCategory": true,
 					"excludeMode": "ONLY",
 					"excludeList": [
-						"tfc:bison",
+						"tfg:bison",
 						"tfc:black_bear",
 						"tfc:boar",
 						"tfc:cougar",
