@@ -62,7 +62,7 @@ Because GregPacks has a toolbelt upgrade, we will also be eventually removing th
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
-- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
+- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612 @DrAfdch
 - Fixed the Order Terminal causing huge client lag on large AE networks (#5374) @ko-lja
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
