@@ -8601,7 +8601,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "gregpacks-0.2.1.jar",
+                    "file_name": "gregpacks-0.2.2.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -8609,16 +8609,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10181/258/gregpacks-0.2.1.jar",
-                    "id": "10181258",
+                    "url": "https://edge.forgecdn.net/files/10206/669/gregpacks-0.2.2.jar",
+                    "id": "10206669",
                     "parent_id": "1839447",
                     "hashes": {
-                        "sha1": "a7da706775a8329fc22842aa2e799612dd2b4818",
-                        "md5": "d60e5d84c57fc849ea5b68265367a4eb"
+                        "sha1": "e76668ce9120046b3e66252012d43d3ce8b02eb2",
+                        "md5": "7538bc83158886e433c61f9b668cdf92"
                     },
                     "required_dependencies": [],
-                    "size": 374850,
-                    "date_published": "2026-12-10T02:41:51.577Z"
+                    "size": 382526,
+                    "date_published": "2026-12-11T00:27:15.047Z"
                 }
             ]
         },
@@ -16444,7 +16444,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.36.jar",
+                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.37.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -16452,20 +16452,20 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lNttW2Xl/versions/JRPRWuem/TerraFirmaGreg-Core-Modern-0.9.36.jar",
-                    "id": "JRPRWuem",
+                    "url": "https://cdn.modrinth.com/data/lNttW2Xl/versions/E1l57TCE/TerraFirmaGreg-Core-Modern-0.9.37.jar",
+                    "id": "E1l57TCE",
                     "parent_id": "lNttW2Xl",
                     "hashes": {
-                        "sha512": "9f53d9ae380f55750cf4cac94d5de50922cd13c828219c0296a41e634da65cc38edabf3c1fa0cf7a69d4729b2a945383aa74bf9add13e5b87248f2126d1096f7",
-                        "sha1": "8c2db0bb38c7350e5b7fd615bc79fb54349b71ac"
+                        "sha512": "42114f36e0c3b1fd96a1570917f893e46bba273de3569c44c4bedd23d2ca29c2b8789d33eb7c4d124d5466c5040d1ffbf9590ce59b347cf30f804831e38aedf0",
+                        "sha1": "74f0a06cc7683127b2bb1470d5d25ca4ae76ab56"
                     },
                     "required_dependencies": [],
-                    "size": 53331012,
-                    "date_published": "2026-11-19T13:09:52.296119Z"
+                    "size": 53459727,
+                    "date_published": "2026-12-10T23:53:35.455511Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.36.jar",
+                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.37.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -16473,18 +16473,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9699/985/TerraFirmaGreg-Core-Modern-0.9.36.jar",
-                    "id": "9699985",
+                    "url": "https://edge.forgecdn.net/files/10205/854/TerraFirmaGreg-Core-Modern-0.9.37.jar",
+                    "id": "10205854",
                     "parent_id": "513402",
                     "hashes": {
-                        "sha1": "8c2db0bb38c7350e5b7fd615bc79fb54349b71ac",
-                        "md5": "f7a6be9849809c5edb7ecc504523995c"
+                        "sha1": "74f0a06cc7683127b2bb1470d5d25ca4ae76ab56",
+                        "md5": "c237afaf6fea6ad8f8238f8b1e0fc22d"
                     },
                     "required_dependencies": [
                         "302973"
                     ],
-                    "size": 53331012,
-                    "date_published": "2026-11-19T13:09:44.667Z"
+                    "size": 53459727,
+                    "date_published": "2026-12-10T23:53:30.553Z"
                 }
             ]
         },

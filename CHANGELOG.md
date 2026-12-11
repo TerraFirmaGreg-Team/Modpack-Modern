@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+### Changes
+### Bug fixes
+
+## [0.13.20] - 11-12-2026
 ### Changes
 #### Immersive Vehicles
 Added a vehicle mod, Immersive Vehicles (IV), to gradually replace Immersive Aircraft (IA). On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
