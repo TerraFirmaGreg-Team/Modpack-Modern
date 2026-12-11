@@ -240,5 +240,7 @@
         }
     ],
     "read_by_default": true,
-    "extra_recipe_mappings": {}
+    "extra_recipe_mappings": {
+        "tag:mts:all_vehicles": 0
+    }
 }
