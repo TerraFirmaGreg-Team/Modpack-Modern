@@ -1336,7 +1336,7 @@
 				"3687ACAD307EE7EF"
 			]
 			description: ["{quests.stone_age.soup_time.desc} "]
-			guide_page: "tfg:field_guide tfg:cooking/cooking_methods 10"
+			guide_page: "tfg:field_guide tfg:cooking/cooking_methods 6"
 			id: "25FDB2A4C3C58566"
 			subtitle: "{quests.stone_age.soup_time.subtitle}"
 			tasks: [
