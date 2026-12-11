@@ -300,6 +300,7 @@
 	"material.tfg.nitrate_rich_water": "Nitrate Rich Water",
 	"material.tfg.nitrate_rich_semiheavy_ammoniacal_water": "Nitrate Rich Semiheavy Ammoniacal Water",
 
+	"material.tfg.weak_steel": "Weak Steel",
 	"material.tfg.weak_red_steel": "Weak Red Steel",
 	"material.tfg.weak_blue_steel": "Weak Blue Steel",
 	"material.tfg.refractory_clay": "Refractory Clay",
@@ -483,6 +484,12 @@
 	"material.tfg.inert_slag": "Inert Slag",
 	"material.tfg.garnet_residual_slag": "Garnet Residual Slag",
 	"material.tfg.enriched_cr_y_residue": "Enriched Chromium-Yttrium Residue",
-	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue"
+	"material.tfg.cr_y_residue": "Chromium-Yttrium Residue",
 
+	"material.tfg.diethylhexyl_phthalate": "Diethylhexyl Phthalate",
+
+	"material.tfg.rdx": "RDX",
+	"material.tfg.methylene_dinitrate": "Methylene Dinitrate",
+	"material.tfg.ammonium_nitrate": "Ammonium Nitrate",
+	"material.tfg.hexamine": "Hexamine"
 }

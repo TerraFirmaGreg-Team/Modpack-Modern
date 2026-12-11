@@ -53,6 +53,7 @@ const registerTFGRecipes = (event) => {
 	registerTFGDyeRecipes(event)
 	registerTFGArtisanTableRecipes(event)
 	registerTFGKineticRecipes(event)
+	registerTFGPlantRecipes(event)
 
 	registerTFGHVMaterialRecipes(event)
 	registerTFGMoSiBRecipes(event)
@@ -81,6 +82,7 @@ const registerTFGRecipes = (event) => {
 	registerTFGPowerGenBalance(event)
 	registerTFGGarnetSandLine(event)
 	registerTFGBuddingRecipes(event)
+	registerTFGBatteriesRecipes(event)
 
 	registerTFGZirconiumRecipes(event)
 	registerTFGBromineRecipes(event)

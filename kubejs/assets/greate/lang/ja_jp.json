@@ -15,6 +15,7 @@
 	"block.greate.andesite_alloy_gearbox": "基本型ギアボックス",
 	"block.greate.andesite_alloy_mechanical_press": "基本型メカニカルプレス",
 	"block.greate.andesite_alloy_mechanical_saw": "基本型メカニカルソー",
+	"block.greate.andesite_alloy_mechanical_mixer": "基本型メカニカルミキサー",
 	"block.greate.andesite_alloy_millstone": "基本型石臼",
 	"block.greate.andesite_alloy_shaft": "基本型シャフト",
 	"block.greate.andesite_encased_aluminium_cogwheel": "ケース入りアルミニウム製歯車",
@@ -312,5 +313,6 @@
 	"material.greate.rose_quartz": "ローズクォーツ",
 	"material.greate.shadow_steel": "シャドウスチール",
 	"tagprefix.alloy": "%sの合金",
-	"tagprefix.whisk": "%s製泡立て器"
+	"tagprefix.whisk": "%s製泡立て器",
+	"item.greate.andesite_alloy_whisk": "基本型泡だて器"
 }

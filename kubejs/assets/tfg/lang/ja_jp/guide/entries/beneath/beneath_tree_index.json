@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "深界の樹木一覧",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "日光が当たらないにもかかわらず、深界にはいくつかの種類の木が生えており、そのほとんどはここでしか見られないものです！$(br2)深界での木の成長は地上と同じですが、光レベル12が必要であり、これは深界の自然光だけでは得られません。この問題を解決するには、$(l:agriculture/aqueducts)溶岩水路$()や、その他の利用可能な光源を活用することができます。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "ナンヨウスギ",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)ナンヨウスギ$()$(br)$(thing)クモの巣窟$() バイオームでのみ見られます。$(br)$(thing)成長にかかる日数$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "ブナ",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)ブナ$()$(br)$(thing)茨の木立$() と $(thing)繫茂した空洞$() バイオームで見られます。$(br)$(thing)成長にかかる日数$(): 6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "イチョウ",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)イチョウ$()$(br)$(thing)繫茂した空洞$() バイオームでのみ見られます。$(br)$(thing)成長にかかる日数$(): 7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "マホエ",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)マホエ$()$(br)$(thing)茨の木立$() バイオームでのみ見られます。$(br)$(thing)成長にかかる日数$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "マングローブ",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)マングローブ$()$(br)$(thing)泥だらけの沼地$() バイオームでのみ見られます。$(br)$(thing)成長にかかる日数$(): 7$(br2)また、$(l:the_world/earth_tree_index#mangrove)オーバーワールド$()でも見られます。",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "関連項目"
+}

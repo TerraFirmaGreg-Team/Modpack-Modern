@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "制作三明治",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "$(thing)三明治$()是一种能将两份$(thing)$(n)$(t:面包、粗饼或面包片)面包$()和三份$(n)$(thing)$(t:tfc:#usable_in_sandwich)三明治配料$()组合在一起的餐点。$(br2)三明治配料不能是腐烂的，但三明治做好后会被视为新鲜，像刚做出来的一样开始计算保质期。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "三明治",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "三明治是动态的餐点物品。使用的配料会决定它含有的$(l:cooking/food_and_water#nutrients)营养素$()。$(br2)$(t:§70.8§r§l∑§r§7配料 §r+ §70.5§r§l∑§r§7面包§r)营养值的计算方法：每种配料的营养值之和乘以0.8，面包则乘以0.5$()。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "果酱三明治",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "果酱三明治同样是动态餐点物品，计算方法与普通三明治相同。$(br)合成果酱三明治后会剩下一个空罐子。$(br2)果酱只能搭配$(thing)熟肉和熟鱼$()或$(thing)奶酪$()来制作果酱三明治。",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "延伸阅读"
+}

@@ -1,0 +1,4 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.text": "アイテムの温度は色で表され、次の値によって変化します:$(br2)$(7)$(bold)あたたかい$(): 1 - 80°C$(br)$(7)$(bold)熱い$(): 80 - 210°C$(br)$(7)$(bold)とても熱い$(): 210 - 480°C$(br)$(4)$(bold)ぼんやりした赤色$(): 480 - 580°C$(br)$(bold)$(4)暗い赤色$(): 580 - 730°C$(br)$(c)$(bold)明るい赤色$(): 730 - 930°C$(br)$(6)$(bold)橙色$(): 930 - 1100°C$(br)$(e)$(bold)$(t:黄色)黄色$(): 1100 - 1300°C$(br)$(e)$(t:白みがかった黄色)$(bold)白みがかった黄色$(): 1300 - 1400°C$(br)$(d)$(bold)$(t:白色)白色$(): 1400 - 1500°C$(br)$(d)$(bold)$(t:眩しい白色)眩しい白色$():>1500°C",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.relations.title": "関連項目"
+}

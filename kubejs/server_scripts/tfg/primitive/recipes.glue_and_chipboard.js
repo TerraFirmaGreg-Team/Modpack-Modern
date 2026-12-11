@@ -15,12 +15,6 @@ function registerTFGChipboardRecipes(event) {
 		.duration(20 * 10)
 		.EUt(5)
 
-	event.recipes.gtceu.extractor('tfg:glue_from_conifer_resin')
-		.itemInputs('tfg:conifer_rosin')
-		.outputFluids(Fluid.of('gtceu:glue', 50))
-		.duration(20 * 10)
-		.EUt(5)
-
 	event.recipes.gtceu.mixer('tfg:glue_from_bone_meal')
 		.itemInputs('minecraft:bone_meal')
 		.inputFluids(Fluid.of('tfc:limewater', 500))

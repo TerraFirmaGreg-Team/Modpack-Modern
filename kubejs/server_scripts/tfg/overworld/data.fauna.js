@@ -202,7 +202,6 @@ function registerOverworldFauna(event) {
 
 	event.fauna(
 		climate => {
-			climate.minRain(75)
 			climate.maxTemp(-14)
 		},
 		faunaData => {

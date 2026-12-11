@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.name": "Harvest Baskets",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.title": "Harvest Baskets",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.text": "Made for those with a short stature―$(thing)Harvest Baskets$() are just the tool needed for plucking trees and bushes of fruit.$(br)To use a harvest basket, $(item)$(k:key.use)$() on a $(l:the_world/wild_fruits#fruit_trees)Fruit Tree$(), $(l:the_world/wild_fruits#tall_bushes)Fruit Bush$(), $(l:agriculture/growing_crops#growing_grapes)Grape Trellis$(), $(l:agriculture/greenhouse#bonsai_planter)Bonsai Planter$(), $(l:agriculture/greenhouse#trellis_planter)Trellis Planter$(), or $(l:agriculture/greenhouse#hanging_planter)Hanging Planter$() and all blocks within a $(thing)7-block radius$() will be picked.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.1.text": "A regular harvest basket has a durability of $(thing)128$(), while the aluminium harvest basket does not take any damage on use. Harvest baskets can also be used by things like the $(thing)Create Deployer$() to automate harvesting. The baskets will use durability in the process.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.title": "Harvest Basket",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.text": "A basic $(item)Harvest Basket$() can be made of soaked papyrus or hardwood.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.relations.title": "Further Reading"
+}

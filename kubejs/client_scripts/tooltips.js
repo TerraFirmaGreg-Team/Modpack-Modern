@@ -175,6 +175,11 @@ const registerTooltips = (event) => {
 		text.add(2, Text.translate('tfg.tooltip.machine.heat_battery_2'));
 		text.add(3, Text.translate('tfg.tooltip.machine.heat_battery_3'));
 	})
+	event.addAdvanced(['tfg:automotive_workshop'], (item, advanced, text) => {
+		text.add(1, Text.translate('tfg.tooltip.machine.automotive_workshop_1'));
+		text.add(2, Text.translate('tfg.tooltip.machine.automotive_workshop_2'));
+		text.add(3, Text.translate('tfg.tooltip.machine.two_energy_hatches'));
+	})
 
 	event.addAdvanced(['tfg:asphalt_rubble'], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.asphalt_rubble.obtain'))
@@ -580,7 +585,16 @@ const registerTooltips = (event) => {
     })
 
 	// Deprecated Items
-	event.addAdvanced(['vintageimprovements:lathe', 'ae2:fe_p2p_tunnel', 'gtceu:steam_large_turbine', 'gtceu:bronze_large_boiler', 'gtceu:steel_large_boiler', 'gtceu:titanium_large_boiler', 'gtceu:tungstensteel_large_boiler'], (item, advanced, text) => {
+	event.addAdvanced([
+		'vintageimprovements:lathe',
+		'ae2:fe_p2p_tunnel',
+		'gtceu:steam_large_turbine',
+		'gtceu:bronze_large_boiler', 
+		'gtceu:steel_large_boiler',
+		'gtceu:titanium_large_boiler',
+		'gtceu:tungstensteel_large_boiler',
+		'gtceu:liquid_fuel_jetpack',
+	], (item, advanced, text) => {
 		text.add(1, Text.translate('tfg.tooltip.obsolete.depreciated'))
 	})
 

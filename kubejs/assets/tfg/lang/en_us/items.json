@@ -75,6 +75,7 @@
     "item.tfg.unfinished_inscriber_accumulation_press": "Unfinished Inscriber Accumulation Press",
     "item.tfg.steel_drill_head": "Steel Drill Head",
     "item.tfg.electrical_insulator": "Ceramic Electrical Insulator",
+    "item.tfg.liquid_fuel_jetpack": "Liquid Fuel Jetpack",
 
     "item.tfg.brick.deepslate": "Migmatite Brick",
     "item.tfg.brick.dripstone": "Travertine Brick",
@@ -570,5 +571,8 @@
     "item.tfg.oil_palm_fiber": "Oil Palm Fiber",
 
     "item.tfg.electric_flask": "Electric Flask",
-    "item.tfg.electric_flask.filled": "%s Electric Flask"
+    "item.tfg.electric_flask.filled": "%s Electric Flask",
+    "item.tfg.hexotol": "Hexotol",
+
+    "item.tfg.synthetic_leather": "Synthetic Leather"
 }

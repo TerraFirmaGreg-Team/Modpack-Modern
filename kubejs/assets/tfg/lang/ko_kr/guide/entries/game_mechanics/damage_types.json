@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "§l피해 종류",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "§l관통",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "$(thing)참격$() 피해는 $(thing)도끼$()나 $(thing)검$()과 같이 길고 날카로운 무기들과, 곰이나 퓨마같은 대형 $(l:the_world/wild_animals#predators)포식자$()들로부터 발생합니다. $(thing)크리퍼$()는 참격 피해에 취약합니다.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "§l참격",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "$(thing)충격$() 피해는 $(thing)망치$()나 $(thing)철퇴$() 등의 둔기로부터 발생합니다. $(thing)좀비$() 또한 충격 피해를 주며, 또한 충격 피해에 저항성이 있습니다. $(thing)크리퍼$() 역시 충격 피해에 저항성이 있습니다$(). $(thing)스켈레톤$()은 충격 피해에 취약합니다.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "$(thing)6티어$() 금속에서는, $(thing)청강$()은 $(thing)충격$() 피해 저항성이 크며, $(thing)적강$()은 $(thing)관통$() 피해 저항성이 큽니다."
+}

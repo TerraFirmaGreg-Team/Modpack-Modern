@@ -378,33 +378,34 @@ const registerRailWaysRecipes = (event) => {
 
 	SNR_SMOKESTACK_MATERIALS.forEach(mat => {
 		event.shaped(`railways:smokestack_long${mat.base_mat}`, [
-			'C  ',
+			'DCD',
 			'BAB'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:bolts/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:plates/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_long${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_long${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:bolts/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(5)
 			.itemOutputs(`railways:smokestack_long${mat.base_mat}`)
 			.duration(200)
 			.EUt(28)
 			
 		event.shaped(`railways:smokestack_coalburner${mat.base_mat}`, [
-			'B B',
 			'BCB',
-			'BAB'
+			'DAD'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:plates/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:bolts/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_coalburner${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_coalburner${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `6x #forge:plates/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(6)
 			.itemOutputs(`railways:smokestack_coalburner${mat.base_mat}`)
 			.duration(200)
@@ -428,15 +429,17 @@ const registerRailWaysRecipes = (event) => {
 
 		event.shaped(`railways:smokestack_streamlined${mat.base_mat}`, [
 			'C  ',
-			'BAB'
+			'BAB',
+			'D D'
 		], {
 			A: '#forge:storage_blocks/charcoal',
 			B: `#forge:plates/${mat.craft_mat}`,
-			C: '#forge:tools/hammers'
+			C: '#forge:tools/hammers',
+			D: `#forge:bolts/${mat.craft_mat}`
 		}).id(`tfg:railways/shaped/smokestack_streamlined${mat.base_mat}`)
 
 		event.recipes.gtceu.assembler(`tfg:railways/smokestack_streamlined${mat.base_mat}`)
-			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`)
+			.itemInputs('#forge:storage_blocks/charcoal', `2x #forge:plates/${mat.craft_mat}`, `2x #forge:bolts/${mat.craft_mat}`)
 			.circuit(8)
 			.itemOutputs(`railways:smokestack_streamlined${mat.base_mat}`)
 			.duration(200)
@@ -506,7 +509,7 @@ const registerRailWaysRecipes = (event) => {
 	// Monorails
 	event.recipes.createSequencedAssembly([
 		'32x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/wrought_iron']),
@@ -514,7 +517,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/wrought_iron')
 
 	event.recipes.gtceu.assembler('railways/monorail/wrought_iron')
-		.itemInputs('create:metal_girder', '2x #forge:plates/wrought_iron')
+		.itemInputs('#tfg:girder', '2x #forge:plates/wrought_iron')
 		.itemOutputs('32x railways:track_monorail')
 		.duration(200)
 		.EUt(32)
@@ -524,14 +527,14 @@ const registerRailWaysRecipes = (event) => {
 		'BGB'
 	], {
 		B: '#forge:bolts/wrought_iron',
-		G: 'create:metal_girder',
+		G: '#tfg:girder',
 		H: '#forge:tools/hammers',
 		P: '#forge:plates/wrought_iron'
 	}).id(`tfg:railways/shaped/track_monorail`)
 
 	event.recipes.createSequencedAssembly([
 		'64x railways:track_monorail',
-	], 'create:metal_girder', [
+	], '#tfg:girder', [
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
 		event.recipes.greate.pressing('railways:track_incomplete_monorail', 'railways:track_incomplete_monorail'),
 		event.recipes.createDeploying('railways:track_incomplete_monorail', ['railways:track_incomplete_monorail', '#forge:plates/steel']),
@@ -539,7 +542,7 @@ const registerRailWaysRecipes = (event) => {
 	]).transitionalItem('railways:track_incomplete_monorail').loops(1).id('tfg:railways/sequenced_assembly/track_monorail/steel')
 
 	event.recipes.gtceu.assembler('railways/monorail/steel')
-		.itemInputs('create:metal_girder', '2x #forge:plates/steel')
+		.itemInputs('#tfg:girder', '2x #forge:plates/steel')
 		.itemOutputs('64x railways:track_monorail')
 		.duration(200)
 		.EUt(32)

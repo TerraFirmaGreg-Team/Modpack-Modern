@@ -138,6 +138,8 @@
     "tfg.tooltip.machine.heat_pump_2": "§7The bigger the area, the more power it needs. Is lenient on what counts as 'sealed'.",
     "tfg.tooltip.machine.heat_pump_3": "§7The side with the controller should face indoors, while the Exhaust should face outdoors and be filled with a Turbine Rotor.",
     "tfg.tooltip.machine.rotor_vent": "Requires a Turbine Rotor but doesn't wear down its Durability. Efficiency lowers the input mB/t and Power reduces the EU/t cost.",
+    "tfg.tooltip.machine.automotive_workshop_1": "§7Vehicular Garage§r",
+    "tfg.tooltip.machine.automotive_workshop_2": "§7Multiblock for crafting boats, cars, trucks, airplanes, and even space rockets§r",
 
     "tfg.tooltip.rotor_vent.header": "In an Exhaust Vent reduces by:",
     "tfg.tooltip.rotor_vent.energy": "%s Energy Cost",

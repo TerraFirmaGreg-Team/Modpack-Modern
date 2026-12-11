@@ -1,0 +1,246 @@
+{
+    "name": "guide.tfg.field_guide.entries.logistics.vehicles.name",
+    "category": "tfg:logistics",
+    "icon": "mts:mtsofficialpack.repairkit",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.0.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "index",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.index.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.title",
+            "anchor": "tools",
+            "item": "mts:automotives.ratchet,mts:mts.partscanner",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.3.text"
+        },
+        {
+            "type": "patchouli:image",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.title",
+            "anchor": "part_scanner",
+            "images": [
+                "tfg:textures/gui/field_guide/part_scanner.png"
+            ],
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.text",
+            "border": true
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.5.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tfg:universal_vehicle_fuel_bucket",
+            "anchor": "fuel",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mts.jerrycan,mts:mts.fuelpump,mts:mtsofficialpack.fuelpump",
+            "anchor": "refueling",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mtsofficialpack.repairkit,mts:automotives.blowtorch",
+            "anchor": "repairing",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.9.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "tag:mts:engine_big",
+            "anchor": "engines",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.engines.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.engines.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.11.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mts.jumperpack,mts:mts.jumpercable",
+            "anchor": "recharging",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.recharging.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.recharging.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "anchor": "instruments",
+            "item": "tag:mts:indicators",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.instruments.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.instruments.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.14.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mts.paintgun",
+            "anchor": "paintgun",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.paintgun.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.paintgun.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mts.key",
+            "anchor": "key",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.key.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.key.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.17.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mts.ticket",
+            "anchor": "ticket",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.ticket.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.ticket.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mtsofficialpack.fluidloader,mts:mtsofficialpack.fluidunloader,mts:mtsofficialpack.itemloader,mts:mtsofficialpack.itemunloader",
+            "anchor": "automation",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.automation.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.automation.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "controls",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.controls.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.controls.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.21.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.22.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.23.text"
+        },
+        {
+            "type": "patchouli:text",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.joystick.title",
+            "anchor": "joystick",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.joystick.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.25.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.26.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "piloting",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.piloting.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.piloting.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.28.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.29.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "in_flight",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.in_flight.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.in_flight.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.31.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "trim",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.trim.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.33.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.34.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "landing",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.landing.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.landing.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.36.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.37.text"
+        },
+        {
+            "type": "patchouli:spotlight",
+            "item": "mts:mtsofficialpack.beacon_top,mts:mtsofficialpack.beacon_tower_standard,mts:mtsofficialpack.beacon_tower_inverted",
+            "anchor": "beacons",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.39.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.40.text"
+        },
+        {
+            "type": "patchouli:text",
+            "anchor": "notes",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.title",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.text"
+        },
+        {
+            "type": "patchouli:relations",
+            "title": "guide.tfg.field_guide.entries.logistics.vehicles.pages.relations.title",
+            "anchor": "relations",
+            "entries": [
+                "tfg:logistics/boats",
+                "tfg:logistics/navigation",
+                "tfg:logistics/roads",
+                "tfg:logistics/trains"
+            ]
+        }
+    ],
+    "read_by_default": true,
+    "extra_recipe_mappings": {
+        "tag:mts:all_vehicles": 0
+    }
+}

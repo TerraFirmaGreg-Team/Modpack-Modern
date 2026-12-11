@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "生火",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)火$()是一項重大的技術進步。生火需要$(thing)生火器$()，使用時對著地面按住 $(item)$(k:key.use)$()，片刻後會先冒煙，接著起火。可能要多試幾次才能成功。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.1.text": "生火器可以用兩根木棒合成，可用於任何需要點火的工作，例如點燃蠟燭或啟動木炭爐。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.text": "有了生火器就能點燃$(thing)篝火$()。製作篝火需要一根$(thing)原木$()、三根$(thing)木棒$()，還可加入最多五個$(thing)引火物$()(非必要)。引火物可以是紙製品、乾草或落葉等，每個能讓成功率增加 10%。將所有物品丟($(item)$(k:key.drop)$())到地上的同一格，再對物品懸浮其上的方塊使用生火器。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.title": "篝火",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.name": "起火了！",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "如果成功，就會產生一座篝火。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.4.text": "此時使用篝火會開啟篝火介面。左側有四個$(thing)燃料$()欄位，原木、泥炭和木棒捆都可放入最上方欄位作為燃料，燃料會從最下方欄位開始消耗。量表顯示篝火目前的$(thing)溫度$()，右側則是$(l:game_mechanics/heating)加熱$()物品用的欄位。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "篝火介面",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.6.text": "許多有用的物品可以在篝火中加熱製作，例如加熱木棒可做成兩根$(thing)火把$()。注意，火把最終會燃盡，需要用$(thing)生火器$()或另一支$(thing)火把$()重新點燃。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.7.text": "篝火也很適合$(l:cooking/cooking_methods)烹煮食物$()。所有生肉都能在篝火中烹煮，延長保存期限。關於腐壞與保存，請參閱$(l:cooking/decay)這裡$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.8.text": "隨時可以對篝火使用$(thing)鏟$()將它熄滅。$(br2)篝火也可以加裝其他裝置擴充功能：使用$(thing)鍛鐵烤架$()會將篝火轉換為$(l:cooking/cooking_methods#grill)烤架$()，使用$(thing)陶瓷鍋$()則轉換為$(l:cooking/cooking_methods#pot)陶鍋$()。按住 $(item)$(k:key.sneak)$() 並按 $(item)$(k:key.use)$() 即可拆下。小心別去拆高溫的烤架或陶鍋！",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "加裝了烤架或陶鍋的篝火。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.10.text": "篝火燃料有不同的純度，會影響燃燒時間和可達到的溫度。最純的燃料是原木；乾草和落葉等燃料溫度不足以進行太多烹煮，但緊急時可以用來保暖。",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.relations.title": "延伸閱讀"
+}

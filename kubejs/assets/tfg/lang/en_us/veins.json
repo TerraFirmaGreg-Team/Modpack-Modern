@@ -1,6 +1,4 @@
 ﻿{
-	"emi.category.tfg.ore_vein_info": "Ore Vein Info",
-
 	"tfg.emi.ore_veins.rock_types": "Found in rock types:",
 	"tfg.emi.ore_veins.rarity": "Rarity: %d",
 	"tfg.emi.ore_veins.rarity.common": "Common",
@@ -71,8 +69,6 @@
 	"tfg.ore_patchouli_name.gold": "Native Gold",
 	"tfg.ore_patchouli_name.silver": "Native Silver",
 	"tfg.ore_patchouli_name.iron": "Meteoric Iron",
-
-	"emi.category.tfg.fluid_vein_info": "Fluid Vein Info",
 
 	"tfg.emi.fluid_veins.yield_range": "Vein Yield: %s to %s",
 	"tfg.emi.fluid_veins.depletion": "Depletion Chance: %s",

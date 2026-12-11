@@ -1,0 +1,7 @@
+{
+	"text.crafting_station.clear": "Limpar grid (Segure shift para priorizar\ninventários laterais)",
+	"text.crafting_station.connected_resources.false": "Usar Recursos Conectados: Falso",
+	"text.crafting_station.connected_resources.true": "Usar Recursos Conectados: Verdadeiro",
+	"text.crafting_station.error": "Receita inválida %s encontrada, veja log para detalhes",
+	"title.crafting_station": "Estação de Trabalho"
+}

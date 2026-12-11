@@ -1,0 +1,228 @@
+# Config options for OmniPacks base values
+OmniPackBaseValues:
+  # Basic OmniPack Base Values
+  basicPack:
+    # Base number of slots for the Basic OmniPack
+    # Default: 27
+    basicPackItemSlots: 54
+
+    # Base fluid capacity for the Basic OmniPack in millibuckets
+    # Default: 32000
+    basicPackFluidStorage: 64000
+
+    # Base EU capacity for the Basic OmniPack
+    # Default: 200000
+    basicPackEUStorage: 200000
+
+    # Number of upgrade slots on the Basic OmniPack
+    # Default: 6
+    basicPackUpgradeSlots: 6
+
+    # EU/t each charging slot item receives on the Basic OmniPack, before the charging module multiplier
+    # Default: 128 (MV)
+    basicPackChargeRate: 128
+
+    # Charging slots on the Basic OmniPack (1-9)
+    # Default: 1
+    basicPackChargingSlots: 1
+
+  # Advanced OmniPack Base Values
+  advancedPack:
+    # Base number of slots for the Advanced OmniPack
+    # Default: 45
+    advancedPackItemSlots: 81
+
+    # Base fluid capacity for the Advanced OmniPack in millibuckets
+    # Default: 128000
+    advancedPackFluidStorage: 256000
+
+    # Base EU capacity for the Advanced OmniPack
+    # Default: 1000000
+    advancedPackEUStorage: 3000000
+
+    # Number of upgrade slots on the Advanced OmniPack
+    # Default: 10
+    advancedPackUpgradeSlots: 10
+
+    # EU/t each charging slot item receives on the Advanced OmniPack, before the charging module multiplier
+    # Default: 2048 (EV)
+    advancedPackChargeRate: 2048
+
+    # Charging slots on the Advanced OmniPack (1-9)
+    # Default: 2
+    advancedPackChargingSlots: 2
+
+  # Elite OmniPack Base Values
+  elitePack:
+    # Base number of slots for the Elite OmniPack
+    # Default: 90
+    elitePackItemSlots: 108
+
+    # Base fluid capacity for the Elite OmniPack in millibuckets
+    # Default: 512000
+    elitePackFluidStorage: 1024000
+
+    # Base EU capacity for the Elite OmniPack
+    # Default: 200000000
+    elitePackEUStorage: 80000000
+
+    # Number of upgrade slots on the Elite OmniPack
+    # Default: 16
+    elitePackUpgradeSlots: 16
+
+    # EU/t each charging slot item receives on the Elite OmniPack, before the charging module multiplier
+    # Default: 131072 (ZPM)
+    elitePackChargeRate: 131072
+
+    # Charging slots on the Elite OmniPack (1-9)
+    # Default: 4
+    elitePackChargingSlots: 4
+
+  # Primitive OmniPack Base Values
+  # The Primitive OmniPack has no fluid or EU storage
+  primitivePack:
+    # Show the Primitive OmniPack in the creative tab, EMI and JEI
+    # Packs that already exist keep working when this is false
+    # Default: false
+    primitivePackEnabled: true
+
+    # Base number of slots for the Primitive OmniPack (1 or more)
+    # Default: 27
+    primitivePackItemSlots: 27
+
+    # Number of upgrade slots on the Primitive OmniPack (1 or more)
+    # Default: 4
+    primitivePackUpgradeSlots: 4
+
+    # Comma-separated list of module IDs the Primitive OmniPack can't take, e.g. "charging_module_1, jetpack_module_1"
+    # Use the registry names (the part after gregpacks:). Unknown IDs will be logged as warnings.
+    # Default: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+    primitivePackBlockedModules: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+
+# Config options for Upgrade Modules
+ModuleValues:
+  # Number of slots added by the Item Capacity Module I
+  # Default: 9
+  itemModule1Bonus: 18
+
+  # Number of slots added by the Item Capacity Module II
+  # Default: 18
+  itemModule2Bonus: 27
+
+  # Number of slots added by the Item Capacity Module III
+  # Default: 27
+  itemModule3Bonus: 36
+
+  # Tank multiplier for the Fluid Capacity Module I
+  # Default: 2.00
+  fluidModule1Bonus: 2.0
+
+  # Tank multiplier for the Fluid Capacity Module II
+  # Default: 4.00
+  fluidModule2Bonus: 4.0
+
+  # Tank multiplier for the Fluid Capacity Module III
+  # Default: 8.00
+  fluidModule3Bonus: 8.0
+
+  # EU capacity multiplier for the Energy Capacity Module I
+  # Default: 1.25
+  energyModule1Bonus: 1.5
+
+  # EU capacity multiplier for the Energy Capacity Module II
+  # Default: 1.50
+  energyModule2Bonus: 2.0
+
+  # EU capacity multiplier for the Energy Capacity Module III
+  # Default: 2.00
+  energyModule3Bonus: 3.0
+
+  # EU per tick cost of the Jetpack Module I
+  # Default: 6
+  jetpackModule1EUCost: 6
+
+  # Base EU per tick cost of the Jetpack Module II
+  # Traveling at max speed will cost 4x this value
+  # Default: 18
+  jetpackModule2EUCost: 18
+
+  # Pickup radius in blocks of the Magnet Module I
+  # Default: 5
+  magnetModule1Radius: 5
+
+  # Max pickup radius in blocks of the Magnet Module II
+  # Default: 10
+  magnetModule2Radius: 10
+
+  # Number of regex pattern rule lines of the Magnet Module II (1-16)
+  # Default: 8
+  magnetModule2Rules: 8
+
+  # Charge rate multiplier of the Charging Module I
+  # Default: 2.00
+  chargingModule1Multiplier: 2.0
+
+  # Charge rate multiplier of the Charging Module II
+  # Default: 4.00
+  chargingModule2Multiplier: 4.0
+
+  # Charge rate multiplier of the Charging Module III
+  # Default: 16.00
+  chargingModule3Multiplier: 8.0
+
+  # Number of filter slots of the Void Module I (1-81)
+  # Default: 16
+  voidModule1Slots: 16
+
+  # Number of filter slots of the Void Module II (1-81)
+  # Default: 36
+  voidModule2Slots: 36
+
+  # Number of regex pattern rule lines of the Void Module II (1-16)
+  # Default: 8
+  voidModule2Rules: 8
+
+  # The Feeding Module eats when the food level is below this value (1-20)
+  # 20 means it eats whenever any hunger is missing
+  # Default: 20
+  feedingModuleHungerThreshold: 20
+
+  # Ticks between Feeding Module checks (1-200)
+  # Default: 100
+  feedingModuleInterval: 200
+
+  # Comma-separated list of module IDs to disable, e.g. "crafting_module, jetpack_module_1, jetpack_module_2"
+  # Disabled modules can't be installed, installed copies stop working, and they are hidden from EMI/JEI.
+  # Use the registry names (the part after gregpacks:). Unknown IDs will be logged as warnings.
+  # Default: processing_module
+  disabledModules: processing_module, jetpack_module_1, jetpack_module_2
+
+# Optional TerraFirmaCraft compatibility
+# Does nothing when TerraFirmaCraft is not installed
+TFCCompatibility:
+  # Master switch for all TerraFirmaCraft integration. Does nothing if TFC isn't part of your pack.
+  # False will turn off all integration.
+  # Default: true
+  enabled: true
+
+  # The Feeding Module also eats from TFC Lunch Boxes
+  # Default: true
+  lunchBoxFeeding: true
+
+  # Also eat from TFC Lunch Boxes in the player's inventory, not only those inside the pack
+  # Default: true
+  lunchBoxesInInventory: true
+
+  # Eat food from lunch boxes before loose food in the pack
+  # Loose food is eaten first by default so the preserved food in lunch boxes lasts longer
+  # Default: false
+  lunchBoxFoodFirst: false
+
+  # Allow the Feeding Module to eat rotten food, with TFC's usual bad effects
+  # Default: false
+  eatRottenFood: false
+
+  # Only eat TFC food when the player is missing at least as much hunger as the food restores
+  # Default: true
+  avoidWastingFood: true
+

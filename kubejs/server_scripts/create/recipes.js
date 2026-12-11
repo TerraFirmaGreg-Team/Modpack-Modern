@@ -51,6 +51,9 @@ const registerCreateRecipes = (event) => {
 		], mod: 'create'
 	})
 
+	TFGHelpers.registerMaterialInfo('create:controls', [GTMaterials.Brass, 2, GTMaterials.Gold, 1.5,
+		GTMaterials.Steel, 1, GTMaterials.Redstone, 1, GTMaterials.Wood, 1, GTMaterials.WroughtIron, 0.25])
+
 	// Make Bound Cardboard craftable with all string
 	event.replaceInput({id: 'create:crafting/materials/bound_cardboard_block' }, 'minecraft:string', '#forge:string')
 
@@ -1220,28 +1223,8 @@ const registerCreateRecipes = (event) => {
 	}).id('tfg:create/shaped/copper_scaffolding')
 
 	// Деталь рельса
-	const GIRDERS = [
-		{ metal: 'iron', amount: 4 },
-		{ metal: 'wrought_iron', amount: 8 },
-		{ metal: 'steel', amount: 16 }
-	]
-
-	GIRDERS.forEach(material => {
-		event.shaped(`${material.amount}x create:metal_girder`, [
-			'AAA',
-			'BBB'
-		], {
-			A: `#forge:plates/${material.metal}`,
-			B: `#forge:bolts/${material.metal}`
-		}).id(`tfg:create/shaped/metal_girder_from_${material.metal}`)
-
-		event.recipes.gtceu.assembler(`tfg:create/metal_girder_from_${material.metal}`)
-		.itemInputs(`3x #forge:plates/${material.metal}`, `3x #forge:bolts/${material.metal}`)
-		.itemOutputs(`${material.amount}x create:metal_girder`)
-		.duration(100)
-		.EUt(20)
-		.circuit(6)
-	})
+	event.stonecutting('8x create:metal_girder', '#forge:ingots/steel')
+		.id('tfg:stonecutting/metal_girder')
 
 	// Стеклянная дверь
 	event.shapeless('create:framed_glass_door', [
@@ -1393,13 +1376,13 @@ const registerCreateRecipes = (event) => {
 	global.MINECRAFT_DYE_NAMES.forEach(dye => {
 		if (dye !== 'white') {
 			event.recipes.tfc.barrel_sealed(1000)
-				.inputs('create:white_table_cloth', Fluid.of(`tfc:${dye}_dye`, 288))
+				.inputs('create:white_table_cloth', Fluid.of(`tfc:${dye}_dye`, 144))
 				.outputItem(`create:${dye}_table_cloth`)
 				.id(`barrel/create/${dye}_table_cloth`)
 
 			event.recipes.gtceu.chemical_bath(`create/${dye}_table_cloth`)
 				.itemInputs('create:white_table_cloth')
-				.inputFluids(Fluid.of(`tfc:${dye}_dye`, 288))
+				.inputFluids(Fluid.of(`tfc:${dye}_dye`, 144))
 				.itemOutputs(`create:${dye}_table_cloth`)
 				.duration(200)
 				.EUt(4)
@@ -1902,13 +1885,14 @@ const registerCreateRecipes = (event) => {
 		A: '#tfc:high_quality_cloth',
 		B: '#minecraft:wooden_slabs',
 		C: '#forge:screws',
-		D: '#forge:tools/hammers'
+		D: '#forge:tools/screwdrivers'
 	}).id('tfg:create/shaped/white_seat')
 
 	event.recipes.gtceu.assembler('create:white_seat')
 		.itemInputs('#tfc:high_quality_cloth', '#minecraft:wooden_slabs', '2x #forge:screws')
 		.itemOutputs('create:white_seat')
 		.duration(50)
+		.circuit(1)
 		.EUt(GTValues.VA[GTValues.ULV])
 
 	event.shaped('create:brown_toolbox', [
@@ -1950,7 +1934,8 @@ const registerCreateRecipes = (event) => {
 		.duration(50)
 		.EUt(GTValues.VA[GTValues.ULV])
 		.circuit(18)
-		.addMaterialInfo(true)
+
+	TFGHelpers.registerMaterialInfo('create:contraption_controls', [GTMaterials.WroughtIron, 3, GTMaterials.Wood, 1])
 
 	event.shaped('create:wrench', [
 		' BB',
@@ -2200,6 +2185,7 @@ const registerCreateRecipes = (event) => {
 		.itemOutputs('create:turntable')
 		.duration(50)
 		.EUt(GTValues.VA[GTValues.ULV])
+		.circuit(1)
 
 	event.shaped('create:gearshift', [
 		' C ',

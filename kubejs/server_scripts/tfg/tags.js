@@ -91,9 +91,17 @@ const registerTFGItemTags = (event) => {
 	event.add('forge:screws/any_bronze', '#forge:screws/bismuth_bronze')
 	event.add('forge:screws/any_bronze', '#forge:screws/black_bronze')
 
-	event.add('forge:rings/any_bronze', '#forge:rings/bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/bismuth_bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/black_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bismuth_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/black_bronze')
+
+	event.add('tfg:any_bronze_ring', '#forge:rings/bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/bismuth_bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/black_bronze')
+
+	event.add('tfg:any_bronze_foil', '#forge:foils/bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/bismuth_bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/black_bronze')
 
 	// Steam Bloomery
     event.add("tfg:bloomery_basic_fuels", "minecraft:charcoal");
@@ -235,7 +243,7 @@ const registerTFGItemTags = (event) => {
 	// links and headstocks
 
 	const TRAIN_LINKS_AND_HEADSTOCKS = [
-	"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
+		"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
 	]
 
 	TRAIN_LINKS_AND_HEADSTOCKS.forEach(type => {
@@ -272,6 +280,9 @@ const registerTFGItemTags = (event) => {
 	event.add('tfc:usable_on_tool_rack', '#tfg:asphalt_road_stencils')
 	event.add('tfg:cloth_blocks', 'minecraft:white_wool')
 	event.add('minecraft:brick', 'tfg:stone_brick')
+
+	event.add('tfg:drinking_vessels', 'tfg:electric_flask')
+	event.add('tfc:usable_on_tool_rack', 'tfg:electric_flask')
 }
 
 //#region Blocks

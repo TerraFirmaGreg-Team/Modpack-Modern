@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.name": "Pit Kilns",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.0.text": "A pit kiln is an early game method of $(l:game_mechanics/heating)heating$() items up. It can be used to $(thing)fire$() clay into ceramic, for example. The pit kiln, over the time period of about eight hours (in-game), will heat its contents up to 1400 °C, or $(bold)$(e)$(t:Yellow White)Yellow White$().",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.1.text": "To build a pit kiln, you will need:$(br)$(li)A hole in some dirt, sand, or stone$(li)Up to four items to be fired$(li)Eight pieces of $(thing)Straw$()$(li)Eight $(thing)Logs$()$(li)An item capable of lighting fires, like a $(l:craftsmanship/firepit#firestarter)Firestarter$(), or a $(thing)Torch$().$(br2)$(bold)Tip:$() Torches can start fires simply by tossing the torch on the pit kiln and waiting a few seconds.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.2.text": "In order to create a pit kiln:$(br2)$(bold)1.$() Place up to four items down in a 1x1 hole with $(item)$(k:tfc.key.place_block)$().$(br)$(bold)2.$() Use eight $(thing)Straw$() on the pit kiln, until the items are covered.$(br)$(bold)3.$() Use eight $(thing)Logs$() on the pit kiln, until full.$(br)$(bold)4.$() Light the top of the pit kiln on fire!$(br2)The pit kiln will then burn for eight hours, slowly $(l:game_mechanics/heating)heating$() the items inside up.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.3.text": "$(bold)Tutorial Slideshow:$() Creating a pit kiln.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.relations.title": "Further Reading"
+}

@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.leather_making.name": "制皮术",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.0.text": "$(item)皮革$()是一种由兽皮加工而成的坚固材料，是制作$(item)盔甲$()、$(item)鞍$()或$(l:craftsmanship/charcoal_forge#bellows)风箱$()的必需品。$(item)兽皮$()必须经过$(l:agriculture/leather_making#soaking)浸灰$()、$(l:agriculture/leather_making#scraping)刮削$()、$(l:agriculture/leather_making#preparing)预制$()和$(l:agriculture/leather_making#tanning)鞣制$()数道工序，才能变成$(item)皮革$()。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.raw_hide.title": "兽皮",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.raw_hide.text": "要开始制皮，你首先需要获得$(thing)兽皮$()，屠宰各种各样的$(l:the_world/wild_animals)动物$()时就会掉落。不同的动物会掉落不同大小的$(thing)兽皮$()。$(br2)生物掉落物的详情请查看 $(emi)。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.2.text": "制皮需要若干材料和工具。你需要：$(br)$(li)$(l:craftsmanship/barrels#limewater)石灰水$() - $(item)助焊剂$()溶于$(thing)水$()制成的溶液$(li)水$(li)$(l:craftsmanship/barrels#tannin)鞣酸$() - 用某些树的树皮制成的酸性溶液$(li)$(thing)兽皮$()$(br2)备齐这些材料后，就可以开始制皮了。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.soaking.text": "首先，兽皮必须经过$(thing)浸灰$()，以便在加工前清洁并松脱多余的杂质。具体做法是把一些$(thing)兽皮$()密封在$(l:craftsmanship/barrels#limewater)石灰水大桶$()中至少八小时。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.scraping.title": "刮削",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.scraping.text": "浸灰之后，还要刮削$(thing)浸泡兽皮$()，去除一切多余的部分。刮皮时，把兽皮贴放在$(thing)原木$()侧面，手持$(item)刀$()或$(item)刮皮刀$()，对兽皮的每个部位$(item)$(k:key.use)$()，它就会开始改变纹理。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.5.text": "皮革完全刮干净之后就可以将其从原木上取下了。你应该会得到一块$(thing)刮制皮革$()。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.preparing.text": "刮削完成后，把$(thing)刮制兽皮$()密封进一个$(l:craftsmanship/barrels)大桶$()的$(thing)水$()中至少八小时，在鞣制前做最后一次清洁。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.tanning.text": "最后，把$(thing)预制兽皮$()密封进$(l:craftsmanship/barrels#tannin)鞣酸大桶$()中，这是一种酸性化合物，由$(t:#tfc:makes_tannin)$(6)富含鞣酸的原木$()制成，能帮助兽皮转化为$(thing)皮革$()。再过八小时，你就可以把$(thing)皮革$()从桶里取出来了。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.pineapple_leather.title": "皮革替代品",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.pineapple_leather.text": "动物皮革的替代品是$(item)菠萝布$()。做法是先$(l:cooking/decay#drying)晾干$()$(l:the_world/wild_fruits#pineapple)菠萝$()，再撕成丝线，然后把菠萝线$(l:agriculture/weaving)织$()成菠萝布。",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.relations.title": "延伸阅读"
+}

@@ -225,7 +225,69 @@ function registerTFGMiscellaneousRecipes(event) {
 		// Truss Strut
 		event.stonecutting(`${material.amount}x tfg:strut/truss/${material.metal}`, `#forge:ingots/${material.metal}`)
 		TFGHelpers.registerMaterialInfo(`tfg:strut/truss/${material.metal}`, [material.recycle, material.yield])
+		
+		// Wood
+		if (material.metal != 'steel') {
+		const braceName = material.metal === 'wrought_iron' ? 'metal' : material.metal
+		event.shaped(`4x tfg:girder/wood/${braceName}_brace`, [
+			'ABA',
+			' B ',
+			'ABA'
+		], {
+				A: `#forge:bolts/${material.metal}`,
+				B: '#tfc:lumber'
+		}).id(`tfg:shaped/girder/wood/${braceName}_brace`)
+		TFGHelpers.registerMaterialInfo(`tfg:girder/wood/${braceName}_brace`, [material.recycle, 0.125, GTMaterials.Wood, 0.125])			
+		}
+
+		// Wood Strut
+		if (material.metal != 'steel') {
+		const braceName = material.metal === 'wrought_iron' ? 'metal' : material.metal
+		event.shaped(`4x tfg:strut/wood/${braceName}_brace`, [
+			'BA ',
+			'ABA',
+			' AB'
+		], {
+				A: `#forge:bolts/${material.metal}`,
+				B: '#tfc:lumber'
+		}).id(`tfg:shaped/strut/wood/${braceName}_brace`)
+		TFGHelpers.registerMaterialInfo(`tfg:strut/wood/${braceName}_brace`, [material.recycle, 0.125, GTMaterials.Wood, 0.125])			
+		}
 	})
+
+	// Rope Braced
+	event.shaped('8x tfg:girder/wood/rope_brace', [
+		'ABA',
+		' B ',
+		'ABA'
+	], {
+		A: '#tfg:burlap_fiber',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/girder/wood/rope_brace')
+	event.shaped('8x tfg:strut/wood/rope_brace', [
+		'BA ',
+		'ABA',
+		' AB'
+	], {
+		A: '#tfg:burlap_fiber',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/strut/wood_beam/rope_brace')
+	event.shaped('16x tfg:girder/wood/rope_brace', [
+		' BA',
+		' B ',
+		' B '
+	], {
+		A: 'firmaciv:rope_coil',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/girder/wood/rope_brace_coil')
+	event.shaped('16x tfg:strut/wood/rope_brace', [
+		'BA ',
+		' B ',
+		'  B'
+	], {
+		A: 'firmaciv:rope_coil',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/strut/wood_beam/rope_brace_coil')
 
 	//#endregion
 		

@@ -8,15 +8,15 @@ function registerTFGMedicineRecipes(event) {
 	//#region Pills & Tables
 
 	const pillTypes = [
-		{ name: 'antipoison', extra: GTMaterials.TricalciumPhosphate, makeArrow: false },
-		{ name: 'water_breathing', extra: GTMaterials.TricalciumPhosphate, makeArrow: true },
-		{ name: 'poison', extra: GTMaterials.Sulfur, makeArrow: true },
-		{ name: 'slowness', extra: GTMaterials.Sulfur, makeArrow: true },
-		{ name: 'weakness', extra: GTMaterials.Sulfur, makeArrow: true },
-		{ name: 'haste', extra: GTMaterials.TricalciumPhosphate, makeArrow: false },
-		{ name: 'night_vision', extra: GTMaterials.TricalciumPhosphate, makeArrow: true },
-		{ name: 'regeneration', extra: GTMaterials.TricalciumPhosphate, makeArrow: true },
-		{ name: 'speed', extra: GTMaterials.TricalciumPhosphate, makeArrow: true }
+		{ name: 'antipoison', extra: GTMaterials.TricalciumPhosphate, arrow: "" },
+		{ name: 'water_breathing', extra: GTMaterials.TricalciumPhosphate, arrow: "water_breathing" },
+		{ name: 'poison', extra: GTMaterials.Sulfur, arrow: "poison" },
+		{ name: 'slowness', extra: GTMaterials.Sulfur, arrow: "slowness" },
+		{ name: 'weakness', extra: GTMaterials.Sulfur, arrow: "weakness" },
+		{ name: 'haste', extra: GTMaterials.TricalciumPhosphate, arrow: "" },
+		{ name: 'night_vision', extra: GTMaterials.TricalciumPhosphate, arrow: "night_vision" },
+		{ name: 'regeneration', extra: GTMaterials.TricalciumPhosphate, arrow: "regeneration" },
+		{ name: 'speed', extra: GTMaterials.TricalciumPhosphate, arrow: "swiftness" }
 	]
 
 	pillTypes.forEach(type => {
@@ -91,14 +91,14 @@ function registerTFGMedicineRecipes(event) {
 			.EUt(GTValues.VHA[GTValues.LV])
 
 		// Arrow
-		if(type.makeArrow) {
-			event.shapeless(Item.of('8x minecraft:tipped_arrow', `{Potion:"minecraft:${type.name}"}`),
+		if (type.arrow !== "") {
+			event.shapeless(Item.of('minecraft:tipped_arrow', 8, {"Potion":`minecraft:${type.arrow}`}).strongNBT(),
 				['4x minecraft:arrow', `tfg:${type.name}_pill`, '4x minecraft:arrow'])
 
 			event.recipes.gtceu.mixer(`tfg:gtceu/mixer/arrow/${type.name}_1`)
 				.circuit(4)
 				.inputFluids(Fluid.of('gtceu:ethanol', 25))
-				.itemOutputs(Item.of('16x minecraft:tipped_arrow', `{Potion:"minecraft:${type.name}"}`).strongNBT())
+				.itemOutputs(Item.of('minecraft:tipped_arrow', 16, {"Potion": `minecraft:${type.arrow}`}).strongNBT())
 				.itemInputs('16x minecraft:arrow', `tfg:${type.name}_pill`)
 				.duration(200)
 				.EUt(GTValues.VHA[GTValues.LV])
@@ -106,7 +106,7 @@ function registerTFGMedicineRecipes(event) {
 			event.recipes.gtceu.mixer(`tfg:gtceu/mixer/arrow/${type.name}_2`)
 				.circuit(4)
 				.inputFluids(Fluid.of('gtceu:ethanol', 25))
-				.itemOutputs(Item.of('16x minecraft:tipped_arrow', `{Potion:"minecraft:long_${type.name}"}`).strongNBT())
+				.itemOutputs(Item.of('minecraft:tipped_arrow', 16, {"Potion": `minecraft:long_${type.arrow}`}).strongNBT())
 				.itemInputs('16x minecraft:arrow', `tfg:${type.name}_tablet`)
 				.duration(200)
 				.EUt(GTValues.VHA[GTValues.LV])
@@ -116,41 +116,54 @@ function registerTFGMedicineRecipes(event) {
 	//#region Salvos
 
 	const salvoTypes = [
-		'luck',
-		'fire_resistance',
-		'resistance',
-		'absorption',
-		'instant_health',
-		'invisibility'
+		{ name: 'luck', arrow: "luck" },
+		{ name: 'fire_resistance', arrow: 'fire_resistance' },
+		{ name: 'resistance', arrow: 'resistance' },
+		{ name: 'absorption', arrow: "" },
+		{ name: 'instant_health', arrow: "healing" },
+		{ name: 'invisibility', arrow: "invisibility" }
 	]
 
 	salvoTypes.forEach(type => {
 		// Regular
 		event.recipes.firmalife.mixing_bowl()
-			.ingredients(['gtceu:sticky_resin', `#tfg:${type}_ingredients`, ChemicalHelper.get(TagPrefix.dust, GTMaterials.TricalciumPhosphate, 1)], Fluid.of('gtceu:creosote', 500))
-			.outputItem(`1x tfg:${type}_salvo`)
-			.id(`tfg:mixing_bowl/${type}_salvo`)
+			.ingredients(['gtceu:sticky_resin', `#tfg:${type.name}_ingredients`, ChemicalHelper.get(TagPrefix.dust, GTMaterials.TricalciumPhosphate, 1)], Fluid.of('gtceu:creosote', 500))
+			.outputItem(`1x tfg:${type.name}_salvo`)
+			.id(`tfg:mixing_bowl/${type.name}_salvo`)
 
-		event.recipes.gtceu.mixer(`tfg:gtceu/mixer/${type}_salvo`)
+		event.recipes.gtceu.mixer(`tfg:gtceu/mixer/${type.name}_salvo`)
 			.circuit(4)
 			.inputFluids(Fluid.of('gtceu:creosote', 500))
-			.itemOutputs(`1x tfg:${type}_salvo`)
-			.itemInputs('gtceu:sticky_resin', `#tfg:${type}_ingredients`, ChemicalHelper.get(TagPrefix.dust, GTMaterials.TricalciumPhosphate, 1))
+			.itemOutputs(`1x tfg:${type.name}_salvo`)
+			.itemInputs('gtceu:sticky_resin', `#tfg:${type.name}_ingredients`, ChemicalHelper.get(TagPrefix.dust, GTMaterials.TricalciumPhosphate, 1))
 			.duration(200)
 			.EUt(GTValues.VHA[GTValues.LV])
 
 		// With Herbal Slime Ball
 		event.recipes.firmalife.mixing_bowl()
-			.itemIngredients(['gtceu:sticky_resin', `#tfg:${type}_ingredients`, 'jellies:jellie/slime_ball/herbal'])
-			.outputItem(`2x tfg:${type}_salvo`)
-			.id(`tfg:mixing_bowl/${type}_salvo_with_herbal_slime_ball`)
+			.itemIngredients(['gtceu:sticky_resin', `#tfg:${type.name}_ingredients`, 'jellies:jellie/slime_ball/herbal'])
+			.outputItem(`2x tfg:${type.name}_salvo`)
+			.id(`tfg:mixing_bowl/${type.name}_salvo_with_herbal_slime_ball`)
 
-		event.recipes.gtceu.mixer(`tfg:gtceu/mixer/${type}_salvo_with_herbal_slime_ball`)
+		event.recipes.gtceu.mixer(`tfg:gtceu/mixer/${type.name}_salvo_with_herbal_slime_ball`)
 			.circuit(4)
-			.itemOutputs(`2x tfg:${type}_salvo`)
-			.itemInputs('gtceu:sticky_resin', `#tfg:${type}_ingredients`, 'jellies:jellie/slime_ball/herbal')
+			.itemOutputs(`2x tfg:${type.name}_salvo`)
+			.itemInputs('gtceu:sticky_resin', `#tfg:${type.name}_ingredients`, 'jellies:jellie/slime_ball/herbal')
 			.duration(200)
 			.EUt(GTValues.VHA[GTValues.LV])
+
+		if (type.arrow !== "") {
+			event.shapeless(Item.of('minecraft:tipped_arrow', 8, {"Potion":`minecraft:${type.arrow}`}).strongNBT(),
+				['4x minecraft:arrow', `tfg:${type.name}_salvo`, '4x minecraft:arrow'])
+
+			event.recipes.gtceu.mixer(`tfg:gtceu/mixer/arrow/${type.name}`)
+				.circuit(4)
+				.inputFluids(Fluid.of('gtceu:ethanol', 25))
+				.itemOutputs(Item.of('minecraft:tipped_arrow', 16, {"Potion": `minecraft:${type.arrow}`}).strongNBT())
+				.itemInputs('16x minecraft:arrow', `tfg:${type.name}_salvo`)
+				.duration(200)
+				.EUt(GTValues.VHA[GTValues.LV])
+		}
 	})
 
 	//#endregion

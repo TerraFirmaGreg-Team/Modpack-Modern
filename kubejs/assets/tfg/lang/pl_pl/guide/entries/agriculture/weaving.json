@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "Tkanie",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text": "$(thing)Niewypaloną głowicę wrzeciona$() rzeźbi się z gliny. Następnie można ją $(l:game_mechanics/heating)wypalić$(), aby uzyskać $(thing)głowicę wrzeciona$(). Aby ukończyć wrzeciono, połącz ją z $(thing)patykiem$(). Wrzeciona można też wykonać z $(l:craftsmanship/metallurgy)metalu$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "Przędzenie",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text": "Przetwarzanie $(thing)wełny$() z wrzecionem daje $(thing)wełnianą przędzę$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "Krosno",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "Krosno można wykonać z $(thing)desek$() i $(thing)patyka$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Tkanina",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Etapy pracującego krosna.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Czytaj dalej"
+}

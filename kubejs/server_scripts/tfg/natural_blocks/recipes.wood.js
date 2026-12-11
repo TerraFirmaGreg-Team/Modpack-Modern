@@ -385,7 +385,7 @@ function registerTFGWoodenRecipes(event) {
 				'CCC',
 				'D D'
 			], {
-				A: '#tfg:feathers',
+				A: '#forge:feathers',
 				B: 'minecraft:black_dye',
 				C: slab,
 				D: plank

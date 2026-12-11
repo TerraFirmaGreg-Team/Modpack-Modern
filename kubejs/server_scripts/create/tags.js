@@ -88,6 +88,8 @@ const registerCreateItemTags = (event) => {
 
 	event.add('tfc:foods', 'create:honeyed_apple')
 	event.add('tfc:foods/fruits', 'create:honeyed_apple')
+
+	event.add('tfg:girder', 'create:metal_girder')
 }
 
 const registerCreateBlockTags = (event) => {

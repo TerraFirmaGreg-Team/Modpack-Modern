@@ -1,0 +1,17 @@
+{
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.name": "Urządzenia redstone",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.1.text": "Na dalszym etapie gry możesz zechcieć mierzyć różne parametry, takie jak prędkość wiatru czy pora dnia.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.clock.text": "Pierwszym urządzeniem jest $(thing)precyzyjny zegar$(). Wykrywa aktualną godzinę, a po przełączeniu za pomocą $(item)$(k:key.use)$() aktualny miesiąc.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.thermometer.text": "Następnym urządzeniem jest $(thing)termometr$(), który mierzy temperaturę otoczenia albo urządzenia, na którym go umieszczono.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.7.text": "Szklaną fiolkę, podobnie jak $(item)drewniane wiadro$(), można napełniać różnymi ilościami płynów. Można w niej również bezpiecznie przechowywać $(thing)kwasy$().",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.morered.title": "Więcej redstone",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.more_comparators.title": "Bramki i przerzutniki",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.pulse_timer.text": "$(item)Czasomierz pulsacyjny$() może wysyłać impulsy redstone w dowolnych odstępach czasu. Może ci się to przydać np. przy wrzucaniu przedmiotów do $(l:craftsmanship/blast_furnace)pieca hutniczego$().",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.pulse_generator.text": "$(item)Sekwencyjny generator impulsów$() można skonfigurować tak, aby wysyłał kombinację sygnałów redstone w różnych odstępach czasu.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.analog_lever.text": "Chcesz zapewnić stałą siłę sygnału? $(item)Dźwignia analogowa$() jest do tego idealna.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.threshold_switch.text": "$(item)Przełącznik progowy$() wysyła sygnał redstone zależny od stopnia zapełnienia pojemnika. Działa zarówno z przedmiotami, jak i płynami.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.smart_observer.text": "$(item)Inteligentny detektor$() to zaawansowana wersja zwykłego $(item)detektora$(). Można go filtrować, a także pozwala na wykrywanie zmian poziomu płynów.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.link.text": "$(item)Nadajniki sygnału$() mogą przesyłać sygnał redstone bezprzewodowo.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.cover.title": "Osłony maszyn",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.relations.title": "Czytaj dalej"
+}

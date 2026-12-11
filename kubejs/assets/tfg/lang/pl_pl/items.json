@@ -46,7 +46,7 @@
     "item.tfg.bismuth_bronze_spindle": "Wrzeciono z brązu bizmutowego",
     "item.tfg.bismuth_bronze_spindle_head": "Głowica wrzeciona z brązu bizmutowego",
     "item.tfg.wrought_iron_spindle": "Kute żelazne wrzeciono",
-    "item.tfg.wrought_iron_spindle_head": "Kłuta żelazna głowica wrzeciona",
+    "item.tfg.wrought_iron_spindle_head": "Kuta żelazna głowica wrzeciona",
     "item.tfg.silk_fibers": "Jedwabne włókna",
     "item.tfg.space_suit_fabric": "Tkanina stroju kosmicznego",
     "item.tfg.vitrified_pearl": "Zeszklona enderperła",
@@ -74,6 +74,7 @@
     "item.tfg.unfinished_inscriber_accumulation_press": "Niedokończona matryca grawerska procesora akumulacyjnego",
     "item.tfg.steel_drill_head": "Ostrze wiertła (Stal)",
     "item.tfg.electrical_insulator": "Ceramiczny izolator elektryczny",
+    "item.tfg.liquid_fuel_jetpack": "Jetpack na paliwo ciekłe",
     "item.tfg.brick.deepslate": "Migmatytowa cegła",
     "item.tfg.brick.dripstone": "Trawertynowa cegła",
     "item.tfg.brick.moon_stone": "Anortozytowa cegła",
@@ -514,5 +515,7 @@
     "item.tfg.oil_palm_debris": "Uschnięty olejowiec",
     "item.tfg.oil_palm_fiber": "Włókno olejowca",
     "item.tfg.electric_flask": "Elektryczna manierka",
-    "item.tfg.electric_flask.filled": "Elektryczna manierka (%s)"
+    "item.tfg.electric_flask.filled": "Elektryczna manierka (%s)",
+    "item.tfg.hexotol": "Composition B",
+    "item.tfg.synthetic_leather": "Skóra syntetyczna"
 }

@@ -22,6 +22,7 @@ function registerTFGFlagsMaterialModification(event) {
 		GENERATE_BOLT_SCREW,
 		GENERATE_ROTOR,
 		GENERATE_SPRING,
+		GENERATE_SPRING_SMALL,
 		GENERATE_SMALL_GEAR,
 		GENERATE_GEAR,
 		GENERATE_FRAME,
@@ -92,7 +93,7 @@ function registerTFGFlagsMaterialModification(event) {
 	GTMaterials.BismuthBronze.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
 	GTMaterials.Bronze.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
 	GTMaterials.BlackBronze.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
-	GTMaterials.WroughtIron.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
+	GTMaterials.WroughtIron.addFlags(GENERATE_DOUBLE_INGOTS, GENERATE_SPRING_SMALL, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
 	GTMaterials.Steel.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
 	GTMaterials.BlackSteel.addFlags(GENERATE_DOUBLE_INGOTS, GENERATE_ROTOR, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
 	GTMaterials.RedSteel.addFlags(GENERATE_DOUBLE_INGOTS, HAS_TFC_TOOL, HAS_TFC_ARMOR, HAS_TFC_UTILITY);
@@ -129,7 +130,7 @@ function registerTFGFlagsMaterialModification(event) {
 	GTMaterials.TinAlloy.addFlags(GENERATE_DOUBLE_INGOTS);
 	GTMaterials.Lead.addFlags(GENERATE_DOUBLE_INGOTS);
 	GTMaterials.Invar.addFlags(GENERATE_DOUBLE_INGOTS);
-	GTMaterials.Potin.addFlags(GENERATE_DOUBLE_INGOTS);
+	GTMaterials.Potin.addFlags(GENERATE_DOUBLE_INGOTS, GENERATE_FOIL);
 	GTMaterials.Cobalt.addFlags(GENERATE_DOUBLE_INGOTS);
 	GTMaterials.CobaltBrass.addFlags(GENERATE_DOUBLE_INGOTS);
 
@@ -161,8 +162,8 @@ function registerTFGFlagsMaterialModification(event) {
 
 	GTMaterials.Wood.addFlags(GENERATE_SMALL_GEAR);
 	GTMaterials.Brass.addFlags(GENERATE_SMALL_GEAR, GENERATE_RING);
-	GTMaterials.BlackBronze.addFlags(GENERATE_SMALL_GEAR, GENERATE_RING);
-	GTMaterials.BismuthBronze.addFlags(GENERATE_SMALL_GEAR, GENERATE_RING);
+	GTMaterials.BlackBronze.addFlags(GENERATE_SMALL_GEAR, GENERATE_RING, GENERATE_FOIL);
+	GTMaterials.BismuthBronze.addFlags(GENERATE_SMALL_GEAR, GENERATE_RING, GENERATE_FOIL);
 
 	GTMaterials.Nickel.addFlags(GENERATE_ROD, GENERATE_LONG_ROD);
 	GTMaterials.Zinc.addFlags(GENERATE_LONG_ROD);
@@ -178,7 +179,7 @@ function registerTFGFlagsMaterialModification(event) {
 
 	GTMaterials.Vanadium.addFlags(GENERATE_PLATE);
 
-	GTMaterials.Magnalium.addFlags(GENERATE_GEAR);
+	GTMaterials.Magnalium.addFlags(GENERATE_GEAR, GENERATE_FOIL, GENERATE_FRAME);
 
 	GTMaterials.Cupronickel.addFlags(GENERATE_BOLT_SCREW, GENERATE_RING);
 
@@ -198,7 +199,7 @@ function registerTFGFlagsMaterialModification(event) {
 
 	GTMaterials.HSLASteel.addFlags(GENERATE_BOLT_SCREW, GENERATE_DENSE)
 
-	GTMaterials.Invar.addFlags(GENERATE_RING);
+	GTMaterials.Invar.addFlags(GENERATE_RING, GENERATE_FOIL);
 	GTMaterials.Magnalium.addFlags(GENERATE_RING);
 	GTMaterials.TinAlloy.addFlags(GENERATE_RING);
 	GTMaterials.SterlingSilver.addFlags(GENERATE_RING);

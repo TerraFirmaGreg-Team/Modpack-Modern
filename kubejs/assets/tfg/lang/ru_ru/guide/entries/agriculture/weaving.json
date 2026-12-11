@@ -1,0 +1,13 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "Ткачество",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.0.text": "$(thing)Ткачество$() это процесс объединения различных видов нитей в $(thing)Ткань$(). Изготовление самой ткани просходит на $(thing)Ткацком станке$(), но некоторые материалы, такие как $(thing)Шерсть$(), получаемая из $(l:agriculture/animal_husbandry#wooly_animals)Шерстистых животных$(), требуют предварительного использования $(thing)Веретена$() для получения $(thing)Шерстяной нити$(), из которой можно ткать.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text": "$(thing)Необожжённая головка веретена$() лепится из глины. Её можно $(l:game_mechanics/heating)обжечь$(), чтобы изготовить $(thing)Головку веретена$(). Чтобы доделать веретено, совмести её с $(thing)Палкой$(). Веретено также можно сделать из $(l:craftsmanship/metallurgy)Металла$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "Прядение",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text": "Соединение $(thing)шерсти$() с веретеном даёт $(thing)шерстяную нить$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "Ткацкий Станок",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "Ткацкий станок создаётся всего лишь из $(thing)досок$() и $(thing)палки$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Ткань",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "Рецепт изготовления $(thing)шерстяной ткани$() требует 16 единиц $(thing)шерстяной нити$(). Добавление материала в ткацкий станок выполняется нажатием $(item)$(k:key.use)$(). Затем удерживай $(item)$(k:key.use)$(), чтобы запустить работу станка. Когда процесс завершится, нажми $(item)$(k:key.use)$(), чтобы забрать готовый предмет.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Этапы работы ткацкого станка.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Читать далее"
+}
