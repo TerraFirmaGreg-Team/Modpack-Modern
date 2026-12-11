@@ -230,8 +230,8 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 		event.recipes.tfg.copper_pot()
 			.itemInputs(`3x ${fruit.id}`, 'firmalife:cork')
 			.catalyst('tfc:empty_jar')
-			.itemOutputs( TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
-				(food) => food.hunger(4).decayModifier(1.5).water(15).quenching(3),
+			.itemOutputs( TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_juice.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.5).water(25).quenching(3),
 				[(portion) => portion.nutrientModifier(1.1).saturationModifier(2.5)]
 			))
 			.attachment('press', x => x.circuit(2))
@@ -242,8 +242,8 @@ function registerTFGBasicProcessingFoodRecipes(event) {
 			itemInputs: [`3x ${fruit.id}`, 'tfc:empty_jar', 'firmalife:cork'],
 			itemOutputs: ['tfg:food/juice'],
 			notConsumable: ['#firmalife:barrel_presses'],
-			itemOutputProvider: TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
-				(food) => food.hunger(4).decayModifier(1.5).water(15).quenching(3),
+			itemOutputProvider: TFC.isp.of('tfg:food/juice').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_juice.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.5).water(25).quenching(3),
 				[(portion) => portion.nutrientModifier(1.1).saturationModifier(2.5)]
 			)
 		});
