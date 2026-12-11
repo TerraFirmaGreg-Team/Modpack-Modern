@@ -5,8 +5,7 @@
 ### Bug fixes
 
 ## [0.13.20] - 11-12-2026
-### Changes
-#### Immersive Vehicles
+### Immersive Vehicles
 Added a vehicle mod, Immersive Vehicles (IV), to gradually replace Immersive Aircraft (IA). On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
 
 Both IV and IA will coexist for a little while (likely until a couple versions into 0.14) to allow time to transition from one to the other. All IA vehicles have crafting recipes to be converted into a corresponding IV vehicle, with the exception of the Airship. IV will be adding its own airship, at which point the IA one will get its own conversion recipe.
@@ -19,13 +18,13 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Added a new multiblock for crafting all of the vehicles, and the Ad Astra Rover and Rockets have been moved to it too @Redeix
 - Please send us any balancing feedback about the vehicles!
 - If you'd like to send us recipes etc for any other vehicle packs, we can add them to our [Optional Mods](https://wiki.terrafirmagreg.team/modern/en_us/modpack/optional-mods) page.
-#### Jetpacks
+### Jetpacks
 Because of the Quadcopter no longer being craftable, and Immersive Vehicles not having a replacement, the jetpacks have all been changed.
 - The Liquid Fuel Jetpack is now available in the steam age and takes the same fuels as the Create Combustion Engine. You will also need to craft the GregTech liquid fuel jetpack into a new TerraFirmaGreg liquid fuel jetpack.
 - All jetpacks are much better at hovering. The liquid fuel jetpack and first electric jetpack now have the same hover that the advanced nanosuit had, and the advanced electric jetpack and nanosuit now have perfect hovers.
 - Fuel consumption in all jetpacks has been doubled so they are worse at long distance travel. Remember that you can make a wireless charger to keep them charged while in your base!
 - In 0.14 we plan on making jetpacks only usable on Earth or within oxygenated areas.
-#### GregPacks
+### GregPacks
 Added a new backpack mod with the intention of eventually replacing Sophisticated Backpacks. Similar to vehicles, both will be present for a while before eventually dropping support for Sophisticated. In addition, the devs behind GregPacks are the same people who made GT Terminals, so we have close contact with them to fix any issues or add any features.
 
 It also has many of the same upgrades, but has more new ones that are relevant to us, such as:
@@ -40,7 +39,7 @@ We're switching away from Sophisticated Backpacks for a couple reasons:
 - Licensing issues
 
 Because GregPacks has a toolbelt upgrade, we will also be eventually removing the existing Toolbelt mod at the same time we remove Sophisticated Backpacks.
-#### Other Changes
+### Other Changes
 - The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
 - Added braced wood girders and struts (#5369) @blackheart612
