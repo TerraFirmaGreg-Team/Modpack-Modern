@@ -133,6 +133,8 @@
     "tfg.tooltip.machine.heat_pump_2": "§7區域越大，需要的電力越多。對「密封」的判定較寬鬆。",
     "tfg.tooltip.machine.heat_pump_3": "§7控制器所在的一面應朝向室內，排氣口則應朝向室外，並裝入渦輪轉子。",
     "tfg.tooltip.machine.rotor_vent": "需要渦輪轉子，但不會消耗其耐久度。效率會降低輸入的 mB/t，功率則會降低 EU/t 消耗。",
+    "tfg.tooltip.machine.automotive_workshop_1": "§7修車廠§r",
+    "tfg.tooltip.machine.automotive_workshop_2": "§7製作船隻、車輛、飛機甚至是太空火箭的多方塊§r",
     "tfg.tooltip.rotor_vent.header": "放在排氣口中時降低：",
     "tfg.tooltip.rotor_vent.energy": "%s 能量消耗",
     "tfg.tooltip.rotor_vent.consumption": "%s 資源消耗",

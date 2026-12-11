@@ -262,6 +262,7 @@
 	"material.tfg.chloroplasts": "叶绿体",
 	"material.tfg.nitrate_rich_water": "富硝酸水",
 	"material.tfg.nitrate_rich_semiheavy_ammoniacal_water": "富硝酸半重氨水",
+	"material.tfg.weak_steel": "脆钢",
 	"material.tfg.weak_red_steel": "脆红钢",
 	"material.tfg.weak_blue_steel": "脆蓝钢",
 	"material.tfg.refractory_clay": "耐火黏土",
@@ -435,5 +436,10 @@
 	"material.tfg.inert_slag": "惰性炉石",
 	"material.tfg.garnet_residual_slag": "石榴石浸出废石",
 	"material.tfg.enriched_cr_y_residue": "富集铬钇残渣",
-	"material.tfg.cr_y_residue": "铬钇残渣"
+	"material.tfg.cr_y_residue": "铬钇残渣",
+	"material.tfg.diethylhexyl_phthalate": "邻苯二甲酸二辛酯",
+	"material.tfg.rdx": "黑索金",
+	"material.tfg.methylene_dinitrate": "二硝酸亚甲酯",
+	"material.tfg.ammonium_nitrate": "硝酸铵",
+	"material.tfg.hexamine": "六亚甲基四胺"
 }

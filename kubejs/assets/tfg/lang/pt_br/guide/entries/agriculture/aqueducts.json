@@ -1,3 +1,7 @@
 {
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Aquedutos",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Aquedutos$() são ferramentas usadas para transportar $(thing)Fluidos$() por aí. Como $(item)Baldes de Madeira$() não conseguem transportar fontes de água, os $(thing)Aquedutos$() servem para deslocar fluidos horizontalmente, por qualquer distância, até o seu destino. Eles podem ser usados ​​para transportar diversos tipos de água — incluindo $(thing)Água Doce$(), $(thing)Água Salgada$() e $(thing)Água de Fontes Termais$() —, bem como $(thing)Lava$().$(br)Aquedutos que contêm água comum podem $(l:agriculture/growing_crops#hydration)hidratar áreas de cultivo$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Rede de Aquedutos",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "Uma Rede de Aquedutos com água ou lava.",
     "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Leitura Complementar"
 }

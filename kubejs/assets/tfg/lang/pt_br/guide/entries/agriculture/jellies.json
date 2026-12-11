@@ -1,3 +1,7 @@
 {
-    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Leitura Complementar"
+    "guide.tfg.field_guide.entries.agriculture.jellies.name": "Jellies",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.0.text": "$(thing)Jellies$() são bolhas de gosma amigáveis ​​que aparecem em vários planetas e ambientes. $(br2)Elas têm uma variedade de usos, mas o mais comum é produzir $(thing)bolas de slime$() de tipos diversos $(br2)Já mencionei que elas são muito amigáveis? Se você aumentar a familiaridade delas o suficiente, elas se tornarão $(l:game_mechanics/pets)pets$() e seguirão você alegremente por aí!",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.feeding.title": "Alimentação",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.relations.title": "Leitura Complementar",
+    "guide.tfg.field_guide.entries.agriculture.jellies.pages.spoiler.text": "$(#B0B0B0)$(o)As páginas seguintes estão muito desbotadas para serem lidas...$()"
 }

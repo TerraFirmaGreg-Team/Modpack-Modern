@@ -1,4 +1,8 @@
 {
     "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Akveduktid",
-    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Rohkem Lugemist"
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Akveduktid$() on vahend $(thing)vedelike$() ümberpaigutamiseks. Kuna $(item)puust ämbrid$() ei suuda veeallikaid transportida, on $(thing)akveduktid$() mõeldud vedelike horisontaalseks juhtimiseks mistahes kaugusele sihtkohta. Neid saab kasutada igat tüüpi vee — sealhulgas $(thing)magevee$(), $(thing)merevee$() ja $(thing)allikavee$() — ning samuti $(thing)laava$() transportimiseks.$(br)Mageveega täidetud akveduktid suudavad $(l:agriculture/growing_crops#hydration)niisutada põllumaad$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "$(thing)Akvedukti$() kasutamiseks tuleb need lihtsalt horisontaalselt üksteise külge ühendada ning asetada üks ots kas $(thing)allikaploki$() või $(thing)langeva$() vee vastu. Pärast lühikest ootamist hakkab vesi läbi akveduktivõrgu voolama ja teisest otsast välja voolama.$(br2)$(bold)Märkus:$() Kui akveduktid eemaldatakse, lakkab vesi voolamast ning $(thing)akveduktid$() ei loo püsivaid allikaplokke — pärast akveduktide eemaldamist kaob kogu vesi.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Akveduktivõrk",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "Vee või laavaga akveduktivõrk.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Lisalugemist"
 }

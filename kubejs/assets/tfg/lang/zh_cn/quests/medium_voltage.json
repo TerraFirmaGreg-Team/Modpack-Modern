@@ -174,7 +174,7 @@
     "quests.medium_voltage.mv_best_lv.desc": "&6最好的LV电路&r！从现在起你可以开始大量生产这些家伙，它们将贯穿你接下来的游戏进程。\n\n请务必随时保持一定数量的库存——临时制作可能需要等待较长时间。\n\n达到&5EV&r阶段后将解锁更经济的制作方法。",
     "quests.medium_voltage.mv_best_mv.title": "最佳MV电路",
     "quests.medium_voltage.mv_best_mv.subtitle": "MV时代已至巅峰",
-    "quests.medium_voltage.mv_best_mv.desc": "&6最好的MV电路&r！这些电路将伴随你后续的全部进程。\n\n待进入&9IV&r阶段后，制作成本还将进一步降低。",
+    "quests.medium_voltage.mv_best_mv.desc": "&6最好的MV电路&r！这些电路将伴随你后续的全部进程。\n\n待进入&1IV&r阶段后，制作成本还将进一步降低。",
     "quests.medium_voltage.mv_second_hv.title": "更多HV电路",
     "quests.medium_voltage.mv_second_hv.subtitle": "HV时代攻坚中",
     "quests.medium_voltage.mv_second_hv.desc": "恭喜完成&bMV章节&r的一个重要里程碑。\n\n更优质&6HV&r电路——制作成本&d更低廉&r，工艺更简单。\n\n现在你应该&a准备好进入&rHV章节了，除非你尚未提升发电产能。",
@@ -301,5 +301,7 @@
     "quests.medium_voltage.large_steel_boiler.desc.3": "&l&3背景知识&r：&r&o在格雷科技现代版中，大型锅炉通常相当简单直接，只是燃烧燃料，没有任何模块化设计。显然，在群峦格雷中我们想增加一点变化，使其更复杂但也更具模块化。&r",
     "quests.medium_voltage.chameleon_spray.subtitle": "&[rainbow]彩虹之力",
     "quests.medium_voltage.chameleon_spray.desc.1": "&6变色龙喷漆罐&r让你用一个喷漆罐就能喷涂所有颜色，不再需要随身携带十几个。只需填充&d棱彩涂料&r，你就能随心所欲地为一切物品着色。\n\n请注意，&e群峦格雷&r中的某些物品可以通过它着色，而普通喷漆罐则无法做到。我们留给你去尽情探索和实验各种可能性。\n\n它还有一个巧妙功能，可以为文本应用不同的字体，例如在告示牌上。",
-    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知识：&r&o&6格雷科技现代实用设备&r&o也包含一种无需填充的无限&6喷漆罐&r&o。然而，该物品本应在整合包后期才能获得，因此在此期间，&bPhoenix&r&o本人与新版文本格式化功能一同实现了&6变色龙喷漆罐&r&o，让你能享受这款强大而更合理的喷漆罐。"
+    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知识：&r&o&6格雷科技现代实用设备&r&o也包含一种无需填充的无限&6喷漆罐&r&o。然而，该物品本应在整合包后期才能获得，因此在此期间，&bPhoenix&r&o本人与新版文本格式化功能一同实现了&6变色龙喷漆罐&r&o，让你能享受这款强大而更合理的喷漆罐。",
+    "quests.medium_voltage.synthetic_leather.subtitle": "也称为人造革或仿皮",
+    "quests.medium_voltage.synthetic_leather.desc": "PVC 是&6人造皮革&r的核心成分。虽然你可能已经不再使用皮革了，但如果你因为某些副业项目需要大量皮革，而你手头的牛又已经被吃光了，这倒是个不错的选择。\n\n获取这种必要化学品最简单的方法是：将煤焦油蒸馏成萘，然后使其与硫酸反应生成邻苯二甲酸。\n\n&l&3背景知识：&r&o在现实生活中，所有的PVC实际上都是坚硬且易碎的，你需要添加增塑剂（例如邻苯二甲酸二辛酯）才能使其具有柔韧性并变得实用。&r"
 }

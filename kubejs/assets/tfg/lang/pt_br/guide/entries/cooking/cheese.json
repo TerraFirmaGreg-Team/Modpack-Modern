@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.cooking.cheese.name": "Produção de Queijo",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.0.text": "Para fazer queijo, leite precisa ser $(thing)coalhado$() primeiro. Para coalhar o leite, você precisa de $(thing)Coalho$(). O Coalho vem do estômago de animais $(thing)Ruminantes$(). Isso inclui $(l:the_world/wild_animals#yak)Iaques$(), $(l:the_world/wild_animals#cow)Vacas$(), $(l:the_world/wild_animals#sheep)Ovelhas$(), $(l:the_world/wild_animals#goat)Cabras$() e $(l:the_world/wild_animals#musk_ox)Bois-Almiscarados$(). Para coalhar o leite, sele-o em um $(item)Barril$() com coalho por 4 horas.\n",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.title": "Coalhada de Queijo",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.title": "Rodas de Queijo",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.relations.title": "Leitura Complementar"
+}

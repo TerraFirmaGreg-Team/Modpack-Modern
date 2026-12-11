@@ -4,6 +4,7 @@
   "filter.ftbfiltersystem.block.name": "Jest blokiem",
   "filter.ftbfiltersystem.block.tooltip": "Prosty filtr dopasowujący przedmioty będące blokami, które można postawić.",
   "filter.ftbfiltersystem.custom.name": "Niestandardowa",
+  "filter.ftbfiltersystem.custom.tooltip": "Zaawansowany filtr przeznaczony dla modderów i twórców modpacków.\nUruchamia CustomFilterEvent podczas próby dopasowania; ustaw wynik zdarzenia, aby wskazywał na udane lub nieudane dopasowanie.\nUżyj pola tekstowego, aby dostarczyć dane tekstowe, które są przekazywane do zdarzenia jako parametr \"data\".",
   "filter.ftbfiltersystem.durability.name": "Wytrzymałość",
   "filter.ftbfiltersystem.durability.tooltip": "Dopasuje przedmiot na podstawie jego pozostałej wytrzymałości.\nPrzedmioty bez wytrzymałości traktuje się, jakby posiadały wytrzymałość 0.",
   "filter.ftbfiltersystem.expression.name": "Wyrażenie",
