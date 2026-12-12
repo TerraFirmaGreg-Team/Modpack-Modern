@@ -20,6 +20,7 @@ const registerTFGItemTags = (event) => {
 	registerTFGAquaponicsItemTags(event)
 	registerTFGMaterialItemTags(event)
 	registerTFGMaterialHiddenPipesTags(event)
+	registerTFGMicrobeItemTags(event)
 	
 	// Curios slots for wearables
 	event.add("curios:face", "tfg:snorkel")
@@ -434,6 +435,12 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:breathable_air', 'gtceu:air')
 	event.add('tfg:compressed_air', 'tfg:compressed_argonite')
 	event.add('tfg:inert_air', 'tfg:compressed_argonite')
+
+	event.add('tfg:compressed_air', 'tfg:compressed_microaerobic_mix')
+	event.add('tfg:microaerobic_air', 'tfg:compressed_microaerobic_mix')
+
+	event.add('tfg:compressed_air', 'tfg:compressed_anaerobic_mix')
+	event.add('tfg:anoxic_air', 'tfg:compressed_anaerobic_mix')
 
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')
