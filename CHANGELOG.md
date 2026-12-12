@@ -14,6 +14,7 @@ and Platinum, EV uses Titanium and Palladium, etc...
 - New multiblocks at LV for each steps of the Ore Processing. No other machines from Gregtech can do Ore Processing anymore (the Steam Grinder or the single block Macerator can't crush ores)
 - The amount of Bakelite required for casings and other recipes is now equal the amount of Polyethylene required
 - SOC, NOR and HPIC Wafers now require a new Zirconia Doped Silicon Boule only craftable through Venus resources
+- Wireless Charger has been reworked to have a better GUI and stronger charging ability. Some items like Jetpacks can also be charged much faster.
 
 ### Venus
 - When raining on Venus, many not indigenous blocks will catch on fire and be destroyed
