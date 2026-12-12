@@ -20,6 +20,7 @@ const registerTFGItemTags = (event) => {
 	registerTFGAquaponicsItemTags(event)
 	registerTFGMaterialItemTags(event)
 	registerTFGMaterialHiddenPipesTags(event)
+	registerTFGMicrobeItemTags(event)
 	
 	// Curios slots for wearables
 	event.add("curios:face", "tfg:snorkel")
@@ -337,6 +338,8 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:water_boiler', 'minecraft:water')
 	event.add('tfg:water_boiler_t2', 'gtceu:distilled_water')
 
+	event.add('tfg:steam_hatch_fluids', ['gtceu:radioactive_steam', 'gtceu:irradiated_steam', 'gtceu:dense_steam', 'tfg:warm_water', 'gtceu:distilled_water'])
+
 	event.add('tfc:any_water', 'tfg:semiheavy_ammoniacal_water')
 	event.add('tfc:hydrating', 'tfg:semiheavy_ammoniacal_water')
 	event.add('tfc:drinkables', 'tfg:semiheavy_ammoniacal_water')
@@ -434,6 +437,12 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:breathable_air', 'gtceu:air')
 	event.add('tfg:compressed_air', 'tfg:compressed_argonite')
 	event.add('tfg:inert_air', 'tfg:compressed_argonite')
+
+	event.add('tfg:compressed_air', 'tfg:compressed_microaerobic_mix')
+	event.add('tfg:microaerobic_air', 'tfg:compressed_microaerobic_mix')
+
+	event.add('tfg:compressed_air', 'tfg:compressed_anaerobic_mix')
+	event.add('tfg:anoxic_air', 'tfg:compressed_anaerobic_mix')
 
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')
