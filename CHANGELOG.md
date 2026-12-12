@@ -15,10 +15,11 @@ and Platinum, EV uses Titanium and Palladium, etc...
 - The amount of Bakelite required for casings and other recipes is now equal the amount of Polyethylene required
 - SOC, NOR and HPIC Wafers now require a new Zirconia Doped Silicon Boule only craftable through Venus resources
 - Wireless Charger has been reworked to have a better GUI and stronger charging ability. Some items like Jetpacks can also be charged much faster.
+- Oxygen Distributor has been reworked and can now fill the atmosphere with any #compressed_air
 
 ### Venus
 - When raining on Venus, many not indigenous blocks will catch on fire and be destroyed
-- 
+- New multiblock: Microbial Cultivator that has better output yields the more diverse input it has
 
 ## Unreleased
 ### Changes
