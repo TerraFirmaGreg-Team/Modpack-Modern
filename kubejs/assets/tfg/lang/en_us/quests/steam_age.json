@@ -203,9 +203,9 @@
 	"quests.steam_age.trains.subtitle": "Waypoints wishes it was as cool as these",
 	"quests.steam_age.trains.desc": "Trains are a fantastic option when it comes to any sort of long distance transportation, whether that's players, items, or fluids! They can also safely travel through unloaded chunks. There won't be any sort of player teleportation for a very long time, so if you'd like to set up a continent-spanning rail network, you don't have to worry about it getting outdated.",
 
-	"quests.steam_age.wood_plank.title": "Wood Planks",
-	"quests.steam_age.wood_plank.subtitle": "Untreated Plywood...?",
-	"quests.steam_age.wood_plank.desc": "These are the same as the Treated Planks adjacent to this quest, except you can use any wood instead of having to dunk them in creosote first.",
+	"quests.steam_age.wood_plank.title": "Not Just Wood Planks",
+	"quests.steam_age.wood_plank.subtitle": "Raw lumber isn't good enough!",
+	"quests.steam_age.wood_plank.desc": "Start ramping up your production of Wax or Sticky Resin if you haven't already. You'll be using Plywood for circuit boards until the start of &bMV&r, though once you're in &7LV&r you can make these more cheaply with Glue.",
 
 	"quests.steam_age.organization.title": "Staying Organized",
 	"quests.steam_age.organization.subtitle": "You're already in the first circle of microcrafting hell",
@@ -262,7 +262,7 @@
 
 	"quests.steam_age.potin.title": "Potin Seller...",
 	"quests.steam_age.potin.subtitle": "...I'm going into battle, and I need only your finest Potin.",
-	"quests.steam_age.potin.desc.1": "&dPotin Fluid Pipes&r have a &avery high throughput&r for the material tier and cost. You may want to look into making some of these to aid with fluid logistics.\n\nTo get &dPotin&r, you should start by crafting its &eDust&r form.\n\nThis quest calls for either the small or normal pipe. Get either size to complete it.",
+	"quests.steam_age.potin.desc.1": "&dPotin Fluid Pipes&r have a &avery high throughput&r for the material tier and cost. You may want to look into making some of these to aid with fluid logistics.\n\nTo get &dPotin&r, you can either craft its &eDust&r form via a Mechanical Mixer, or alloying it in a Crucible.\n\nThis quest calls for either the small or normal pipe. Get either size to complete it.",
 	"quests.steam_age.potin.desc.2": "&l&3Lore:&r&o &dPotin Fluid Pipes&r were originally created in &9GT++&r, and were a huge power spike for players in a little pack called &4GT:NH&r. We wanted to spread some of that joy.\n\nIn the real world, &dPotin&r is an alloy used in coins, not pipes. GTCEu just gets more unrealistic by the day...",
 
 	"quests.steam_age.miner.title": "Automatic Mining",

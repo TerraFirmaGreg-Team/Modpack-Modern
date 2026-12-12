@@ -69,7 +69,6 @@ function registerGregpacksItemTags(event) {
 		'firmaciv:nav_clock',
 		'firmaciv:barometer',
 		'firmaciv:kayak_paddle',
-		'firmaciv:kayak',
 		'firmaciv:canoe_paddle',
 		'firmaciv:firmaciv_compass',
 		'#tfcscraping:scraping_knives',
