@@ -119,6 +119,7 @@ function registerTFGMVMaterialRecipes(event) {
 		.circuit(1)
 		.duration(5 * 20)
 		.addData("ebf_temp", 1784)
+		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.MV])
 
 	const diamondTippedToolHeads = [

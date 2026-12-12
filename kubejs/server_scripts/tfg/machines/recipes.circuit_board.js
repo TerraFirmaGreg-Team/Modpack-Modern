@@ -75,6 +75,9 @@ function registerTFGCircuitBoardsRecipes(event) {
 
 	// Lenses
 
+	event.remove({ output: '#forge:lenses/magenta' })
+	event.remove({ output: 'gtceu:magenta_glass_lens' })
+
 	event.recipes.gtceu.alloy_smelter('tfg:optical_borosilicate_blank')
 		.itemInputs(Item.of('gtceu:borosilicate_glass_dust', 1))
 		.notConsumable(Item.of('gtceu:cylinder_casting_mold'))
@@ -82,34 +85,44 @@ function registerTFGCircuitBoardsRecipes(event) {
 		.duration(20 * 5)
 		.EUt(GTValues.VA[GTValues.LV])
 
-	function lensPolishing(event, fluid, colour, slurry, temp, energy) {
+	event.recipes.tfg.high_temperature_precision_fabricator(`tfg:lens_calorite_magenta`)
+		.itemInputs('tfg:worked_optical_borosilicate_blank', '#tfg:precision_fabricator_holder_rods')
+		.inputFluids(Fluid.of(`minecraft:water`, 1000))
+		.itemOutputs(Item.of(`#forge:lenses/magenta`, 1))
+		.addData("ebf_temp", 2410)
+		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
+		.duration(20 * 120)
+		.EUt(GTValues.VA[GTValues.HV]);
+
+	function lensPolishing(event, fluid, colour, slurry, temp, crucible, energy) {
 		event.recipes.tfg.high_temperature_precision_fabricator(`tfg:lens_${fluid}_${colour}`)
 			.itemInputs('tfg:worked_optical_borosilicate_blank', '#tfg:precision_fabricator_holder_rods')
 			.inputFluids(Fluid.of(`tfg:${slurry}_${fluid}_slurry`, 1000))
 			.itemOutputs(Item.of(`#forge:lenses/${colour}`, 1))
 			.addData("ebf_temp", temp)
+			.addCondition(TFGConditions.crucible(crucible))
 			.duration(20 * 120)
 			.EUt(GTValues.VA[energy]);
 	}
 
 	const LENS_POLISHING = [
-		['emerald',      'green',      'dirty',    1530, GTValues.MV],
-		['sapphire',     'blue',       'dirty',    1530, GTValues.MV],
-		['ruby',         'red',        'dirty',    1530, GTValues.MV],
-		['diamond',      'light_blue',	 'dirty',    1530, GTValues.MV],
-		['apatite',      'cyan',       'filtered', 2410, GTValues.HV],
-		['spessartine',  'orange',     'filtered', 2410, GTValues.HV],
-		['yellow_garnet','yellow',     'filtered', 2410, GTValues.HV],
-		['olivine',      'lime',       'filtered', 2410, GTValues.HV],
-		['amethyst',     'purple',     'filtered', 2410, GTValues.HV],
-		['grossular',    'brown',      'filtered', 2410, GTValues.HV],
-		['armalcolite',  'gray',       'filtered', 2410, GTValues.HV],
-		['coal',         'black',      'filtered', 1530, GTValues.MV],
+		['emerald',      'green',      'dirty',    1530, 'tfg:quartz_crucible',  GTValues.MV],
+		['sapphire',     'blue',       'dirty',    1530, 'tfg:quartz_crucible',  GTValues.MV],
+		['ruby',         'red',        'dirty',    1530, 'tfg:quartz_crucible',  GTValues.MV],
+		['diamond',      'light_blue',	 'dirty',    1530, 'tfg:quartz_crucible',  GTValues.MV],
+		['apatite',      'cyan',       'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['spessartine',  'orange',     'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['yellow_garnet','yellow',     'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['olivine',      'lime',       'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['amethyst',     'purple',     'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['grossular',    'brown',      'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['armalcolite',  'gray',       'filtered', 2410, 'tfg:quartz_crucible',  GTValues.HV],
+		['coal',         'black',      'filtered', 1530, 'tfg:quartz_crucible',  GTValues.MV],
 	];
 
 	LENS_POLISHING.forEach(([fluid, colour]) => event.remove({ output: `#forge:lenses/${colour}` }));
 	LENS_POLISHING.forEach(([fluid, colour]) => event.remove({ output: `gtceu:${colour}_glass_lens` }));
-	LENS_POLISHING.forEach(([fluid, colour, slurry, temp, energy]) => lensPolishing(event, fluid, colour, slurry, temp, energy));
+	LENS_POLISHING.forEach(([fluid, colour, slurry, temp, crucible, energy]) => lensPolishing(event, fluid, colour, slurry, temp, crucible, energy));
 
 	// Printed Circuit boards
 

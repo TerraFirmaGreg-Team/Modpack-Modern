@@ -90,10 +90,42 @@ function registerTFGBouleRecipes(event) {
 
 	event.recipes.gtceu.cutter('tfg:zirconia_wafer')
 		.itemInputs('tfg:zirconia_boule')
-		.itemOutputs('32x tfg:zirconia_wafer')
+		.itemOutputs('48x tfg:zirconia_wafer')
 		.cleanroom(CleanroomType.CLEANROOM)
-		.duration(60 * 20)
+		.duration(80 * 20)
 		.EUt(GTValues.VA[GTValues.EV])
+
+	// Zirconia Wafer engraving
+
+	const ZIRCONIA_ENGRAVINGS = [
+		['ilc',   'ilc_wafer',         'red',        6, 350],
+		['ram',   'ram_wafer',         'green',      6, 350],
+		['cpu',   'cpu_wafer',         'light_blue',   6, 350],
+		['ulpic', 'ulpic_wafer',       'blue',       6, 350],
+		['lpic',  'lpic_wafer',        'orange',     6, 350],
+		['ssoc',  'simple_soc_wafer',  'cyan',       6, 350],
+		['nand',  'nand_memory_wafer', 'gray',       2, 700],
+		['pic',   'mpic_wafer',        'brown',      2, 700],
+		['soc',   'soc_wafer',         'magenta',    2, 700]
+	]
+
+	ZIRCONIA_ENGRAVINGS.forEach(([name, chip, lens, count, duration]) => {
+		event.recipes.gtceu.laser_engraver(`tfg:engrave_${name}_zirconia`)
+			.itemInputs('tfg:zirconia_wafer')
+			.notConsumable(`#forge:lenses/${lens}`)
+			.itemOutputs(`${count}x gtceu:${chip}`)
+			.cleanroom(CleanroomType.CLEANROOM)
+			.duration(duration)
+			.EUt(GTValues.VA[GTValues.EV])
+	})
+
+	// Venus Wafer Rework
+
+	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_nor_phosphorus' }, 'gtceu:phosphorus_wafer', 'tfg:zirconia_wafer')
+
+	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_soc_phosphorus' }, '#forge:lenses/yellow', '#forge:lenses/magenta')
+	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_soc_naquadah' }, '#forge:lenses/yellow', '#forge:lenses/magenta')
+	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_soc_neutronium' }, '#forge:lenses/yellow', '#forge:lenses/magenta')
 
 	// Boules
 
@@ -105,6 +137,7 @@ function registerTFGBouleRecipes(event) {
 		.circuit(1)
 		.duration(450 * 20)
 		.addData("ebf_temp", 1784)
+		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.MV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:silicon_boule_cleanroom')
@@ -117,6 +150,7 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(300 * 20)
 		.addData("ebf_temp", 1784)
+		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.MV])
 			
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:phosphorus_boule')
@@ -128,43 +162,50 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(600 * 20)
 		.addData("ebf_temp", 2484)
+		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.HV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:zirconia_boule')
 		.chancedInput('tfg:cold_crucible', 1000) // 10% chance
-		.itemInputs('8x tfg:silicon_seed_crystal', '2x #forge:small_dusts/zirconium', '#tfg:precision_fabricator_holder_rods')
-		.inputFluids(Fluid.of('tfg:polysilicon', 64 * 144), 'tfg:yttria_stabilized_zirconia 16000', 'gtceu:helium 8000')
+		.itemInputs('8x tfg:silicon_seed_crystal', '16x #forge:dusts/zirconium', '#forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
+		.inputFluids(Fluid.of('tfg:polysilicon', 128 * 144), Fluid.of('tfg:yttria_stabilized_zirconia', 144 * 8), 'gtceu:helium 8000')
 		.itemOutputs('tfg:zirconia_boule')
 		.circuit(4)
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(800 * 20)
 		.addData("ebf_temp", 4500)
+		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.IV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:naquadah_boule')
 		.chancedInput('tfg:cold_crucible', 2000) // 20% chance
-		.itemInputs('16x tfg:silicon_seed_crystal', '#forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
-		.inputFluids(Fluid.of('tfg:polysilicon', 128 * 144), 'gtceu:naquadah 144', 'gtceu:argon 8000')
+		.itemInputs('16x tfg:silicon_seed_crystal', '2x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
+		.inputFluids(Fluid.of('tfg:polysilicon', 256 * 144), 'gtceu:naquadah 144', 'gtceu:argon 8000')
 		.itemOutputs('gtceu:naquadah_boule')
 		.circuit(5)
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(750 * 20)
 		.addData("ebf_temp", 5400)
+		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.LuV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:neutronium_boule')
 		.chancedInput('tfg:cold_crucible', 5000) // 50% chance
-		.itemInputs('32x tfg:silicon_seed_crystal', '2x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
-		.inputFluids(Fluid.of('tfg:polysilicon', 256 * 144), Fluid.of('gtceu:neutronium', 144 * 4), 'gtceu:xenon 8000')
+		.itemInputs('32x tfg:silicon_seed_crystal', '4x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
+		.inputFluids(Fluid.of('tfg:polysilicon', 512 * 144), Fluid.of('gtceu:neutronium', 144 * 4), 'gtceu:xenon 8000')
 		.itemOutputs('gtceu:neutronium_boule')
 		.circuit(6)
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(900 * 20)
 		.addData("ebf_temp", 6484)
+		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.ZPM])
 
 	event.remove({ id: 'gtceu:electric_blast_furnace/silicon_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/phosphorus_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/naquadah_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/neutronium_boule' })
+
+	//event.remove({ id: 'gtceu:chemical_reactor/hpic_wafer' })
+	//event.remove({ id: 'gtceu:large_chemical_reactor/hpic_wafer' })
 }

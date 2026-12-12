@@ -111,7 +111,9 @@ const registerTFGItems = (event) => {
 	// New Boule
 
 	event.create('tfg:zirconia_boule')
-	
+		.tooltip(Text.translatable('item.gtceu.neutronium_boule.tooltip'))
+
 	event.create('tfg:zirconia_wafer')
+		.tooltip(Text.translatable('item.gtceu.neutronium_wafer.tooltip'))
 
 }
