@@ -2586,37 +2586,11 @@
 			dependencies: ["5CEF31AC98120044"]
 			description: ["{quests.space_survival.soarer.desc}"]
 			guide_page: "tfg:field_guide tfg:mars/mars_fauna"
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					"tfc:food": {
-						creationDate: -9223372036854775808L
-						traits: [ ]
-					}
-					"tfc:item_heat": {
-						heat: 0.0f
-						ticks: 0L
-					}
-				}
-				id: "wan_ancient_beasts:soarer_egg"
-			}
+			icon: "wan_ancient_beasts:soarer_egg"
 			id: "515A863161B1DF3C"
 			subtitle: "{quests.space_survival.soarer.subtitle}"
 			tasks: [{
-				icon: {
-					Count: 1
-					ForgeCaps: {
-						"tfc:food": {
-							creationDate: -9223372036854775808L
-							traits: [ ]
-						}
-						"tfc:item_heat": {
-							heat: 0.0f
-							ticks: 0L
-						}
-					}
-					id: "wan_ancient_beasts:soarer_egg"
-				}
+				icon: "wan_ancient_beasts:soarer_egg"
 				id: "3BE1445962BA49E8"
 				observe_type: 5
 				timer: 0L
@@ -2651,38 +2625,12 @@
 			dependencies: ["5CEF31AC98120044"]
 			description: ["{quests.space_survival.charger.desc}"]
 			guide_page: "tfg:field_guide tfg:mars/mars_fauna"
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					"tfc:food": {
-						creationDate: -9223372036854775808L
-						traits: [ ]
-					}
-					"tfc:item_heat": {
-						heat: 0.0f
-						ticks: 0L
-					}
-				}
-				id: "wan_ancient_beasts:charger_egg"
-			}
+			icon: "wan_ancient_beasts:charger_egg"
 			id: "4B908EB671E66C3A"
 			subtitle: "{quests.space_survival.charger.subtitle}"
 			tasks: [
 				{
-					icon: {
-						Count: 1
-						ForgeCaps: {
-							"tfc:food": {
-								creationDate: -9223372036854775808L
-								traits: [ ]
-							}
-							"tfc:item_heat": {
-								heat: 0.0f
-								ticks: 0L
-							}
-						}
-						id: "wan_ancient_beasts:charger_egg"
-					}
+					icon: "wan_ancient_beasts:charger_egg"
 					id: "0C0122DC75AB6907"
 					observe_type: 5
 					timer: 0L
@@ -2712,37 +2660,11 @@
 			dependencies: ["5CEF31AC98120044"]
 			description: ["{quests.space_survival.walker.desc}"]
 			guide_page: "tfg:field_guide tfg:mars/mars_fauna"
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					"tfc:food": {
-						creationDate: -9223372036854775808L
-						traits: [ ]
-					}
-					"tfc:item_heat": {
-						heat: 0.0f
-						ticks: 0L
-					}
-				}
-				id: "wan_ancient_beasts:walker_egg"
-			}
+			icon: "wan_ancient_beasts:walker_egg"
 			id: "15E98AE9E028801B"
 			subtitle: "{quests.space_survival.walker.subtitle}"
 			tasks: [{
-				icon: {
-					Count: 1
-					ForgeCaps: {
-						"tfc:food": {
-							creationDate: -9223372036854775808L
-							traits: [ ]
-						}
-						"tfc:item_heat": {
-							heat: 0.0f
-							ticks: 0L
-						}
-					}
-					id: "wan_ancient_beasts:walker_egg"
-				}
+				icon: "wan_ancient_beasts:walker_egg"
 				id: "382C9136C882E0C7"
 				observe_type: 5
 				timer: 0L
@@ -2758,38 +2680,12 @@
 			dependencies: ["5CEF31AC98120044"]
 			description: ["{quests.space_survival.surfer.desc}"]
 			guide_page: "tfg:field_guide tfg:mars/mars_fauna"
-			icon: {
-				Count: 1
-				ForgeCaps: {
-					"tfc:food": {
-						creationDate: -9223372036854775808L
-						traits: [ ]
-					}
-					"tfc:item_heat": {
-						heat: 0.0f
-						ticks: 0L
-					}
-				}
-				id: "wan_ancient_beasts:surfer_egg"
-			}
+			icon: "wan_ancient_beasts:surfer_egg"
 			id: "1541F0C1C0614AF4"
 			subtitle: "{quests.space_survival.surfer.subtitle}"
 			tasks: [
 				{
-					icon: {
-						Count: 1
-						ForgeCaps: {
-							"tfc:food": {
-								creationDate: -9223372036854775808L
-								traits: [ ]
-							}
-							"tfc:item_heat": {
-								heat: 0.0f
-								ticks: 0L
-							}
-						}
-						id: "wan_ancient_beasts:surfer_egg"
-					}
+					icon: "wan_ancient_beasts:surfer_egg"
 					id: "5D8DF0B0A8B77926"
 					observe_type: 5
 					timer: 0L

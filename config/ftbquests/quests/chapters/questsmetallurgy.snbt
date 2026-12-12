@@ -79,8 +79,8 @@
 			id: "25356B2F4F5AF6D3"
 			linked_quest: "4433748B4DA986B0"
 			shape: "heart"
-			x: -1.0d
-			y: -13.5d
+			x: 1.5d
+			y: -17.5d
 		}
 		{
 			id: "6486A795C39453F6"
@@ -123,13 +123,13 @@
 		{
 			id: "78752A85BA6FA834"
 			linked_quest: "46214D40FA69DA7B"
-			x: 1.0d
+			x: 0.5d
 			y: -17.5d
 		}
 		{
 			id: "61A5C3471B9331BE"
 			linked_quest: "4E87F4BB0D441E00"
-			x: 1.0d
+			x: 0.5d
 			y: -19.0d
 		}
 		{
@@ -879,7 +879,7 @@
 				type: "item"
 			}]
 			title: "{quests.metal_age.red_steel_flask.title}"
-			x: 23.0d
+			x: 22.5d
 			y: -5.5d
 		}
 		{
@@ -2859,7 +2859,7 @@
 			tasks: [{
 				disable_toast: true
 				id: "215F5A3EDBA0CD80"
-				item: "sophisticatedbackpacks:backpack"
+				item: "gregpacks:primitive_omnipack"
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.first_backpack.title}"
@@ -3161,7 +3161,7 @@
 					weak_nbt_match: true
 				}
 			]
-			x: 22.0d
+			x: 21.5d
 			y: -5.5d
 		}
 		{
@@ -3254,7 +3254,7 @@
 				type: "item"
 			}]
 			title: "{quests.metal_age.blue_steel_construction_wand.title}"
-			x: 24.0d
+			x: 23.5d
 			y: -5.5d
 		}
 		{
@@ -3285,8 +3285,8 @@
 				}
 			]
 			title: "{quests.metal_age.stonecutters.title}"
-			x: 0.0d
-			y: -17.5d
+			x: -1.0d
+			y: -13.5d
 		}
 		{
 			dependencies: [

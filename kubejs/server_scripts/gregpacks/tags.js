@@ -140,4 +140,8 @@ function registerGregpacksItemTags(event) {
 	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_1_double_rocket')
 	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_2_double_rocket')
 	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_1_rover')
+
+	// Temporary for backpack converting
+	event.add('tfg:backpack_converting', '#forge:rods/wooden')
+	event.add('tfg:backpack_converting', '#tfc:any_knapping')
 }

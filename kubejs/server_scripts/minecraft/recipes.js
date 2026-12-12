@@ -513,6 +513,7 @@ const registerMinecraftRecipes = (event) => {
 		.itemInputs(ChemicalHelper.get(TagPrefix.rod, GTMaterials.WroughtIron, 1), ChemicalHelper.get(TagPrefix.gearSmall, GTMaterials.Brass, 1), '3x #tfc:lumber', '4x #forge:cobblestone')
 		.itemOutputs('2x minecraft:piston')
 		.duration(100)
+		.circuit(3)
 		.EUt(GTValues.VA[GTValues.LV])
 
 	//#endregion

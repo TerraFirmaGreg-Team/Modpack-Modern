@@ -234,11 +234,11 @@ function registerGregpacksRecipes(event) {
 		'ABA'
 	], {
 		A: 'gtceu:copper_single_cable',
-		B: 'gtceu:aluminium_drum',
+		B: 'gtceu:steel_drum',
 		C: 'gtceu:mv_electric_pump',
 		D: 'gregpacks:mv_module_base'
 	}).id('tfg:shaped/gregpacks_fluid_module_1')
-	TFGHelpers.registerMaterialInfo('gregpacks:fluid_module_1', [GTMaterials.Aluminium, 18, GTMaterials.Copper, 5, GTMaterials.Rubber, 11, GTMaterials.Cupronickel, 8, GTMaterials.Steel, 6])
+	TFGHelpers.registerMaterialInfo('gregpacks:fluid_module_1', [GTMaterials.Aluminium, 6, GTMaterials.Copper, 5, GTMaterials.Rubber, 11, GTMaterials.Cupronickel, 8, GTMaterials.Steel, 18])
 
 	event.shaped('gregpacks:fluid_module_2', [
 		'ABA',
@@ -246,11 +246,11 @@ function registerGregpacksRecipes(event) {
 		'ABA'
 	], {
 		A: 'gtceu:aluminium_single_cable',
-		B: 'gtceu:titanium_drum',
+		B: 'gtceu:stainless_steel_drum',
 		C: 'gtceu:ev_electric_pump',
 		D: 'gregpacks:ev_module_base'
 	}).id('tfg:shaped/gregpacks_fluid_module_2')
-	TFGHelpers.registerMaterialInfo('gregpacks:fluid_module_1', [GTMaterials.Titanium, 18, GTMaterials.Aluminium, 5, GTMaterials.Rubber, 11, GTMaterials.Steel, 8, GTMaterials.Titanium, 8])
+	TFGHelpers.registerMaterialInfo('gregpacks:fluid_module_2', [GTMaterials.Titanium, 14, GTMaterials.Aluminium, 5, GTMaterials.Rubber, 11, GTMaterials.Steel, 8, GTMaterials.StainlessSteel, 12])
 
 	event.shaped('gregpacks:fluid_module_3', [
 		'ABA',
@@ -258,7 +258,7 @@ function registerGregpacksRecipes(event) {
 		'ABA'
 	], {
 		A: 'gtceu:niobium_titanium_single_cable',
-		B: 'gtceu:luv_quantum_tank',
+		B: 'gtceu:tungsten_steel_drum',
 		C: 'gtceu:luv_electric_pump',
 		D: 'gregpacks:luv_module_base'
 	}).id('tfg:shaped/gregpacks_fluid_module_3')
@@ -393,7 +393,7 @@ function registerGregpacksRecipes(event) {
 	}).id('tfg:shaped/gregpacks_magnet_module_2')
 	TFGHelpers.clearMaterialInfo('gregpacks:magnet_module_2')
 
-	// misc modules
+	// toolbelt module
 
 	event.shaped('gregpacks:toolbelt_module', [
 		'ECE',
@@ -407,6 +407,23 @@ function registerGregpacksRecipes(event) {
 		E: 'sns:reinforced_fiber'
 	}).id('tfg:shaped/gregpacks_toolbelt_module')
 	TFGHelpers.clearMaterialInfo('gregpacks:toolbelt_module')
+
+	event.recipes.tfc.no_remainder_shaped_crafting(
+		event.shaped('gregpacks:toolbelt_module', [
+			'EFE',
+			'DAD',
+			'CBC'
+		], {
+			A: '#forge:double_plates/wrought_iron',
+			B: '#create:toolboxes',
+			C: 'sns:leather_sack',
+			D: '#forge:cloth',
+			E: 'sns:reinforced_fabric',
+			F: 'sns:buckle'
+		})
+	).id('tfg:shaped/gregpacks_toolbelt_module_iron')
+
+	// misc modules
 
 	event.shaped('gregpacks:crafting_module', [
 		'DCD',
@@ -483,4 +500,58 @@ function registerGregpacksRecipes(event) {
 	TFGHelpers.clearMaterialInfo('gregpacks:jetpack_module_2')
 	TFGHelpers.clearMaterialInfo('gregpacks:module_casting_mold')
 	TFGHelpers.clearMaterialInfo('gregpacks:module_extruder_mold')
+
+
+
+	// Converting from sophpacks
+	event.remove({ mod: 'sophisticatedbackpacks' })
+
+	event.shapeless('gregpacks:primitive_omnipack', ['sophisticatedbackpacks:backpack', '#tfg:backpack_converting'])
+	event.shapeless('gregpacks:basic_omnipack', ['sophisticatedbackpacks:iron_backpack', '#tfg:backpack_converting'])
+	event.shapeless('gregpacks:advanced_omnipack', ['sophisticatedbackpacks:gold_backpack', '#tfg:backpack_converting'])
+	event.shapeless('gregpacks:elite_omnipack', ['sophisticatedbackpacks:netherite_backpack', '#tfg:backpack_converting'])
+
+	event.recipes.tfc.extra_products_shapeless_crafting(
+		'gregpacks:item_module_2',
+		event.shapeless('gregpacks:advanced_omnipack', ['sophisticatedbackpacks:diamond_backpack', '#tfg:backpack_converting']))
+
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:pickup_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_pickup_upgrade')
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:deposit_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_deposit_upgrade')
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:restock_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_restock_upgrade')
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:refill_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_refill_upgrade')
+	event.shapeless('gregpacks:ev_module_base', 'sophisticatedbackpacks:everlasting_upgrade')
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:jukebox_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_jukebox_upgrade')
+	event.shapeless('gregpacks:lv_module_base', 'sophisticatedbackpacks:filter_upgrade')
+	event.shapeless('gregpacks:mv_module_base', 'sophisticatedbackpacks:advanced_filter_upgrade')
+
+	event.shapeless('gregpacks:magnet_module_1', 'sophisticatedbackpacks:magnet_upgrade')
+	event.shapeless('gregpacks:magnet_module_2', 'sophisticatedbackpacks:advanced_magnet_upgrade')
+	event.shapeless('gregpacks:void_module_1', 'sophisticatedbackpacks:void_upgrade')
+	event.shapeless('gregpacks:void_module_2', 'sophisticatedbackpacks:advanced_void_upgrade')
+	event.shapeless('gregpacks:crafting_module', 'sophisticatedbackpacks:crafting_upgrade')
+	event.shapeless('gregpacks:item_module_2', 'sophisticatedbackpacks:stack_upgrade_starter_tier')
+	event.shapeless('gregpacks:item_module_3', 'sophisticatedbackpacks:stack_upgrade_tier_1')
+	event.shapeless('gregpacks:toolbelt_module', 'sophisticatedbackpacks:tool_swapper_upgrade')
+	event.shapeless('gregpacks:fluid_module_1', 'sophisticatedbackpacks:tank_upgrade')
+	event.shapeless('gregpacks:stonecutter_module', 'sophisticatedbackpacks:stonecutter_upgrade')
+	event.shapeless('gregpacks:feeding_module', 'sophisticatedbackpacks:feeding_upgrade')
+
+	event.recipes.tfc.extra_products_shapeless_crafting(
+		'gregpacks:mv_module_base',
+		event.shapeless('gregpacks:toolbelt_module', ['sophisticatedbackpacks:advanced_tool_swapper_upgrade']))
+
+	event.recipes.tfc.extra_products_shapeless_crafting(
+		'gregpacks:mv_module_base',
+		event.shapeless('gregpacks:feeding_module', ['sophisticatedbackpacks:advanced_feeding_upgrade']))
+
+	// Converting from toolbelt
+	
+	event.remove({ mod: 'toolbelt' })
+
+	event.shapeless('gregpacks:toolbelt_module', ['toolbelt:belt', '#tfg:backpack_converting'])
 }

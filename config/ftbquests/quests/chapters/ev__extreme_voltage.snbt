@@ -84,6 +84,12 @@
 			x: 16.0d
 			y: 1.5d
 		}
+		{
+			id: "00B523965FA051B9"
+			linked_quest: "13F2929C1C303A0B"
+			x: 1.0d
+			y: 8.5d
+		}
 	]
 	quests: [
 		{
@@ -2419,7 +2425,7 @@
 				item: "gtceuterminal:schematic_interface"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 2.0d
 			y: 8.5d
 		}
 		{
