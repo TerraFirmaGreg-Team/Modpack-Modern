@@ -2,6 +2,22 @@
 
 ## TEMP FOR 0.14
 - Added watercraft for Araucaria, Ginkgo, Mahoe, Beech, and Glacian woods. (#5370) @Nebby1999
+- Add Large Generators with Battery Dynamo Hatch and Exhaust - These starting from LV multiblocks produce 4A and can be upgraded up to HV @TomPlop  
+- Rework Platline to be spread between MV and IV and adding Selenium and Tellurium
+- Heat Exchanger and Cooling Tower don't need energy anymore and just keep increasing parallel while they run
+- Multiblocks that uses Steam can now accept Steam Hatch (only take Steam products) and have a massive buffer. Doesn't work for Bronze Steam Mutliblocks
+- Microbes is a new mechanic, you obtain microbes from the environment and you can use them to run recipes. Each microbes have specific traits allowing only some of them to be run
+- Many EU costs to LV recipes to make passive them easier
+- All the steels (Black, Blue, Red and normal) are now craftable in the LV Arc Furnace at a very high speed
+- All Casings now use a mix of materials, ULV uses Wrought Iron and Maldonite (Bismuth Gold Alloy), LV uses Steel and Red Steel, MV uses Aluminum and Blue Steel, HV uses Stainless
+and Platinum, EV uses Titanium and Palladium, etc...
+- New multiblocks at LV for each steps of the Ore Processing. No other machines from Gregtech can do Ore Processing anymore (the Steam Grinder or the single block Macerator can't crush ores)
+- The amount of Bakelite required for casings and other recipes is now equal the amount of Polyethylene required
+- SOC, NOR and HPIC Wafers now require a new Zirconia Doped Silicon Boule only craftable through Venus resources
+
+### Venus
+- When raining on Venus, many not indigenous blocks will catch on fire and be destroyed
+- 
 
 ## Unreleased
 ### Changes
