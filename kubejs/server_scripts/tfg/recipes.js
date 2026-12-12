@@ -125,4 +125,6 @@ const registerTFGRecipes = (event) => {
 	registerTFGMaterialRemovePipesRecipes(event)
 
 	registerTFGPastoralRecipes(event)
+
+	registerTFGMicrobeRecipes(event)
 }

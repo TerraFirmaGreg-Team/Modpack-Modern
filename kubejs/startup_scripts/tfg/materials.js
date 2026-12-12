@@ -67,6 +67,8 @@ const registerTFGMaterials = (event) => {
 	registerTFGPlatlineMaterials(event);
 	registerTFGPetroChemMaterials(event);
 
+	registerTFGMicrobesMaterials(event);
+
 
 	// Crafting components
 

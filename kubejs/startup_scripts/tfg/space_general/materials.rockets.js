@@ -173,6 +173,18 @@ function registerTFGRocketMaterials(event) {
 		.components('5x argon', '5x nitrogen')
 		.color(0x35f05a)
 
+	// Microaerobic culture atmosphere fill, not breathable
+	event.create('tfg:compressed_microaerobic_mix')
+		.gas()
+		.components('8x nitrogen', '1x oxygen', '1x carbon_dioxide')
+		.color(0x9fc4d6)
+
+	// Anaerobic culture atmosphere fill, not breathable
+	event.create('tfg:compressed_anaerobic_mix')
+		.gas()
+		.components('8x nitrogen', '1x carbon_dioxide', '1x hydrogen')
+		.color(0x8a7fb5)
+
 	//#region Basalt Insulation Pannel
 
 	event.create('tfg:basalt_fiber')

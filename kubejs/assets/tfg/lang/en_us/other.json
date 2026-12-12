@@ -193,6 +193,11 @@
     "tfg.machine.me_assembler.budding_tier": "Catalyst Acceleration: %s",
     "tfg.recipe.me_assembler.budding_hint": "Faster with better Budding",
 
+    "tfg.machine.continuous_operation.efficiency": "Efficiency: %s",
+    "tfg.machine.continuous_operation.efficiency.tooltip": "Rises while the machine runs without interruption and drops when it stops.",
+    "tfg.machine.continuous_operation.parallels": "Parallels: %s",
+    "tfg.machine.continuous_operation.parallels.tooltip": "Up to %s parallels at full efficiency, depending on the available input.",
+
     "tfg.machine.budding_missing": "No Budding Certus detected",
     "tfg.machine.budding_charger.max": "Exquisite Buds Reached",
     "tfg.machine.budding_charger.progress": "Charge Progess: %s",
