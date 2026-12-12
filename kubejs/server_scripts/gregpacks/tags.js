@@ -122,6 +122,8 @@ function registerGregpacksItemTags(event) {
 		'matter_manipulator:matter_manipulator_mkii',
 		'matter_manipulator:matter_manipulator_mkiii',
 		'ae2netanalyser:network_analyser',
+		'tfg:harvest_basket',
+		'tfg:aluminium_harvest_basket'
 	];
 
 	toolbeltAllowed.forEach(tag => {
