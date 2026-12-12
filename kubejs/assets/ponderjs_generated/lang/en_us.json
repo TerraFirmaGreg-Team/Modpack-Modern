@@ -26,5 +26,12 @@
   "kubejs.ponder.steam_engine.text_2": "To function, the engine must be connected to a flywheel and steam must be piped in",
   "kubejs.ponder.steam_engine.text_3": "To shut it off, input a redstone signal",
   "tfg.ponder.tag.tfg_ponders": "TFG Custom Ponders",
-  "tfg.ponder.tag.tfg_ponders.description": "TerraFirmaPondering..."
+  "tfg.ponder.tag.tfg_ponders.description": "TerraFirmaPondering...",
+  "kubejs.ponder.fan_processing.header": "Processing Items using Encased Fans",
+  "kubejs.ponder.fan_processing.text_1": "IN §l§5TF§8G§r, to wash items with an encased fan, you need to pump water into it.",
+  "kubejs.ponder.fan_processing.text_2": "You may use distilled water for better results.",
+  "kubejs.ponder.fan_processing.text_3": "You also need to set a corresponding circuit number on the fan depending on the liquid used.",
+  "kubejs.ponder.fan_processing.text_4": "Item processing requires items to be placed on a depot...",
+  "kubejs.ponder.fan_processing.text_5": "...or a belt.",
+  "kubejs.ponder.fan_processing.text_6": "Fan speed affects BOTH processing distance and speed."
 }
