@@ -34,7 +34,7 @@
 
     "quests.tfg_tips.vessels.title": "Large and Small Vessels",
     "quests.tfg_tips.vessels.subtitle": "Clay can be quite useful",
-    "quests.tfg_tips.vessels.desc": "&dSmall Vessels&r have 4 inventory slots while &6Large Vessels&r have 9! The &dSmall Vessel&r is not just for item storage, but is also necessary for smelting and alloying basic metals.\nThe &6Large Vessel&r is heavier to carry, but is great for preserving food.\n\n&l&9Tip:&r&o Large Vessels double as early backpacks!",
+    "quests.tfg_tips.vessels.desc": "&dSmall Vessels&r have 4 inventory slots while &6Large Vessels&r have 9! The &dSmall Vessel&r is not just for item storage, but is also necessary for smelting and alloying basic metals.\nThe &6Large Vessel&r is heavier to carry, but is great for preserving food.\n\n&l&9Tip:&r Large Vessels double as early backpacks!",
 
     "quests.tfg_tips.portable_cells.title": "Portable Item and Fluid Cells",
     "quests.tfg_tips.portable_cells.subtitle": "Isn't this too advanced?",
@@ -182,7 +182,7 @@
 
     "quests.tfg_tips.feeding_troughs.title": "Feeding Troughs",
     "quests.tfg_tips.feeding_troughs.subtitle": "Metallic Farmhand",
-    "quests.tfg_tips.feeding_troughs.desc": "Feeding Troughs (also known as Grooming Stations) are a way to automatically feed your animals every morning. It even comes with an option to avoid feeding animals that are already at maximum familiarity, in case you don't want to breed them.\n\nHigher tiers come with a higher range of effectiveness.\n\n&3&lTip:&r&o You might not want to put one right next to your fence, otherwise animals will try to use it to escape their pen!",
+    "quests.tfg_tips.feeding_troughs.desc": "Feeding Troughs (also known as Grooming Stations) are a way to automatically feed your animals every morning. It even comes with an option to avoid feeding animals that are already at maximum familiarity, in case you don't want to breed them.\n\nHigher tiers come with a higher range of effectiveness.\n\n&l&9Tip:&r You might not want to put one right next to your fence, otherwise animals will try to use it to escape their pen!",
     "quests.tfg_tips.feeding_troughs.task": "Any feeding trough",
 
     "quests.tfg_tips.scraping_knives.title": "Scraping Knives",
@@ -201,18 +201,18 @@
 
     "quests.tfg_tips.glass_blocks.title": "Glass Blocks",
     "quests.tfg_tips.glass_blocks.subtitle": "Get yourself some windows.",
-    "quests.tfg_tips.glass_blocks.desc": "Depending on the type of sand used for the &aGlass Batch&r, your final &dGlass&r will have different colors. Check out the &2Field Guide&r section on &3Glassblowing&r to learn other ways to make specific colors. Later on, you'll be able to use &3GregTech&r chemicals to dye glass more easily.\n\n&3&lTip:&r&o If you're looking to make a lot of Glass Blocks and have access to an &bAlloy Smelter&f, it's more efficient to make &dGlass Panes&f, &bmacerating&f them, crafting into &dDust&f and then using the &aBlock Mold&f, since one batch can make up to 16 Small Dusts at a time!",
+    "quests.tfg_tips.glass_blocks.desc": "Depending on the type of sand used for the &aGlass Batch&r, your final &dGlass&r will have different colors. Check out the &2Field Guide&r section on &3Glassblowing&r to learn other ways to make specific colors. Later on, you'll be able to use &3GregTech&r chemicals to dye glass more easily.\n\n&l&9Tip:&r If you're looking to make a lot of Glass Blocks and have access to an &bAlloy Smelter&f, it's more efficient to make &dGlass Panes&f, &bmacerating&f them, crafting into &dDust&f and then using the &aBlock Mold&f, since one batch can make up to 16 Small Dusts at a time!",
 
     "quests.tfg_tips.lamps.title": "Lamps",
     "quests.tfg_tips.lamps.subtitle": "These are pretty.",
-    "quests.tfg_tips.lamps.desc": "Just like in regular Minecraft, &dLamps&r can be hung from the ceiling with the help of chains or placed on top of blocks. &dLamps&r consume different kinds of fuels to keep themselves lit. Some fuels can last &4indefinitely.&r\n\n &3&lTip:&r&o Filled lamps can be placed in the &6Back&f slot of the &cCurios Menu&f to provide hands free dynamic lighting. This may not work if you have shaders on.",
+    "quests.tfg_tips.lamps.desc": "Just like in regular Minecraft, &dLamps&r can be hung from the ceiling with the help of chains or placed on top of blocks. &dLamps&r consume different kinds of fuels to keep themselves lit. Some fuels can last &4indefinitely.&r\n\n &l&9Tip:&r Filled lamps can be placed in the &6Back&f slot of the &cCurios Menu&f to provide hands free dynamic lighting. This may not work if you have shaders on.",
 
     "quests.tfg_tips.charcoal_pile.title": "Charcoal Pile",
     "quests.tfg_tips.charcoal_pile.subtitle": "You're going to need this",
     "quests.tfg_tips.charcoal_pile.desc.1": "&aCharcoal Piles&r are the early game source for &dCharcoal.&r You're going to need &oa lot&r of it if you want to succeed in &2TFG&r, as charcoal is key for &3Metalworking&r and smelting &3Blooms&r for &bWrought Iron&r.\n\nBegin by digging down a pit.",
     "quests.tfg_tips.charcoal_pile.desc.2": "After creating your pit, place logs of your choice while &csneaking&r, this will place &2log piles&r in your pit. The more logs you place in a log pile the more &dCharcoal&r is created.",
     "quests.tfg_tips.charcoal_pile.desc.3": "After placing your &2log piles&r, cover them with blocks, leaving &oone uncovered.&r Set fire to this uncovered one using a &dFire Starter&r, dropped &eTorch&r or &4Flint and Steel.&r Wait for large smoke particles to appear from the covering blocks and &cseal&r the uncovered one. Once the smoke particles cease to emit, remove the covering and harvest your &dCharcoal&r, preferably with a &aShovel&r or &aSpade.&r",
-    "quests.tfg_tips.charcoal_pile.desc.4": "&3&lPro Tip:&r&o You may want to invest in a &3Coke Oven&f early on. Not only can it produce &aCharcoal&f from logs at a &cbetter ratio&f, it makes &aCreosote&f as a byproduct, a useful fuel for lamps and steam power, and &aCoke&f for &dSteel&f production.",
+    "quests.tfg_tips.charcoal_pile.desc.4": "&l&9Tip:&r You may want to invest in a &3Coke Oven&f early on. Not only can it produce &aCharcoal&f from logs at a &cbetter ratio&f, it makes &aCreosote&f as a byproduct, a useful fuel for lamps and steam power, and &aCoke&f for &dSteel&f production.",
 
     "quests.tfg_tips.thatch_bed.title": "Thatch Bed",
     "quests.tfg_tips.thatch_bed.subtitle": "A place to rest... somewhat",
@@ -283,7 +283,7 @@
 
     "quests.tfg_tips.pills.title": "Medicine: Pills",
     "quests.tfg_tips.pills.subtitle": "Pills here!",
-    "quests.tfg_tips.pills.desc": "Mixing &aWax&r, some &bSpring Water&r and some unique ingredients will grant you &dPills!&r Pills give a myriad of different status effects, some good, some bad.\n\n&3&lTip:&r&o Using a &bMechanical Mixer&f or &bGT Mixer&f will double yield!",
+    "quests.tfg_tips.pills.desc": "Mixing &aWax&r, some &bSpring Water&r and some unique ingredients will grant you &dPills!&r Pills give a myriad of different status effects, some good, some bad.\n\n&l&9Tip:&r Using a &bMechanical Mixer&f or &bGT Mixer&f will double yield!",
     "quests.tfg_tips.pills.task": "Any Effect Pill",
 
     "quests.tfg_tips.tablets.title": "Medicine: Tablets",
@@ -506,7 +506,7 @@
 
     "quests.tfg_tips.create_rubber_ingot.title": "Rubber Ingot",
     "quests.tfg_tips.create_rubber_ingot.subtitle": "Insulate them cables",
-    "quests.tfg_tips.create_rubber_ingot.desc": "Utilizing the &bVacuum Chamber&r and some additional heating, you can process &aLatex&r from various trees into &dRaw Rubber Pulp&r through a specific process. You can then smelt together 3 &dRaw Rubber Pulp&r with a bit of &eSulfur Dust&r in an &bAlloy Smelter&r to create &dRubber Ingots&r, perfect for insulating cables and very much necessary to advance in the &2Voltaic Age&r and beyond...\n\n&9Tip:&r As you progress, there will be several ways to make this process cheaper and easier. Keep checking EMI! You'll be using Rubber for a long time, so it's well worth automating.",
+    "quests.tfg_tips.create_rubber_ingot.desc": "Utilizing the &bVacuum Chamber&r and some additional heating, you can process &aLatex&r from various trees into &dRaw Rubber Pulp&r through a specific process. You can then smelt together 3 &dRaw Rubber Pulp&r with a bit of &eSulfur Dust&r in an &bAlloy Smelter&r to create &dRubber Ingots&r, perfect for insulating cables and very much necessary to advance in the &2Voltaic Age&r and beyond...\n\n&l&9Tip:&r As you progress, there will be several ways to make this process cheaper and easier. Keep checking EMI! You'll be using Rubber for a long time, so it's well worth automating.",
 
     "quests.tfg_tips.create_concrete_support.title": "Concrete Support",
     "quests.tfg_tips.create_concrete_support.subtitle": "Have those collapses gotten you upset?",
@@ -517,7 +517,7 @@
     "quests.tfg_tips.create_reinforced_concrete_support.subtitle": "Atlas would be proud",
     "quests.tfg_tips.create_reinforced_concrete_support.task.0": "Reinforced Concrete Support",
     "quests.tfg_tips.create_reinforced_concrete_support.task.1": "Steel Support",
-    "quests.tfg_tips.create_reinforced_concrete_support.desc": "&dReinforced Concrete&r and &dSteel&r supports are the best supports.\n\nCrafting either of them requires &9Steel&r, however the &dReinforced Concrete&r ones use significantly less, especially as you unlock more &bmachines&r.\n\n&9Tip:&r &9Steel rebar&r can be used as a support too, having the same range as regular concrete ones.",
+    "quests.tfg_tips.create_reinforced_concrete_support.desc": "&dReinforced Concrete&r and &dSteel&r supports are the best supports.\n\nCrafting either of them requires &9Steel&r, however the &dReinforced Concrete&r ones use significantly less, especially as you unlock more &bmachines&r.\n\n&l&9Tip:&r &9Steel rebar&r can be used as a support too, having the same range as regular concrete ones.",
 
 
     "quests.tfg_tips.fishing_net.title": "Fishing Nets",

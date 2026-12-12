@@ -4,7 +4,7 @@
 
 	"quests.steam_age.basic_greate.title": "Basics of Greate",
 	"quests.steam_age.basic_greate.subtitle": "Tired of Create? This'll make it more interesting",
-	"quests.steam_age.basic_greate.desc": "Greate is a fusion of &3Create&r and &3GregTech&r that has different tiered versions of Create's machines. It also introduces stress limits on Shafts and Cogwheels, so you'll have to plan more about how you power your machinery!\n\nGenerally speaking, you'll want smaller setups with their own individual power sources, instead of doing the usual Create thing of having a blob of water wheels connected into a single Shaft into your base.",
+	"quests.steam_age.basic_greate.desc": "Greate is a fusion of &3Create&r and &3GregTech&r that has different tiered versions of Create's machines. It also introduces stress limits on Shafts and Cogwheels, so you'll have to plan more about how you power your machinery!\n\nGenerally speaking, you'll want smaller setups with their own individual power sources, instead of doing the usual Create thing of having a blob of water wheels connected into a single Shaft into your base.\n\n&l&9Tip:&r Small and Large Cogwheels can be freely combined and disassembled! Just put them in your crafting grid to separate the Shafts and Gears you used to make them.",
 
 	"quests.steam_age.create_tools.title": "Tools of the Trade",
 	"quests.steam_age.create_tools.subtitle": "These may be useful",
@@ -60,7 +60,7 @@
 
 	"quests.steam_age.mechanical_harvester.title": "Mechanical Harvester",
 	"quests.steam_age.mechanical_harvester.subtitle": "Robotic Cherrypicking",
-	"quests.steam_age.mechanical_harvester.desc": "Too lazy to harvest and replant your crops? These will do it for you! Place them on a spinning contraption and watch them go. These won't work on crops planted inside a greenhouse though.\n\nProtip: It's always a constant 15°C down at bedrock level, so it's a cool location for a farm that can grow crops all year round!",
+	"quests.steam_age.mechanical_harvester.desc": "Too lazy to harvest and replant your crops? These will do it for you! Place them on a spinning contraption and watch them go. These won't work on crops planted inside a greenhouse though - look at the &oGreenhouse Automation&r quest for that.\n\n&9Tip:&r It's always a constant 15°C down at bedrock level, so it's a cool location for a farm that can grow crops all year round!",
 
 	"quests.steam_age.mechanical_saw.title": "Mechanical Saw",
 	"quests.steam_age.mechanical_saw.subtitle": "Efficient cutting of wood, stone, and your fingers",
