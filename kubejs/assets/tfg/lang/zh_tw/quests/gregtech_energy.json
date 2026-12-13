@@ -20,7 +20,7 @@
     "quests.gregtech_energy.moving_amp.title": "管理安培",
     "quests.gregtech_energy.moving_amp.subtitle": "會燒起來？",
     "quests.gregtech_energy.moving_amp.desc.1": "每種導線都有自己的&e最大安培數&r，也就是電纜燒毀前能安全承載的安培數。\n要知道有多少安培流經電纜，必須考慮兩件事：\n\n- 發電機或電池輸出特定的安培數：\n電池箱輸出的安培數等於裡面的電池數量。\n每台單方塊發電機都輸出 &e1A&r。\n多方塊發電機則取決於&a動力倉&r，數值顯示在其提示框中。\n\n安培輸出也取決於需求：電力線路上的每台機器都會請求安培，以填滿自己的內部緩衝。",
-    "quests.gregtech_energy.moving_amp.desc.2": "來看個例子：\n你有 &e6 台機器&r連接到一個裝滿 8 顆電池的 &e8 格電池箱&r。\n電池箱會嘗試對每台機器傳送 &e1A&r，總共 &e6A&r。\n安培會依序送出：最近的機器先得到電力，最遠的最後。\n如果你的電纜只支援 &c4A&r，它們就會&c燒毀&r。這種情況下你需要 &a8A 的電纜&r。\n\n&b小技巧：&r線路上的第一台機器可能需要能承載 &e8A&r 的電纜，\n但最後一台機器可能只需要 &e1A&r，因為它只會收到剩下的部分。\n&c⚠ 小心：&r在末端再加一台機器，可能會因為超過上限而讓電纜燒毀。",
+    "quests.gregtech_energy.moving_amp.desc.2": "來看個例子：\n你有 &e6 台機器&r連接到一個裝滿 8 顆電池的 &e8 格電池箱&r。\n電池箱會嘗試對每台機器傳送 &e1A&r，總共 &e6A&r。\n安培會依序送出：最近的機器先得到電力，最遠的最後。\n如果你的電纜只支援 &c4A&r，它們就會&c燒毀&r。這種情況下你需要 &a8A 的電纜&r。\n\n&l&9小技巧：&r線路上的第一台機器可能需要能承載 &e8A&r 的電纜，\n但最後一台機器可能只需要 &e1A&r，因為它只會收到剩下的部分。\n&c⚠ 小心：&r在末端再加一台機器，可能會因為超過上限而讓電纜燒毀。",
     "quests.gregtech_energy.moving_amp.task": "我懂了",
     "quests.gregtech_energy.produce_energy.title": "產生能源",
     "quests.gregtech_energy.produce_energy.subtitle": "燃氣還是燃油？",

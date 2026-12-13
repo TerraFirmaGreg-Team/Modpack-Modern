@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.cooking.bowls.name": "Kausid",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.0.text": "$(thing)Kausid$() on mitmekülgned tööriistad, mida saab kasutada $(l:cooking/salad)salatite$() ja $(l:cooking/cooking_methods#pot)suppide$() tegemiseks, liha $(l:cooking/decay#salting)soolamiseks$() või $(thing)pulbri$() kandmiseks $(l:craftsmanship/glassworking#coloring)klaasile$(), et muuta valmiva klaasi värvust.$(br2)Kausse saab valmistada nii $(thing)keraamikast$() — voolides kausi savist ja selle seejärel põletades — kui ka puidust.",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.1.text": "$(item)Salati$() valmistamiseks ava kasutajaliides, hoides kaussi käes ja vajutades õhus klahve $(item)$(k:key.sneak) + $(k:key.use)$().$(br2)Kausse saab ka plokkide kombel maha asetada. Maha asetatuna saab neid täita mistahes tüüpi $(thing)pulbriga$() — maakide, mineraalide või vääriskivide jahvatamisel $(l:craftsmanship/quern)käsikivis$() saadud tulemusega.",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.title": "Pulbrid",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.text": "Pulbrikauss mahutab kuni 16 ühikut antud pulbrit. Esemete lisamiseks vajuta pulbrit käes hoides klahvi $(item)$(k:key.use)$(). Esemete väljavõtmiseks vajuta tühja käega klahvi $(item)$(k:key.use)$().$(br2)Klahv $(item)$(k:key.sneak)$() võimaldab kogu kausi sisu korraga välja võtta.",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.3.text": "Kui kausis on soola, soolab toore lihaga klõpsamine selle liha ära. See on samaväärne liha ja soola ühendamisega sinu meisterdamisruudustikus."
+}

@@ -22,8 +22,8 @@
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.title": "箭筒",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.text": "$(bold)格数$()：8$(br)$(bold)堆叠上限$()：32$(br)$(bold)最大尺寸$()：非常大$(br)$(bold)自动拾取$()：$(2)是$()$(br)$(bold)格子销毁$()：$(c)否$()$(br)$(bold)限制$()：$(6)$(t:#sns:allowed_in_quiver)箭、标枪$()",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.title": "背包",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)格数$()：36-120$(br)$(bold)堆叠上限$()：64-128$(br)$(bold)最大尺寸$()：非常大$(br)$(bold)自动拾取$()：需升级$(br)$(bold)格子销毁$()：需升级$(br)$(bold)限制$()：无",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "工具皮带",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text": "$(item)工具皮带$()比较特别。它最初只有 2 格，但可以用皮带袋升级到 9 格。把它装备到$(l:craftsmanship/clothing#curios)Curios 腰带槽$()后，长按$(item)$(k:key.toolbelt.open)$()就能通过环形菜单取用其中的任意物品，非常适合快速切换不同的工具。",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)格数$()：27-108$(br)$(bold)堆叠上限$()：64$(br)$(bold)最大尺寸$()：非常大（安装$(item)超大物品模块$()后为超大）$(br)$(bold)自动拾取$()：需升级模块$(br)$(bold)格子销毁$()：需升级模块$(br)$(bold)限制$()：无$(br2)可安装多种$(thing)模块$()以提供额外功能",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "工具腰带模块",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text": "$(item)工具腰带$()是背包的专属升级模块。它拥有多达 16 个栏位，但只能存放$(6)$(t:#gregpacks:toolbelt_allowed)工具$()。将其安装在$(item)背包$()中后，长按$(item)$(k:key.gregpacks.toolbelt)$()即可通过环形菜单取用其中的任意物品，非常适合快速切换不同的工具。使用工具进行合成时，它们也会被自动提取出来。",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.relations.title": "延伸阅读"
 }

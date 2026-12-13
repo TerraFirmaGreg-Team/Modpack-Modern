@@ -1,0 +1,6 @@
+{
+    "guide.tfg.field_guide.entries.cooking.bread.name": "Leivaküpsetamine",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.0.text": "$(thing)Leiva$() valmistamiseks tuleb esmalt hankida $(thing)pärmi$(). Esimese pärmi saamiseks sulge $(l:cooking/decay#drying)kuivatatud puuviljad$() $(thing)veega$() täidetud tünni. Kolme päeva pärast tekib $(thing)pärmijuuretis$().$(br)Edaspidi saad oma pärmi toita, sulgedes pärmijuuretise koos $(thing)jahuga$() tünni. See paneb pärmi paljunema: 1 jahu 100 mB pärmi kohta annab 600 mB pärmi. See on hea tehing!",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.1.text": "Pärmijuuretise, magusaine ja jahu ühendamisel saab valmistada $(thing)tainast$(). Tainast saab küpsetada nagu tavaliselt, et saada $(thing)leiba!$()$(br)Kui leib on küpsetatud, saad kasutada $(thing)nuga$(), et lõigata see $(thing)viiludeks$(). Neid saab seejärel kasutada kas $(l:cooking/sandwiches)võileibade valmistamiseks$() või küpsetada $(thing)röstsaiaks$(), millele saab määrida $(thing)moosi$() või maitseaineid.",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.relations.title": "Lisalugemist"
+}

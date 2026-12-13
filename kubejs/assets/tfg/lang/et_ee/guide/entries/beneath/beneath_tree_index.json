@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Kõigealuse puude register",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "Hoolimata päikesevalguse puudumisest kasvab Kõigealuses mitu puuliiki, millest enamikku leidub ainult siin!$(br2)Puud kasvavad Kõigealuses samamoodi nagu pealmaailmas, kuid vajavad valgustaset 12, mida Kõigealuse loomulik valgus ei paku. Selle probleemi lahendamiseks võid kasutada $(l:agriculture/aqueducts)laavaakvedukte$() või mistahes muud saadaolevat valgusallikat.",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Araukaaria",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)Araukaaria$()$(br)Leidub ainult $(thing)võrkpesala$() bioomis.$(br)$(thing)Kasvupäevi$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Pöök",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)Pöök$()$(br)Leidub $(thing)okkalise salu$() ja $(thing)lopsaka õõnsuse$() bioomides.$(br)$(thing)Kasvupäevi$(): 6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "Hõlmikpuu",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)Hõlmikpuu$()$(br)Leidub ainult $(thing)lopsaka õõnsuse$() bioomis.$(br)$(thing)Kasvupäevi$(): 7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Pärnahibisk",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)Pärnahibisk$()$(br)Leidub ainult $(thing)okkalise salu$() bioomis.$(br)$(thing)Kasvupäevi$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Mangroovipuu",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)Mangroovipuu$()$(br)Leidub ainult $(thing)lämbe raba$() bioomis.$(br)$(thing)Kasvupäevi$(): 7$(br2)Leidub ka $(l:the_world/earth_tree_index#mangrove)pealmaailmas$().",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Lisalugemist"
+}

@@ -170,6 +170,7 @@
 	"matter_manipulator.message.missing_coords": "Najpierw zaznacz wymagane współrzędne.",
 	"matter_manipulator.message.move_destination_blocked": "Nie można przesunąć: miejsce docelowe %s jest zablokowane (%s).",
 	"matter_manipulator.message.move_energy": "To przesunięcie wymaga %s FE, aby bezpiecznie się zakończyć; narzędzie ma %s FE.",
+	"matter_manipulator.message.move_rollback_failed": "Przesuwanie przerwane: nieudanego przesunięcia przy %s nie dało się w pełni cofnąć, bloki są wypisane w logu serwera (zmieniono %s, pominięto %s).",
 	"matter_manipulator.message.no_energy": "Za mało FE.",
 	"matter_manipulator.message.no_movable_blocks": "Wybrany region nie zawiera ruchomych bloków.",
 	"matter_manipulator.message.not_a_manipulator": "To nie manipulator materii.",
