@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.cooking.salad.name": "Preparando Saladas",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salad.text": "$(thing)Saladas$() são refeições preparadas em uma $(thing)Tigela$() com até cinco $(thing)$(n)$(t:#tfc:usable_in_salad)Ingredientes$().$(br2)Saladas são uma das refeições mais fáceis de fazer, e exigem apenas uma $(l:cooking/bowls)Tigela$(). Primeiro, segure a $(thing)Tigela$() e pressione $(item)$(k:key.use)$() enquanto segura $(item)$(k:key.sneak)$(). Isso abrirá a tela de saladas. $(br)Coloque os ingredientes nos slots de cima e retire a salada no slot de baixo quando terminar.",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.title": "Saladas",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.text": "O valor nutricional das Saladas não é predeterminado. Os ingredientes usados determinarão o tipo da salada e os $(l:cooking/food_and_water#nutrients)Nutrientes$()  nela contidos.\n$(br2)$(t:§70.75§r§l∑§r§7Ingredients§r)Para calcular o valor nutricional, some os valores nutricionais de cada ingrediente e multiplique por 0,75.",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.relations.title": "Leitura Complementar"
+}

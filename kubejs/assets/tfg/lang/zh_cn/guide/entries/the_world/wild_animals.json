@@ -95,6 +95,8 @@
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.aquatic.text": "$(thing)水生动物$()是一个涵盖多种不同行为的广泛类别。它们可能是$(thing)滨岸生物$()、$(thing)鱼类$()、$(thing)贝类$()或$(thing)大型水生生物$()",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.aquatic.title": "水生动物",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.72.text": "$(thing)滨岸动物$()只生成在海滩上，它们一天中一部分时间游泳，一部分时间在海滩上行走。它们是好奇的生物，会跟随玩家，但无法被驯服。",
+    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.blue_penguin.text": "蓝企鹅只生成在最寒冷的海滩上，$(l:the_world/climate#temperature)温度$()最高-5°C，$(l:the_world/climate#rainfall)降雨量$()至少75mm。",
+    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.emperor_penguin.text": "帝企鹅只生成在最寒冷的海滩上，$(l:the_world/climate#temperature)温度$()最高-14°C。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.turtle.text": "海龟喜欢温暖的水域。它们生成在$(l:the_world/climate#temperature)温度$()至少21°C、$(l:the_world/climate#rainfall)降雨量$()至少250mm的地方。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fish.text": "$(thing)鱼类$()是在水中游动的小型生物。大多数鱼类都可以通过$(l:agriculture/fishing)钓鱼$()获得。有些偏爱海洋、河流或湖泊。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.fish.title": "鱼类",

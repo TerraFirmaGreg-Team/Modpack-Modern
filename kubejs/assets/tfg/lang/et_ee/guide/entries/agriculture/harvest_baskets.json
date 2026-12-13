@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.name": "Koristuskorvid",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.title": "Koristuskorvid",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_baskets.text": "Loodud neile, kes on lühikest kasvu — $(thing)koristuskorvid$() on just see tööriist, mida on vaja puudelt ja põõsastelt viljade noppimiseks.$(br)Koristuskorvi kasutamiseks vajuta klahvi $(item)$(k:key.use)$() $(l:the_world/wild_fruits#fruit_trees)viljapuul$(), $(l:the_world/wild_fruits#tall_bushes)marjapõõsal$(), $(l:agriculture/growing_crops#growing_grapes)viinamarjavõrel$(), $(l:agriculture/greenhouse#bonsai_planter)bonsai-istutuskastil$(), $(l:agriculture/greenhouse#trellis_planter)võre-istutuskastil$() või $(l:agriculture/greenhouse#hanging_planter)rippuval istutuskastil$() ning kõik plokid $(thing)7 ploki raadiuses$() korjatakse puhtaks.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.1.text": "Tavalise koristuskorvi vastupidavus on $(thing)128$(), samas kui alumiiniumist koristuskorv ei kulu kasutamisel üldse. Koristuskorve saavad saagikoristuse automatiseerimiseks kasutada ka sellised seadmed nagu $(thing)Create'i paigaldaja$(). Selle käigus korvide vastupidavus kulub.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.title": "Koristuskorv",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.harvest_basket.text": "Tavalist $(item)koristuskorvi$() saab valmistada leotatud papüürusest või lehtpuidust.",
+    "guide.tfg.field_guide.entries.agriculture.harvest_baskets.pages.relations.title": "Lisalugemist"
+}

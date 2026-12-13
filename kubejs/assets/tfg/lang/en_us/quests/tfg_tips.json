@@ -3,14 +3,9 @@
     "quests.tfg_tips.portable_storage.subtitle": "Turns out your inventory is quite small.",
     "quests.tfg_tips.portable_storage.desc": "In your travels, you may explore a whole &olot&r and end up picking up a lot of junk. This quest branch provides several options for expanding your on-the-go inventory.",
 
-    "quests.tfg_tips.toolbelt.title": "Toolbelt and Pouches",
+    "quests.tfg_tips.toolbelt.title": "Toolbelt Upgrade",
     "quests.tfg_tips.toolbelt.subtitle": "Those tools sure take up a lot of space, let's fix that!",
-    "quests.tfg_tips.toolbelt.desc": "With a &dToolbelt&r, you'll be able to manage multiple tools without wasting inventory slots! This handy item can go into a special &3Toolbelt Slot&r in your &4Curios menu&r. You can insert and retrieve tools with a &ckeybind.&r It starts with only two slots, but more can be added by adding &aBelt Pouches&r.",
-
-    "quests.tfg_tips.maxed_out_toolbelt.title": "ALL THE TOOLS",
-    "quests.tfg_tips.maxed_out_toolbelt.subtitle": "That belt must be very heavy at this point...",
-    "quests.tfg_tips.maxed_out_toolbelt.desc": "A &dToolbelt&r can hold 7 extra Pouches, that's 9 tools in one belt!",
-    "quests.tfg_tips.maxed_out_toolbelt.task": "Obtain a maxed out toolbelt.",
+    "quests.tfg_tips.toolbelt.desc": "With a &dToolbelt Module&r, you'll be able to manage multiple tools without wasting inventory slots! You can insert and retrieve tools with a &ckeybind&r (default: &2X&r).\n\nTools will also be automatically extracted when you try to craft something that needs them, and there's toggles to have it replace tools that break in your hand, or swap tools with one that correctly breaks the targeted block.",
 
     "quests.tfg_tips.straw_basket.title": "Straw Basket",
     "quests.tfg_tips.straw_basket.subtitle": "As simple as it gets",
@@ -34,7 +29,7 @@
 
     "quests.tfg_tips.vessels.title": "Large and Small Vessels",
     "quests.tfg_tips.vessels.subtitle": "Clay can be quite useful",
-    "quests.tfg_tips.vessels.desc": "&dSmall Vessels&r have 4 inventory slots while &6Large Vessels&r have 9! The &dSmall Vessel&r is not just for item storage, but is also necessary for smelting and alloying basic metals.\nThe &6Large Vessel&r is heavier to carry, but is great for preserving food.\n\n&l&9Tip:&r&o Large Vessels double as early backpacks!",
+    "quests.tfg_tips.vessels.desc": "&dSmall Vessels&r have 4 inventory slots while &6Large Vessels&r have 9! The &dSmall Vessel&r is not just for item storage, but is also necessary for smelting and alloying basic metals.\nThe &6Large Vessel&r is heavier to carry, but is great for preserving food.\n\n&l&9Tip:&r Large Vessels double as early backpacks!",
 
     "quests.tfg_tips.portable_cells.title": "Portable Item and Fluid Cells",
     "quests.tfg_tips.portable_cells.subtitle": "Isn't this too advanced?",
@@ -46,43 +41,50 @@
 
     "quests.tfg_tips.backpack_materials.title": "Materials for a Backpack",
     "quests.tfg_tips.backpack_materials.subtitle": "Sleeping bag not included",
-    "quests.tfg_tips.backpack_materials.desc": "There are two options for backpacks: the &5Frame Pack&r or the &3Sophisticated Backpack&r\n\nA &5Frame Pack&r is a dense backpack allowing you to store up to &c64&r items in each slot no &omatter their standard stack size&r.\n\nA &3Sophisticated Backpack&r is the primary way to expand your portable inventory size going forward. The first tier will more than double your normal inventory, and further tiers increase it even more! It also comes with a wide variety of &afunctional upgrades&r, and different parts of it can be dyed in different colors!",
+    "quests.tfg_tips.backpack_materials.desc": "There are two options for backpacks: the &5Frame Pack&r or the &3Primitive Backpack&r.\n\nA &5Frame Pack&r is a dense backpack allowing you to store up to &c64&r items in each slot no &omatter their standard stack size&r.\n\nA &3Primitive Backpack&r is the primary way to expand your portable inventory size going forward. The first tier will more than double your normal inventory, and further tiers increase it even more! It also comes with a wide variety of &afunctional upgrades&r, and different parts of it can be dyed in different colors!",
 
     "quests.tfg_tips.first_backpack.title": "Your First Backpack",
     "quests.tfg_tips.first_backpack.subtitle": "No, the map won't magically appear.",
-    "quests.tfg_tips.first_backpack.desc": "This is your first &3Sophisticated Backpack.&r It has a total of &c36&r inventory slots and can hold &aone upgrade&r.",
+    "quests.tfg_tips.first_backpack.desc": "This is your first &3GregPack.&r It has a total of &c27&r inventory slots and can hold &afour modules&r.",
 
-    "quests.tfg_tips.red_steel_backpack.title": "Red Steel Backpack",
-    "quests.tfg_tips.red_steel_backpack.subtitle": "Cooler than a Blue Steel Backpack",
-    "quests.tfg_tips.red_steel_backpack.desc": "A &4Red Steel Backpack&r is your first proper backpack inventory upgrade. It has a total slot count of &c54&r and can hold &atwo upgrades.&r",
+    "quests.tfg_tips.red_steel_backpack.title": "Basic Backpack",
+    "quests.tfg_tips.red_steel_backpack.subtitle": "Camping equipment sold separately",
+    "quests.tfg_tips.red_steel_backpack.desc": "Requiring Red Steel, the &4Basic Backpack&r is your first proper backpack inventory upgrade. It has a total slot count of &c54&r and can hold &asix modules&r. It also gains a fluid and energy capacity!\n\nYou can use a &6Vacuum Chamber&r to craft your first &bBatteries&r, too, if you don't want to wait for the &7LV&r Canner.",
 
-    "quests.tfg_tips.aluminium_backpack.title": "Aluminium Backpack",
-    "quests.tfg_tips.aluminium_backpack.subtitle": "Is it Aluminum or Aluminium?",
-    "quests.tfg_tips.aluminium_backpack.desc": "An &bAluminium Backpack&r is your second proper backpack inventory upgrade. It has a total slot count of &c81&r and can hold &athree upgrades.&r",
+    "quests.tfg_tips.backpack_lv_upgrades.title": "LV Backpack Modules",
+    "quests.tfg_tips.backpack_lv_upgrades.subtitle": "Gizmos and Gadgets",
+    "quests.tfg_tips.backpack_lv_upgrades.desc": "&7LV&r circuits unlock some new backpack upgrades, which you may find useful.",
 
-    "quests.tfg_tips.titanium_backpack.title": "Titanium Backpack",
-    "quests.tfg_tips.titanium_backpack.subtitle": "Almost Titanic.",
-    "quests.tfg_tips.titanium_backpack.desc": "A &5Titanium Backpack&r is your third proper backpack inventory upgrade. It has a total slot count of &c108&r and can hold &afive upgrades.&r",
+    "quests.tfg_tips.backpack_item_module_1.title": "MV Backpack Modules",
+    "quests.tfg_tips.backpack_item_module_1.subtitle": "Backpack Tetris Expert",
+    "quests.tfg_tips.backpack_item_module_1.desc": "Is 54 slots not big enough for you? This backpack module will increase your backpack's capacity by an &3additional 18&r!\n\n&bMV&r also unlocks some additional modules with some new functionality.\n\nNote that a backpack may only contain one module of each type at a time.",
 
-    "quests.tfg_tips.tungstensteel_backpack.title": "Tungstensteel Backpack",
+    "quests.tfg_tips.aluminium_backpack.title": "Advanced Backpack",
+    "quests.tfg_tips.aluminium_backpack.subtitle": "Go go gadget!",
+    "quests.tfg_tips.aluminium_backpack.desc": "An &bAdvanced Backpack&r is your second backpack inventory upgrade. It has a total slot count of &c81&r and can hold &aten modules&r, as well as an increased fluid and energy capacity.\n\n&6HV&r also has a few of its own new backpack modules, too.",
+
+    "quests.tfg_tips.backpack_item_module_2.title": "EV Backpack Modules",
+    "quests.tfg_tips.backpack_item_module_2.subtitle": "An issue of \"Hunting Life\" magazine containing advanced item-cramming techniques.",
+    "quests.tfg_tips.backpack_item_module_2.desc": "A new Item Capacity Module means even more space! This one grants a bonus of &b27&r additional inventory slots.\n\nNote that a backpack may only contain one module of each type at a time.",
+
+    "quests.tfg_tips.tungstensteel_backpack.title": "Elite Backpack",
     "quests.tfg_tips.tungstensteel_backpack.subtitle": "The ultimate backpack.",
-    "quests.tfg_tips.tungstensteel_backpack.desc": "The &9Tungstensteel Backpack&r is the final backpack inventory upgrade. It has a whopping slot count of &c120&r and can hold &aseven upgrades!&r",
+    "quests.tfg_tips.tungstensteel_backpack.desc": "The &9Elite Backpack&r is the final backpack inventory upgrade. It has a whopping slot count of &c108&r and can hold &a16 modules&r, along with a huge fluid and energy capacity!",
+
+    "quests.tfg_tips.backpack_item_module_3.title": "LuV Backpack Modules",
+    "quests.tfg_tips.backpack_item_module_3.subtitle": "Magical Bag of Holding",
+    "quests.tfg_tips.backpack_item_module_3.desc": "The ultimate backpack module for the ultimate backpack. Install it and your backpack reaches a grand total of &6144&r inventory slots!\n\nNote that a backpack may only contain one module of each type at a time.",
 
     "quests.tfg_tips.backpack_upgrades.title": "Backpack Upgrades",
     "quests.tfg_tips.backpack_upgrades.subtitle": "More than just a backpack",
-    "quests.tfg_tips.backpack_upgrades.desc": "&aBackpack Upgrades&r can be installed in your &3Sophisticated Backpacks&r, giving your backpack new abilities and utilities.\n\nYou'll need access to &bSteel&r to be able to craft these upgrade bases.",
+    "quests.tfg_tips.backpack_upgrades.desc": "&aBackpack Modules&r can be installed in your &3Backpack&r, giving it new abilities and utilities.\n\nYou'll need access to &bSteel&r to be able to craft the first of these upgrade bases.\n\nNote that a backpack may only contain one module of each type at a time.",
 
     "quests.tfg_tips.crafting_upgrade.title": "Crafting Upgrade",
     "quests.tfg_tips.crafting_upgrade.subtitle": "A Workbench on the go!",
     "quests.tfg_tips.crafting_upgrade.desc": "The &aCrafting Upgrade&r lets you carry a &3Workbench&r in your backpack wherever you go. You'll wonder how you lived without it!",
 
-    "quests.tfg_tips.advanced_upgrades.title": "Advanced Upgrades",
-    "quests.tfg_tips.advanced_upgrades.subtitle": "Upgrades but yellow",
-    "quests.tfg_tips.advanced_upgrades.desc": "Certain backpack upgrades have &eAdvanced Upgrade&r versions. They have more functionality, such as allowing extra filter types or being more configurable.\nTry crafting a &aFilter&r and &eAdvanced Filter&r upgrade to complete this quest.",
-
     "quests.tfg_tips.all_backpack_upgrades.title": "ALL THE UPGRADES",
-    "quests.tfg_tips.all_backpack_upgrades.subtitle": "You can't even fit all of these in a single backpack...",
-    "quests.tfg_tips.all_backpack_upgrades.desc": "These are all the backpack upgrades &3Sophisticated Backpacks&r has to offer. Can you craft them all?",
+    "quests.tfg_tips.all_backpack_upgrades.desc": "These are all the backpack upgrades &3GregPacks&r has to offer. Can you craft them all?",
 
     "quests.tfg_tips.gt.title": "GregTech",
     "quests.tfg_tips.gt.subtitle": "One third of the modpack's name, after all.",
@@ -176,7 +178,7 @@
 
     "quests.tfg_tips.feeding_troughs.title": "Feeding Troughs",
     "quests.tfg_tips.feeding_troughs.subtitle": "Metallic Farmhand",
-    "quests.tfg_tips.feeding_troughs.desc": "Feeding Troughs (also known as Grooming Stations) are a way to automatically feed your animals every morning. It even comes with an option to avoid feeding animals that are already at maximum familiarity, in case you don't want to breed them.\n\nHigher tiers come with a higher range of effectiveness.\n\n&3&lTip:&r&o You might not want to put one right next to your fence, otherwise animals will try to use it to escape their pen!",
+    "quests.tfg_tips.feeding_troughs.desc": "Feeding Troughs (also known as Grooming Stations) are a way to automatically feed your animals every morning. It even comes with an option to avoid feeding animals that are already at maximum familiarity, in case you don't want to breed them.\n\nHigher tiers come with a higher range of effectiveness.\n\n&l&9Tip:&r You might not want to put one right next to your fence, otherwise animals will try to use it to escape their pen!",
     "quests.tfg_tips.feeding_troughs.task": "Any feeding trough",
 
     "quests.tfg_tips.scraping_knives.title": "Scraping Knives",
@@ -195,18 +197,18 @@
 
     "quests.tfg_tips.glass_blocks.title": "Glass Blocks",
     "quests.tfg_tips.glass_blocks.subtitle": "Get yourself some windows.",
-    "quests.tfg_tips.glass_blocks.desc": "Depending on the type of sand used for the &aGlass Batch&r, your final &dGlass&r will have different colors. Check out the &2Field Guide&r section on &3Glassblowing&r to learn other ways to make specific colors. Later on, you'll be able to use &3GregTech&r chemicals to dye glass more easily.\n\n&3&lTip:&r&o If you're looking to make a lot of Glass Blocks and have access to an &bAlloy Smelter&f, it's more efficient to make &dGlass Panes&f, &bmacerating&f them, crafting into &dDust&f and then using the &aBlock Mold&f, since one batch can make up to 16 Small Dusts at a time!",
+    "quests.tfg_tips.glass_blocks.desc": "Depending on the type of sand used for the &aGlass Batch&r, your final &dGlass&r will have different colors. Check out the &2Field Guide&r section on &3Glassblowing&r to learn other ways to make specific colors. Later on, you'll be able to use &3GregTech&r chemicals to dye glass more easily.\n\n&l&9Tip:&r If you're looking to make a lot of Glass Blocks and have access to an &bAlloy Smelter&f, it's more efficient to make &dGlass Panes&f, &bmacerating&f them, crafting into &dDust&f and then using the &aBlock Mold&f, since one batch can make up to 16 Small Dusts at a time!",
 
     "quests.tfg_tips.lamps.title": "Lamps",
     "quests.tfg_tips.lamps.subtitle": "These are pretty.",
-    "quests.tfg_tips.lamps.desc": "Just like in regular Minecraft, &dLamps&r can be hung from the ceiling with the help of chains or placed on top of blocks. &dLamps&r consume different kinds of fuels to keep themselves lit. Some fuels can last &4indefinitely.&r\n\n &3&lTip:&r&o Filled lamps can be placed in the &6Back&f slot of the &cCurios Menu&f to provide hands free dynamic lighting. This may not work if you have shaders on.",
+    "quests.tfg_tips.lamps.desc": "Just like in regular Minecraft, &dLamps&r can be hung from the ceiling with the help of chains or placed on top of blocks. &dLamps&r consume different kinds of fuels to keep themselves lit. Some fuels can last &4indefinitely.&r\n\n &l&9Tip:&r Filled lamps can be placed in the &6Back&f slot of the &cCurios Menu&f to provide hands free dynamic lighting. This may not work if you have shaders on.",
 
     "quests.tfg_tips.charcoal_pile.title": "Charcoal Pile",
     "quests.tfg_tips.charcoal_pile.subtitle": "You're going to need this",
     "quests.tfg_tips.charcoal_pile.desc.1": "&aCharcoal Piles&r are the early game source for &dCharcoal.&r You're going to need &oa lot&r of it if you want to succeed in &2TFG&r, as charcoal is key for &3Metalworking&r and smelting &3Blooms&r for &bWrought Iron&r.\n\nBegin by digging down a pit.",
     "quests.tfg_tips.charcoal_pile.desc.2": "After creating your pit, place logs of your choice while &csneaking&r, this will place &2log piles&r in your pit. The more logs you place in a log pile the more &dCharcoal&r is created.",
     "quests.tfg_tips.charcoal_pile.desc.3": "After placing your &2log piles&r, cover them with blocks, leaving &oone uncovered.&r Set fire to this uncovered one using a &dFire Starter&r, dropped &eTorch&r or &4Flint and Steel.&r Wait for large smoke particles to appear from the covering blocks and &cseal&r the uncovered one. Once the smoke particles cease to emit, remove the covering and harvest your &dCharcoal&r, preferably with a &aShovel&r or &aSpade.&r",
-    "quests.tfg_tips.charcoal_pile.desc.4": "&3&lPro Tip:&r&o You may want to invest in a &3Coke Oven&f early on. Not only can it produce &aCharcoal&f from logs at a &cbetter ratio&f, it makes &aCreosote&f as a byproduct, a useful fuel for lamps and steam power, and &aCoke&f for &dSteel&f production.",
+    "quests.tfg_tips.charcoal_pile.desc.4": "&l&9Tip:&r You may want to invest in a &3Coke Oven&f early on. Not only can it produce &aCharcoal&f from logs at a &cbetter ratio&f, it makes &aCreosote&f as a byproduct, a useful fuel for lamps and steam power, and &aCoke&f for &dSteel&f production.",
 
     "quests.tfg_tips.thatch_bed.title": "Thatch Bed",
     "quests.tfg_tips.thatch_bed.subtitle": "A place to rest... somewhat",
@@ -277,7 +279,7 @@
 
     "quests.tfg_tips.pills.title": "Medicine: Pills",
     "quests.tfg_tips.pills.subtitle": "Pills here!",
-    "quests.tfg_tips.pills.desc": "Mixing &aWax&r, some &bSpring Water&r and some unique ingredients will grant you &dPills!&r Pills give a myriad of different status effects, some good, some bad.\n\n&3&lTip:&r&o Using a &bMechanical Mixer&f or &bGT Mixer&f will double yield!",
+    "quests.tfg_tips.pills.desc": "Mixing &aWax&r, some &bSpring Water&r and some unique ingredients will grant you &dPills!&r Pills give a myriad of different status effects, some good, some bad.\n\n&l&9Tip:&r Using a &bMechanical Mixer&f or &bGT Mixer&f will double yield!",
     "quests.tfg_tips.pills.task": "Any Effect Pill",
 
     "quests.tfg_tips.tablets.title": "Medicine: Tablets",
@@ -471,7 +473,7 @@
 
     "quests.tfg_tips.treetap.title": "Treetap",
     "quests.tfg_tips.treetap.subtitle": "Now with less jank!",
-    "quests.tfg_tips.treetap.desc": "To begin &btapping&r trees, you'll need to forge a &dTree Tap&r from working &aCopper Ingots&r on an &3Anvil.&r\n\nThe process of tapping requires finding a suitable tree, a dedicated &bTapping Index&r in the &3ArborFirmaCraft&r &2Field Guide&r section will tell you how to find these trees. There's also the &bTapping Trees&r entry, which can be used to learn how to actually tap them.",
+    "quests.tfg_tips.treetap.desc": "To begin &btapping&r trees, you'll need to forge a &dTree Tap&r from working &aCopper Ingots&r on an &3Anvil.&r\n\nThe process of tapping requires finding a suitable tree - EMI shows what trees can be tapped for different fluids, while the Field Guide contains a list of where to find each tree.",
 
     "quests.tfg_tips.find_rosin_tree.title": "Rosin Trees",
     "quests.tfg_tips.find_rosin_tree.subtitle": "It's going to be chilly...",
@@ -500,7 +502,7 @@
 
     "quests.tfg_tips.create_rubber_ingot.title": "Rubber Ingot",
     "quests.tfg_tips.create_rubber_ingot.subtitle": "Insulate them cables",
-    "quests.tfg_tips.create_rubber_ingot.desc": "Utilizing the &bVacuum Chamber&r and some additional heating, you can process &aLatex&r from various trees into &dRaw Rubber Pulp&r through a specific process. You can then smelt together 3 &dRaw Rubber Pulp&r with a bit of &eSulfur Dust&r in an &bAlloy Smelter&r to create &dRubber Ingots&r, perfect for insulating cables and very much necessary to advance in the &2Voltaic Age&r and beyond...\n\n&9Tip:&r As you progress, there will be several ways to make this process cheaper and easier. Keep checking EMI! You'll be using Rubber for a long time, so it's well worth automating.",
+    "quests.tfg_tips.create_rubber_ingot.desc": "Utilizing the &bVacuum Chamber&r and some additional heating, you can process &aLatex&r from various trees into &dRaw Rubber Pulp&r through a specific process. You can then smelt together 3 &dRaw Rubber Pulp&r with a bit of &eSulfur Dust&r in an &bAlloy Smelter&r to create &dRubber Ingots&r, perfect for insulating cables and very much necessary to advance in the &2Voltaic Age&r and beyond...\n\n&l&9Tip:&r As you progress, there will be several ways to make this process cheaper and easier. Keep checking EMI! You'll be using Rubber for a long time, so it's well worth automating.",
 
     "quests.tfg_tips.create_concrete_support.title": "Concrete Support",
     "quests.tfg_tips.create_concrete_support.subtitle": "Have those collapses gotten you upset?",
@@ -511,7 +513,7 @@
     "quests.tfg_tips.create_reinforced_concrete_support.subtitle": "Atlas would be proud",
     "quests.tfg_tips.create_reinforced_concrete_support.task.0": "Reinforced Concrete Support",
     "quests.tfg_tips.create_reinforced_concrete_support.task.1": "Steel Support",
-    "quests.tfg_tips.create_reinforced_concrete_support.desc": "&dReinforced Concrete&r and &dSteel&r supports are the best supports.\n\nCrafting either of them requires &9Steel&r, however the &dReinforced Concrete&r ones use significantly less, especially as you unlock more &bmachines&r.\n\n&9Tip:&r &9Steel rebar&r can be used as a support too, having the same range as regular concrete ones.",
+    "quests.tfg_tips.create_reinforced_concrete_support.desc": "&dReinforced Concrete&r and &dSteel&r supports are the best supports.\n\nCrafting either of them requires &9Steel&r, however the &dReinforced Concrete&r ones use significantly less, especially as you unlock more &bmachines&r.\n\n&l&9Tip:&r &9Steel rebar&r can be used as a support too, having the same range as regular concrete ones.",
 
 
     "quests.tfg_tips.fishing_net.title": "Fishing Nets",
