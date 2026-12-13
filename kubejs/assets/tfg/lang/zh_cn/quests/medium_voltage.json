@@ -11,7 +11,7 @@
     "quests.medium_voltage.mv_miner.subtitle": "所以你自己挖矿挖烦了？",
     "quests.medium_voltage.mv_miner.desc.1": "当这位&r好心的帮手被放置在矿脉上方时能替你采集矿石。\n\n矿机下方的垂直范围无限，水平范围显示在提示信息中。\n\n&bMV&r型号可能不足以覆盖整个矿脉范围，但&6HV&r型号可以做到，因此建议你暂时等待后续型号。本任务只需获得&e任意一种&r型号即可完成。",
     "quests.medium_voltage.mv_miner.desc.2": "你将需要&9电力&r。&a充电电池&r或许能应急，但容易耗尽电力，操作起来不太方便。\n\n我们首推使用装有某种燃料的&3桶&r&7（若使用蒸汽则行不通！）&r配合&3发电机&r使用。\n\n将桶放置在发电机上方，用&5软槌&r或&5螺丝刀&r右键即可自动将燃料输入发电机。",
-    "quests.medium_voltage.mv_miner.desc.3": "&c注意：&r不要忘记对矿脉所有&d9个区块进行区块加载&r&7（打开地图，按住Ctrl+左键点击申领区块，申领后启用强制加载）&r。\n\n&9提示：&r你可以选择使用&3ME箱子&r、&3背包&r或&3格雷板条箱&r作为输出容器，便于将矿石运回基地。顺带一提，&3ME箱子&r可直接通过EU供电。",
+    "quests.medium_voltage.mv_miner.desc.3": "&c注意：&r不要忘记对矿脉所有&d9个区块进行区块加载&r&7（打开地图，按住Ctrl+左键点击申领区块，申领后启用强制加载）&r。\n\n&l&9提示：&r你可以选择使用&3ME箱子&r、&3背包&r或&3格雷板条箱&r作为输出容器，便于将矿石运回基地。顺带一提，&3ME箱子&r可直接通过EU供电。",
     "quests.medium_voltage.mv_miner.task": "任何采矿机",
     "quests.medium_voltage.mv_component.title": "MV组件",
     "quests.medium_voltage.mv_component_.subtitle": "是不是受够了在上个阶段合成这些东西？",
@@ -155,7 +155,7 @@
     "quests.medium_voltage.mv_polyethylene.desc": "如果你不想那么花哨，可以直接叫它塑料。\n\n在聚合过程中添加&a氧气&r能获得比空气更佳的产出效率，后续固化操作与橡胶处理方式相同。\n\n&a聚乙烯（PE）&r是解锁&6众多新内容&r的关键材料，通常以&d板&r或&d流体&r形态使用。\n\n&l&3背景知识：&r&o为保持跨模组兼容性，1.12.2版本GTCEu中聚乙烯的矿物词典与流体名称均登记为&b塑料&f。",
     "quests.medium_voltage.mv_pvc.title": "聚氯乙烯",
     "quests.medium_voltage.mv_pvc.subtitle": "既然已成功合成一种聚合物，再添一种又何妨？",
-    "quests.medium_voltage.mv_pvc.desc": "&a聚氯乙烯（PVC）&r是现实世界中产量排名第三的塑料。在GTCEu中，它可在生产中替代聚乙烯以提高产量。从&5EV&r阶段起需用其包裹电缆。\n\nPVC物品管道在一段时间内将拥有&6最高流通量&r，不过当前大部分产线尚不需如此高速的传输。但掌握这个特性总有益处。\n\n&9专业提示：流体形态的PVC在&rGTCEu中基本从未使用，可放心将其全部固化成板。",
+    "quests.medium_voltage.mv_pvc.desc": "&a聚氯乙烯（PVC）&r是现实世界中产量排名第三的塑料。在GTCEu中，它可在生产中替代聚乙烯以提高产量。从&5EV&r阶段起需用其包裹电缆。\n\nPVC物品管道在一段时间内将拥有&6最高吞吐量&r，不过当前大部分产线尚不需如此高速的传输。但掌握这个特性总有益处。",
     "quests.medium_voltage.mv_boards.title": "陶瓷电路板",
     "quests.medium_voltage.mv_boards.subtitle": "陶瓷电路板上的卡西欧 (计算器）",
     "quests.medium_voltage.mv_boards.desc": "至此，你已掌握制作陶瓷电路板的全套工艺。未来更高级的陶瓷电路板将显著提升电路产量。\n\n当前配方链正逐渐变得冗长，建议使用两台专用&3化学反应釜&r进行大批量处理。",
@@ -174,7 +174,7 @@
     "quests.medium_voltage.mv_best_lv.desc": "&6最好的LV电路&r！从现在起你可以开始大量生产这些家伙，它们将贯穿你接下来的游戏进程。\n\n请务必随时保持一定数量的库存——临时制作可能需要等待较长时间。\n\n达到&5EV&r阶段后将解锁更经济的制作方法。",
     "quests.medium_voltage.mv_best_mv.title": "最佳MV电路",
     "quests.medium_voltage.mv_best_mv.subtitle": "MV时代已至巅峰",
-    "quests.medium_voltage.mv_best_mv.desc": "&6最好的MV电路&r！这些电路将伴随你后续的全部进程。\n\n待进入&9IV&r阶段后，制作成本还将进一步降低。",
+    "quests.medium_voltage.mv_best_mv.desc": "&6最好的MV电路&r！这些电路将伴随你后续的全部进程。\n\n待进入&1IV&r阶段后，制作成本还将进一步降低。",
     "quests.medium_voltage.mv_second_hv.title": "更多HV电路",
     "quests.medium_voltage.mv_second_hv.subtitle": "HV时代攻坚中",
     "quests.medium_voltage.mv_second_hv.desc": "恭喜完成&bMV章节&r的一个重要里程碑。\n\n更优质&6HV&r电路——制作成本&d更低廉&r，工艺更简单。\n\n现在你应该&a准备好进入&rHV章节了，除非你尚未提升发电产能。",
@@ -301,5 +301,7 @@
     "quests.medium_voltage.large_steel_boiler.desc.3": "&l&3背景知识&r：&r&o在格雷科技现代版中，大型锅炉通常相当简单直接，只是燃烧燃料，没有任何模块化设计。显然，在群峦格雷中我们想增加一点变化，使其更复杂但也更具模块化。&r",
     "quests.medium_voltage.chameleon_spray.subtitle": "&[rainbow]彩虹之力",
     "quests.medium_voltage.chameleon_spray.desc.1": "&6变色龙喷漆罐&r让你用一个喷漆罐就能喷涂所有颜色，不再需要随身携带十几个。只需填充&d棱彩涂料&r，你就能随心所欲地为一切物品着色。\n\n请注意，&e群峦格雷&r中的某些物品可以通过它着色，而普通喷漆罐则无法做到。我们留给你去尽情探索和实验各种可能性。\n\n它还有一个巧妙功能，可以为文本应用不同的字体，例如在告示牌上。",
-    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知识：&r&o&6格雷科技现代实用设备&r&o也包含一种无需填充的无限&6喷漆罐&r&o。然而，该物品本应在整合包后期才能获得，因此在此期间，&bPhoenix&r&o本人与新版文本格式化功能一同实现了&6变色龙喷漆罐&r&o，让你能享受这款强大而更合理的喷漆罐。"
+    "quests.medium_voltage.chameleon_spray.desc.2": "&l&3背景知识：&r&o&6格雷科技现代实用设备&r&o也包含一种无需填充的无限&6喷漆罐&r&o。然而，该物品本应在整合包后期才能获得，因此在此期间，&bPhoenix&r&o本人与新版文本格式化功能一同实现了&6变色龙喷漆罐&r&o，让你能享受这款强大而更合理的喷漆罐。",
+    "quests.medium_voltage.synthetic_leather.subtitle": "也称为人造革或仿皮",
+    "quests.medium_voltage.synthetic_leather.desc": "PVC 是&6人造皮革&r的核心成分。虽然你可能已经不再使用皮革了，但如果你因为某些副业项目需要大量皮革，而你手头的牛又已经被吃光了，这倒是个不错的选择。\n\n获取这种必要化学品最简单的方法是：将煤焦油蒸馏成萘，然后使其与硫酸反应生成邻苯二甲酸。\n\n&l&3背景知识：&r&o在现实生活中，所有的PVC实际上都是坚硬且易碎的，你需要添加增塑剂（例如邻苯二甲酸二辛酯）才能使其具有柔韧性并变得实用。&r"
 }

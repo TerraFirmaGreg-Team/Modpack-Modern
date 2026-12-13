@@ -1,0 +1,8 @@
+{
+	"text.crafting_station.clear": "Bỏ vật phẩm khỏi bàn chế tạo (Đè shift để đẩy đồ về kho đồ phụ)",
+	"text.crafting_station.connected_resources.false": "Dùng tài nguyên đã liên kết: Không",
+	"text.crafting_station.connected_resources.true": "Dùng tài nguyên đã liên kết: Có",
+	"text.crafting_station.error": "Tìm thấy công thức %s lỗi, kiểm tra log để xem chi tiết",
+	"text.crafting_station.jei_nopull_output": "Ô đã bị khóa ở giao diện này!\nJEI không thể lấy đồ từ ô đầu ra, ví dụ: ô kết quả cuả lò nung.\n\nHãy chuyển các vật phẩm đó về kho đồ thông thường để sử dụng!",
+	"title.crafting_station": "Crafting Station"
+}

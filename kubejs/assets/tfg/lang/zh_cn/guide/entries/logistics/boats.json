@@ -78,5 +78,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.title": "火炮",
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.text": "火炮！谁不想要火炮呢？这些强大的海战武器既可以安放在单桅纵帆船上，也可以安置在陆地上，是摧毁敌舰的最佳选择，对船只造成的伤害远超任何其他武器。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.52.text": "要开炮，你还需要由锻铁双锭锻造而成的炮弹，以及火药、粗制纸和打火石。界面上会有一个 UI 元素显示火炮的状态。按$(item)$(k:key.use)$()可以抬高炮管，潜行时按$(item)$(k:key.use)$()则可以压低炮管。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.title": "汽艇",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.text": "到达$(7)LV$()后就能制造 $(thing)汽艇$()。 这种船由 $(item)燃料$()驱动，可以运载多名乘客和货物。查看 $(l:logistics/vehicles)载具$()条目来了解更多信息。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.relations.title": "延伸阅读"
 }

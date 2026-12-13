@@ -288,7 +288,7 @@
 				"universal_vehicle_fuel": 1.0,
 				"diesel": 1.0,
 				"bio_diesel": 1.0,
-				"cetane_boosted_diesel": 1.2
+				"cetane_boosted_diesel": 1.1
 			},
 			"furnace": {
 				"lava": 1.0
@@ -300,13 +300,13 @@
 				"universal_vehicle_fuel": 1.0,
 				"diesel": 1.0,
 				"bio_diesel": 1.0,
-				"cetane_boosted_diesel": 1.2,
-				"gasoline": 1.0,
+				"cetane_boosted_diesel": 1.1,
+				"gasoline": 1.1,
 				"high_octane_gasoline": 1.2
 			},
 			"gasoline": {
 				"universal_vehicle_fuel": 1.0,
-				"gasoline": 1.0,
+				"gasoline": 1.1,
 				"high_octane_gasoline": 1.2
 			},
 			"lava": {

@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.name": "Temperatura do Jogador",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.contents.title": "Conteúdo",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.text": "A flecha no meio indica se a temperatura do jogador está subindo ou descendo.",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.title": "A Interface da Hotbar",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.food.title": "Comidas e Bebidas",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.food.text": "Algumas $(l:cooking)comidas$() e $(l:cooking/drinks)bebidas$() podem ter efeitos que influenciam a temperatura do jogador. São eles:$(li)$(l:game_mechanics/mob_effects#cooling)Resfriamento$()$(li)$(l:game_mechanics/mob_effects#warming)Aquecimento$()$(li)$(l:game_mechanics/mob_effects#freezing)Congelamento$()$(li)$(l:game_mechanics/mob_effects#blazing)Queimaduras$()$(br2)Beber $(l:cooking/drinks#spring_water)Água da Fonte$() irá aquecê-lo, e comer $(l:cooking/drinks#ice_slush)Raspadinha$() irá resfriá-lo.",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.clothing.title": "Roupas",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.house_tester.title": "Espaços Confinados",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.turbine_rotor.title": "Rotor de Turbina",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.relations.title": "Leitura Complementar"
+}

@@ -408,5 +408,10 @@
 	"fluidlogistics.ponder.potato_server/potato_server.header": "通过土豆服务器读取游戏信息",
 	"fluidlogistics.ponder.potato_server/potato_server.text_1": "土豆服务器可以读取游戏的信息",
 	"fluidlogistics.ponder.potato_server/potato_server.text_2": "配合显示链接器",
-	"fluidlogistics.ponder.potato_server/potato_server.text_3": "可将更多的信息动态可视化"
+	"fluidlogistics.ponder.potato_server/potato_server.text_3": "可将更多的信息动态可视化",
+	"create.fluidlogistics.hand_pointer.logistics.hover_unloaded_link": "未加载链接：%s (%s, %s, %s)",
+	"item.fluidlogistics.package_list_filter": "包裹列表过滤器",
+	"item.fluidlogistics.package_list_filter.tooltip.summary": "根据设置的_物品_或者_其他过滤器_来_匹配包裹内物品_。可置于机械动力元件的_过滤插槽_中",
+	"item.fluidlogistics.package_list_filter.tooltip.condition1": "右击时",
+	"item.fluidlogistics.package_list_filter.tooltip.behaviour1": "打开_配置界面_。"
 }

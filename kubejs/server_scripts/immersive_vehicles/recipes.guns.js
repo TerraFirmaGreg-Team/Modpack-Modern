@@ -432,7 +432,7 @@ function registerImmersiveVehiclesGunsRecipes(event) {
 		.EUt(GTValues.VHA[GTValues.MV])
 		.duration(160)
 		
-	event.recipes.gtceu.chemical_reactor('tfg:rdx') 
+	event.recipes.gtceu.chemical_bath('tfg:rdx') 
 		.itemInputs('22x #forge:dusts/hexamine')
 		.inputFluids(Fluid.of('gtceu:nitric_acid', 10000))
 		.itemOutputs('21x #forge:dusts/rdx', '33x #forge:dusts/methylene_dinitrate', '9x #forge:dusts/ammonium_nitrate')
@@ -440,14 +440,14 @@ function registerImmersiveVehiclesGunsRecipes(event) {
 		.EUt(GTValues.VHA[GTValues.MV])
 		.duration(200)
 		
-	event.recipes.gtceu.mixer('tfg:hexotol_tnt')
+	event.recipes.gtceu.chemical_bath('tfg:hexotol_tnt')
 		.itemInputs('32x #forge:dusts/rdx', '1x minecraft:tnt')
 		.inputFluids(Fluid.of('gtceu:wax', 72))
 		.itemOutputs('4x tfg:hexotol', '9x #forge:dusts/ammonium_nitrate')
 		.EUt(GTValues.VHA[GTValues.MV])
 		.duration(240)
 		
-	event.recipes.gtceu.mixer('tfg:hexotol_itnt')
+	event.recipes.gtceu.chemical_bath('tfg:hexotol_itnt')
 		.itemInputs('64x #forge:dusts/rdx', '1x gtceu:industrial_tnt')
 		.inputFluids(Fluid.of('gtceu:wax', 144))
 		.itemOutputs('8x tfg:hexotol', '18x #forge:dusts/ammonium_nitrate')

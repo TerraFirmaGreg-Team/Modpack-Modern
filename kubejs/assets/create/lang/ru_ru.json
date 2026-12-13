@@ -3365,5 +3365,12 @@
 	"create.display_source.anemometer.wind_angle": "Направление ветра",
 	"create.display_source.anemometer.wind_speed_ms": "Скорость ветра (м/с)",
 	"create.display_source.anemometer.wind_speed_bs": "Скорость ветра (блок/с)",
-	"create.display_source.anemometer.wind_speed_knots": "Скорость ветра (узлы)"
+	"create.display_source.anemometer.wind_speed_knots": "Скорость ветра (узлы)",
+	"create.display_source.environment.oxygen": "Насыщенная кислородом среда",
+	"create.display_source.environment.pressure_atm": "Давление (атм.)",
+	"create.display_source.environment.pressure_pascal": "Давление (кПа)",
+	"create.display_source.environment.pressure_bar": "Давление (бар)",
+	"create.display_source.environment.gravity_mss": "Гравитация (м/с²)",
+	"create.display_source.environment.gravity_bss": "Гравитация (блоки/с²)",
+	"create.display_source.environment.redstone_power": "Редстоун выход"
 }

@@ -1,4 +1,19 @@
 {
+    "guide.tfg.field_guide.entries.agriculture.papermaking.name": "Produção de papel",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.index.text": "$(li)$(bold)$(l:agriculture/papermaking#papyrus)Papel de Papiro$()$(li2)$(l:agriculture/papermaking#papyrus)1. Tiras de Papiro$()$(li2)$(l:agriculture/papermaking#soaked_papyrus_strip)2. Tiras de Papiro Encharcadas$()$(li2)$(l:agriculture/papermaking#unrefined_paper)3. Papel Não Refinado$()$(li)$(bold)$(l:agriculture/papermaking#parchment)Papel de Pergaminho$()$(li2)$(l:agriculture/papermaking#treated_hide)1. Couro Tratado$()$(li2)$(l:agriculture/papermaking#treated_hide)2. Papel de Pergaminho$()$(li)$(bold)$(l:agriculture/papermaking#paper_from_wood)Papel de Polpa de Madeira$()$(li2)$(l:agriculture/papermaking#hardwood_strip)1. Tiras de Madeira Densa$()$(li2)$(l:agriculture/papermaking#soaked_hardwood_strip)2. Tiras de Madeira Densa Encharcadas$()$(li2)$(l:agriculture/papermaking#breaking_down_the_pulp)3. Dissolvendo a Polpa de Madeira$()$(li2)$(l:agriculture/papermaking#pressing_the_pulp)4. Prensagem da Polpa$()$(li2)$(l:agriculture/papermaking#drying_the_paper)5. Secando o Papel$()",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.intro.title": "Introdução",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.papyrus.title": "Papel do Papiro",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.soaked_papyrus_strip.title": "Tira de Papiro Encharcada",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.unrefined_paper.title": "Papel Não Refinado",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.parchment.title": "Papel de Pergaminho",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.treated_hide.title": "Couro Tratado",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.parchment_paper.title": "Papel de Pergaminho",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.paper_from_wood.title": "Papel da Madeira",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.stripped_hardwood.title": "Madeira Densa Descascada",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.hardwood_strip.title": "Tira de Madeira Densa",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.soaked_hardwood_strip.title": "Tira de Madeira Densa Encharcada",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.hardwood_pulp.title": "Polpa de Madeira Densa",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.breaking_down_the_pulp.title": "Dissolvendo a Polpa de Madeira",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.pressing_the_pulp.title": "Prensagem da Polpa",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.relations.title": "Leitura Complementar"
 }

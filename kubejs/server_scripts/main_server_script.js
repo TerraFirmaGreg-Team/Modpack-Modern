@@ -173,7 +173,6 @@ TFCEvents.data(event => {
 	registerTFCDataForGTCEU(event)
 	registerTFCDataForImmersiveVehicles(event);
 	registerTFCDataForMinecraft(event)
-	registerTFCDataForSophisticatedBackpacks(event)
 	registerTFCDataForTACZ(event)
 	registerTFCDataForTFC(event)
 	registerTFCDataForTFCBetterBF(event)
@@ -293,7 +292,6 @@ ServerEvents.recipes(event => {
 	registerRailwaysNavigatorRecipes(event)
 	registerRnrRecipes(event)
 	registerSandwormRecipes(event)
-	registerSophisticatedBackpacksRecipes(event)
 	registerSoulboundRecipes(event)
 	registerSimplylightRecipes(event)
 	registerSNSRecipes(event)
@@ -306,7 +304,6 @@ ServerEvents.recipes(event => {
 	registerTFGRecipes(event)
 	registerTFCAmbientalRecipes(event)
 	registerTFCTextileRecipes(event)
-	registerToolBeltRecipes(event)
 	registerVintageImprovementsRecipes(event)
 	registerViaRomanaRecipes(event)
 	registerWaterFlasksRecipes(event)

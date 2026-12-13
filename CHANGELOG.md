@@ -4,6 +4,35 @@
 ### Changes
 ### Bug fixes
 
+## [0.13.21] - 13-12-2026
+Be sure to check the [changelog](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/releases/tag/0.13.20) of the previous release, as it was an alpha and contains important information about Immersive Aircraft, Sophisticated Backpacks, and Toolbelt!
+### Changes
+- Added recipes for converting Sophisticated Backpacks into Gregpacks, and Toolbelts into toolbelt backpack modules. Be sure to empty out your backpack and toolbelt first! @Pyritie
+### Bug fixes
+- Fixed only being able to use chemical dyes with the paint palette @Pyritie
+- Fixed not being able to craft Hexotl @Pyritie
+- Removed usual sorting buttons from Gregpacks because they were also sorting the modules and causing the toolbelt to void its items @Pyritie
+- Fixed a crash involving additional placements and trapdoors (#4089, #4362, #5452) @ashleney
+- Fixed the Unposter EMI tab being very laggy (#5445) @Pyritie
+### Mods
+#### GregPacks
+- Upgrade modules now update the omnipack properly while its a block entity
+- Scrollbar and other features are now much smoother to use
+- Fixed Primitive Backpack not being usable in the curios slot
+- The toolbelt now can fill recipes from EMI and will return the tools to your belt afterwards
+- Implemented our own sorting button in the GUI
+- UI scaling can now be changed in gregpacks_client.yaml
+- Autoswap on the toolbelt is now called autoreplace, and autoswap now swaps to the type of tool best suited for the block you're mining
+- Added an NBT limit to prevent chunk bans
+- Fixed a handful of other small bugs that came up in testing
+- Other significant optimizations
+#### AE2
+- Make recipe transfers non-destructive by default, add config to switch between transfer modes
+- IO port: only move the cell if work was done
+- Support different fonts properly in the encoded pattern tooltips
+#### Better P2P
+- Support many-to-many p2p networks and rework the memory card GUI
+
 ## [0.13.20] - 11-12-2026
 ### Immersive Vehicles
 Added a vehicle mod, Immersive Vehicles (IV), to gradually replace Immersive Aircraft (IA). On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie

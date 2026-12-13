@@ -1,6 +1,11 @@
 {
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.name": "Apicultura",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.preview.text": "Alcance da Colmeia de Abelhas",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.honey_and_wax.title": "Mel & Cera de Abelhas",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.abilities.text": "$(li)$(thing)Resistência$(): Permite que as abelhas produzam mel em temperaturas mais baixas. A Resistência 10 permite até -16 °C, enquanto a Resistência 1 permite até 2 °C.$()$(li)$(thing)Produção$(): Aumenta a velocidade de produção de mel.$()$(li)$(thing)Mutante$(): Aumenta a variabilidade nas características transmitidas durante a reprodução$().",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.abilities.title": "Listas de Habilidades",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.disease.title": " Doenças",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.tips.title": "Dicas para Abelhas",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.9.text": "$(li)Certifique-se de manter a entrada da colmeia desobstruída. Abelhas não podem fazer nada se ficarem paradas na colmeia!$(li)Abelhas podem viver em $(l:agriculture/greenhouse)Estufas$()! Nas Estufas, elas serão protegidas das variações sazonais de temperatura, permitindo que prosperem o ano todo.",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.relations.title": "Leitura Complementar"
 }

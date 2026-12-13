@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.fishing.name": "Pesca",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.intro.text": "$(thing) Pesca $() es una forma de cazar a los peces que nadan en ríos, lagos y océanos. Las cañas de pescar deben ser cebadas y lanzadas. Los peces intentan comerse el cebo y, a veces, lo consiguen. Recoger un pez requiere esfuerzo y resulta más fácil con anzuelos de mayor nivel.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.1.text": "Primero, tienes que forjar un anzuelo de pesca en un $(l:craftsmanship/anvils) yunque $().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.title": "Caña de pescar",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.text": "La caña de pescar está fabricada con un anzuelo de pesca.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.3.text": "Las cañas de pesca no son útiles sin cebo. $(t:#tfc:small_fishing_bait)$(6)Bait$() se puede añadir a las barras en una mesa de fabricación. Para pescar pescado normal, necesitas $(thing)semillas$() o $(thing)mariscos$(). Para pescar $(t:#tfc:large_fishing_bait)$(6)peces más grandes$(), como $(thing)Dolfinas$() y $(thing)Orcas$(), necesitas $(item)bacalao$(), $(item)salmón$(), $(item)peces tropicales$()o $(item)percas azules$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.4.text": "Para soltar la boya, $(item)$(k:key.use)$(). Espera a que un pez vea el anzuelo y lo muerda. Luego $(item)$(k:key.use)$() para recogerlo. Mientras lo haces, el medidor en tu barra de acceso rápido se llenará. Si tiras demasiado rápido, el pez se escapará con el cebo. Cada vez que pescas, el pez tiene una probabilidad de comerse el cebo. Para atrapar el pez, sácalo a tierra y mátalo con una herramienta o atrápalo con una $(l:agriculture/fishing#fishing_net) red de pesca $(). Puedes sostener la caña de pescar en tu mano libre para que sea más fácil.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.5.text": "La barra de pesca reemplaza la barra de experiencia cuando está activa.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.title": "Redes de pesca",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.text": "¿Cansado de cazar peces con lanzas? ¿O de perder una presa flácida mientras pescas? Fabrica una $(thing) red de pesca $() para recoger tu cena. $(br) Para usar una red de pesca; $(item)$(k:key.use)$() sobre un pez para capturarlo en tu inventario. Las redes de pesca de diferentes niveles funcionan igual, pero tienen diferente durabilidad.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.title": "Red de Pesca de Madera",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.text": "Una básica $(item) red de pesca de madera $().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.relations.title": "Lectura Adicional"
+}

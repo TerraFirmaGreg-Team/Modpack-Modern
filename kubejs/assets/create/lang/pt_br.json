@@ -3271,5 +3271,19 @@
 	"tag.item.forge.stripped_logs": "Troncos Descascados",
 	"tag.item.forge.stripped_wood": "Madeiras Descascadas",
 	"tag.item.forge.tools.wrench": "Chaves Inglesas",
-	"tag.recipe_serializer.create.automation_ignore": "Não Automatizável"
+	"tag.recipe_serializer.create.automation_ignore": "Não Automatizável",
+	"create.display_source.thermometer.annual_rainfall": "Precipitação Anual em mm",
+	"create.display_source.calendar_clock.day_of_week": "Dia da Semana",
+	"create.display_source.calendar_clock.season": "Estação",
+	"create.display_source.anemometer.wind_angle": "Ângulo do Vento",
+	"create.display_source.anemometer.wind_speed_ms": "Velocidade do Vento (m/s)",
+	"create.display_source.anemometer.wind_speed_bs": "Velocidade do Vento (blocos/s)",
+	"create.display_source.anemometer.wind_speed_knots": "Velocidade do Vento (nós)",
+	"create.display_source.environment.oxygen": "Oxigenado",
+	"create.display_source.environment.pressure_atm": "Pressão (atm)",
+	"create.display_source.environment.pressure_pascal": "Pressão (kPa)",
+	"create.display_source.environment.pressure_bar": "Pressão (bar)",
+	"create.display_source.environment.gravity_mss": "Gravidade (m/s²):",
+	"create.display_source.environment.gravity_bss": "Gravidade (blocos/s²):",
+	"create.display_source.me_network.energy_usage": "Uso de Energia"
 }

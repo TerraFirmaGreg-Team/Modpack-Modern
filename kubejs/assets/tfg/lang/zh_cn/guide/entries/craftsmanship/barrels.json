@@ -9,7 +9,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.crafting.title": "用大桶合成",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.5.text": "如果大桶中物品的比例和配方所需的不一致，多余的物品或液体就会被浪费。但如果执行的是$(thing)瞬时配方$()，则必须提供对应液体的足量物品才能进行。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.limewater.text": "$(bold)石灰水$()是由$(item)助焊剂$()溶于$(thing)淡水$()制成的。每份$(item)助焊剂$()可转化 $(thing)500 mB$()的$(thing)淡水$()。$(thing)石灰水$()可以用来加工$(l:agriculture/leather_making)皮革$()，也可以用来制作$(thing)砂浆$()。",
-    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.tannin.text": "$(bold)鞣酸$()是一种酸性流体，把某些 $(t:#tfc:makes_tannin)$(6)原木$()的树皮溶解在一桶$(thing)水$()里即可制得。$(thing)橡木$()、$(thing)桦木$()、$(thing)栗木$()、$(thing)花旗松木$()、$(thing)山核桃木$()、$(thing)枫木$()和$()红杉木$()都可以用来制作$(thing)鞣酸$()。$(br)$(bold)提示$()：在 $(emi) 中搜索 $(6)#makes_tannin$() 可查看可用原木的完整列表。",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.tannin.text": "$(bold)鞣酸$()是一种酸性流体，把某些 $(t:#tfc:makes_tannin)$(6)原木$()的树皮溶解在一桶$(thing)水$()里即可制得。$(thing)橡木$()、$(thing)桦木$()、$(thing)栗木$()、$(thing)花旗松木$()、$(thing)山核桃木$()、$(thing)枫木$()和$(thing)红杉木$()都可以用来制作$(thing)鞣酸$()。$(br)$(bold)提示$()：在 $(emi) 中搜索 $(6)#makes_tannin$() 可查看可用原木的完整列表。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.fluid_mixing.title": "液体混合",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.fluid_mixing.text": "有些大桶配方需要按一定比例混合两种流体。做法是：拿一桶装满其中一种原料的桶，放进已装有所需量另一种流体的大桶的流体添加槽中。比如将 $(thing)醋$()和 $(thing)海水$()按 1:9 的比例混合，就能制成 $(item)卤水$()。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.quenching.title": "淬火",

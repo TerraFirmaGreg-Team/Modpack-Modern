@@ -1,6 +1,8 @@
 {
     "guide.tfg.field_guide.entries.the_moon.orbit.name": "Stacje kosmiczne",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.0.text": "Jeśli przy starcie będziesz mieć w ekwipunku (swoim lub rakiety) poniższe przedmioty, zbudujesz na orbicie $(item)stację kosmiczną$()!$(br)$(li)43x Rama (Aluminium)$(li)24x Płytka (Szkło)$(li)4x Pył jasnogłazu$(li)1x Platforma startowa",
     "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.name": "Platforma kosmiczna",
     "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.text": "Wraz ze stacją powstanie platforma, na której będzie mogła wylądować twoja rakieta.",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.zip_gun.text": "Pistolet manewrowy można napełnić dowolnym $(l:the_moon/the_moon#gases)sprężonym gazem$() do oddychania, aby wystrzeliwać powietrze, które popycha cię w warunkach niskiej grawitacji. Jest niezbędny, jeśli chcesz cokolwiek budować na orbicie!",
     "guide.tfg.field_guide.entries.the_moon.orbit.pages.relations.title": "Czytaj dalej"
 }
