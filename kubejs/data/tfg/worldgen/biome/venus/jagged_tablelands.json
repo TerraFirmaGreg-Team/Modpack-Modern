@@ -113,10 +113,6 @@
 			"energy_budget": 0.03,
 			"charge": 0.10
 		},
-		"arthropocolypse:millipede_head": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
 		"aliencraft_kepler:ancient_beetle": {
 			"energy_budget": 0.15,
 			"charge": 0.7
@@ -239,12 +235,6 @@
 				"maxCount": 2,
 				"minCount": 1,
 				"weight": 30
-			},
-			{
-				"type": "arthropocolypse:millipede_head",
-				"maxCount": 2,
-				"minCount": 1,
-				"weight": 100
 			},
 			{
 				"type": "primitive_creatures:golem_2",

@@ -57,7 +57,6 @@ TFCEvents.registerFaunas(event => {
 	event.replace("arthropocolypse:platerodrilus", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
 	event.replace("arthropocolypse:mealworm", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
 	event.replace("arthropocolypse:mealworm_beetle", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
-	event.replace("arthropocolypse:millipede_head", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
 	event.replace("opposing_force:slug", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
 	event.replace("opposing_force:trembler", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");
 	event.replace("opposing_force:whizz", $SpawnPlacements.Type.ON_GROUND, "ocean_floor");

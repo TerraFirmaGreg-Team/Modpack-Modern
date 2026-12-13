@@ -113,10 +113,6 @@
 			"energy_budget": 0.15,
 			"charge": 0.8
 		},
-		"arthropocolypse:millipede_head": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
 		"aliencraft_kepler:ancient_beetle": {
 			"energy_budget": 0.15,
 			"charge": 0.7
@@ -256,12 +252,6 @@
 			{
 				"type": "minecraft:blaze",
 				"maxCount": 2,
-				"minCount": 1,
-				"weight": 70
-			},
-			{
-				"type": "arthropocolypse:millipede_head",
-				"maxCount": 1,
 				"minCount": 1,
 				"weight": 70
 			},

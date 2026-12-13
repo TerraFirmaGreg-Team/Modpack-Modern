@@ -109,15 +109,6 @@ function registerVenusFauna(event) {
 	event.fauna(
 		climate => {
 			climate.minTemp(400)
-		},
-		faunaData => {
-			faunaData.solidGround(true)
-		},
-		"arthropocolypse:millipede_head")
-
-	event.fauna(
-		climate => {
-			climate.minTemp(400)
 			climate.maxForest('edge')
 		},
 		faunaData => {

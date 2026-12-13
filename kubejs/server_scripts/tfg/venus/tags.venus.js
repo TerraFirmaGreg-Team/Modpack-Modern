@@ -180,9 +180,6 @@ function registerTFGVenusEntityTypeTags(event) {
 		'arthropocolypse:platerodrilus',
 		'arthropocolypse:mealworm_beetle',
 		'arthropocolypse:mealworm',
-		'arthropocolypse:millipede_head',
-		'arthropocolypse:millipede_body',
-		'arthropocolypse:millipede_tail',
 		'opposing_force:slug',
 		'opposing_force:trembler',
 		'opposing_force:guzzler',
@@ -194,6 +191,7 @@ function registerTFGVenusEntityTypeTags(event) {
 		'aliencraft_kepler:tree_mite',
 		'aliencraft_kepler:xenoscorpion_surface',
 		'aliencraft_kepler:ancient_beetle',
+		'aliencraft_kepler:rhinobug',
 		'tfg:silk_moth',
 		'tfg:dragonfly'
 	]
@@ -240,7 +238,6 @@ function registerTFGVenusEntityTypeTags(event) {
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:wharf_roach')
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:platerodrilus')
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:mealworm_beetle')
-	event.add('tfc:deals_piercing_damage', 'arthropocolypse:millipede_head')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:slug')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:trembler')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:guzzler')
@@ -252,6 +249,7 @@ function registerTFGVenusEntityTypeTags(event) {
 	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:tree_mite')
 	event.add('tfc:deals_slashing_damage', 'aliencraft_kepler:xenoscorpion_surface')
 	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:ancient_beetle')
+	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:rhinobug')
 }
 
 function registerTFGVenusPlacedFeatures(event) {
