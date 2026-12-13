@@ -124,8 +124,9 @@ function calcCurrentTemp(averageTemp, seaLevel, playerY, calendarTicks, tempRang
 		let dailyInfluence = clamp(invLerp(seaLevel, playerY, transitionY) * 3.0 - 2.0, 0, 1);
 		return averageTemp + lerp(tempDiff, dailyInfluence, 0);
 	} else {
-		let depthInfluence = invLerp(transitionY, playerY, bedrockY) * coreTempMult;
-		return lerp(averageTemp, depthInfluence, coreTemp);
+		let bedrockTemp = lerp(averageTemp, coreTemp, coreTempMult);
+		let depthInfluence = invLerp(bedrockY, transitionY, playerY) * coreTempMult;
+		return lerp(bedrockTemp, averageTemp, depthInfluence);
 	}
 }
 
