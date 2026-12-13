@@ -70,6 +70,14 @@
 			x: -19.5d
 			y: 20.5d
 		}
+		{
+			id: "2EB517D7A004FA80"
+			linked_quest: "4B79026C8D2DACC4"
+			shape: "octagon"
+			size: 1.5d
+			x: -9.5d
+			y: 13.5d
+		}
 	]
 	quests: [
 		{
@@ -1192,8 +1200,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: 14.0d
+			x: -7.5d
+			y: 13.125d
 		}
 		{
 			dependencies: [
@@ -1358,6 +1366,47 @@
 			title: "{quests.medium_voltage.mv_jetpack.title}"
 			x: -15.0d
 			y: 17.0d
+		}
+		{
+			dependencies: ["3D8174C64DDC268B"]
+			description: ["{quests.tfg_tips.backpack_lv_upgrades.desc}"]
+			id: "4DFBC01957E99F9B"
+			optional: true
+			shape: "heart"
+			subtitle: "{quests.tfg_tips.backpack_lv_upgrades.subtitle}"
+			tasks: [
+				{
+					id: "586B192A85756321"
+					item: "gregpacks:energy_module_1"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "55EE7D9C63EB520A"
+					item: "gregpacks:charging_module_1"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "75EAC5799F9FA3BE"
+					item: "gregpacks:maintenance_module"
+					type: "item"
+				}
+				{
+					id: "6BB1AD84B11ED660"
+					item: "gregpacks:magnet_module_1"
+					type: "item"
+				}
+				{
+					id: "73F4A33A07393187"
+					item: "gregpacks:void_module_1"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.backpack_lv_upgrades.title}"
+			x: -4.0d
+			y: 8.0d
 		}
 	]
 	subtitle: ["{quests.steam_age.subtitle}"]

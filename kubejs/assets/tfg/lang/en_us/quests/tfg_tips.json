@@ -49,22 +49,29 @@
 
     "quests.tfg_tips.red_steel_backpack.title": "Basic Backpack",
     "quests.tfg_tips.red_steel_backpack.subtitle": "Camping equipment sold separately",
-    "quests.tfg_tips.red_steel_backpack.desc": "Requiring Red Steel, the &4Basic Backpack&r is your first proper backpack inventory upgrade. It has a total slot count of &c54&r and can hold &asix modules&r. It also gains a fluid and energy capacity!",
+    "quests.tfg_tips.red_steel_backpack.desc": "Requiring Red Steel, the &4Basic Backpack&r is your first proper backpack inventory upgrade. It has a total slot count of &c54&r and can hold &asix modules&r. It also gains a fluid and energy capacity!\n\nYou can use a &6Vacuum Chamber&r to craft your first &bBatteries&r, too, if you don't want to wait for the &7LV&r Canner.",
 
+    "quests.tfg_tips.backpack_lv_upgrades.title": "LV Backpack Modules",
+    "quests.tfg_tips.backpack_lv_upgrades.subtitle": "Gizmos and Gadgets",
+    "quests.tfg_tips.backpack_lv_upgrades.desc": "&7LV&r circuits unlock some new backpack upgrades, which you may find useful.",
+
+    "quests.tfg_tips.backpack_item_module_1.title": "MV Backpack Modules",
     "quests.tfg_tips.backpack_item_module_1.subtitle": "Backpack Tetris Expert",
-    "quests.tfg_tips.backpack_item_module_1.desc": "Is 54 slots not big enough for you? This backpack module will increase your backpack's capacity by an &3additional 18&r!\n\nNote that a backpack may only contain one module of each type at a time.",
+    "quests.tfg_tips.backpack_item_module_1.desc": "Is 54 slots not big enough for you? This backpack module will increase your backpack's capacity by an &3additional 18&r!\n\n&bMV&r also unlocks some additional modules with some new functionality.\n\nNote that a backpack may only contain one module of each type at a time.",
 
     "quests.tfg_tips.aluminium_backpack.title": "Advanced Backpack",
     "quests.tfg_tips.aluminium_backpack.subtitle": "Go go gadget!",
-    "quests.tfg_tips.aluminium_backpack.desc": "An &bAdvanced Backpack&r is your second backpack inventory upgrade. It has a total slot count of &c81&r and can hold &aten modules&r, as well as an increased fluid and energy capacity.",
+    "quests.tfg_tips.aluminium_backpack.desc": "An &bAdvanced Backpack&r is your second backpack inventory upgrade. It has a total slot count of &c81&r and can hold &aten modules&r, as well as an increased fluid and energy capacity.\n\n&6HV&r also has a few of its own new backpack modules, too.",
 
+    "quests.tfg_tips.backpack_item_module_2.title": "EV Backpack Modules",
     "quests.tfg_tips.backpack_item_module_2.subtitle": "An issue of \"Hunting Life\" magazine containing advanced item-cramming techniques.",
     "quests.tfg_tips.backpack_item_module_2.desc": "A new Item Capacity Module means even more space! This one grants a bonus of &b27&r additional inventory slots.\n\nNote that a backpack may only contain one module of each type at a time.",
 
     "quests.tfg_tips.tungstensteel_backpack.title": "Elite Backpack",
     "quests.tfg_tips.tungstensteel_backpack.subtitle": "The ultimate backpack.",
-    "quests.tfg_tips.tungstensteel_backpack.desc": "The &9Elite Backpack&r is the final backpack inventory upgrade. It has a whopping slot count of &c120&r and can hold &a16 modules&r, along with a huge fluid and energy capacity!",
+    "quests.tfg_tips.tungstensteel_backpack.desc": "The &9Elite Backpack&r is the final backpack inventory upgrade. It has a whopping slot count of &c108&r and can hold &a16 modules&r, along with a huge fluid and energy capacity!",
 
+    "quests.tfg_tips.backpack_item_module_3.title": "LuV Backpack Modules",
     "quests.tfg_tips.backpack_item_module_3.subtitle": "Magical Bag of Holding",
     "quests.tfg_tips.backpack_item_module_3.desc": "The ultimate backpack module for the ultimate backpack. Install it and your backpack reaches a grand total of &6144&r inventory slots!\n\nNote that a backpack may only contain one module of each type at a time.",
 

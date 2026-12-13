@@ -2,6 +2,10 @@
 
 ## Unreleased
 ### Changes
+### Bug fixes
+
+## [0.13.21] - 13-12-2026
+### Changes
 - Added recipes for converting Sophisticated Backpacks into Gregpacks, and Toolbelts into toolbelt backpack modules. Be sure to empty out your backpack and toolbelt first! @Pyritie
 ### Bug fixes
 - Fixed only being able to use chemical dyes with the paint palette @Pyritie

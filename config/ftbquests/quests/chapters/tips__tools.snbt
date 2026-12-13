@@ -19,6 +19,12 @@
 			x: 2.5d
 			y: 3.0d
 		}
+		{
+			id: "045419B644817907"
+			linked_quest: "4DFBC01957E99F9B"
+			x: 17.5d
+			y: 1.0d
+		}
 	]
 	quests: [
 		{
@@ -61,6 +67,8 @@
 			dependencies: [
 				"125563A12EE5C296"
 				"56CA2EB7812529C5"
+				"2C35D4E01AEC02AA"
+				"5F3063C539C9CBBF"
 			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.red_steel_backpack.desc}"]
@@ -137,13 +145,34 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.aluminium_backpack.desc}"]
+			icon: "gregpacks:advanced_omnipack"
 			id: "0FFBB6177DEB0A23"
 			subtitle: "{quests.tfg_tips.aluminium_backpack.subtitle}"
-			tasks: [{
-				id: "21EFA480785F7049"
-				item: "gregpacks:advanced_omnipack"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "21EFA480785F7049"
+					item: "gregpacks:advanced_omnipack"
+					type: "item"
+				}
+				{
+					id: "6AC1BFA4EFA63390"
+					item: "gregpacks:energy_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "007DFD3BC7C62DF3"
+					item: "gregpacks:charging_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "65FCFB4E1B982AFF"
+					item: "gregpacks:magnet_module_2"
+					optional_task: true
+					type: "item"
+				}
+			]
 			title: "{quests.tfg_tips.aluminium_backpack.title}"
 			x: 19.5d
 			y: 2.0d
@@ -164,13 +193,14 @@
 			}]
 			title: "{quests.tfg_tips.crafting_upgrade.title}"
 			x: 17.5d
-			y: 4.0d
+			y: 3.5d
 		}
 		{
 			dependencies: [
 				"384B4517EB4F2687"
 				"4433748B4DA986B0"
 			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.all_backpack_upgrades.desc}"]
 			id: "07700ADA82788D61"
 			optional: true
@@ -343,7 +373,7 @@
 			}]
 			title: "{quests.tfg_tips.toolbelt.title}"
 			x: 17.5d
-			y: 5.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7FA5B6354A49C396"]
@@ -508,15 +538,30 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.tungstensteel_backpack.desc}"]
+			icon: "gregpacks:elite_omnipack"
 			id: "13F2929C1C303A0B"
 			shape: "gear"
 			size: 3.0d
 			subtitle: "{quests.tfg_tips.tungstensteel_backpack.subtitle}"
-			tasks: [{
-				id: "452555CFE4B8EEBE"
-				item: "gregpacks:elite_omnipack"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "452555CFE4B8EEBE"
+					item: "gregpacks:elite_omnipack"
+					type: "item"
+				}
+				{
+					id: "60941A5640832469"
+					item: "gregpacks:energy_module_3"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0C0AE5199B5358A8"
+					item: "gregpacks:charging_module_3"
+					optional_task: true
+					type: "item"
+				}
+			]
 			title: "{quests.tfg_tips.tungstensteel_backpack.title}"
 			x: 22.464285714285722d
 			y: 2.0357142857142847d
@@ -2851,7 +2896,26 @@
 					optional_task: true
 					type: "item"
 				}
+				{
+					id: "146541F3678C242A"
+					item: "gregpacks:void_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2E77619B2BCD49C8"
+					item: "gregpacks:feeding_module"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D22982B9D5BAE41"
+					item: "gregpacks:oversize_module"
+					optional_task: true
+					type: "item"
+				}
 			]
+			title: "{quests.tfg_tips.backpack_item_module_1.title}"
 			x: 18.5d
 			y: 2.0d
 		}
@@ -2878,6 +2942,7 @@
 					type: "item"
 				}
 			]
+			title: "{quests.tfg_tips.backpack_item_module_2.title}"
 			x: 20.5d
 			y: 2.0d
 		}
@@ -2903,6 +2968,7 @@
 					type: "item"
 				}
 			]
+			title: "{quests.tfg_tips.backpack_item_module_3.title}"
 			x: 25.0d
 			y: 2.0d
 		}
