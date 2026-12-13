@@ -129,7 +129,7 @@
 																				"type": "minecraft:clamp",
 																				"input": {
 																					"type": "minecraft:add",
-																					"argument1": 10,
+																					"argument1": 20,
 																					"argument2": {
 																						"type": "minecraft:mul",
 																						"argument1": -0.64,
