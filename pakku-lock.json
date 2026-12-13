@@ -16420,10 +16420,7 @@
             ]
         },
         {
-            "pakku_id": "DEmuaO3pYfY1Plbn",
-            "pakku_links": [
-                "64uacGcEw697jVGs"
-            ],
+            "pakku_id": "LIUjjXng0uaA7bIQ",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -16440,29 +16437,8 @@
             },
             "files": [
                 {
-                    "type": "modrinth",
-                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.37.jar",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "loaders": [
-                        "forge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lNttW2Xl/versions/E1l57TCE/TerraFirmaGreg-Core-Modern-0.9.37.jar",
-                    "id": "E1l57TCE",
-                    "parent_id": "lNttW2Xl",
-                    "hashes": {
-                        "sha512": "42114f36e0c3b1fd96a1570917f893e46bba273de3569c44c4bedd23d2ca29c2b8789d33eb7c4d124d5466c5040d1ffbf9590ce59b347cf30f804831e38aedf0",
-                        "sha1": "74f0a06cc7683127b2bb1470d5d25ca4ae76ab56"
-                    },
-                    "required_dependencies": [],
-                    "size": 53459727,
-                    "date_published": "2026-12-10T23:53:35.455511Z"
-                },
-                {
                     "type": "curseforge",
-                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.37.jar",
+                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.38.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -16470,18 +16446,39 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10205/854/TerraFirmaGreg-Core-Modern-0.9.37.jar",
-                    "id": "10205854",
+                    "url": "https://edge.forgecdn.net/files/10279/425/TerraFirmaGreg-Core-Modern-0.9.38.jar",
+                    "id": "10279425",
                     "parent_id": "513402",
                     "hashes": {
-                        "sha1": "74f0a06cc7683127b2bb1470d5d25ca4ae76ab56",
-                        "md5": "c237afaf6fea6ad8f8238f8b1e0fc22d"
+                        "sha1": "5251ee5f6a7dc25c0d6471f0045125bf09a18c32",
+                        "md5": "41e7504c3e840cd19d2d88eb86f37656"
                     },
                     "required_dependencies": [
                         "302973"
                     ],
-                    "size": 53459727,
-                    "date_published": "2026-12-10T23:53:30.553Z"
+                    "size": 53460399,
+                    "date_published": "2026-12-13T14:44:51.813Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "TerraFirmaGreg-Core-Modern-0.9.38.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/lNttW2Xl/versions/LH66KvFw/TerraFirmaGreg-Core-Modern-0.9.38.jar",
+                    "id": "LH66KvFw",
+                    "parent_id": "lNttW2Xl",
+                    "hashes": {
+                        "sha512": "93266cbcac10da9b1dffa575616cf0549cfba7ace7fff7762b7b1fa52756a0d4f6322bee3f326996edac8d7c96e183702e3550195eb689b13b04fd927d74a77e",
+                        "sha1": "5251ee5f6a7dc25c0d6471f0045125bf09a18c32"
+                    },
+                    "required_dependencies": [],
+                    "size": 53460399,
+                    "date_published": "2026-12-13T14:45:01.722925Z"
                 }
             ]
         },

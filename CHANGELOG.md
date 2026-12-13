@@ -5,6 +5,7 @@
 ### Bug fixes
 
 ## [0.13.21] - 13-12-2026
+Be sure to check the [changelog](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/releases/tag/0.13.20) of the previous release, as it was an alpha and contains important information about Immersive Aircraft, Sophisticated Backpacks, and Toolbelt!
 ### Changes
 - Added recipes for converting Sophisticated Backpacks into Gregpacks, and Toolbelts into toolbelt backpack modules. Be sure to empty out your backpack and toolbelt first! @Pyritie
 ### Bug fixes
@@ -14,12 +15,6 @@
 - Fixed a crash involving additional placements and trapdoors (#4089, #4362, #5452) @ashleney
 - Fixed the Unposter EMI tab being very laggy (#5445) @Pyritie
 ### Mods
-#### AE2
-- Make recipe transfers non-destructive by default, add config to switch between transfer modes
-- IO port: only move the cell if work was done
-- Support different fonts properly in the encoded pattern tooltips
-#### Better P2P
-- Support many-to-many p2p networks and rework the memory card GUI
 #### GregPacks
 - Upgrade modules now update the omnipack properly while its a block entity
 - Scrollbar and other features are now much smoother to use
@@ -31,6 +26,12 @@
 - Added an NBT limit to prevent chunk bans
 - Fixed a handful of other small bugs that came up in testing
 - Other significant optimizations
+#### AE2
+- Make recipe transfers non-destructive by default, add config to switch between transfer modes
+- IO port: only move the cell if work was done
+- Support different fonts properly in the encoded pattern tooltips
+#### Better P2P
+- Support many-to-many p2p networks and rework the memory card GUI
 
 ## [0.13.20] - 11-12-2026
 ### Immersive Vehicles
