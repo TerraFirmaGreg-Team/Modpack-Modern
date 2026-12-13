@@ -66,6 +66,13 @@ function registerImmersiveVehiclesRecipes(event) {
 			.duration(50)
 			.EUt(GTValues.VA[GTValues.ULV])
 
+		event.recipes.vintageimprovements.pressurizing(
+			Fluid.of('tfg:universal_vehicle_fuel', fuel.eut * 2), Fluid.of(fuel.fluid, 100))
+			.secondaryFluidOutput(0)
+			.heated()
+			.processingTime(50 * global.VINTAGE_IMPROVEMENTS_DURATION_MULTIPLIER)
+			.id(`tfg:vi/pressurizing/${fuel.name}_to_vehicle_fuel`)
+
 		//if (fuel.makes_boosted) {
 		//	event.recipes.gtceu.brewery(`tfg:${fuel.name}_to_boosted_vehicle_fuel`)
 		//		.inputFluids(Fluid.of(fuel.fluid, 100))
@@ -293,6 +300,17 @@ function registerImmersiveVehiclesRecipes(event) {
 		event.stonecutting(sign, '#mts:road_signs')
 			.id(global.linuxUnfucker(`mts:stonecutting/${sign}`))
 	})
+
+	event.shapeless('mts:mtsofficialpack.prop1', ['#forge:chests/wooden', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop1')
+	event.shapeless('mts:mtsofficialpack.prop2', ['#tfg:bullet_casings', '#tfg:bullet_casings', '#forge:dyes/white'])
+		.id('tfg:shapeless/mts_prop2')
+	event.shapeless('mts:mtsofficialpack.prop3', ['#tfg:bullet_casings', '#tfg:bullet_casings', '#forge:dyes/black'])
+		.id('tfg:shapeless/mts_prop3')
+	event.shapeless('mts:mtsofficialpack.prop4', ['#forge:ingots/invar', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop4')
+	event.shapeless('mts:mtsofficialpack.prop5', ['#tfg:bullet_casings', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop5')
 	// #endregion
 
 	// #region Parts

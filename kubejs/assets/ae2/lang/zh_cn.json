@@ -992,5 +992,6 @@
 	"key.ae2.cycle_controller_animation": "切换控制器动画",
 	"key.ae2.pin_entry": "固定/取消置顶条目",
 	"gui.tooltips.ae2.AddFavorite": "添加至收藏",
-	"gui.tooltips.ae2.ExportCraftingPlan": "保存为图片"
+	"gui.tooltips.ae2.ExportCraftingPlan": "保存为图片",
+	"gui.tooltips.ae2.RemoveFavorite": "从收藏中移除"
 }

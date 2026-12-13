@@ -1,0 +1,20 @@
+{
+    "guide.tfg.field_guide.entries.cooking.food_and_water.name": "Nutrição & Sede",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.index.title": "Índice",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.index.text": "$(li)$(bold)$(l:cooking/food_and_water#basics)Básicos$()$(li)$(bold)$(l:cooking/food_and_water#thirst)Sede$()$(li)$(bold)$(l:cooking/food_and_water#nutrition_screen)A Tela Nutricional$()$(li)$(bold)$(l:cooking/food_and_water#nutrients)Nutrientes$()$(li2)$(l:cooking/food_and_water#fruit)Frutas$()$(li2)$(l:cooking/food_and_water#vegetables)Vegetais$()$(li2)$(l:cooking/food_and_water#protein)Proteína$()$(li2)$(l:cooking/food_and_water#grain)Grãos$()$(li2)$(l:cooking/food_and_water#dairy)Laticínios$()$(li)$(bold)$(l:cooking/food_and_water#contaminants)Contaminantes$()$(li2)$(l:cooking/food_and_water#toxins)Toxinas$()$(li2)$(l:cooking/food_and_water#parasites)Parasitas$()$(li2)$(l:cooking/food_and_water#microplastics)Microplásticos$()",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.basics.title": "Básicos",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.thirst.title": "Sede",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.nutrition_screen.title": "Tela Nutricional",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.11.text": "A tela nutricional, com gráficos mostrando os níveis de cada nutriente.",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.nutrients.title": "Nutrientes",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.fruit.title": "Frutas",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.vegetables.title": "Vegetais",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.protein.title": "Proteína",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.grain.title": "Grãos",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.dairy.title": "Laticínios",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.contaminants.title": "Contaminantes",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.toxins.title": "Toxinas",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.parasites.title": "Parasitas",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.microplastics.title": "Microplásticos",
+    "guide.tfg.field_guide.entries.cooking.food_and_water.pages.transient_effects.title": "Efeitos Temporários"
+}

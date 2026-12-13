@@ -29,13 +29,6 @@
 			y: -6.0d
 		}
 		{
-			id: "4A902B3F8AE331AC"
-			linked_quest: "5D188F6C46EA9ED0"
-			shape: "heart"
-			x: 21.5d
-			y: 8.5d
-		}
-		{
 			id: "513464FBE4A87CB7"
 			linked_quest: "3A2E442E4D84C891"
 			shape: "octagon"
@@ -63,6 +56,12 @@
 			shape: "heart"
 			x: 16.0d
 			y: 2.5d
+		}
+		{
+			id: "763084819251A2A6"
+			linked_quest: "53833D685AD45872"
+			x: 21.5d
+			y: 8.5d
 		}
 	]
 	quests: [
