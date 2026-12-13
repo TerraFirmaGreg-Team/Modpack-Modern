@@ -14,7 +14,19 @@ function registerImmersiveVehiclesToolsRecipes(event) {
 		C: '#forge:rods/wooden',
 		D: '#forge:tools/screwdrivers',
 		E: '#forge:tools/files'
-	}).id('mts:shaped/ratchet')
+	}).id('mts:shaped/ratchet_iron')
+
+	event.shaped('mts:automotives.ratchet', [
+		'ABD',
+		'EC ',
+		' C '
+	], {
+		A: '#forge:rings/steel',
+		B: '#forge:small_gears/steel',
+		C: '#forge:rods/wooden',
+		D: '#forge:tools/screwdrivers',
+		E: '#forge:tools/files'
+	}).id('mts:shaped/ratchet_steel')
 
 	event.shaped('mts:mts.partscanner', [
 		' C ',

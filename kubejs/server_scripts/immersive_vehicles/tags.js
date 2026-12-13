@@ -4,7 +4,6 @@ function registerImmersiveVehiclesItemTags(event) {
 	event.add('c:hidden_from_recipe_viewers', 'mts:mts.y2kbutton')
 	event.add('c:hidden_from_recipe_viewers', 'mts:mts.creative_lockpick')
 
-	event.add('automotives:dashornaments', 'mts:mtsofficialpack.mirrorornament')
 	event.add('tfc:usable_on_tool_rack', 'mts:automotives.ratchet')
 	event.add('tfc:usable_on_tool_rack', 'mts:mts.partscanner')
 	event.add('tfc:usable_on_tool_rack', 'mts:mts.key')
@@ -239,6 +238,9 @@ function registerImmersiveVehiclesItemTags(event) {
 		'mts:mtsofficialpack.watercannon',
 		'mts:mtsofficialpack.watercannon_proj',
 		'mts:mtsofficialpack.grilleornament_cowskull',
+		'mts:mtsofficialpack.grilleornament_horns',
+		'mts:mtsofficialpack.grilleornament_moustache',
+		'mts:mtsofficialpack.grilleornament_snail',
 		'mts:mtsofficialpack.basicbomb_hardpoint',
 		'mts:mtsofficialpack.bomblet_bombrack',
 		'mts:mtsofficialpack.double_bombrack',
@@ -293,8 +295,23 @@ function registerImmersiveVehiclesItemTags(event) {
 	event.add('mts:wheels', [
 		'mts:mtsofficialpack.wheelhuge',
 		'mts:mtsofficialpack.wheellarge',
+		'mts:mtsofficialpack.wheellarge_chain',
+		'mts:mtsofficialpack.wheellarge_gold',
+		'mts:mtsofficialpack.wheellarge_goth',
+		'mts:mtsofficialpack.wheellarge_holering',
+		'mts:mtsofficialpack.wheellarge_holes',
+		'mts:mtsofficialpack.wheellarge_legacy',
+		'mts:mtsofficialpack.wheellarge_police',
+		'mts:mtsofficialpack.wheellarge_rusty',
+		'mts:mtsofficialpack.wheellarge_spokes',
+		'mts:mtsofficialpack.wheellarge_spokes2',
+		'mts:mtsofficialpack.wheellarge_spokescopper',
+		'mts:mtsofficialpack.wheellarge_whiterim',
+		'mts:mtsofficialpack.wheellarge_whitewall',
 		'mts:mtsofficialpack.wheelmedium',
+		'mts:mtsofficialpack.wheelmedium_legacy',
 		'mts:mtsofficialpack.wheelsmall',
+		'mts:mtsofficialpack.wheelsmall_legacy',
 		'mts:belroftmotors.concave_truck_wheel',
 		'mts:belroftmotors.convex_truck_wheel'
 	]);
@@ -308,6 +325,43 @@ function registerImmersiveVehiclesItemTags(event) {
 		'mts:mtsofficialpack.propellersmall3blade',
 		'mts:mtsofficialpack.propellerrotor',
 		'mts:mtsofficialpack.propellerrotor206'
+	]);	
+	event.add('automotives:dashornaments', [
+		'mts:mtsofficialpack.mirrorornament',
+		'mts:mtsofficialpack.mirrorornament_1911black',
+		'mts:mtsofficialpack.mirrorornament_1911gold',
+		'mts:mtsofficialpack.mirrorornament_1911gray',
+		'mts:mtsofficialpack.mirrorornament_anvil',
+		'mts:mtsofficialpack.mirrorornament_aviators',
+		'mts:mtsofficialpack.mirrorornament_blockacacia',
+		'mts:mtsofficialpack.mirrorornament_blockgold',
+		'mts:mtsofficialpack.mirrorornament_blockgrass',
+		'mts:mtsofficialpack.mirrorornament_blocktnt',
+		'mts:mtsofficialpack.mirrorornament_butter',
+		'mts:mtsofficialpack.mirrorornament_cactus',
+		'mts:mtsofficialpack.mirrorornament_car',
+		'mts:mtsofficialpack.mirrorornament_cat',
+		'mts:mtsofficialpack.mirrorornament_clock',
+		'mts:mtsofficialpack.mirrorornament_creeper',
+		'mts:mtsofficialpack.mirrorornament_diamond',
+		'mts:mtsofficialpack.mirrorornament_gapple',
+		'mts:mtsofficialpack.mirrorornament_gmc',
+		'mts:mtsofficialpack.mirrorornament_hc',
+		'mts:mtsofficialpack.mirrorornament_heart',
+		'mts:mtsofficialpack.mirrorornament_joystick',
+		'mts:mtsofficialpack.mirrorornament_mogus',
+		'mts:mtsofficialpack.mirrorornament_nstar',
+		'mts:mtsofficialpack.mirrorornament_nuts',
+		'mts:mtsofficialpack.mirrorornament_pine',
+		'mts:mtsofficialpack.mirrorornament_piston',
+		'mts:mtsofficialpack.mirrorornament_potato',
+		'mts:mtsofficialpack.mirrorornament_rubix',
+		'mts:mtsofficialpack.mirrorornament_saturn',
+		'mts:mtsofficialpack.mirrorornament_skull',
+		'mts:mtsofficialpack.mirrorornament_snail',
+		'mts:mtsofficialpack.mirrorornament_steak',
+		'mts:mtsofficialpack.mirrorornament_totem',
+		'mts:mtsofficialpack.mirrorornament_wheel'
 	]);
 	event.add('mts:road_signs', [
 		'mts:mtsofficialpack.sign_speedlimit',

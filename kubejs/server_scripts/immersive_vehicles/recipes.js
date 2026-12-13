@@ -300,6 +300,17 @@ function registerImmersiveVehiclesRecipes(event) {
 		event.stonecutting(sign, '#mts:road_signs')
 			.id(global.linuxUnfucker(`mts:stonecutting/${sign}`))
 	})
+
+	event.shapeless('mts:mtsofficialpack.prop1', ['#forge:chests/wooden', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop1')
+	event.shapeless('mts:mtsofficialpack.prop2', ['#tfg:bullet_casings', '#tfg:bullet_casings', '#forge:dyes/white'])
+		.id('tfg:shapeless/mts_prop2')
+	event.shapeless('mts:mtsofficialpack.prop3', ['#tfg:bullet_casings', '#tfg:bullet_casings', '#forge:dyes/black'])
+		.id('tfg:shapeless/mts_prop3')
+	event.shapeless('mts:mtsofficialpack.prop4', ['#forge:ingots/invar', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop4')
+	event.shapeless('mts:mtsofficialpack.prop5', ['#tfg:bullet_casings', '#tfg:bullet_casings'])
+		.id('tfg:shapeless/mts_prop5')
 	// #endregion
 
 	// #region Parts

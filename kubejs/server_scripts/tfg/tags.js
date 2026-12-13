@@ -64,10 +64,11 @@ const registerTFGItemTags = (event) => {
 
 	event.add('tfc:sewing_needles', 'tfg:stainless_steel_needle')
 
-	// Airplane Upgrades
-	global.AIRCRAFT_UPGRADES.forEach(value => {
-		event.add('immersive_aircraft:upgrades', `tfg:${value}`);
-	})
+	event.add('tfg:bullet_casings', [
+		'tfg:small_bullet_casing',
+		'tfg:shell_bullet_casing',
+		'tfg:large_bullet_casing'
+	])
 
 	// Universal Circuits
 	global.UNIVERSAL_CIRCUIT_TIERS.forEach(tier => {
