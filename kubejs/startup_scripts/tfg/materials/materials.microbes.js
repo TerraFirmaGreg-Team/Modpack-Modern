@@ -9,7 +9,7 @@ function registerTFGMicrobesMaterials(event) {
 
 	//#region Photolithoautotrophs
 
-	microbe('arthrospira', 0x2E7D5B,
+	microbe('arthrospira', 0x5BECAE,
 		MicrobeProperty.builder('photolithoautotroph')
 			.temperature('mesophile')
 			.ph('alkaliphile')
@@ -17,10 +17,10 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('large')
 			.growthForm('filamentous')
 			.motility('none'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_static'))
 
 	// photosynthesis with H2S
-	microbe('chlorobium', 0x6BA33A,
+	microbe('chlorobium', 0x97EC4C,
 		MicrobeProperty.builder('photolithoautotroph')
 			.temperature('mesophile')
 			.ph('neutrophile')
@@ -28,13 +28,13 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('small')
 			.growthForm('free_living')
 			.motility('none'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_static'))
 
 	//#endregion
 
 	//#region Photoorganoheterotrophs
 
-	microbe('heliobacterium', 0x8B6F3A,
+	microbe('heliobacterium', 0xE0B057,
 		MicrobeProperty.builder('photoorganoheterotroph')
 			.temperature('mesophile')
 			.ph('neutrophile')
@@ -42,13 +42,13 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('medium')
 			.growthForm('free_living')
 			.motility('flagella'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_flagella'))
 
 	//#endregion
 
 	//#region Chemolithoautotrophs
 
-	microbe('sulfolobus', 0xC9B458,
+	microbe('sulfolobus', 0xED6B01,
 		MicrobeProperty.builder('chemolithoautotroph')
 			.temperature('thermophile')
 			.ph('acidophile')
@@ -56,9 +56,9 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('small')
 			.growthForm('free_living')
 			.motility('flagella'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_flagella'))
 
-	microbe('acidithiobacillus_ferrooxidans', 0xB5652E,
+	microbe('acidithiobacillus_ferrooxidans', 0x707AE7,
 		MicrobeProperty.builder('chemolithoautotroph')
 			.temperature('mesophile')
 			.ph('acidophile')
@@ -67,9 +67,9 @@ function registerTFGMicrobesMaterials(event) {
 			.growthForm('free_living')
 			.motility('pili')
 			.resistantTo('copper'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_pilis'))
 
-	microbe('gallionella', 0xA0522D,
+	microbe('gallionella', 0xE83ED4,
 		MicrobeProperty.builder('chemolithoautotroph')
 			.temperature('mesophile')
 			.ph('neutrophile')
@@ -78,13 +78,13 @@ function registerTFGMicrobesMaterials(event) {
 			.growthForm('biofilm')
 			.motility('flagella')
 			.resistantTo('arsenic'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_flagella'))
 
 	//#endregion
 
 	//#region Chemoorganoheterotrophs
 
-	microbe('pyrococcus', 0xD9534F,
+	microbe('pyrococcus', 0xEF5B56,
 		MicrobeProperty.builder('chemoorganoheterotroph')
 			.temperature('hyperthermophile')
 			.ph('neutrophile')
@@ -92,9 +92,9 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('small')
 			.growthForm('free_living')
 			.motility('flagella'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_flagella'))
 
-	microbe('psychrobacter', 0xB8D8E8,
+	microbe('psychrobacter', 0xB86FF0,
 		MicrobeProperty.builder('chemoorganoheterotroph')
 			.temperature('psychrophile')
 			.ph('neutrophile')
@@ -102,10 +102,10 @@ function registerTFGMicrobesMaterials(event) {
 			.cellSize('medium')
 			.growthForm('colonial')
 			.motility('none'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_nonmotile'))
 
 	// produces streptomycin and resist it
-	microbe('streptomyces', 0xCFC6A8,
+	microbe('streptomyces', 0x8DA40C,
 		MicrobeProperty.builder('chemoorganoheterotroph')
 			.temperature('mesophile')
 			.ph('neutrophile')
@@ -114,7 +114,7 @@ function registerTFGMicrobesMaterials(event) {
 			.growthForm('filamentous')
 			.motility('none')
 			.resistantTo('streptomycin'),
-        GTMaterialIconSet.getByName('dull'))
+        GTMaterialIconSet.getByName('microbe_nonmotile'))
 
 	//#endregion
 }
