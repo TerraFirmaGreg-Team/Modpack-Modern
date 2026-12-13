@@ -18,6 +18,7 @@
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.digger_helmet.title": "Hełmy górnika",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.grappling_hook.title": "Lina z hakiem",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.harpoon.title": "Harpun",
+    "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.coil.text": "Kliknij PPM $(item)metalową liną$() na dwóch płotach, aby stworzyć $(item)tyrolkę$()! Zbuduj ją nad sobą, a potem wystrzel $(l:logistics/exploration_gear#harpoon)harpun$() w płot i śmigaj.",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.hang_glider.text": "$(item)Lotnia$() pozwala podróżować poziomo przez duże odległości, co sprawia, że jest świetna do przemierzania otwartych obszarów.",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.jetpacks.title": "Jetpacki",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.relations.title": "Czytaj dalej"

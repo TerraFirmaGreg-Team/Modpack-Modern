@@ -3,7 +3,7 @@
     "quests.stone_age.subtitle": "简陋开端",
     "quests.stone_age.foods.title": "饿了？",
     "quests.stone_age.foods.subtitle": "我的便餐在哪里？",
-    "quests.stone_age.foods.desc": "在群峦格雷中，世界是严酷的，生存最重要的方面之一就是获取食物。大多数食物本身营养价值很低，而有些食物如果不煮熟甚至会致命。你的饥饿值由生命值旁边的绿色条表示。\n\n首先从获取任何形式的食物开始。",
+    "quests.stone_age.foods.desc": "在群峦格雷中，世界是严酷的，生存最重要的方面之一就是获取食物。大多数食物本身营养价值很低，而有些食物如果不煮熟甚至会致命。你的营养状态由饥饿条上不同食物的图标表示，而你的饱和度则通过金色的边框显示。\n\n首先从获取任何形式的食物开始。",
     "quests.stone_age.nutrition.title": "机制：营养",
     "quests.stone_age.nutrition.subtitle": "你什么意思，我不能只吃牛排？",
     "quests.stone_age.nutrition.desc": "群峦格雷中的每种基本食物都含有营养价值，这些营养素分为5个不同的类别：&l谷物&r、&l水果&r、&l蔬菜&r、&l蛋白质&r和&l乳制品&r。\n\n若你仅摄取单一营养，比如蛋白质，将导致整体健康状下降，而保持均衡饮食可以让你拥有更高的最大生命值。每100点生命值对应一颗心。\n\n查看野外指南中“食物与水”部分以获取完整详情。",

@@ -11,7 +11,7 @@
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.analog_lever.text": "Chcesz zapewnić stałą siłę sygnału? $(item)Dźwignia analogowa$() jest do tego idealna.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.threshold_switch.text": "$(item)Przełącznik progowy$() wysyła sygnał redstone zależny od stopnia zapełnienia pojemnika. Działa zarówno z przedmiotami, jak i płynami.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.smart_observer.text": "$(item)Inteligentny detektor$() to zaawansowana wersja zwykłego $(item)detektora$(). Można go filtrować, a także pozwala na wykrywanie zmian poziomu płynów.",
-    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.link.text": "$(item)Nadajniki sygnału$() mogą przesyłać sygnał redstone bezprzewodowo.",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.link.text": "$(item)Łącza redstone$() mogą przesyłać sygnał bezprzewodowo.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.cover.title": "Osłony maszyn",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.relations.title": "Czytaj dalej"
 }

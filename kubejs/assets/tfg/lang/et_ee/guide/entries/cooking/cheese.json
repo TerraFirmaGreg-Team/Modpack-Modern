@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.cooking.cheese.name": "Juustu valmistamine",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.0.text": "Juustu valmistamiseks tuleb piim esmalt $(thing)kalgendada$(). Piima kalgendamiseks vajad $(thing)laapi$(). Laapi saadakse $(thing)mäletsevate$() loomade maost. Nende hulka kuuluvad $(l:the_world/wild_animals#yak)jakid$(), $(l:the_world/wild_animals#cow)lehmad$(), $(l:the_world/wild_animals#sheep)lambad$(), $(l:the_world/wild_animals#goat)kitsed$() ja $(l:the_world/wild_animals#musk_ox)muskusveised$(). Piima kalgendamiseks sulge see 4 tunniks koos laabiga $(item)tünni$().",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.title": "Juustukalgend",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.text": "Kalgendatud piima saab muuta $(thing)juustukalgendiks$(), sulgedes selle koos $(thing)juusturiidega$() tünni. $(l)Juusturiie ei ole korduvkasutatav$().$(br)Juustukalgendit saab segada mõne koostisosaga ja praadida, et valmistada $(item)õlletainas juustukalgendit$(), või laagerdada märgadeks ja kuivadeks juustudeks.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.title": "Juustukerad",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.text": "Juustukerad on plokid, mis on valmistatud $(item)juustukalgendist$(). Säilivusaja pikendamiseks tuleks juustukerasid $(thing)laagerdada$() $(l:cooking/decay#cellar)keldris$(). Söödava juustu saamiseks juustukerast tuleb see kera küljest lahti lõigata, vajutades sellel $(thing)noaga$() klahvi $(item)$(k:key.use)$(). Kui kera lahti lõigatakse või lõhutakse, läheb laagerdumine kaotsi!$(br)$(thing)Kuivad juustud$() valmistatakse kalgendist ja soolast, samas kui $(thing)märgi juuste$() laagerdatakse merevees.",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.3.text": "Juustukera laagerdumisetapid: $(thing)Värske$() + 28 päeva → $(thing)Laagerdunud$() + 112 päeva → $(thing)Küps$().",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.relations.title": "Lisalugemist"
+}

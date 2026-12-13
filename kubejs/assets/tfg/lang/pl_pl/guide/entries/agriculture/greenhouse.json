@@ -8,6 +8,7 @@
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.irrigation.title": "Nawadnianie",
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.piping.title": "Rury",
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.auto_planting.title": "Automatyczne sadzenie",
+    "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.auto_planting.text": "$(thing)Mechaniczne ramiona$() mogą sadzić uprawy w donicach. Gdy ustawisz donicę jako cel ramienia, będzie ono samo pobierać nasiona z przypisanych składnic i sadzić je w donicach odpowiednich dla danego rodzaju nasion.",
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.auto_harvesting.title": "Automatyczne zbieranie",
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.bees_and_taps.title": "Ule i kraniki do drzew",
     "guide.tfg.field_guide.entries.agriculture.greenhouse.pages.hydroponics.text": "$(item)Instalacja hydroponiczna$() to ulepszenie elektrycznej szklarni na poziomie $(9)IN$(), które pozwala uprawiać dowolne rośliny w dowolnym wymiarze i obsługuje $(item)włazy zrównoleglania$().",

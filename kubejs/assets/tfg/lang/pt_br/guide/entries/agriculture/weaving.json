@@ -1,3 +1,9 @@
 {
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "Tecelagem",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "Fiação",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "O Tear",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "O tear é feito apenas de $(thing)Madeira Serrada$() e um $(thing)Graveto$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Tecido",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Os estágios de trabalho no tear.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Leitura Complementar"
 }

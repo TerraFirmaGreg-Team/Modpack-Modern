@@ -422,5 +422,8 @@
 	"screen.matter_manipulator.tooltip.stack_plus": "增加额外堆叠副本的数量。",
 	"screen.matter_manipulator.tooltip.start_operation": "开始配置的物质操纵器操作。",
 	"screen.matter_manipulator.tooltip.unload_blueprint": "从此操纵器卸载蓝图。文件仍保留在你的蓝图库中。",
-	"screen.matter_manipulator.transform": "变换"
+	"screen.matter_manipulator.transform": "变换",
+	"matter_manipulator.block_cost.mekanism.bounding": "有所属的通用机械放置",
+	"matter_manipulator.refusal.mekanism.bounding": "属于大型通用机械的一部分，请移除机械本身。",
+	"matter_manipulator.skip.mekanism.bounding_obstructed": "机械其余部分所需的空间已被占用"
 }

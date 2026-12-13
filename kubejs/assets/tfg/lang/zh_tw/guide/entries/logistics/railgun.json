@@ -1,8 +1,8 @@
 {
     "guide.tfg.field_guide.entries.logistics.railgun.name": "星際軌道炮",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.index.text": "$(li)$(bold)$(l:logistics/railgun#sender)軌道炮發送端$()$(li2)$(l:logistics/railgun#ammo)軌道炮彈藥$()$(li2)$(l:logistics/railgun#input_bus)軌道炮輸入匯流排$()$(li)$(bold)$(l:logistics/railgun#monitor)物流監控器$()$(li)$(bold)控制規則$()$(li2)$(l:logistics/railgun#redstone)紅石$()$(li2)$(l:logistics/railgun#supply_exact)精確供應$()$(li2)$(l:logistics/railgun#delay)延遲$()$(li)$(bold)$(l:logistics/railgun#receiver)軌道炮接收端$()$(li2)$(l:logistics/railgun#output_bus)接收端輸出匯流排$()$(li)$(bold)$(l:logistics/railgun#tips)小技巧$()",
-    "guide.tfg.field_guide.entries.logistics.railgun.pages.1.text": "在$(tfg)中，要跨維度或長距離運送物品，你必須建造特殊的$(thing)多方塊結構$()。$(br2)這套系統$(thing)強大又靈活$()，提供多種設定，讓你依照需求自訂物流。$(br2)怎麼，你以為用 AE2 的量子隧道就能搞定一切了嗎？",
-    "guide.tfg.field_guide.entries.logistics.railgun.pages.2.text": "這套系統最適合把所有$(thing)被動生產$()的資源，準確送到其他行星上需要的地方！它還附帶強大的$(thing)設定系統$()，讓你在同一個地方控制一切。$(br2)要架設這套系統，你需要三個組件：$(br2)$(bold)星際軌道炮$()$(br)這是把物品發射到太空另一端的$(thing)發送端$()。",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.1.text": "在$(tfg)中，要跨維度或長距離運送物品，你必須建造特殊的$(thing)多方塊結構$()。$(br2)這套系統$(thing)強大又靈活$()，提供多種設定，讓你依照需求自訂物流。$(br2)怎麼，以為用 AE2 的量子隧道就能搞定一切了嗎？",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.2.text": "這套系統最適合把所有$(thing)被動生產$()的資源，精準送達其他星球的指定位置！它還自帶強大的$(thing)設定系統$()，讓你在同一位置控制一切。$(br2)架設這套系統，需要三個組件：$(br2)$(bold)星際軌道炮$()$(br)把物品發射到太空另一端的$(thing)發送端$()。",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.3.text": "$(bold)星際接收器$()$(br)這是接住並儲存送來物品的$(thing)接收端$()。$(br2)$(bold)星際物流監控器$()$(br)這是$(thing)中央控制台$()，你可以在這裡定義整個運輸系統的規則和行為。$(br2)有了這些機器，你就能有效率地自動化大規模運輸，甚至是在行星之間！",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.sender.title": "軌道炮發送端",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.sender.text": "$(item)星際軌道炮$()是你的$(thing)發送端多方塊結構$()。$(br2)它負責把物品發射到遠方的$(thing)接收端$()，但本身無法接收任何物品。",

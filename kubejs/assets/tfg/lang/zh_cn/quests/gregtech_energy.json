@@ -20,7 +20,7 @@
     "quests.gregtech_energy.moving_amp.title": "管理电流",
     "quests.gregtech_energy.moving_amp.subtitle": "它会烧掉？",
     "quests.gregtech_energy.moving_amp.desc.1": "你会注意到每种导线均有其&e最大电流值&r——即电缆在烧毁前可安全承载的电流上限。\n要计算流经电缆的电流数，需考虑以下两个因素：\n\n发电机或电池会输出特定电流数：\n电池箱的输出电流数等于其内部电池数量。\n每个单方块发电机输出&e1A&r。\n对于多方块发电机，其输出取决于&a发电机能源仓&r——具体数值可在悬浮提示中查看。\n\n电流输出同时受需求影响：接入电网的每台设备会根据其内部缓冲区的需求请求相应电流数。",
-    "quests.gregtech_energy.moving_amp.desc.2": "让我们看看这个例子：\n假设你有&e6台机器&r连接到一个装有8块电池的&e8倍电池箱&r上。\n电池箱会尝试向每台机器输送&e1A&r的电流，总计&e6A&r。\n电流按顺序输送：距离最近的机器优先获得电力，最远的机器最后获得。\n如果你使用的电缆仅支持&c4A&r，它们将会&c烧毁&r。在这种情况下，你需要能承载&a8A&r的电缆。\n\n&b提示：&r线路中的第一台机器可能需要能处理&e8A&r电流的电缆，\n但最后一台机器可能只需要&e1A&r，因为它只能接收到剩余的电量。\n&c⚠注意：&r如果在末端再添加一台机器，导致总电流超过电缆上限，就可能会引起电缆烧毁。",
+    "quests.gregtech_energy.moving_amp.desc.2": "让我们看看这个例子：\n假设你有&e6台机器&r连接到一个装有8块电池的&e8倍电池箱&r上。\n电池箱会尝试向每台机器输送&e1A&r的电流，总计&e6A&r。\n电流按顺序输送：距离最近的机器优先获得电力，最远的机器最后获得。\n如果你使用的电缆仅支持&c4A&r，它们将会&c烧毁&r。在这种情况下，你需要能承载&a8A&r的电缆。\n\n&l&9提示：&r线路中的第一台机器可能需要能处理&e8A&r电流的电缆，\n但最后一台机器可能只需要&e1A&r，因为它只能接收到剩余的电量。\n&c⚠注意：&r如果在末端再添加一台机器，导致总电流超过电缆上限，就可能会引起电缆烧毁。",
     "quests.gregtech_energy.moving_amp.task": "我懂了",
     "quests.gregtech_energy.produce_energy.title": "生产能量",
     "quests.gregtech_energy.produce_energy.subtitle": "天然气还是石油？",

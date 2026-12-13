@@ -164,6 +164,7 @@
 	"gui.computercraft.config.turtle.normal_fuel_limit.tooltip": "Limit ilości paliwa dla żółwi.",
 	"gui.computercraft.config.turtle.tooltip": "Różne opcje dotyczące żółwi.",
 	"gui.computercraft.config.upload_max_size": "Limit rozmiaru wysyłanego pliku (bajty)",
+	"gui.computercraft.config.upload_max_size.tooltip": "Limit rozmiaru wysyłanego pliku w bajtach. Musi wynosić od 1 KiB do 16 MiB.\nPamiętaj, że wysyłanie jest przetwarzane w jednym ticku – duże pliki lub\nsłaba sieć mogą zawiesić wątek sieciowy. Uważaj też na miejsce na dysku!",
 	"gui.computercraft.config.upload_nag_delay": "Opóźnienie przypomnienia o przesyłaniu",
 	"gui.computercraft.config.upload_nag_delay.tooltip": "Opóźnienie w sekundach, po którym zostanie wyświetlone powiadomienie o nieobsłużonych importach. Ustaw wartość 0, aby wyłączyć.",
 	"gui.computercraft.pocket_computer_overlay": "Komputer przenośny jest otwarty. Naciśnij ESC, aby zamknąć.",

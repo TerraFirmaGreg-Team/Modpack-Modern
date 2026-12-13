@@ -991,7 +991,13 @@
 	"item.ae2.filter_terminal": "ME过滤终端",
 	"key.ae2.cycle_controller_animation": "切换控制器动画",
 	"key.ae2.pin_entry": "固定/取消置顶条目",
+	"gui.ae2.CraftingPlanSaveFailed": "保存合成计划图像失败: %s",
+	"gui.ae2.CraftingPlanSaved": "已将合成计划保存为 %s",
+	"gui.ae2.CraftingPlanTooLarge": "合成计划太大，无法保存为图像",
 	"gui.tooltips.ae2.AddFavorite": "添加至收藏",
 	"gui.tooltips.ae2.ExportCraftingPlan": "保存为图片",
-	"gui.tooltips.ae2.RemoveFavorite": "从收藏中移除"
+	"gui.tooltips.ae2.ExportCraftingPlanHint": "将整个合成计划保存为 PNG 图像。",
+	"gui.tooltips.ae2.FavoriteHint": "收藏夹列在首位。",
+	"gui.tooltips.ae2.RemoveFavorite": "从收藏中移除",
+	"item.ae2.sticky_card": "粘性卡"
 }

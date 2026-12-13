@@ -244,7 +244,7 @@
 	"create_connected.ponder.dashboard.header": "Używanie pulpitów",
 	"create_connected.ponder.dashboard.text_1": "Pulpit to miniwyświetlacz z 4 liniami",
 	"create_connected.ponder.dashboard.text_2": "Statyczny tekst może być aplikowany za pomocą zapisanych notatek",
-	"create_connected.ponder.dashboard.text_3": "A dynamiczny tekst można uzyskać za pomocą linków wyświetlacza",
+	"create_connected.ponder.dashboard.text_3": "A dynamiczny tekst można uzyskać za pomocą łączy wyświetlacza",
 	"create_connected.ponder.dashboard.text_4": "Pulpit może być barwiony za pomocą barwników lub świecącego atramentu",
 	"create_connected.ponder.dashboard.text_5": "Informacje wyświetlane na pulpicie są przesyłane do interfejsu graczy siedzących przed nim",
 	"create_connected.ponder.dashboard.text_6": "Ta opcja może być wyłączona przy użyciu klucza",
@@ -353,7 +353,7 @@
 	"item.create_connected.music_disc_elevator.desc": "Kevin MacLeod - Casa Bossa Nova",
 	"item.create_connected.music_disc_interlude": "Płyta muzyczna",
 	"item.create_connected.music_disc_interlude.desc": "Kevin MacLeod - Local Forecast - Elevator",
-	"item.create_connected.redstone_link_wildcard": "Uniwersalny emiter sygnału",
-	"item.create_connected.redstone_link_wildcard.tooltip.summary": "Pozwala emiterowi sygnału dopasować się do dowolnej częstotliwości przypisanej do slota, w którym został umieszczony.",
+	"item.create_connected.redstone_link_wildcard": "Symbol wieloznaczny łącza redstone",
+	"item.create_connected.redstone_link_wildcard.tooltip.summary": "Umieść ten przedmiot w slocie łącza redstone, aby w tym slocie pasowała dowolna częstotliwość.",
 	"itemGroup.create_connected.main": "Create: Connected"
 }
