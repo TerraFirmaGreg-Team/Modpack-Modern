@@ -87,4 +87,50 @@ function registerTFGVenusMaterials(event) {
 		.components('1x hydrogen', '1x iodine')
 
 	//#endregion
+
+	//#region Geyser
+
+	event.create('tfg:super_heated_vadose_slurry')
+        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(1203))
+		.color(0xFBED33)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('steam'))
+
+	event.create('tfg:heated_vadose_slurry')
+        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(1203))
+		.color(0x9F9624)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('steam'))
+
+	event.create('tfg:super_heated_phreatic_brine')
+        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(403))
+		.color(0xAD20B9)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('steam'))
+
+	event.create('tfg:heated_phreatic_brine')
+        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(403))
+		.color(0x6B0D73)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('steam'))
+
+	event.create('tfg:geothermal_silica_brine')
+        .liquid(172)
+		.color(0xA0C2AF)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('dull'))
+
+	event.create('tfg:vadose_slurry')
+        .liquid(320)
+		.color(0xC6A927)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('volatile'))
+
+	event.create('tfg:phreatic_brine')
+        .liquid(320)
+		.color(0x851C8E)
+		//.components('1x hydrogen', '1x iodine')
+		.iconSet(GTMaterialIconSet.getByName('volatile'))
+
+
 }

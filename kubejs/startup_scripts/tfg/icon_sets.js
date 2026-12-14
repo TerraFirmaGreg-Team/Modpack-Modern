@@ -55,6 +55,9 @@ function registerTFGIconSets(event) {
 	event.create('tfc_sphalerite').parent('dull')
 	event.create('tfc_tetrahedrite').parent('dull')
 	event.create('tfc_chromite').parent('dull')
+
+    event.create('steam').parent('dull')
+    event.create('volatile').parent('dull')
 		
 	event.create('nether_quartz').parent('quartz')
     event.create('anthracite').parent('lignite')

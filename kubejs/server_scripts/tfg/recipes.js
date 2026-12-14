@@ -126,4 +126,5 @@ const registerTFGRecipes = (event) => {
 	registerTFGPastoralRecipes(event)
 
 	registerTFGMicrobeRecipes(event)
+	registerTFGGeyserRecipes(event)
 }
