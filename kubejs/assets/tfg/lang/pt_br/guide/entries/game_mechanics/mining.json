@@ -1,0 +1,21 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.mining.name": "Mineração & Desabamentos",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.index.text": "$(li)$(bold)$(l:game_mechanics/mining#tools)Ferramentas$()$(li)$(bold)$(l:game_mechanics/mining#collapses)Desabamentos$()$(li2)$(l:game_mechanics/mining#gravity)Gravidade$()$(li)$(bold)$(l:game_mechanics/mining#supports)Vigas de Suporte$()$(li2)$(l:game_mechanics/mining#higher_tiers)Suportes de Tier Alto$()$(li)$(bold)$(l:game_mechanics/mining#explosives)Explosivos$()$(li)$(bold)$(l:game_mechanics/mining#processing)Processamento de Minérios$()",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.intro.title": "Introdução",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.intro.text": "Assim que você $(l:craftsmanship/metallurgy)localizar$() um veio de minério, poderá começar a escavá-lo para obter recursos. No entanto, existem algumas diferenças em relação ao Minecraft base para se ter em mente ao minerar. Por exemplo, $(l:game_mechanics/mining#collapses)Desabamentos$(), $(l:game_mechanics/mining#supports)Vigas de Suporte$(), $(l:game_mechanics/hazards)Materiais Perigosos$() e $(l:game_mechanics/mining#processing)Processamento de Minérios$().",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.tools.title": "Ferramentas",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.collapses.title": "Desabamentos",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.gravity.title": "Gravidade",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.supports.title": "Vigas de Suporte",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.7.text": "$(bold)DICA$(): Você pode usar vigas de suporte verticais de madeira com vigas de suporte horizontais de maior qualidade, como concreto.",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_3d.title": "Área de Suporte",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.block_range.title": "Área de influência dos Blocos",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.pass_condition.title": "Condição Segura",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.fail_condition.title": "Condição de Falha",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.higher_tiers.title": "Tiers mais Altos",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_tips.title": "Dicas",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.explosives.title": "Explosivos",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.processing.title": "Processamento Básico de Minérios",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.purifying.title": "Purificando pó de minérios",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.relations.title": "Leitura Complementar"
+}

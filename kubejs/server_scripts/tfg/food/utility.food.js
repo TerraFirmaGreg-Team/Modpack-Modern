@@ -52,9 +52,12 @@ global.registerFoodRecipe = (event, type, id, duration, EUt, text, data) => {
 				item = item.slice(match[0].length);
 			}
 			inputs.push($SizedIngredient.create(item, count))
-		} else {
+		} else if (Array.isArray(item)) {
 			gregInputs.push(item[0])
 			inputs.push(item[1])
+		} else {
+			gregInputs.push(item)
+			inputs.push($SizedIngredient.create(item, 1))
 		}
 	});
 
@@ -708,6 +711,12 @@ global.ingredientStackInputParser = function(inputArray) {
 	inputArray.forEach(input => {
 		// Skip null or undefined entries in the list.
 		if (!input) return;
+
+		// Pass non-string ingredients through directly.
+		if (typeof input !== 'string') {
+			formattedInputs.push(TFC.ingredient.notRotten(input));
+			return;
+		}
 		
 		// Regex splits '4x item:name' into ['4x item:name', '4', 'item:name']
 		let match = input.match(/^(\d+)x\s+(.+)$/);

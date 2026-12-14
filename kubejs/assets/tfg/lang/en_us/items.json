@@ -143,6 +143,7 @@
     "item.tfg.food.raw_moon_rabbit": "Raw Moon Rabbit",
     "item.tfg.food.cooked_moon_rabbit": "Cooked Moon Rabbit",
     "item.tfg.food.freeze_dried_fruit": "Freeze Dried Fruit",
+    "item.tfg.food.freeze_dried_fruit.dynamic": "Freeze Dried %s",
     "item.tfg.food.calorie_paste": "Calorie Paste",
     "item.tfg.food.meal_bag": "Meal Bag",
     "item.tfg.food.ice_soup": "Ice Soup",
@@ -196,9 +197,14 @@
     "item.tfg.food.raw_bison_meat": "Raw Bison Meat",
     "item.tfg.food.cooked_bison_meat": "Cooked Bison Meat",
     "item.tfg.food.fruit_yogurt": "Fruit Yogurt",
+    "item.tfg.food.fruit_yogurt.dynamic": "%s Yogurt",
     "item.tfg.food.yogurt": "Yogurt",
     "item.tfg.food.juice": "Fruit Juice",
+    "item.tfg.food.fruit_juice.dynamic": "%s Juice",
     "item.tfg.food.smoothie": "Fruit Smoothie",
+    "item.tfg.food.fruit_smoothie.dynamic": "%s Smoothie",
+    "item.tfg.food.fruitade": "Fruitade",
+    "item.tfg.food.fruitade.dynamic": "%sade",
 
     "item.tfg.spice.bay_leaf": "Bay Leaf",
     "item.tfg.spice.cardamom_pods": "Cardamom Pods",
@@ -496,7 +502,6 @@
 
     "item.tfg.food.lavacado": "Lavacado",
     "item.tfg.food.magmango": "Magmango",
-    "item.tfg.food.freeze_dried.magmango": "Freeze Dried Magmango",
     "item.tfg.food.fly_agaric": "Fly Agaric",
     "item.tfg.food.crude_gelatin": "Crude Gelatin",
 

@@ -444,28 +444,45 @@ function registerTFGBakingAndDessertFoodRecipes(event) {
 
 		// Smoothie from yogurt.
     	global.generateMixingFoodRecipes(event, [`2x ${fruit.id}`, 'tfg:food/yogurt', 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
-			TFC.isp.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
-				(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
+			TFC.isp.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_smoothie.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.8).water(20).quenching(2).cooling(8),
 				[(portion) => portion.nutrientModifier(1.2).saturationModifier(2.5)]
 			), `smoothie/${fruit.name}`);
 
+		// Smoothie from fruit yogurt.
+		let fruitYogurt = Ingredient.of(Item.of('tfg:food/fruit_yogurt', {
+			dynamic_color: fruit.color.toString(),
+			dynamic_name: [fruit.id, 'item.tfg.food.fruit_yogurt.dynamic']
+		}).weakNBT())
+
+		global.generateMixingFoodRecipes(event, [fruitYogurt, 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
+			TFC.itemStackProvider.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_smoothie.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.8).water(20).quenching(2).cooling(8),
+				[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
+			), `smoothie/fruit_yogurt_${fruit.name}`);
+
+		// Smoothie from fruit juice.
+		let fruitJuice = Ingredient.of(Item.of('tfg:food/juice', {
+			dynamic_color: fruit.color.toString(),
+			dynamic_name: [fruit.id, 'item.tfg.food.fruit_juice.dynamic']
+		}).weakNBT())
+
+		global.generateMixingFoodRecipes(event, [fruitJuice, 'tfg:food/yogurt', '2x firmalife:ice_shavings'], null, null, '2x tfg:food/smoothie', false, true, true, 4,
+			TFC.itemStackProvider.of('2x tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_smoothie.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.8).water(20).quenching(2).cooling(8),
+				[(portion) => portion.nutrientModifier(1).saturationModifier(1.1)]
+			), `smoothie/fruit_juice_${fruit.name}`);
+
+		// Fruitade!
+		global.generateMixingFoodRecipes(event, [fruitJuice, '2x #tfc:sweetener'], '#tfg:clean_water 200', null, 'tfg:food/fruitade', false, true, true, 4,
+			TFC.itemStackProvider.of('tfg:food/fruitade').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruitade.dynamic']}).meal(
+				(food) => food.hunger(4).decayModifier(1.0).water(50).quenching(3).sugary(6),
+				[(portion) => portion.nutrientModifier(1).saturationModifier(1.1)]
+			), `fruitade/fruit_juice_${fruit.name}`);
 	});
-
-	// Smoothie from fruit yogurt.
-	global.generateMixingFoodRecipes(event, ['tfg:food/fruit_yogurt', 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
-		TFC.itemStackProvider.of('tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
-			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-			[(portion) => portion.nutrientModifier(1.2).saturationModifier(1.5)]
-		), 'smoothie/fruit_yogurt');
-
-	// Smoothie from fruit juice.
-	global.generateMixingFoodRecipes(event, ['tfg:food/juice', 'tfg:food/yogurt', '2x firmalife:ice_shavings'], null, null, '2x tfg:food/smoothie', false, true, true, 4,
-		TFC.itemStackProvider.of('2x tfg:food/smoothie').simpleModifier('tfg:copy_nbt').meal(
-			(food) => food.hunger(4).decayModifier(1.8).water(10).quenching(2).cooling(8),
-			[(portion) => portion.nutrientModifier(1).saturationModifier(1.1)]
-		), 'smoothie/fruit_juice');
 	
 	global.washingHelper(event, 'tfg:food/smoothie', 'tfc:empty_jar');
+	global.washingHelper(event, 'tfg:food/fruitade', 'tfc:empty_jar');
 
 	//#endregion
 	//#region Misc Desserts

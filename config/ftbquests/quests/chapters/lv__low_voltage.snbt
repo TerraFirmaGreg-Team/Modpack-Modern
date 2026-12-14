@@ -8,12 +8,6 @@
 	order_index: 0
 	quest_links: [
 		{
-			id: "0EA7766FE6845121"
-			linked_quest: "0FFBB6177DEB0A23"
-			x: -14.5d
-			y: 15.0d
-		}
-		{
 			id: "46612C429BCA8A18"
 			linked_quest: "6BAC3BE1D4FE0F6B"
 			shape: "heart"
@@ -81,6 +75,12 @@
 			size: 1.5d
 			x: 1.0d
 			y: 10.0d
+		}
+		{
+			id: "63FC5720E9791C85"
+			linked_quest: "3F5E2493002E0DAC"
+			x: -14.5d
+			y: 15.0d
 		}
 	]
 	quests: [

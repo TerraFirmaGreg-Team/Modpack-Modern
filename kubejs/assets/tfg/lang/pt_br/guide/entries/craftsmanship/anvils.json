@@ -1,10 +1,16 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.name": "Bigornas",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.intro.title": "Introdução",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.stone_anvil.title": "Bigorna de Pedra",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.4.text": "Convertendo a rocha bruta central numa bigorna.",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.raw_rock.title": "Obtendo Rocha Bruta",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.6.text": "Minerando todos os seis lados de uma rocha bruta - uma vez completa, o bloco central cairá como um item.",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.10.text": "Todos tipos de bigornas de metal.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.14.text": "A Interface da bigorna.",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.targets.title": "Alvos",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.working_rules.title": "Regras de Trabalho",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.forging_bonus.title": "Bônus de Forjamento",
-    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.perfectly_forged.title": "Forjado Perfeitamente"
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.perfectly_forged.title": "Forjado Perfeitamente",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.ui_explained.title": "A Interface e Você",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.how_to_perfectly_forge.title": "Como Forjar Perfeitamente"
 }

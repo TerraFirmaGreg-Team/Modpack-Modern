@@ -1,4 +1,5 @@
 {
+    "tfg.field_guide.name": "野外指南",
     "guide.tfg.field_guide.book.name": "野外指南",
     "guide.tfg.field_guide.book.landing_text": "歡迎來到$(bold)$(#ff0fb7)群巒$(#595959)格雷$()！$(br)本指南是你遊戲過程中的主要資訊來源之一，請花時間通讀一遍。$(br)$(bold)網頁版$()：$(li)$(l:https://wiki.terrafirmagreg.team/modern/field-guide/en_us/)線上野外指南$()$(br2)$(bold)提示$()：點擊$(italic)條目索引$()並$(d)直接輸入即可搜尋$()。"
 }
