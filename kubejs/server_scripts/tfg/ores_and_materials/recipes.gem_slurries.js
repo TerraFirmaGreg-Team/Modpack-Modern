@@ -49,6 +49,7 @@ function registerTFGGemSlurriesProcessing(event) {
         [GTMaterials.Opal,                             'opal',           SLURRY],
         [GTMaterials.GarnetYellow,                     'yellow_garnet',  SLURRY],
         [GTMaterials.Realgar,                          'realgar',        SLURRY],
+        //[TFGHelpers.getMaterial('tfg:calorite'),       'calorite',       SLURRY],
     ];
 
     gemMaterials.forEach(([material, output, amounts]) => {

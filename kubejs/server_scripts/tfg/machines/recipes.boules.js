@@ -106,7 +106,8 @@ function registerTFGBouleRecipes(event) {
 		['ssoc',  'simple_soc_wafer',  'cyan',       6, 350],
 		['nand',  'nand_memory_wafer', 'gray',       2, 700],
 		['pic',   'mpic_wafer',        'brown',      2, 700],
-		['soc',   'soc_wafer',         'magenta',    2, 700]
+		['soc',   'soc_wafer',         'magenta',    2, 700],
+		['nor',   'nor_memory_wafer',  'rose_quartz',  1, 900]
 	]
 
 	ZIRCONIA_ENGRAVINGS.forEach(([name, chip, lens, count, duration]) => {
@@ -120,8 +121,6 @@ function registerTFGBouleRecipes(event) {
 	})
 
 	// Venus Wafer Rework
-
-	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_nor_phosphorus' }, 'gtceu:phosphorus_wafer', 'tfg:zirconia_wafer')
 
 	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_soc_phosphorus' }, '#forge:lenses/yellow', '#forge:lenses/magenta')
 	event.replaceInput({ id: 'gtceu:laser_engraver/engrave_soc_naquadah' }, '#forge:lenses/yellow', '#forge:lenses/magenta')
@@ -205,6 +204,7 @@ function registerTFGBouleRecipes(event) {
 	event.remove({ id: 'gtceu:electric_blast_furnace/phosphorus_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/naquadah_boule' })
 	event.remove({ id: 'gtceu:electric_blast_furnace/neutronium_boule' })
+	event.remove({ id: 'gtceu:laser_engraver/engrave_nor_phosphorus' })
 
 	//event.remove({ id: 'gtceu:chemical_reactor/hpic_wafer' })
 	//event.remove({ id: 'gtceu:large_chemical_reactor/hpic_wafer' })
