@@ -10,7 +10,7 @@
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "The recipe for $(thing)Wool Cloth$() takes 16 $(thing)Wool Yarn$(). Adding to the loom is done with $(item)$(k:key.use)$(). Then, hold down $(item)$(k:key.use)$() to begin working the loom. When it is done, press $(item)$(k:key.use)$() to retrieve the item.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "The stages of the loom working.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "Power Loom",
-    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "Weaving can be automated with a $(thing)Power Loom$(), which runs on $(item)Create$() mechanical power.",
-    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "Connect mechanical power to the right side of the Power Loom. Fill it as you would a regular loom, and it will weave the cloth for you. Hoppers can fill it from the sides and take the cloth out from below. Power Looms cannot be worked by hand.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "The $(thing)Power Loom$() is a loom that can be automated by supplying $(thing)Mechanical Power$() to its right side.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "Fill the Power Loom as you would a regular loom, and it will weave the cloth for you. It weaves as fast as a loom worked by hand at 16 $(thing)RPM$(), its top speed, half as fast at 8 and a quarter as fast at 4. Hoppers can fill it from the sides and take the cloth out from below. Power Looms cannot be worked by hand.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Further Reading"
 }
