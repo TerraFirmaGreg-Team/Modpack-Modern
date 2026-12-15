@@ -473,7 +473,7 @@ const registerTooltips = (event) => {
 
 	//#region Generator Exhausts
 
-	const GENERATOR_EXHAUST_TIERS = { lv: '§7LV', mv: '§bMV', hv: '§6HV' };
+	const GENERATOR_EXHAUST_TIERS = { lv: '�7LV', mv: '�bMV', hv: '�6HV' };
 	const GENERATOR_EXHAUSTS = [
 		{ name: 'gas_exhaust', generator: 'block.tfg.large_gas_generator', tiers: ['lv', 'mv', 'hv'] },
 		{ name: 'combustion_exhaust', generator: 'block.tfg.large_combustion_generator', tiers: ['lv', 'mv', 'hv'] },

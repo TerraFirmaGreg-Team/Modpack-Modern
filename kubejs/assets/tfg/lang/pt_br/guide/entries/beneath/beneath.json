@@ -1,4 +1,15 @@
 {
+    "guide.tfg.field_guide.entries.beneath.beneath.name": "O que é O Abaixo?",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.differences.text": "Difere da experiência habitual do Nether em certos pontos:$(li)Você entra nele $(l:beneath/beneath#entering)de forma diferente$()$(li)A água não evapora instantaneamente$(li)Uma cama funciona normalmente$(li)Viajar no Abaixo não é mais rápido do que no Mundo Superior$(br2)Em troca, você pode encontrar recursos como $(thing)Argila de Caulim$(), $(thing)Grafite$(), $(thing)veios de minério$() mais ricos e expostos, bem como outros tesouros.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.index.text": "$(li)$(bold)$(l:beneath/beneath#entering)Entrando$() e $(bold)$(l:beneath/beneath#exiting)Saindo$()$(li)$(bold)$(l:beneath/beneath#biomes)Biomas$()$(li2)$(l:beneath/beneath#salt_caves)Camada Superior$()$(li2)$(l:beneath/beneath#tar_pools)Camada Intermediária$()$(li2)$(l:beneath/beneath#ash_forest)Camada Inferior$()$(li)$(bold)$(l:beneath/beneath#geology)Geologia$()$(li2)$(l:beneath/beneath#more_rocks)Mais Rochas$()",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.3.text": "Assim não!",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.entering.title": "Entrando no Abaixo",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.exiting.title": "Saindo do Abaixo",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.biomes.title": "Biomas",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.layers.title": "Camadas",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.geothermal_springs.title": "Fontes Geotérmicas",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.basalt_deltas.title": "Geologia",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.geology.title": "Geologia",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.more_rocks.title": "Mais Rochas",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.relations.title": "Leitura Complementar"
 }

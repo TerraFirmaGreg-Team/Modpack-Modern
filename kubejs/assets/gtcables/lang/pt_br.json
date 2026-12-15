@@ -1,0 +1,15 @@
+{
+	"block.gtcables.connector": "Conector de fio",
+	"tooltip.gtcables.length": "%s / %s m",
+	"message.gtcables.same_connector": "Escolha um conector diferente.",
+	"message.gtcables.duplicate": "Estes conectores já estão conectados.",
+	"message.gtcables.cable_obstructed": "O cabo está obstruído.",
+	"message.gtcables.connected": "Cabo conectado.",
+	"config.gtcables.connection_max_length": "Comprimento Máximo de Conexão",
+	"config.gtcables.render_distance": "Distância de Renderização dos Cabos",
+	"jade.gtcables.voltage": "Voltagem: %s",
+	"jade.gtcables.amperage": "Amperagem: %s",
+	"jade.gtcables.length": "Comprimento: %s m",
+	"jade.gtcables.endpoint_a": "De: %s",
+	"jade.gtcables.endpoint_b": "Para: %s"
+}

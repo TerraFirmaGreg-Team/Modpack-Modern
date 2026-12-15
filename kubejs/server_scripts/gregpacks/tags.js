@@ -73,7 +73,6 @@ function registerGregpacksItemTags(event) {
 		'firmaciv:nav_clock',
 		'firmaciv:barometer',
 		'firmaciv:kayak_paddle',
-		'firmaciv:kayak',
 		'firmaciv:canoe_paddle',
 		'firmaciv:firmaciv_compass',
 		'#tfcscraping:scraping_knives',
@@ -126,6 +125,8 @@ function registerGregpacksItemTags(event) {
 		'matter_manipulator:matter_manipulator_mkii',
 		'matter_manipulator:matter_manipulator_mkiii',
 		'ae2netanalyser:network_analyser',
+		'tfg:harvest_basket',
+		'tfg:aluminium_harvest_basket'
 	];
 
 	toolbeltAllowed.forEach(tag => {
@@ -136,6 +137,15 @@ function registerGregpacksItemTags(event) {
 		event.add('gregpacks:toolbelt_allowed', `gtceu:${color}_dye_spray_can`)
 	});
 
-	event.add('gtceu:extruder_molds', 'gregpacks:module_extruder_mold')
-	event.add('gtceu:casting_molds', 'gregpacks:module_casting_mold')
+	event.add('gregpacks:backpack_not_allowed', '#mts:all_vehicles')
+	event.add('gregpacks:backpack_not_allowed', '#immersive_aircraft:aircraft')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_1_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_2_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_1_double_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'tfg:tier_2_double_rocket')
+	event.add('gregpacks:backpack_not_allowed', 'ad_astra:tier_1_rover')
+
+	// Temporary for backpack converting
+	event.add('tfg:backpack_converting', '#forge:rods/wooden')
+	event.add('tfg:backpack_converting', '#tfc:any_knapping')
 }

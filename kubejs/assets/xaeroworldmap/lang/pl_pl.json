@@ -40,7 +40,7 @@
   "gui.xaero_box_map_writing_distance": "Maksymalna odległość w osiach X i Z (w chunkach), w której chunki mogą być ładowane lub aktualizowane na mapie spoza zapisu świata. Aby wybrać opcję „nieograniczony”, przesuń suwak maksymalnie w lewo. Mapy z zapisu świata zawsze generują się w zasięgu renderowania.",
   "gui.xaero_box_minimap_radar": "%s Radar bytów minimapy jest wyświetlany (wymaga Xaero's Minimap)",
   "gui.xaero_box_no_minimap_radar": "%s Radar bytów minimapy nie jest wyświetlany",
-  "gui.xaero_box_not_closing_menu_when_hopping": "Nie zamykaj menu podczas przeskakiwania do punktu (klikając LPM w menu)",
+  "gui.xaero_box_not_closing_menu_when_hopping": "Niezamykanie menu podczas przechodzenia do punktu nawigacyjnego (kliknięcie LPM w menu)",
   "gui.xaero_box_not_rendering_waypoints": "%s Bez renderowania punktów nawigacyjnych",
   "gui.xaero_box_only_current_map_waypoints": "Wyświetla tylko punkty nawigacyjne przypisane do bieżącej mapy świata, nawet jeśli w pełnym menu punktów nawigacyjnych wybrano dla minimapy inny podświat punktów.",
   "gui.xaero_box_open_players": "Menu śledzonych graczy",

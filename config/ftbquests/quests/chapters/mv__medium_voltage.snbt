@@ -33,6 +33,12 @@
 			x: -5.5d
 			y: 12.0d
 		}
+		{
+			id: "0D1574CA8D2DA060"
+			linked_quest: "0FFBB6177DEB0A23"
+			x: -2.5d
+			y: 6.0d
+		}
 	]
 	quests: [
 		{
@@ -309,7 +315,7 @@
 				type: "item"
 			}]
 			title: "{quests.medium_voltage.mv_stainless.title}"
-			x: -1.0d
+			x: -1.5d
 			y: 7.5d
 		}
 		{
@@ -1720,7 +1726,7 @@
 				}
 			]
 			title: "{quests.medium_voltage.stainless_greate.title}"
-			x: -1.0d
+			x: -1.5d
 			y: 6.0d
 		}
 		{
@@ -2117,8 +2123,8 @@
 				type: "item"
 			}]
 			title: "{quests.medium_voltage.rhenium.title}"
-			x: -3.0d
-			y: 6.0d
+			x: -5.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["47DDBCD42985A993"]
@@ -2140,8 +2146,8 @@
 				type: "item"
 			}]
 			title: "{quests.medium_voltage.diamond_tools.title}"
-			x: -5.0d
-			y: 6.0d
+			x: -7.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["5DD01CBADFFF3571"]

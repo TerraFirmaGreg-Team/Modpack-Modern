@@ -1,9 +1,13 @@
 {
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.name": "大きさと重さ",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.intro.text": "すべてのアイテムには$(thing)大きさ⇲$()と$(thing)重さ⚖$()があります。アイテムの大きさと重量は、マウスカーソルを重ねると表示される$(thing)ツールチップ$()に情報があります。",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.size.text": "サイズによって、アイテムが中に収まる$(l:logistics/storage)収納$()ブロックが決まります。$(br)$(li)$(thing)極小$()アイテムはどんなものにも収まります。$(li)$(thing)とても小さい$()アイテムはどんなものにも収まります。$(li)$(thing)小さい$()アイテムは、$(l:craftsmanship/pottery)小さな壺$()に収まります。$()$(li)$(thing)普通$()のアイテムは、$(l:craftsmanship/pottery)大きな壺$()に収まる最大サイズのアイテムです。",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.size.title": "大きさ ⇲",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.2.text": "$(li)$(thing)大きい$()アイテムは、$(l:logistics/storage#chests)チェスト$()に収まる最大のアイテムです。$(l:craftsmanship/pit_kiln)穴窯$()に4つ収まります。$(li)$(thing)非常に大きい$()アイテムは穴窯に1つ収まります。$(li)$(thing)巨大$()なアイテムは通常のストレージには収まりません。これらは重量超過にもカウントされます。",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.text": "重量によってアイテムの最大スタックサイズが決まります。$(br)$(li)$(thing)とても軽い$(): 64$(li)$(thing)軽い$(): 32$(li)$(thing)普通$(): 16$(li)$(thing)重い$(): 4$(li)$(thing)とても重い$(): 1$(br2)ほとんどのアイテムは$(thing)とても軽い$()です。ブロックは主に$(thing)普通$()です。",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.weight.title": "重さ ⚖",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.title": "重量超過",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.overburdening.text": "$(thing)重量超過$()は、$(thing)巨大$()と$(thing)とても重い$()の両方のアイテムを運ぶときに発生します。$(thing)巨大で非常に重い$()アイテムを1つだけ運ぶと、疲れ果てて満腹度の減りが早くなります。2つ以上持ち歩くと$(thing)重量超過$()ステータス効果が発生し、動きが非常に遅くなります。",
+    "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.5.text": "過積載の対象となるアイテムには、$(thing)金床$()、$(thing)密閉された樽$()、および$(thing)るつぼ$()（中身入り）が含まれます。$(br2)注：$(l:agriculture/animal_husbandry#equines) 馬$()も過積載の対象となります。$(br2)$(l:cooking/food_and_water#protein)タンパク質$()のステータスを上げると、過積載状態にならずに追加のアイテムを1つ持ち運ぶことができます。$(br2)$(bold)ヒント：$() 過積載状態になると、$(thing)空気より軽い$()ガスを所持している際に浮いてしまうのを防ぐことができます。",
     "guide.tfg.field_guide.entries.game_mechanics.size_and_weight.pages.relations.title": "関連項目"
 }

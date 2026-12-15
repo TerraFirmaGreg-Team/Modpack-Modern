@@ -1,4 +1,4 @@
 {
     "guide.tfg.field_guide.book.name": "フィールドガイド",
-    "guide.tfg.field_guide.book.landing_text": "$(a)TerraFirmaCraft$()$(br) $(d)Patchouli Guidebook$()$(br) $(7)Japanese $(#ff0000)Edition$()$(7)/日本語版$() $(br2) Created by $(b)katyusha$() $(br) Mosified by $(b)Tomamin$()"
+    "guide.tfg.field_guide.book.landing_text": "$(bold)$(#ff0fb7)TerraFirma$(#595959)Greg$()へようこそ！$(br)このガイドは、プレイ中の主要な情報源の一つとなりますので、ぜひ時間をかけて一通り目を通してください。$(br)$(bold)Web版$():$(li)$(l:https://wiki.terrafirmagreg.team/modern/field-guide/en_us/)オンラインフィールドガイド$().$(br2)$(bold)ヒント$(): $(italic)エントリーインデックス$()をクリックし、$(d)文字を入力して検索$()してください。"
 }

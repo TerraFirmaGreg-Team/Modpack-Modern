@@ -1,10 +1,19 @@
 {
 	"tfc.jei.flint_knapping": "打制石器",
 	"tfc.jei.straw_knapping": "编织干草",
+	"emi.category.tfg.blaze_burner": "烈焰人燃烧室燃料",
+	"emi.category.tfg.combustion_engine": "内燃引擎燃料",
+	"emi.category.tfg.block_interaction": "方块改动",
+	"emi.category.tfg.large_boiler_booster": "大型锅炉助燃剂",
+	"emi.category.tfg.artisan_table": "工匠台",
 	"emi.category.tfg.bartering_loot": "猪灵以物易物",
 	"emi.category.tfg.panning_loot": "淘金",
 	"emi.category.tfg.sluicing_loot": "槽选",
 	"emi.category.tfg.item_repair": "装备修理",
 	"emi.category.tfg.gas_burner_fuel": "燃气灶燃料",
-	"emi.category.tfg.greenhouse_plantable": "温室种植盆"
+	"emi.category.tfg.greenhouse_plantable": "温室种植盆",
+	"emi.category.tfg.unpostable": "蘑菇培育中",
+	"emi.category.tfg.field_guide": "阅读野外指南",
+	"emi.category.tfg.ore_vein_info": "矿脉信息",
+	"emi.category.tfg.fluid_vein_info": "流体矿脉信息"
 }
