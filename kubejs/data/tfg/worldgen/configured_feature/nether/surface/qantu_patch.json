@@ -9,7 +9,7 @@
 						"type": "minecraft:simple_state_provider",
 						"state": {
 							"Name": "tfg:plant/qantu",
-							"Property": {
+							"Properties": {
 								"age": "3"
 							}
 						}

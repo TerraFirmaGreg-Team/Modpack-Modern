@@ -77,7 +77,6 @@
 		[
 			"tfg:venus/terrain/lava_fill",
 			"tfg:venus/surface/inklight",
-			"tfg:venus/surface/bloodthorn",
 			"tfg:venus/surface/volcano_smoke_random"
 		],
 		"#tfg:venus_top_layer_modification"
@@ -145,10 +144,6 @@
 			"charge": 0.7
 		},
 		"aliencraft_kepler:xenoscorpion_surface": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
-		"aliencraft_kepler:tree_mite": {
 			"energy_budget": 0.15,
 			"charge": 0.7
 		}
@@ -236,12 +231,6 @@
 			{
 				"type": "opposing_force:guzzler",
 				"maxCount": 2,
-				"minCount": 1,
-				"weight": 100
-			},
-			{
-				"type": "aliencraft_kepler:tree_mite",
-				"maxCount": 1,
 				"minCount": 1,
 				"weight": 100
 			},

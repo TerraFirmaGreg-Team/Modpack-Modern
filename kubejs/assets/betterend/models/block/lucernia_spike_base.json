@@ -1,0 +1,81 @@
+{
+	"parent": "block/cube_column",
+	"textures": {
+		"side": "betterend:block/lucernia_log_side",
+		"end": "minecraft:block/ancient_debris_top"
+	},
+	"elements": [
+		{
+			"color": 3,
+			"from": [
+				2,
+				0,
+				2
+			],
+			"to": [
+				14,
+				16,
+				14
+			],
+			"faces": {
+				"east": {
+					"uv": [
+						2,
+						0,
+						14,
+						16
+					],
+					"texture": "#side"
+				},
+				"south": {
+					"uv": [
+						2,
+						0,
+						14,
+						16
+					],
+					"texture": "#side"
+				},
+				"north": {
+					"uv": [
+						2,
+						0,
+						14,
+						16
+					],
+					"texture": "#side"
+				},
+				"west": {
+					"uv": [
+						2,
+						0,
+						14,
+						16
+					],
+					"texture": "#side"
+				},
+				"up": {
+					"uv": [
+						2,
+						2,
+						14,
+						14
+					],
+					"cullface": "up",
+					"texture": "#end"
+				},
+				"down": {
+					"uv": [
+						2,
+						2,
+						14,
+						14
+					],
+					"cullface": "down",
+					"texture": "#end"
+				}
+			}
+		}
+	],
+	"credit": "Made with Blockbench"
+}

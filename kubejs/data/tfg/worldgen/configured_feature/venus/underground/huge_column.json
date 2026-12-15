@@ -4,7 +4,7 @@
 		"column_radius": {
 			"type": "minecraft:uniform",
 			"value": {
-				"max_inclusive": 5,
+				"max_inclusive": 14,
 				"min_inclusive": 3
 			}
 		},
@@ -17,7 +17,7 @@
 			}
 		},
 		"replaceable_blocks": "#ad_astra:venus_stone_replaceables",
-		"max_column_radius_to_cave_height_ratio": 0.33,
+		"max_column_radius_to_cave_height_ratio": 0.5,
 		"min_bluntness_for_wind": 0.45,
 		"min_radius_for_wind": 4,
 		"stalactite_bluntness": {

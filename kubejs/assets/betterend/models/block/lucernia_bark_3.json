@@ -1,6 +1,7 @@
 {
-    "parent": "block/cube_mirrored_all", 
+    "parent": "block/cube_column_mirrored",
     "textures": {
-        "all": "betterend:block/lucernia_log_side"
+        "side": "betterend:block/lucernia_log_side",
+        "end": "minecraft:block/ancient_debris_top"
     }
 }

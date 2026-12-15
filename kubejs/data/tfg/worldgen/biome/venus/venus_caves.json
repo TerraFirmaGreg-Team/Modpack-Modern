@@ -10,8 +10,8 @@
 			"sound": "tfg:ambient.lower_nether.additions",
 			"tick_chance": 0.0015
 		},
-		"fog_color": 2827545,
-		"sky_color": 10854944,
+		"fog_color": 5059361,
+		"sky_color": 5059361,
 		"water_color": 4159204,
 		"water_fog_color": 329011,
 		"ambient_sound": "tfg:ambient.lower_nether.loop",
@@ -23,9 +23,9 @@
 		},
 		"particle": {
 			"options": {
-				"type": "minecraft:ash"
+				"type": "minecraft:falling_lava"
 			},
-			"probability": 0.05
+			"probability": 0.0003
 		},
 		"music": {
 			"max_delay": 24000,
@@ -38,24 +38,64 @@
 	},
 	"features": [
 		[
-			"tfg:venus/terrain/underground_rock_spike"
+			"tfg:venus/underground/huge_column",
+			"tfg:venus/underground/huge_column_bottom",
+			"tfg:venus/underground/basalt_pillar",
+			"tfg:venus/underground/crimsite_spike"
 		],
 		[
 			"tfc:erosion"
 		],
+		[
+			"tfg:venus/underground/glowstone_ceiling",
+			"tfg:venus/underground/glowstone_spikes",
+			"tfg:venus/underground/infernal_spire_large",
+			"tfg:venus/underground/infernal_spire_small"
+		],
 		[],
-		[],
-		[],
+		[
+			"tfg:venus/underground/thermal_vent"
+		],
 		[],
 		"#tfg:venus_veins",
 		"#tfg:venus_underground_decoration",
 		[],
-		[],
-		[]
+		[
+			"tfg:venus/underground/bloodthorn",
+			"tfg:venus/underground/cobwebs",
+			"tfg:venus/underground/lava_source_patch",
+			"tfg:venus/underground/pumice_patch",
+			"tfg:venus/underground/smoker_source_patch",
+			"tfg:venus/underground/sulfur_crystal_patch",
+			"tfg:venus/underground/sulfur_dust_patch",
+			"tfg:venus/underground/pile_volcanic_ash",
+			"tfg:venus/underground/fused_pillar",
+			"tfg:venus/underground/twisted_vine",
+			"tfg:venus/underground/shadow_plant_patch",
+			"tfg:venus/underground/slug_eggs",
+			"tfg:venus/underground/cone_flower",
+			"tfg:venus/underground/hive_grass_ceiling",
+			"tfg:venus/underground/hive_spores",
+			"tfg:venus/underground/melting_adakite_ceiling"
+		],
+		[
+			"tfg:venus/entity/strider"
+		]
 	],
 	"has_precipitation": true,
 	"spawn_costs": {
-		
+		"endermanoverhaul:desert_enderman": {
+			"energy_budget": 0.15,
+			"charge": 0.7
+		},
+		"endermanoverhaul:savanna_enderman": {
+			"energy_budget": 0.15,
+			"charge": 0.7
+		},
+		"endermanoverhaul:nether_wastes_enderman": {
+			"energy_budget": 0.15,
+			"charge": 0.7
+		}
 	},
 	"creature_spawn_probability": 0.1,
 	"spawners": {
@@ -72,6 +112,18 @@
 		"misc": [],
 		"monster": [
 			{
+				"type": "endermanoverhaul:desert_enderman",
+				"maxCount": 1,
+				"minCount": 1,
+				"weight": 20
+			},
+			{
+				"type": "endermanoverhaul:savanna_enderman",
+				"maxCount": 1,
+				"minCount": 1,
+				"weight": 20
+			},
+			{
 				"type": "endermanoverhaul:nether_wastes_enderman",
 				"maxCount": 1,
 				"minCount": 1,
@@ -87,13 +139,13 @@
 				"type": "minecraft:magma_cube",
 				"maxCount": 2,
 				"minCount": 1,
-				"weight": 70
+				"weight": 100
 			},
 			{
 				"type": "minecraft:blaze",
 				"maxCount": 2,
 				"minCount": 1,
-				"weight": 70
+				"weight": 100
 			},
 			{
 				"type": "primitive_creatures:golem_2",
@@ -126,14 +178,14 @@
 				"weight": 100
 			},
 			{
-				"type": "aliencraft_kepler:xenoscorpion_surface",
-				"maxCount": 2,
-				"minCount": 1,
-				"weight": 50
-			},
-			{
 				"type": "aliencraft_kepler:rhinobug",
 				"maxCount": 1,
+				"minCount": 1,
+				"weight": 100
+			},
+			{
+				"type": "aliencraft_kepler:tree_mite",
+				"maxCount": 2,
 				"minCount": 1,
 				"weight": 100
 			}

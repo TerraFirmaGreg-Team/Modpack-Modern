@@ -1,0 +1,70 @@
+{
+	"feature": "aliencraft_kepler:alien_cone_flower_spawn",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 12
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 60
+				},
+				"min_inclusive": {
+					"absolute": -45
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		},
+		{
+			"type": "minecraft:count",
+			"count": {
+				"type": "minecraft:uniform",
+				"value": {
+					"max_inclusive": 6,
+					"min_inclusive": 2
+				}
+			}
+		},
+		{
+			"type": "minecraft:random_offset",
+			"y_spread": {
+				"type": "minecraft:uniform",
+				"value": {
+					"min_inclusive": -2,
+					"max_inclusive": 2
+				}
+			},
+			"xz_spread": {
+				"type": "minecraft:uniform",
+				"value": {
+					"min_inclusive": -4,
+					"max_inclusive": 4
+				}
+			}
+		},
+		{
+			"type": "minecraft:environment_scan",
+			"allowed_search_condition": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:air"
+				]
+			},
+			"direction_of_search": "down",
+			"max_steps": 6,
+			"target_condition": {
+				"type": "minecraft:has_sturdy_face",
+				"offset": [ 0, -1, 0 ],
+				"direction": "down"
+			}
+		}
+	]
+}

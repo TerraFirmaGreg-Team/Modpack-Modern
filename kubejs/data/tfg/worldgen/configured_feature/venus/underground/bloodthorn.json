@@ -19,8 +19,8 @@
 										"data": {
 											"type": "minecraft:uniform",
 											"value": {
-												"max_inclusive": 3,
-												"min_inclusive": 0
+												"max_inclusive": 5,
+												"min_inclusive": 1
 											}
 										},
 										"weight": 5
@@ -29,8 +29,8 @@
 										"data": {
 											"type": "minecraft:uniform",
 											"value": {
-												"max_inclusive": 7,
-												"min_inclusive": 4
+												"max_inclusive": 10,
+												"min_inclusive": 5
 											}
 										},
 										"weight": 2
@@ -61,32 +61,27 @@
 				{
 					"type": "minecraft:block_predicate_filter",
 					"predicate": {
-						"type": "minecraft:matching_blocks",
-						"blocks": "minecraft:air"
+						"type": "minecraft:any_of",
+						"predicates": [
+							{
+								"type": "minecraft:matching_block_tag",
+								"offset": [ 0, 1, 0 ],
+								"tag": "ad_astra:venus_stone_replaceables"
+							}
+						]
 					}
 				},
 				{
-					"type": "minecraft:environment_scan",
-					"allowed_search_condition": {
+					"type": "minecraft:block_predicate_filter",
+					"predicate": {
 						"type": "minecraft:matching_blocks",
 						"blocks": "minecraft:air"
-					},
-					"direction_of_search": "up",
-					"max_steps": 6,
-					"target_condition": {
-						"type": "minecraft:matching_block_tag",
-						"tag": "ad_astra:venus_stone_replaceables"
 					}
-				},
-				{
-					"type": "minecraft:random_offset",
-					"xz_spread": 0,
-					"y_spread": -1
 				}
 			]
 		},
-		"tries": 48,
+		"tries": 32,
 		"xz_spread": 8,
-		"y_spread": 3
+		"y_spread": 1
 	}
 }

@@ -171,18 +171,8 @@
 			},
 			"argument2": "tfg:venus/caves/noodle"
 		},
-		"fluid_level_floodedness": {
-			"type": "minecraft:noise",
-			"noise": "minecraft:aquifer_fluid_level_floodedness",
-			"xz_scale": 1.0,
-			"y_scale": 0.67
-		},
-		"fluid_level_spread": {
-			"type": "minecraft:noise",
-			"noise": "minecraft:aquifer_fluid_level_spread",
-			"xz_scale": 1.0,
-			"y_scale": 0.7142857142857143
-		},
+		"fluid_level_floodedness": -1,
+		"fluid_level_spread": -1,
 		"initial_density_without_jaggedness": {
 			"type": "minecraft:add",
 			"argument1": 0.1171875,
@@ -3149,6 +3139,85 @@
 				}
 			},
 
+
+			{
+				"type": "minecraft:condition",
+				"if_true": {
+					"type": "minecraft:biome",
+					"biome_is": [ "tfg:venus/venus_caves" ]
+				},
+				"then_run": {
+					"type": "minecraft:sequence",
+					"sequence": [						
+						{
+							"type": "minecraft:condition",
+							"if_true": {
+								"type": "minecraft:vertical_gradient",
+								"random_name": "venus_magma_cracks",
+								"true_at_and_below": {
+									"absolute": -32
+								},
+								"false_at_and_above": {
+									"absolute": 0
+								}
+							},
+							"then_run": {
+								"type": "minecraft:sequence",
+								"sequence": [
+									{
+										"type": "minecraft:condition",
+										"if_true": {
+											"type": "tfg:cellular_3d",
+											"scale_factor": 0.05,
+											"min_threshold": 0,
+											"max_threshold": 0.05
+										},
+										"then_run": {
+											"type": "minecraft:block",
+											"result_state": {
+												"Name": "minecraft:magma_block"
+											}
+										}
+									},
+									{
+										"type": "minecraft:condition",
+										"if_true": {
+											"type": "minecraft:stone_depth",
+											"offset": 0,
+											"surface_type": "ceiling",
+											"add_surface_depth": false,
+											"secondary_depth_range": 0
+										},
+										"then_run": {
+											"type": "kubejs_tfc:rock",
+											"rock_block": "hardened",
+											"fallback_state": {
+												"Name": "tfg:rock/hardened_venus_stone"
+											}
+										}
+									},
+									{
+										"type": "minecraft:condition",
+										"if_true": {
+											"type": "tfg:cellular_3d",
+											"scale_factor": 0.05,
+											"min_threshold": 0.05,
+											"max_threshold": 0.1
+										},
+										"then_run": {
+											"type": "kubejs_tfc:rock",
+											"rock_block": "cobble",
+											"fallback_state": {
+												"Name": "ad_astra:venus_cobblestone"
+											}
+										}
+									}
+								]
+							}
+						}
+					]
+				}
+			},
 
 			{
 				"type": "kubejs_tfc:rock",

@@ -53,4 +53,10 @@ function registerMinecraftBlockModifications(event) {
 	event.modify('minecraft:obsidian', block => {
 		block.destroySpeed = 10;
 	})
+
+	// Light level
+
+	event.modify('minecraft:magma_block', block => {
+		block.lightEmission = 8
+	})
 }

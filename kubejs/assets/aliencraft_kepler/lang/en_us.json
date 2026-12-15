@@ -17,7 +17,6 @@
 	"block.aliencraft_kepler.big_alien_cactus": "Large Echinocactus",
 	"item.aliencraft_kepler.cactus_flower": "Echinocactus Flower",
 	"block.aliencraft_kepler.alien_cactus_flower": "Smoking Balloon Cactus",
-	"block.aliencraft_kepler.hive_grass": "Hive Grass",
 	"block.aliencraft_kepler.alien_fungistate_1": "Fruiting Jellicus",
 	"block.aliencraft_kepler.alien_fungistate_2": "Fruiting Jellicus",
 	"block.aliencraft_kepler.alien_fungi_state_3": "Fruiting Jellicus",
@@ -38,6 +37,7 @@
 	"block.aliencraft_kepler.alien_lily": "Sangrian Flower",
 	"item.aliencraft_kepler.alien_lily_fruit": "Sangrian Fruit",
 	"block.aliencraft_kepler.alien_cone_flower": "Glowing Cone Flower",
+	"block.aliencraft_kepler.alien_cone_flowermiddle": "Glowing Cone Flower",
 	"block.aliencraft_kepler.alien_cone_flowertop": "Glowing Cone Flower",
 	"block.aliencraft_kepler.rusty_metal_block": "Rusty Metal Block",
 	"block.aliencraft_kepler.rusty_metal_block_2": "Rusty Metal Block",
@@ -64,5 +64,22 @@
 	"key.aliencraft_kepler.ancient_beetle_go_down": "Fly Horned Beetle Downwards",
 	"key.aliencraft_kepler.mount_special_ability_keybind": "Horned Beetle Charge Attack",
 
-	"effect.aliencraft_kepler.mitebleeding": "Bleeding"
+	"effect.aliencraft_kepler.mitebleeding": "Bleeding",
+
+	"block.aliencraft_kepler.kepler_granite": "Purple Granite",
+	"block.aliencraft_kepler.red_kepler_granite": "Darkened Red Granite",
+	"block.aliencraft_kepler.alien_granite_bricks": "Purple Granite Bricks",
+	"block.aliencraft_kepler.alien_granite_bricks_stairs": "Purple Granite Brick Stairs",
+	"block.aliencraft_kepler.alien_granite_slabs": "Purple Granite Slab",
+	"block.aliencraft_kepler.alien_granite_cracked_bricks": "Purple Granite Cracked Bricks",
+	"block.aliencraft_kepler.alien_granite_mossy_bricks": "Purple Granite Mossy Bricks",
+	"block.aliencraft_kepler.chiseled_alien_granite": "Chiseled Purple Granite",
+	"block.aliencraft_kepler.red_alien_granite_bricks": "Darkened Red Granite Bricks",
+	"block.aliencraft_kepler.red_alien_granite_cracked_bricks": "Darkened Red Granite Cracked Bricks",
+	"block.aliencraft_kepler.red_chiseled_alien_granite": "Chiseled Darkened Red Granite",
+	"block.aliencraft_kepler.red_alien_granite_stairs": "Dark Red Granite Stairs",
+	"block.aliencraft_kepler.red_alien_granite_slab": "Dark Red Granite Slab",
+
+	"block.aliencraft_kepler.hive_grass": "Hadean Hanging Bacterial Colony",
+	"block.aliencraft_kepler.hive_spores": "Hadean Bacterial Colony"
 }

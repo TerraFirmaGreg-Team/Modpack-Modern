@@ -199,10 +199,14 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 
 	event.create('betterend:lucernia_bark')
 		.soundType('netherrack')
-		.mapColor('wood')
+		.mapColor('podzol')
 		.requiresTool(true)
 		.tagBlock('minecraft:mineable/pickaxe')
-
+	event.create('betterend:lucernia_bark_spike', 'tfc:rock_spike')
+		.soundType('netherrack')
+		.mapColor('podzol')
+		.requiresTool(true)
+		.tagBlock('minecraft:mineable/pickaxe')
 
 	event.create(`betterend:flavolite`, 'tfc:raw_rock')
 		.soundType('deepslate')

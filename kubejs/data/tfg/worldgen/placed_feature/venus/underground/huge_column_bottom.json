@@ -1,0 +1,30 @@
+{
+	"feature": "tfg:venus/underground/huge_column_bottom",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": {
+				"type": "minecraft:uniform",
+				"value": {
+					"max_inclusive": 4,
+					"min_inclusive": 1
+				}
+			}
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": -32
+				},
+				"min_inclusive": {
+					"absolute": -57
+				}
+			}
+		}
+	]
+}

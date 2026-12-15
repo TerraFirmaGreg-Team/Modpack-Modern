@@ -1,0 +1,41 @@
+{
+	"feature": {
+		"type": "tfc:multiple",
+		"config": {
+			"features": [
+				{
+					"feature": "tfg:venus/underground/fused_pillar_short",
+					"placement": []
+				},
+				{
+					"feature": "tfg:venus/underground/fused_pillar_tall",
+					"placement": []
+				}
+			]
+		}
+	},
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 5
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 50
+				},
+				"min_inclusive": {
+					"absolute": -10
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"feature": "tfg:venus/terrain/underground_rock_spike",
+	"feature": "tfg:venus/underground/crimsite_spike",
 	"placement": [
 		{
 			"type": "minecraft:count",
@@ -7,7 +7,7 @@
 				"type": "minecraft:uniform",
 				"value": {
 					"max_inclusive": 10,
-					"min_inclusive": 3
+					"min_inclusive": 5
 				}
 			}
 		},
@@ -19,10 +19,10 @@
 			"height": {
 				"type": "minecraft:uniform",
 				"max_inclusive": {
-					"absolute": 60
+					"absolute": 90
 				},
 				"min_inclusive": {
-					"above_bottom": 10
+					"absolute": -55
 				}
 			}
 		},
