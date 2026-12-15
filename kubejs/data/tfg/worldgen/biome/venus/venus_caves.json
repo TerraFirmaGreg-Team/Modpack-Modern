@@ -25,7 +25,7 @@
 			"options": {
 				"type": "minecraft:falling_lava"
 			},
-			"probability": 0.0003
+			"probability": 0.0005
 		},
 		"music": {
 			"max_delay": 24000,

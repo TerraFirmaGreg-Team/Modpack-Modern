@@ -175,6 +175,16 @@ global.NEW_OVERWORLD_PLANTS = [
 	"tfg:plant/cycad"
 ];
 
+global.TFG_MAGMA_BLOCKS = /** @type {const} */ ([
+    "tfg:magma/red_granite",
+    "tfg:magma/flavolite",
+    "tfg:magma/venus_stone",
+    "tfg:magma/sandy_jadestone",
+    "tfg:magma/moon_deepslate",
+    "tfg:magma/deepslate",
+    "tfg:magma/scorchia"
+]);
+
 global.TFG_WOOD_STRUCT = ([
 	{
 		tfgCore: true,

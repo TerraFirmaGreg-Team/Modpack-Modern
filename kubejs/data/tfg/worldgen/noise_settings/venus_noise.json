@@ -490,9 +490,9 @@
 												"max_threshold": 0.27
 											},
 											"then_run": {
-												"type": "minecraft:block",
-												"result_state": {
-													"Name": "tfc:rock/magma/basalt"
+												"type": "tfg:magma",
+												"fallback": {
+													"Name": "tfg:magma/scorchia"
 												}
 											}
 										},
@@ -3173,9 +3173,9 @@
 											"max_threshold": 0.05
 										},
 										"then_run": {
-											"type": "minecraft:block",
-											"result_state": {
-												"Name": "minecraft:magma_block"
+											"type": "tfg:magma",
+											"fallback": {
+												"Name": "tfc:rock/magma/rhyolite"
 											}
 										}
 									},

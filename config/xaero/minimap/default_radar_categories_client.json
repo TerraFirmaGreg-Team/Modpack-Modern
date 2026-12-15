@@ -5,7 +5,11 @@
 	"excludeMode": "ONLY",
 	"excludeList": [
 		"minecraft:glow_item_frame",
-		"minecraft:item_frame"
+		"minecraft:item_frame",
+		"tumbleweed:tumbleweed",
+		"waves:waves",
+		"mts:builder_rendering",
+		"mts:builder_existing"
 	],
 	"name": "gui.xaero_entity_category_root",
 	"protection": true,
@@ -245,24 +249,7 @@
 			"settingOverrides": {
 				"color": 3.0
 			},
-			"subCategories": [
-				{
-					"hardInclude": "nothing",
-					"includeList": [
-						"tumbleweed:tumbleweed",
-						"waves:waves"
-					],
-					"includeListInSuperCategory": true,
-					"excludeMode": "ONLY",
-					"excludeList": [],
-					"name": "Waves",
-					"protection": false,
-					"settingOverrides": {
-						"displayed": false
-					},
-					"subCategories": []
-				}
-			]
+			"subCategories": []
 		}
 	]
 }

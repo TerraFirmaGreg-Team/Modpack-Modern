@@ -17,12 +17,21 @@
 				},
 				{
 					"replace": [
-						"tfc:rock/raw/basalt",
-						"ad_astra:moon_deepslate"
+						"tfc:rock/raw/basalt"
 					],
 					"with": [
 						{
 							"block": "tfc:rock/magma/basalt"
+						}
+					]
+				},
+				{
+					"replace": [
+						"ad_astra:moon_deepslate"
+					],
+					"with": [
+						{
+							"block": "tfg:magma/moon_deepslate"
 						}
 					]
 				},
@@ -48,12 +57,21 @@
 				},
 				{
 					"replace": [
-						"tfc:rock/raw/granite",
-						"gtceu:red_granite"
+						"tfc:rock/raw/granite"
 					],
 					"with": [
 						{
 							"block": "tfc:rock/magma/granite"
+						}
+					]
+				},
+				{
+					"replace": [
+						"gtceu:red_granite"
+					],
+					"with": [
+						{
+							"block": "tfg:magma/red_granite"
 						}
 					]
 				},
@@ -69,12 +87,21 @@
 				},
 				{
 					"replace": [
-						"tfc:rock/raw/gabbro",
-						"minecraft:deepslate"
+						"tfc:rock/raw/gabbro"
 					],
 					"with": [
 						{
 							"block": "tfc:rock/magma/gabbro"
+						}
+					]
+				},
+				{
+					"replace": [
+						"minecraft:deepslate"
+					],
+					"with": [
+						{
+							"block": "tfg:magma/deepslate"
 						}
 					]
 				}

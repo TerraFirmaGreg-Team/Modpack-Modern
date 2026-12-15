@@ -613,14 +613,21 @@ function registerTFGRockRecipes(event) {
 
 	// Magma block + stone group
 	const MAGMA_BLOCKS = [
-		{ magma: 'minecraft:magma_block',   rock: 'minecraft:blackstone' },
-		{ magma: 'tfc:rock/magma/granite',  rock: 'tfc:rock/raw/granite' },
-		{ magma: 'tfc:rock/magma/diorite',  rock: 'tfc:rock/raw/diorite' },
-		{ magma: 'tfc:rock/magma/gabbro',   rock: 'tfc:rock/raw/gabbro' },
-		{ magma: 'tfc:rock/magma/rhyolite', rock: 'tfc:rock/raw/rhyolite' },
-		{ magma: 'tfc:rock/magma/basalt',   rock: 'tfc:rock/raw/basalt' },
-		{ magma: 'tfc:rock/magma/andesite', rock: 'tfc:rock/raw/andesite' },
-		{ magma: 'tfc:rock/magma/dacite',   rock: 'tfc:rock/raw/dacite' }
+		{ magma: 'minecraft:magma_block',     rock: 'minecraft:blackstone' },
+		{ magma: 'tfc:rock/magma/granite',    rock: 'tfc:rock/raw/granite' },
+		{ magma: 'tfc:rock/magma/diorite',    rock: 'tfc:rock/raw/diorite' },
+		{ magma: 'tfc:rock/magma/gabbro',     rock: 'tfc:rock/raw/gabbro' },
+		{ magma: 'tfc:rock/magma/rhyolite',   rock: 'tfc:rock/raw/rhyolite' },
+		{ magma: 'tfc:rock/magma/basalt',     rock: 'tfc:rock/raw/basalt' },
+		{ magma: 'tfc:rock/magma/andesite',   rock: 'tfc:rock/raw/andesite' },
+		{ magma: 'tfc:rock/magma/dacite',     rock: 'tfc:rock/raw/dacite' },
+		{ magma: 'tfg:magma/red_granite',     rock: 'gtceu:red_granite' },
+		{ magma: 'tfg:magma/flavolite',       rock: 'betterend:flavolite' },
+		{ magma: 'tfg:magma/sandy_jadestone', rock: 'betterend:sandy_jadestone' },
+		{ magma: 'tfg:magma/venus_stone',     rock: 'ad_astra:venus_stone' },
+		{ magma: 'tfg:magma/moon_deepslate',  rock: 'ad_astra:moon_deepslate' },
+		{ magma: 'tfg:magma/deepslate',       rock: 'minecraft:deepslate' },
+		{ magma: 'tfg:magma/scorchia',        rock: 'create:scorchia' }
 	];
 
 	MAGMA_BLOCKS.forEach(block => {
