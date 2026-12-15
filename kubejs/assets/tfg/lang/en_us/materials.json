@@ -50,6 +50,8 @@
 	"material.tfg.compressed_trimix": "Compressed 50/30/20 Trimix",
 	"material.tfg.compressed_trimix_3": "Compressed 50/30/20 Trimix-3",
 	"material.tfg.compressed_argonite": "Compressed Argonite",
+	"material.tfg.compressed_microaerobic_mix": "Compressed Microaerobic Mix",
+	"material.tfg.compressed_anaerobic_mix": "Compressed Anaerobic Mix",
 
 	"material.gtceu.lactose": "Lactose",
 
@@ -212,6 +214,9 @@
 	"material.tfg.citric_acid": "Citric Acid",
 	"material.tfg.sodium_dihydrogen_citrate": "Sodium Dihydrogen Citrate",
 	"material.tfg.light_stock": "Light Stock",
+	"material.tfg.seafood_stock": "Seafood Stock",
+	"material.tfg.pho_broth": "Phở Broth",
+	"material.tfg.ramen_broth": "Ramen Broth",
 	"material.tfg.rich_stock": "Rich Stock",
 	"material.tfg.brown_gravy": "Brown Gravy",
 	"material.tfg.cultured_milk": "Cultured Milk",
@@ -300,6 +305,7 @@
 	"material.tfg.nitrate_rich_water": "Nitrate Rich Water",
 	"material.tfg.nitrate_rich_semiheavy_ammoniacal_water": "Nitrate Rich Semiheavy Ammoniacal Water",
 
+	"material.tfg.weak_steel": "Weak Steel",
 	"material.tfg.weak_red_steel": "Weak Red Steel",
 	"material.tfg.weak_blue_steel": "Weak Blue Steel",
 	"material.tfg.refractory_clay": "Refractory Clay",

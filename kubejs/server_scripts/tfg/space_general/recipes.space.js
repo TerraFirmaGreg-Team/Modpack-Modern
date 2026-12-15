@@ -25,7 +25,7 @@ function registerTFGSpaceRecipes(event) {
 	})
 
 	// Air collector
-/*
+
 	event.recipes.gtceu.gas_collector('tfg:nether')
 		.circuit(2)
 		.outputFluids(Fluid.of('gtceu:air', 10000))
@@ -57,7 +57,7 @@ function registerTFGSpaceRecipes(event) {
 		.addCondition(TFGConditions.atmosphere('tfg:venus_air'))
 		.duration(200)
 		.EUt(16)
-*/
+
 
 	// Aqueous accumulator -- use adjacentFluids (plural) to avoid rhino ambiguous method issues
 	

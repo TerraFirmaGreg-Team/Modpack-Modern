@@ -11,6 +11,7 @@ colors:
   # Do NOT use vanilla codes (0-9, a-f, k-o, r) as keys.
   customColors:
     - z:BF00FF
+    - t:3682AD
 
   # Add custom single-character gradient/effect codes here.
   # Format: 'char:colorSpeed:moveSpeed:movementId:hex1,hex2...'

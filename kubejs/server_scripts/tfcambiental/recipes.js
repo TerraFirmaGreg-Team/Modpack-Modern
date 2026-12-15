@@ -7,7 +7,7 @@ function registerTFCAmbientalRecipes(event) {
         "LX",
         "XL"
 	], {
-		X: '#forge:dusts/redstone',
+		X: '#forge:feathers',
 		L: '#tfc:lumber'
 	}).id('tfg:shaped/house_tester')
 
@@ -123,7 +123,7 @@ function registerTFCAmbientalRecipes(event) {
 		'BBB'
 	], {
 		A: "minecraft:leather_chestplate",
-		B: ['#tfg:feathers', 'tfc:wool']
+		B: ['#forge:feathers', 'tfc:wool']
 	}).id('tfg:shaped/insulated_leather_tunic')
 
 	event.shaped("tfcambiental:insulated_leather_hat", [
@@ -132,7 +132,7 @@ function registerTFCAmbientalRecipes(event) {
 		'BBB'
 	], {
 		A: "minecraft:leather_helmet",
-		B: ['#tfg:feathers', 'tfc:wool']
+		B: ['#forge:feathers', 'tfc:wool']
 	}).id('tfg:shaped/insulated_leather_hat')
 
 	event.shaped("tfcambiental:insulated_leather_pants", [
@@ -141,7 +141,7 @@ function registerTFCAmbientalRecipes(event) {
 		'BBB'
 	], {
 		A: "minecraft:leather_leggings",
-		B: ['#tfg:feathers', 'tfc:wool']
+		B: ['#forge:feathers', 'tfc:wool']
 	}).id('tfg:shaped/insulated_leather_pants')
 
 	event.shaped("tfcambiental:insulated_leather_boots", [
@@ -150,7 +150,7 @@ function registerTFCAmbientalRecipes(event) {
 		'BBB'
 	], {
 		A: "minecraft:leather_boots",
-		B: ['#tfg:feathers', 'tfc:wool']
+		B: ['#forge:feathers', 'tfc:wool']
 	}).id('tfg:shaped/insulated_leather_boots')
 
 

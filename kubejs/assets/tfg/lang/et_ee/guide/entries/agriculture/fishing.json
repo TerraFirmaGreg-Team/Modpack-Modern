@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.fishing.name": "Kalapüük",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.intro.text": "$(thing)Kalapüük$() on viis püüda jõgedes, järvedes ja ookeanides ujuvaid kalu. Õngeridvad tuleb söödastada ja vette heita. Kalad üritavad sööta süüa ja vahel see neil ka õnnestub. Kala väljatõmbamine nõuab vaeva ja muutub kõrgema taseme õngekonksudega lihtsamaks.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.1.text": "Esmalt pead $(l:craftsmanship/anvils)alasil$() sepistama õngekonksu.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.title": "Õngeritv",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_rod.text": "Õngeritv meisterdatakse õngekonksuga.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.3.text": "Õngeritvadest pole ilma söödata kasu. $(t:#tfc:small_fishing_bait)$(6)Sööta$() saab ritvadele lisada meisterdamislaual. Tavalise kala püüdmiseks vajad $(thing)seemneid$() või $(thing)koorikloomi$(). $(t:#tfc:large_fishing_bait)$(6)Suuremate kalade$(), näiteks $(thing)delfiinide$() ja $(thing)mõõkvaalade$() püüdmiseks vajad $(item)turska$(), $(item)lõhet$(), $(item)troopilist kala$() või $(item)sinilõpuselist päikeseahvenat$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.4.text": "Ujukiga õnge vette heitmiseks vajuta $(item)$(k:key.use)$(). Oota, kuni kala konksu märkab ja näkkab. Seejärel vajuta väljatõmbamiseks $(item)$(k:key.use)$(). Seda tehes täitub sinu kiirribal olev mõõdik. Kui tõmbad liiga kiiresti, pääseb kala koos söödaga minema. Igal kalapüügikorral on kalal võimalus sööt ära süüa. Kala kättesaamiseks tõmba see kuivale maale ja tapa tööriistaga või püüa see $(l:agriculture/fishing#fishing_net)kahvaga$(). Selle lihtsustamiseks võid hoida õngeritva teises käes.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.5.text": "Kalapüügiriba asendab aktiivsena kogemustaseme riba.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.title": "Kahvad",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.fishing_net.text": "Väsinud kalade jahtimisest odadega? Või sipleva saagi kaotamisest kalapüügil? Meisterda $(thing)kahv$(), et oma õhtusöök veest välja ammutada.$(br)Kahva kasutamiseks vajuta kala kohal klahvi $(item)$(k:key.use)$(), et püüda kala oma seljakotti. Erineva taseme kahvad toimivad täpselt samamoodi, kuid neil on erinev vastupidavus.",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.title": "Puust kahv",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.wood_fishing_net.text": "Tavaline $(item)puust kahv$().",
+    "guide.tfg.field_guide.entries.agriculture.fishing.pages.relations.title": "Lisalugemist"
+}
