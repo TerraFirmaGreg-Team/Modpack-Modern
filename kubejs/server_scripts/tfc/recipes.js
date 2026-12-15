@@ -433,4 +433,15 @@ const registerTFCRecipes = (event) => {
 		S: '#forge:plates/lead',
 		W: '#forge:rods/lead'
 	}).id('tfg:shaped/vane_lead')
+
+	event.shaped('tfc:power_loom', [
+		'SRS',
+		'RMR',
+		'MLM'
+	], {
+		S: '#forge:plates/steel',
+		R: '#forge:shafts',
+		M: '#forge:small_gears/brass',
+		L: '#tfc:looms'
+	}).id('tfg:shaped/power_loom')
 }
