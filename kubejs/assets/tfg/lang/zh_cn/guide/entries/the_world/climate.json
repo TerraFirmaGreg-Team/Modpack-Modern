@@ -9,7 +9,7 @@
     "guide.tfg.field_guide.entries.the_world.climate.pages.seasons.title": "季节",
     "guide.tfg.field_guide.entries.the_world.climate.pages.seasons.text": "群峦传说中有四个季节，天气和气候会随之变化！每个季节又分为$(thing)初期$()、$(thing)仲期$()、$(thing)暮期$()三个月。四个季节分别是：$(br)$(li)$(bold)春季$()：3月 - 5月$(li)$(bold)夏季$()：6月 - 8月$(li)$(bold)秋季$()：9月 - 11月$(li)$(bold)冬季$()：12月 - 2月",
     "guide.tfg.field_guide.entries.the_world.climate.pages.5.text": "当前季节会影响该地区的温度、降水形式（下雨还是下雪），以及环境本身，例如树叶变色等等。多留意日历标签页，它会很有用！",
-    "guide.tfg.field_guide.entries.the_world.climate.pages.climate.text": "物品栏主界面上的另一个标签页是$(thing)气候$()界面。它会显示当前位置的信息：$(li)第一行显示整体的$(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)气候$()。$(li)第二行显示$(l:the_world/climate#temperature)年平均温度$()。$(li)第三行显示$(l:the_world/climate#rainfall)年平均降雨量$()。$(li)最后一行显示$(l:the_world/climate#temperature)当地当前温度$()。",
+    "guide.tfg.field_guide.entries.the_world.climate.pages.climate.text": "物品栏主界面上的另一个标签页是$(thing)气候$()界面。它会显示当前位置的信息：$(li)第一行显示整体的$(l:https://en.wikipedia.org/wiki/K%%C3%%B6ppen_climate_classification)气候$()。$(li)第二行显示$(l:the_world/climate#temperature)年平均温度$()。$(li)第三行显示$(l:the_world/climate#rainfall)年平均降雨量$()。$(li)最后一行显示$(l:the_world/climate#temperature)当地当前温度$()。",
     "guide.tfg.field_guide.entries.the_world.climate.pages.climate.title": "气候",
     "guide.tfg.field_guide.entries.the_world.climate.pages.7.text": "气候界面",
     "guide.tfg.field_guide.entries.the_world.climate.pages.temperature.title": "温度",

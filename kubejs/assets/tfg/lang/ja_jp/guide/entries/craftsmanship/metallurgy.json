@@ -8,6 +8,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.3.text": "これらの指標となる鉱石には2つの役割があります。金属の原料となるだけでなく、さらに重要なことに、その下方のどこかに大規模な鉱脈が存在することを示しているのです。後でその鉱脈を採掘できるよう、地図上に指標の位置を必ず記録しておきましょう。$(br2)⚠ 鉱物粉塵を拾う際は注意が必要です。輝コバルト鉱や方鉛鉱など、中には $(l:game_mechanics/hazards)有害$()なものもあるからです。",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.extraction.text": "鉱石からは、精錬、溶解、鋳造によって抽出可能な、特定の$(thing)ミリバケツ(mB)$()量の実際の金属が得られます。鉱石から得られる量は、そのアイテムの「純度」、化学組成、および精錬度によって異なります。$(br2)鉱石の純度を低い順から高い順に並べると、小さい、低純度、中純度、高純度です。",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.extraction.title": "抽出",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.5.text": "鉱石の中には、聞き慣れない名前がついているものもあります。例えば、銅を探している場合、「銅鉱石」という名前だけで探してはいけません。銅鉱石にはさまざまな種類があるからです。鉱石を精錬した際に何が得られるかを把握するには、$(emi)でレシピを検索するか、ツールチップを確認してください。$(br2)例えば、$(emi)で液化銅の「加熱（焚き火のアイコン）」タブのレシピを調べると、銅の入手源がすべて表示されます。",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.understanding_ore.text": "$(2)◼$() - 化学式。$(br)$(4)◼$() - 溶融時の金属収率。$(br)$(3)◼$() - 溶融温度。",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.understanding_ore.title": "鉱石を理解する",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.casting.title": "鋳造",

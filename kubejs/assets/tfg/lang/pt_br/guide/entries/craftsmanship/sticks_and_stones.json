@@ -1,5 +1,14 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "Paus & Pedras",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "Em $(tfg), os primeiros itens que você pode obter são gravetos, galhos, sílex e pedras soltas. Eles podem ser encontrados em quase todos os climas, espalhados pelo chão. Use $(item)$(k:key.use)$() ou quebre-os para coletá-los.",
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "Exemplo",
     "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "Um punhado de gravetos e rochas comuns.",
-    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "Uma lâmina de faca, feita de vários tipos diferentes de rocha."
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "A Interface de Lascagem.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "Uma lâmina de faca, feita de vários tipos diferentes de rocha.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "Lascando Sílex",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "$(thing)Pás$() podem ser usadas para escavar blocos de solo. Elas também podem ser utilizadas para criar $(thing)Caminhos$() ao $(item)usá-las$() em $(thing)Terra$() ou $(thing)Grama$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "$(thing)Enxadas$() são ferramentas úteis para a $(l:agriculture/growing_crops)Agricultura$(), mas também podem ser usadas para cortar folhas e outros materiais vegetais, tal como facas.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "$(thing)Martelos$() podem ser usados ​​como armas de $(l:game_mechanics/damage_types)Esmagamento$(), mas são, em primeiro lugar, ferramentas de $(l:craftsmanship/anvils)Forjamento$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "Por fim, uma $(thing)Lança$() pode ser usada como uma arma primitiva, capaz de ser arremessada contra alvos ou utilizada como uma arma de $(l:game_mechanics/damage_types)Perfuração$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "Leitura Complementar"
 }

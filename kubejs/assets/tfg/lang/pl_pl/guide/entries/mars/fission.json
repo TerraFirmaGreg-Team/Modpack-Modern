@@ -4,6 +4,7 @@
     "guide.tfg.field_guide.entries.mars.fission.pages.fission_reactor.text": "Zwróć uwagę na centralną kolumnę $(thing)pojemników na paliwo$() oraz wolną przestrzeń na $(l:mars/fission#components)komponenty$() i $(l:mars/fission#holder)pojemniki na materiały$().",
     "guide.tfg.field_guide.entries.mars.fission.pages.mechanics.title": "Rozszczepienie atomu",
     "guide.tfg.field_guide.entries.mars.fission.pages.components.title": "Komponenty",
+    "guide.tfg.field_guide.entries.mars.fission.pages.components.text": "Oprócz 5 $(item)pojemników na paliwo$() możesz zainstalować $(bold)do 20$() $(item)komponentów$().$(br2)Statystyki wszystkich zainstalowanych komponentów po prostu się sumują i tyle! Nie trzeba ich specjalnie rozmieszczać.",
     "guide.tfg.field_guide.entries.mars.fission.pages.holder.title": "Przepisy przetwarzania",
     "guide.tfg.field_guide.entries.mars.fission.pages.math.title": "Przykład",
     "guide.tfg.field_guide.entries.mars.fission.pages.depleted.title": "Zubożone pręty paliwowe",

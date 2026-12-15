@@ -1,0 +1,6 @@
+{
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.name": "Segamiskauss",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.0.text": "Segamiskauss on mugav viis esemete ja vedelike omavahel segamiseks. Segamiskausi kasutamiseks vajuta sellel $(thing)lusikat$() käes hoides klahvi $(item)$(k:key.use)$(), et lisada lusikas kaussi. Lusikas jääb kaussi ega kaota vastupidavust.",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.1.text": "Segamiskausi kasutamiseks lisa koostisosad ja vajuta segamise alustamiseks klahvi $(item)$(k:key.use)$(). Segamiskauss mahutab kuni $(6)5 eset$() ja $(3)1 vedeliku$(). Retseptide täitmiseks on vaja $(n)täpseid koguseid$(). Kui retsepti tulemuseks on vedelik, siis üleliigne sisendvedelik hävib, seega ole ettevaatlik!",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title": "Lisalugemist"
+}

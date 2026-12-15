@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.the_world.geology.name": "Geologia Ziemi",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.intro.text": "Świat $(tfg) dzieli się na duże kontynenty – lądy szerokie na wiele kilometrów i rozdzielone oceanami. Znajdziesz na nich pasma górskie, rzeki i wiele innych form terenu. Tutaj dowiesz się, jak wygląda geologia Ziemi i od czego zależą warstwy skalne.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.2.text": "Mapa o powierzchni 65,5 km² przedstawiająca typowe ukształtowanie kontynentu oraz główne rzeki wraz z ich dopływami.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.3.text": "Mapa o powierzchni 65,5 km² przedstawiająca uśrednione rozmieszczenie biomów zależne od lokalnego $(l:the_world/climate#climate)klimatu$().",
     "guide.tfg.field_guide.entries.the_world.geology.pages.rocks.title": "Warstwy skalne",
@@ -26,9 +27,9 @@
     "guide.tfg.field_guide.entries.the_world.geology.pages.sedimentary_organic.title": "Osadowe organiczne",
     "guide.tfg.field_guide.entries.the_world.geology.pages.sedimentary_organic.text": "Skały $(l:https://en.wikipedia.org/wiki/Organic-rich_sedimentary_rocks)osadowe organiczne$() powstają w wyniku rozkładu lub fosylizacji materii organicznej, na przykład muszli albo bakterii.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_felsic.title": "Magmowe felzytowe",
-    "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_felsic.text": "Skały $(l:https://en.wikipedia.org/wiki/Felsic)magmowe felzytowe$() są bogate w pierwiastki tworzące skalenie i kwarc. Aby skałę sklasyfikować jako $(thing)felzytową$(), minerały felzytowe muszą zazwyczaj stanowić ponad 75% jej składu.",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_felsic.text": "Skały $(l:https://en.wikipedia.org/wiki/Felsic)magmowe felzytowe$() są bogate w pierwiastki tworzące skalenie i kwarc. Aby skałę sklasyfikować jako $(thing)felzytową$(), minerały felzytowe muszą zazwyczaj stanowić ponad 75%% jej składu.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_intermediate.title": "Magmowe pośrednie",
-    "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_intermediate.text": "Skały $(l:https://en.wikipedia.org/wiki/Intermediate_composition)magmowe pośrednie$() zawierają od 51,5 do 63,0% mas. SiO₂, przez co ich skład znajduje się pomiędzy składem skał $(l:the_world/geology#igneous_felsic)felzytowych$() i $(l:the_world/geology#igneous_mafic)maficznych$().",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_intermediate.text": "Skały $(l:https://en.wikipedia.org/wiki/Intermediate_composition)magmowe pośrednie$() zawierają od 51.5 do 63.0%% SiO₂, przez co ich skład znajduje się pomiędzy składem skał $(l:the_world/geology#igneous_felsic)felzytowych$() i $(l:the_world/geology#igneous_mafic)maficznych$().",
     "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_mafic.title": "Magmowe maficzne",
     "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_mafic.text": "Skały $(l:https://en.wikipedia.org/wiki/Mafic)magmowe maficzne$() są bogate w minerały zawierające magnez i żelazo.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.igneous_ultramafic.title": "Magmowe ultramaficzne",

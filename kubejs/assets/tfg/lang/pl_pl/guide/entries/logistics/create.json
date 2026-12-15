@@ -3,7 +3,9 @@
     "guide.tfg.field_guide.entries.logistics.create.pages.index.title": "Zawartość",
     "guide.tfg.field_guide.entries.logistics.create.pages.1.text": "$(br)$(li)$(bold)$(l:logistics/create#high_logistics)Wyższa logistyka$()$(li2)$(l:logistics/create#rose_quartz)Różowy kwarc$()$(li2)$(l:logistics/create#exquisite)Nadajnik$()$(li2)$(l:logistics/create#stock_link)Łącze magazynowe$()$(li2)$(l:logistics/create#stock_ticker)Licznik magazynowy$()$(li2)$(l:logistics/create#stock_bridge)Most magazynowy AE2$()$(li2)$(l:logistics/create#requester)Żądacz redstone$()$(li2)$(l:logistics/create#table_cloths)Obrusy$()$(li2)$(l:logistics/create#factory_gauge)Miernik fabryczny$()",
     "guide.tfg.field_guide.entries.logistics.create.pages.packages.title": "Paczki",
+    "guide.tfg.field_guide.entries.logistics.create.pages.packages.text": "Cała logistyka Create kręci się wokół $(item)paczek$(). Każda paczka mieści przedmioty z 9 slotów.$(br2)Paczki mają też $(thing)adres$(), który określa, dokąd mają trafić. Reszta systemu logistyki dotyczy tego, jak dostarczyć paczki pod te adresy!",
     "guide.tfg.field_guide.entries.logistics.create.pages.fluid_packages.title": "Paczki z płynem",
+    "guide.tfg.field_guide.entries.logistics.create.pages.fluid_packages.text": "$(item)Paczki z płynem$() to odpowiednik paczek dla $(thing)płynów$(). Każda mieści $(thing)10000 mB$(), czyli dziesięć wiader.$(br2)$(bold)Wskazówka:$() $(item)$(k:key.sneak) + $(k:key.use)$() na paczce z przedmiotami ją otwiera! Mechaniczne piły robią to automatycznie.",
     "guide.tfg.field_guide.entries.logistics.create.pages.7.text": "Ten system automatycznie pobiera całą zawartość skrzyni i pakuje ją w paczki, które można następnie wysłać w inne miejsce.",
     "guide.tfg.field_guide.entries.logistics.create.pages.7.name": "Pakowanie przedmiotów",
     "guide.tfg.field_guide.entries.logistics.create.pages.8.text": "Każda paczka umieszczona w tym pakowaczu zostanie automatycznie rozpakowana, a jej zawartość trafi do $(l:logistics/storage#crates)skrzyni$().",
@@ -19,6 +21,7 @@
     "guide.tfg.field_guide.entries.logistics.create.pages.clipboard.title": "Brakuje miejsca?",
     "guide.tfg.field_guide.entries.logistics.create.pages.postbox.title": "Skrzynki pocztowe",
     "guide.tfg.field_guide.entries.logistics.create.pages.package_tips.title": "Wskazówki dotyczące paczek",
+    "guide.tfg.field_guide.entries.logistics.create.pages.25.text": "...Jeśli naprawdę chcesz przenosić paczki w inny sposób, adres docelowy jest zapisany w danych NBT w tagu $(thing)Address$(). Na przykład paczka z adresem docelowym „Dom” będzie miała w danych NBT: $(thing){Address:\"Dom\"}$().$(br2)$(o)(Kontynuacja na następnej stronie...)",
     "guide.tfg.field_guide.entries.logistics.create.pages.high_logistics.title": "Wyższa logistyka",
     "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.title": "Różowy kwarc",
     "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.text": "Jedyne naturalne źródło $(item)różowego kwarcu$() na tyle dobrej jakości, by łatwo zrobić z niego $(item)soczewkę$(), znajduje się daleko, daleko na północy, w mroźnych temperaturach (poniżej $(3)-10°C$()). Wracają wspomnienia o glinie kaolinowej?",
@@ -35,5 +38,6 @@
     "guide.tfg.field_guide.entries.logistics.create.pages.43.text": "Przydaje się to do automatycznego zaopatrywania w wybrane przedmioty. Możesz do tego wykorzystać na przykład $(l:logistics/redstone_devices#threshold_switch)przełącznik progowy$() lub $(l:logistics/redstone_devices#smart_observer)inteligentny detektor$().$(br2)Tak jak w przypadku innych urządzeń z zakresu $(thing)wyższej logistyki$(), przed postawieniem żądacza kliknij $(item)$(k:key.use)$() istniejące łącze magazynowe, aby powiązać żądacz z jego siecią!",
     "guide.tfg.field_guide.entries.logistics.create.pages.table_cloths.title": "Obrusy",
     "guide.tfg.field_guide.entries.logistics.create.pages.factory_gauge.title": "Miernik fabryczny",
+    "guide.tfg.field_guide.entries.logistics.create.pages.factory_gauge.text": "$(item)Miernik fabryczny$() to ostateczne urządzenie $(thing)wyższej logistyki$(). Zanim go wytworzysz, musisz wyprodukować zarówno $(item)aluminium$(), jak i $(item)diody$() – ale za to jest niezwykle potężny.",
     "guide.tfg.field_guide.entries.logistics.create.pages.relations.title": "Czytaj dalej"
 }

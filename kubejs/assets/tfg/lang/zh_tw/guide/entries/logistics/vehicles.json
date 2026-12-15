@@ -12,6 +12,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.text": "$(item)通用載具燃料$()就是……所有載具都能用的燃料。能釀成它的燃料請查 $(emi)。格雷科技的燃料越強，釀出的通用載具燃料越多。想用柴油、汽油等「傳統」燃料也可以直接加，兩台蒸汽時代的載具還能用熔岩或各種油當燃料。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.title": "加油",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.text": "燃料不能用桶子直接倒進載具！在世界中放置$(item)加油機$()，拿液體容器$(item)$(k:key.use)$()它，或從底面把燃料泵進去，再空手$(item)$(k:key.use)$()加油機，就能替附近的載具加油。$(item)油桶$()也能替載具加油，但只能在加油機上$(item)$(k:key.use)$()來裝填。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling_2.text": "$(bold)注意：$()$(item)Boilerbox$()和$(item)Buzzard 雙翼機$()不使用$(item)加油機$()，拿裝有適用燃料的流體桶或格雷科技桶子對載具$(item)$(k:key.use)$()，即可直接加油。$(br2)燃料可用熔岩、任何油類(食用油和石油都行)、雜酚油和生物質。$(br2)注意，雜酚油和生物質的效果比其他燃料弱一些。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.title": "修理",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.text": "載具不好好保養會報廢！載具的 HP 歸零時會燒成殘骸。$(br2)這時可以用$(item)修理工具組$()救回來。修理工具組也能回復 20 HP。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.9.text": "載具還沒報廢、只是需要照顧一下的話，$(item)噴燈$()能回復 200 HP，但無法救回已毀損的載具。$(br2)兩種道具用完都會消耗掉。",

@@ -31,7 +31,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.painting.text": "任何用造船工脚手架建造的船都可以上漆，每面船帆也都能单独染色。只需手持染料，看到画笔图标时按$(item)$(k:key.use)$()，即可给船体上漆或给船帆染色。较大的船每种漆色都有独特的图案。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.21.text": "一艘被漆成黄色的单桅纵帆船，船帆也已染色。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.damage.title": "损坏与修复",
-    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受损的船会开始出现裂纹。对于任何用造船工脚手架建造的船，使用相应种类的木板方块即可修复；独木舟则使用木材修复。损伤达到 90% 时，船会开始进水；达到 100% 时，它就会沉没！皮划艇不受此影响。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受损的船会开始出现裂纹。对于任何用造船工脚手架建造的船，使用相应种类的木板方块即可修复；独木舟则使用木材修复。损伤达到 90%% 时，船会开始进水；达到 100%% 时，它就会沉没！皮划艇不受此影响。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.text": "随着进度的推进，你会接触到各种各样的水上载具。选哪种船，取决于你的需求和手头可用的材料。$(li)$(bold)$(l:logistics/boats#kayak)皮划艇$()：便携而迅捷，最适合单人使用。$(li)$(bold)$(l:logistics/boats#canoe)独木舟$()：便宜，由软木制成，可载两人。$(li)$(bold)$(l:logistics/boats#rowboat)划艇$()：中等大小，运载量可观。$(li)$(bold)$(l:logistics/boats#sloop)单桅纵帆船$()：大型远洋船只，最先进的水上载具。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.title": "水上载具",
     "guide.tfg.field_guide.entries.logistics.boats.pages.kayak.text": "单人陆上探险的最佳伙伴。当然，它是唯一能以物品形式随身携带的船，这一点功不可没。它是单人玩家能划的最快的船，而且非常灵活！$(br)划皮划艇时，把$(item)皮划艇桨$()拿在主手或副手即可。要携带皮划艇，直接打破它就行。",

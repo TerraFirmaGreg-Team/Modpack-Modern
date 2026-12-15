@@ -25,6 +25,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.29.text": "Interfejs kowadła z włączonym TFC Anvil Helper",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.ui_explained.title": "Interfejs i Ty",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.ui_explained.text": "Interfejs kowadła z włączonym TFC Anvil Helper, z kolorowymi oznaczeniami.",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.35.text": "$(#2e00ff)4.$() Rodzaje kroków. Każdy krok odejmuje lub dodaje wartość do bieżącego postępu obróbki. Od lewej do prawej i z góry na dół są to:$(li)Lekkie uderzenie: -3$()$(li)Średnie uderzenie: -6$()$(li)Wybicie: +2$()$(li)Wygniecenie: +7$()$(li)Mocne uderzenie: -9$()$(li)Rozciągnięcie: -15$()$(li)Rozpłaszczenie: +13$()$(li)Zmniejszenie: +16$()",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.how_to_perfectly_forge.title": "Jak doskonale kuć",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.39.text": "Idealnie wykute żelazne ostrze kilofa",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.guide_to_forging.title": "Przewodnik po kuciu",
@@ -36,6 +37,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.step_4.title": "Krok 4",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.51.text": "Nieobrobiona sztabka → Osiągnięcie docelowej wartości obróbki → Wykonanie czynności wymaganych dla danego przedmiotu.",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.examples.title": "Przykłady",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.53.text": "Wartość docelowa pręta: $(bold)78$()$(br)Wymagane kroki: Rozciągnięcie → Rozciągnięcie → Wygniecenie$(br)\"requiredWork\": (-15 x 2) + 7 = -23$(br)Wartość pośrednia: 78 + 23 = 101.$(br)Dojście do wartości: (Zmniejszenie x 5) → (Wygniecenie x 3)$(br)Wykucie: 101 - 15 - 15 + 7 = 78.",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.other_tidbits.title": "Dodatkowe informacje",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.55.text": "Gratulacje, dotarłeś do końca! Jeśli chcesz powtórzyć przykłady w świecie kreatywnym, ziarno użyte podczas pisania tego przewodnika to $(bold)-7291708953208913102$().",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.relations.title": "Czytaj dalej"

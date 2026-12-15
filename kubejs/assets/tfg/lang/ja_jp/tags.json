@@ -5,5 +5,6 @@
 	"tag.fluid.tfg.filtered_garnet_slurry": "任意の濾過されたガーネット泥漿",
 	"tag.fluid.tfg.clean_garnet_slurry": "任意の洗浄されたガーネット泥漿",
 	"tag.fluid.tfg.breathable_compressed_air": "呼吸可能な圧縮空気",
-	"fluid.tag.tfg.water_boiler_t2": "蒸留水"
+	"fluid.tag.tfg.water_boiler_t2": "蒸留水",
+	"tag.item.tfg.backpack_converting": "§e⚠ §cこの操作により、バックパック/ツールベルトを中身ごと消費します。先に中身を空っぽにしてください！§e⚠§r"
 }

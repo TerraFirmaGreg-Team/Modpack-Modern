@@ -106,6 +106,7 @@
     "quests.computer.redstone_requester.subtitle": "Kto potrzebuje mierników fabrycznych?",
     "quests.computer.frogport.title": "Żabołapy",
     "quests.computer.frogport.subtitle": "Zróbmy JESZCZE WIĘKSZE zatory paczek!",
+    "quests.computer.frogport.desc": "Wszyscy kochamy żabołapy, więc to naturalne, że możemy z nimi zrobić więcej!\n\n&esetAddress(&astring &9address&e)&f - Ustawia adres żabołapu\n&egetAddress()&r - Zwraca adres żabołapu\n&egetConfiguration()&r - Sprawdza, czy żabołap może wysyłać i odbierać paczki, czy tylko wysyłać.\n&esetConfiguration(&astring &9config&e)&f - Ustawia, czy żabołap może wysyłać i odbierać paczki, czy tylko wysyłać.\n\nRozszerza też funkcje ogólnego peryferium ekwipunku.",
     "quests.computer.packager.title": "Pakowacze",
     "quests.computer.packager.subtitle": "Czy karton sam się replikuje?",
     "quests.computer.stock_ticker.title": "Licznik magazynowy",

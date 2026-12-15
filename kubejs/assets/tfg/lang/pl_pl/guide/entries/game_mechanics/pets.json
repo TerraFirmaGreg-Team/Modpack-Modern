@@ -2,6 +2,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.pets.name": "Zwierzęta domowe",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.title": "Psy",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.text": "Psy to zwierzęta domowe, które jedzą zboża, warzywa i mięso, także zepsute. Pomagają polować na niemal każdego lądowego drapieżnika i zwierzynę łowną.$(br)Psy występują w kilku wariantach, zależnie od tego, z jakiego $(l:the_world/wild_animals#wolf)wilka$() je udomowiono.",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.3.text": "Przeniesiono z $(item)Minecraft 1.20.5$()!",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.wolf_variant_locations.strings.0.text": "Wariant",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.wolf_variant_locations.strings.1.text": "Klimat",
@@ -38,6 +39,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.treat.title": "Smaczek",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.treat.text": "$(thing)Smaczki$() są wytwarzane mieszając leki z mączką kostną.$(br)Smaczki na chwilę dają twoim zwierzętom $(bold)ogromne$() bonusy do statystyk.",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.name_tag.title": "Znacznik",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.name_tag.text": "$(thing)Znaczniki$() można wytworzyć z papieru i nici. Na $(l:craftsmanship/scribing_table)stole pisarskim$() możesz nadać im własną nazwę, którą przekażesz zwierzęciu, używając $(item)$(k:key.use)$().",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.lead.title": "Smycz",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.relations.title": "Czytaj dalej"
 }

@@ -24,7 +24,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.13.text": "看到花卻沒看到黏土？往下挖深一點！",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.14.text": "除非建立世界時選擇了$(item)熱帶$()氣候，否則取得高嶺土的旅程可能很漫長，但總會是群巒傳說中難忘的經歷。出發前要做好準備，例如$(l:logistics/exploration_gear)裝備$()、$(l:logistics/boats)船$()、$(l:logistics/personal_storage)額外的儲物空間$()、$(l:cooking/food_and_water)食物和飲水$()，以及一把用來挖掘的$(item)鍬$()。$(br2)一般來說，往$(thing)東南方$()走溫度和濕度會升高，可抵達理想的氣候區。",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.15.text": "如果你不喜歡長途旅行、容易暈船，或是運氣非常差，$(tfg_short)還有另一個取得高嶺土的選擇：前往$(l:beneath/beneath)地底$()！它需要的移動距離較短，但危險得多……也可能帶來更豐厚的財富！",
-    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.kaolinite_powder.text": "加熱$(l:craftsmanship/pottery#kaolin_clay)高嶺土$()可製成高嶺石粉，但過程並不完美，只有 20% 的黏土會變成粉末！$(br2)早期要大量生產高嶺石粉，建議將高嶺土方塊裝滿小缸，再把小缸放入$(l:craftsmanship/pit_kiln)坑窯$()就地燒製。用這個方法，每座坑窯一次最多可燒製 1,024 個高嶺土。",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.kaolinite_powder.text": "加熱$(l:craftsmanship/pottery#kaolin_clay)高嶺土$()可製成高嶺石粉，但過程並不完美，只有 20%% 的黏土會變成粉末！$(br2)早期要大量生產高嶺石粉，建議將高嶺土方塊裝滿小缸，再把小缸放入$(l:craftsmanship/pit_kiln)坑窯$()就地燒製。用這個方法，每座坑窯一次最多可燒製 1,024 個高嶺土。",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.17.text": "你需要非常大量的高嶺石粉。如果長途跋涉去取得高嶺土，又想讓這趟旅程物盡其用，建議至少取得 7 組(448 個)$(n)高嶺石粉$()再回來，才足夠建造全尺寸的$(l:craftsmanship/blast_furnace)高爐$()、$(l:craftsmanship/crucible)坩堝$()和模具。另外也應帶回至少 20 個高嶺土方塊，用於$(l:craftsmanship/glassworking)玻璃加工$()。",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.title": "耐火黏土",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.fire_clay.text": "耐火黏土的用途不多，但每項都很重要。它是黏土更堅固的變體，耐熱性更好，用來製作需要承受極高溫的東西！",

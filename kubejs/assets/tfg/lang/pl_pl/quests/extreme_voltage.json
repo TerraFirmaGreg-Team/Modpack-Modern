@@ -56,6 +56,7 @@
     "quests.extreme_voltage.plutonium.title": "Pluton",
     "quests.extreme_voltage.plutonium.subtitle": "Spójrz na tę ogromną masę atomową",
     "quests.extreme_voltage.plutonium_rod.subtitle": "Pewnego razu, miałem problemy z energią",
+    "quests.extreme_voltage.plutonium_rod.desc.1": "Powiedzmy to jasno: &dpręt paliwowy z plutonu&r bywa prawdziwą udręką przy wytwarzaniu, ale to absolutny &apotwór energetyczny&r. Daje prawie &e4× więcej pary o wysokim ciśnieniu&r niż pręt z uranu, więc świetnie nadaje się do rozbudowy marsjańskiej infrastruktury, nawet jeśli używasz go rzadziej.",
     "quests.extreme_voltage.tritiated_water.title": "Woda trytowa",
     "quests.extreme_voltage.tritiated_water.subtitle": "Radioaktywna woda? Czy wszystko musi być radioaktywne?",
     "quests.extreme_voltage.nano_cpu_wafer.subtitle": "To brzmi jak marketing",
@@ -70,6 +71,7 @@
     "quests.extreme_voltage.rtm_coil.subtitle": "Jak bardzo możemy to nagrzać?",
     "quests.extreme_voltage.ruthenium.title": "Ruten",
     "quests.extreme_voltage.ruthenium.subtitle": "Rzadki materiał",
+    "quests.extreme_voltage.ruthenium.desc": "Żeby ci pomóc, oto przegląd wszystkich etapów zdobycia &drutenu&r w linii przetwarzania platyny. Spokojnie, nie musisz jeszcze kończyć całej &dlinii przetwarzania platyny&r.\n\n(Pamiętaj, że &7linia przetwarzania platyny może się później zmienić wraz z &4Wenus&r.)",
     "quests.extreme_voltage.gcym_alloys.title": "Stopy do dużych multibloków",
     "quests.extreme_voltage.gcym_alloys.subtitle": "Więcej stopów oznacza więcej zabawy!",
     "quests.extreme_voltage.tungsten_steel.title": "Stal wolframowa",
@@ -112,6 +114,7 @@
     "quests.extreme_voltage.nano_hv_circuit.subtitle": "Nie &owygląda&r na tak bardzo mniejszy...",
     "quests.extreme_voltage.nano_ev.subtitle": "Powrót do standardowego progresu obwodów",
     "quests.extreme_voltage.nano_iv.subtitle": "Zbliżamy się do technologii AN",
+    "quests.extreme_voltage.nano_iv.desc": "Obwody &1IN&r nadal wymagają jednego &bchipu nano CPU&r, więc pod tym względem nie są tańsze od &bmikroprocesorów&r.\n\nBędą jednak niezbędne, aby przejść na kolejny poziom technologii.",
     "quests.extreme_voltage.nano_luv.subtitle": "Twoje pierwsze obwody AN",
     "quests.extreme_voltage.me_part.title": "Elementy multibloków ME",
     "quests.extreme_voltage.me_part.subtitle": "Połącz GregTech bezpośrednio z siecią AE2",
@@ -132,6 +135,7 @@
     "quests.extreme_voltage.oil_distillation.title": "Prawdziwa destylacja oleju",
     "quests.extreme_voltage.oil_distillation.task": "Dowolna ropa naftowa",
     "quests.extreme_voltage.wood_distillation.title": "Prawdziwa organiczna destylacja",
+    "quests.extreme_voltage.wood_distillation.desc.1": "To zadanie wymaga &3pieca do pyrolizy&r i jest &dopcjonalne&r, choć wygodne.\n\nOto cztery ważne płyny z destylacji &asmoły drzewnej&r:\n\n&9-&r Fenol: przydatny do żywicy epoksydowej i PBI\n&9-&r Benzen: ważny węglowodór\n&9-&r Toluen: przydatny do TNT\n&9-&r Ksylen: przydatny do PBI",
     "quests.extreme_voltage.wood_distillation.desc.2": "Oto trzy ważne produkty destylacji &aoctu drzewnego&r:\n\n&9-&r Kwas octowy: przydatny do wytwarzania acetonu\n\n&9-&r Metanol: dość ważny węglowodór\n\n&9-&r Aceton: przydatny do żywicy epoksydowej i benzyny",
     "quests.extreme_voltage.wood_distillation.task": "Którekolwiek z wymienionych",
     "quests.extreme_voltage.new_qol.title": "Nowe wygodne narzędzia?",
@@ -180,5 +184,6 @@
     "quests.extreme_voltage.mars_infinites.subtitle": "To tak, jakbym naprawdę grał w skyblocka!",
     "quests.space_survival.mineral_rich_wool.title": "Wełna bogata w minerały",
     "quests.space_survival.mineral_rich_wool.subtitle": "Stworzone przez lata burz pyłowych",
-    "quests.extreme_voltage.higgs_emitter.subtitle": "Sztuczna grawitacja"
+    "quests.extreme_voltage.higgs_emitter.subtitle": "Sztuczna grawitacja",
+    "quests.extreme_voltage.higgs_emitter.desc": "&6Emiter Higgsa&r tworzy wokół siebie sztuczną ziemską grawitację. Wielkość obszaru zależy od poziomu portu energii multibloku.\n\n&cOstrzeżenie:&r Jeśli chcesz stworzyć strefę nieważkości, miej przy sobie pistolet manewrowy."
 }

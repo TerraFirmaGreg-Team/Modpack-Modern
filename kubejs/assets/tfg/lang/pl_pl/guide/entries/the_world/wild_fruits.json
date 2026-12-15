@@ -172,10 +172,10 @@
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.77.text": "Miesięczne etapy wzrostu krzewu psianki czarnej.",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.pineapple.title": "Krzew ananasowy",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.79.text": "Miesięczne etapy wzrostu krzewu ananasowego.",
-    "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.red_grapes.text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 0 - 30°C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Nawodnienie$(): 0 - 100%$(br)$(bold)$(l:the_world/climate#rainfall)Opady$(): 125 - 500 mm$(br2)Czerwone winogrona rosną dziko, ale po zebraniu muszą rosnąć na $(item)kratkach do winorośli$(), aby wydawać owoce.",
+    "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.red_grapes.text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 0 - 30°C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Nawodnienie$(): 0 - 100%%$(br)$(bold)$(l:the_world/climate#rainfall)Opady$(): 125 - 500 mm$(br2)Czerwone winogrona rosną dziko, ale po zebraniu muszą rosnąć na $(item)kratkach do winorośli$(), aby wydawać owoce.",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.red_grapes.title": "Czerwone winogrona",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.81.text": "Krzew czerwonej winorośli.",
-    "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.white_grapes.text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 0 - 30°C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Nawodnienie$(): 0 - 100%$(br)$(bold)$(l:the_world/climate#rainfall)Opady$(): 125 - 500 mm$(br2)Białe winogrona rosną dziko, ale po zebraniu muszą rosnąć na $(item)kratkach do winorośli$(), aby wydawać owoce.",
+    "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.white_grapes.text": "$(bold)$(l:the_world/climate#temperature)Temperatura$(): 0 - 30°C$(br)$(bold)$(l:agriculture/growing_crops#hydration)Nawodnienie$(): 0 - 100%%$(br)$(bold)$(l:the_world/climate#rainfall)Opady$(): 125 - 500 mm$(br2)Białe winogrona rosną dziko, ale po zebraniu muszą rosnąć na $(item)kratkach do winorośli$(), aby wydawać owoce.",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.white_grapes.title": "Białe winogrona",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.83.text": "Krzew białej winorośli.",
     "guide.tfg.field_guide.entries.the_world.wild_fruits.pages.relations.title": "Czytaj dalej"

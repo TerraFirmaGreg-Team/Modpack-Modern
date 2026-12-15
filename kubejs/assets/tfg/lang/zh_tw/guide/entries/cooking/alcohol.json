@@ -11,7 +11,7 @@
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.4.text": "最左側的槽最多可放 16 個葡萄，一瓶葡萄酒需要 4 個。中間四個槽可放其他原料和葡萄混合(非必要)。只用紅葡萄或白葡萄會產出紅葡萄酒或白葡萄酒；白葡萄酒中加入至少一個紅葡萄可製成桃紅葡萄酒，加糖可製成甜酒，加入二次發酵混合劑(在桶中混合酵母和甜味劑)則可製成起泡酒。",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.5.text": "葡萄酒必須裝入由非矽玻璃製成的專用酒瓶中。",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.title": "酒瓶標籤",
-    "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.text": "$(thing)酒瓶標籤$()可以在書寫桌上重新命名，名稱會顯示在葡萄酒的工具提示中。",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.text": "$(thing)酒瓶標籤$()可以在$(l:craftsmanship/scribing_table)書寫桌$()上重新命名，名稱會顯示在葡萄酒的工具提示中。",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.7.text": "葡萄酒需要$(thing)軟木塞$()，把$(thing)防腐木板$()浸泡在$(thing)石灰水$()中一天即可製成。一切就緒後，用酒瓶欄位裝入葡萄酒，或手持酒瓶按 $(item)$(k:key.use)$()。",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_properties.title": "品嚐葡萄酒",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_properties.text": "眼光敏銳的侍酒師能察覺不同條件下釀造的葡萄酒有何細微差異，在$(tfg_short)的世界也一樣。這要從種葡萄的田地說起：一排葡萄深受周遭環境和土壤影響。",

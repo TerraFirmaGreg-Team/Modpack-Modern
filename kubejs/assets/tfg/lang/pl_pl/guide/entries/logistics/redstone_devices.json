@@ -5,6 +5,7 @@
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.thermometer.text": "Następnym urządzeniem jest $(thing)termometr$(), który mierzy temperaturę otoczenia albo urządzenia, na którym go umieszczono.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.7.text": "Szklaną fiolkę, podobnie jak $(item)drewniane wiadro$(), można napełniać różnymi ilościami płynów. Można w niej również bezpiecznie przechowywać $(thing)kwasy$().",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.morered.title": "Więcej redstone",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.morered.text": "Chcesz wykorzystać redstone w pełni? Sprawdź, co oferuje mod $(item)More Red$(). Ma np. przewód, który można mocować do ścian i sufitów i który nie traci siły sygnału.$(br2)Wszystkie jego bloki możesz zobaczyć, wyszukując $(6)@morered$() w $(emi).",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.more_comparators.title": "Bramki i przerzutniki",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.pulse_timer.text": "$(item)Czasomierz pulsacyjny$() może wysyłać impulsy redstone w dowolnych odstępach czasu. Może ci się to przydać np. przy wrzucaniu przedmiotów do $(l:craftsmanship/blast_furnace)pieca hutniczego$().",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.pulse_generator.text": "$(item)Sekwencyjny generator impulsów$() można skonfigurować tak, aby wysyłał kombinację sygnałów redstone w różnych odstępach czasu.",

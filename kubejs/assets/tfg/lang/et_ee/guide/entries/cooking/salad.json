@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.cooking.salad.name": "Salati valmistamine",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salad.text": "$(thing)Salatid$() on roog, mis valmistatakse $(thing)kausis$() kuni viiest $(thing)$(n)$(t:#tfc:usable_in_salad)koostisosast$().$(br2)Salatid on ühed lihtsamini valmistatavad road ja vajavad ainult $(l:cooking/bowls)kaussi$(). Esmalt võta $(thing)kauss$() kätte ja vajuta klahvi $(item)$(k:key.use)$(), hoides samal ajal all klahvi $(item)$(k:key.sneak)$(). See avab salatiekraani.$(br)Aseta koostisosad ülemistesse pesadesse ja võta valmis salat alumisest pesast välja.",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.title": "Salatid",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.text": "Salatid on dünaamilised toiduesemed. Kasutatud koostisosad määravad, millist tüüpi salat valmib ja milliseid $(l:cooking/food_and_water#nutrients)toitaineid$() see sisaldab.$(br2)$(t:§70.75§r§l∑§r§7Koostisosad§r)Toiteväärtuse arvutamiseks liida kõigi koostisosade toiteväärtused ja korruta tulemus 0,75-ga",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.relations.title": "Lisalugemist"
+}

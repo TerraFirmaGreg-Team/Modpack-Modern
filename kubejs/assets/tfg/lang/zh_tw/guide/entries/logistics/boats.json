@@ -31,7 +31,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.painting.text": "用船匠腳手架建造的船都可以上漆，每面帆也都能個別染色。手持染料，在看到油漆刷圖示時按 $(item)$(k:key.use)$()，即可為船身上漆或為帆染色。較大的船每種顏色都有獨特的圖案。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.21.text": "漆成黃色、帆也染了色的單桅縱帆船。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.damage.title": "損壞與修理",
-    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受損的船會出現裂痕。用船匠腳手架建造的船，請用對應種類的木材修理；獨木舟則用木板。損壞達 90% 時船看起來會開始進水，達 100% 就會沉沒！皮划艇不受此影響。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受損的船會出現裂痕。用船匠腳手架建造的船，請用對應種類的木材修理；獨木舟則用木板。損壞達 90%% 時船看起來會開始進水，達 100%% 就會沉沒！皮划艇不受此影響。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.text": "推進進度的過程中有各種船隻可用，選哪一種取決於你的需求和手邊的材料。$(li)$(bold)$(l:logistics/boats#kayak)皮划艇$()：便於攜帶且速度快，最適合單人使用。$(li)$(bold)$(l:logistics/boats#canoe)獨木舟$()：便宜，用軟木製成，可以載兩人。$(li)$(bold)$(l:logistics/boats#rowboat)划艇$()：中型船隻，能載運不少貨物。$(li)$(bold)$(l:logistics/boats#sloop)單桅縱帆船$()：大型遠洋船隻，是最先進的船。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.title": "船隻",
     "guide.tfg.field_guide.entries.logistics.boats.pages.kayak.text": "單人陸路冒險的最佳夥伴，畢竟它是唯一能以物品形式攜帶的船。它是單人最快的船，而且非常靈活！$(br)划皮划艇時，在主手或副手拿著$(item)皮划艇槳$()。要攜帶皮划艇，破壞它即可。",

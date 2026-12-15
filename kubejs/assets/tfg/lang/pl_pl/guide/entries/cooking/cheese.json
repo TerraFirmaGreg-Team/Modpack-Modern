@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.cooking.cheese.name": "Serowarstwo",
     "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.title": "Twaróg",
+    "guide.tfg.field_guide.entries.cooking.cheese.pages.curd.text": "Zsiadłe mleko można następnie zamienić w $(thing)twaróg$(), zamykając je w beczce z $(thing)chustą serowarską$(). $(l)Chusty serowarskiej nie da się użyć ponownie$().$(br)Twaróg można zmieszać z kilkoma składnikami i usmażyć na $(item)grudki sera w cieście piwnym$() albo zostawić do dojrzewania na sery mokre i suche.",
     "guide.tfg.field_guide.entries.cooking.cheese.pages.cheese_wheel.title": "Koła sera",
     "guide.tfg.field_guide.entries.cooking.cheese.pages.3.text": "Etapy dojrzewania koła sera: $(thing)Świeży$() + 28 dni → $(thing)Dojrzały$() + 112 dni → $(thing)Klasyczny$().",
     "guide.tfg.field_guide.entries.cooking.cheese.pages.relations.title": "Czytaj dalej"

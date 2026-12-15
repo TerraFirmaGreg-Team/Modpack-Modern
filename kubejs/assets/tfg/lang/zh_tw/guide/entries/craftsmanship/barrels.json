@@ -1,6 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.barrels.name": "大桶",
-    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.0.text": "$(thing)大桶$()可以容納物品和液體。中央欄位用來放物品，液體則顯示在左側的儲槽中。將裝滿的$(thing)桶$()或$(thing)壺$()放入左上角欄位可加入液體，放入空的流體容器則可取出液體。拿著桶對大桶按 $(item)$(k:key.use)$() 也可以。",
+    "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.0.text": "$(thing)大桶$()可以容納物品和液體。中央欄位用來放物品，液體則顯示在左側的儲槽。將裝滿的$(thing)桶$()或$(thing)壺$()放入左上角欄位可加入液體，放入空的流體容器則可取出液體。拿著桶對大桶按 $(item)$(k:key.use)$() 也可以。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.1.text": "大桶介面。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.2.text": "大桶可以$(thing)密封$()。密封後，即使破壞大桶也能保留內容物，有些配方也必須密封才能進行。在介面中，可以用右側的灰色按鈕切換密封狀態。按住 $(item)$(k:key.sneak)$() 並空手對大桶按 $(item)$(k:key.use)$() 也能切換密封。",
     "guide.tfg.field_guide.entries.craftsmanship.barrels.pages.barrel_tips.text": "$(li)手持空的大桶點選流體方塊即可盛裝。$()$(li)大桶在雨中會慢慢裝滿水。$()$(li)上方的冰柱融化時，水也會滴進大桶。$()$(li)密封大桶時，會彈出不在中央欄位的物品。$()",

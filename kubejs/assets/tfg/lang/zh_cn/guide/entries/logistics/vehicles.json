@@ -12,6 +12,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.text": "$(item)通用载具燃料$()是一种……所有载具都能接受的燃料。在$(emi)中查看可以用来酿造成它的燃料。更强的格雷科技燃料可以酿造出更多的通用载具燃料。如果你愿意，也可以直接使用柴油或汽油等更“传统”的燃料，而且两种蒸汽时代的载具也可以接受熔岩或油等燃料。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.title": "加油",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.text": "你不能直接用桶对着载具倒燃料！在世界中放置一个$(item)燃油泵$()，用流体容器$(item)$(k:key.use)$()它，或者将燃料泵入其底面，然后用空手$(item)$(k:key.use)$()燃油泵，即可为附近的载具加油。$(item)便携油桶$()也可以为载具加油，但只能通过在燃油泵上$(item)$(k:key.use)$()来填充。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling_2.text": "$(bold)注意：$()$(item)锅炉车$()和$(item)“秃鹰”双翼飞机$()不使用$(item)加油机$()。你可以直接对着它们$(item)$(k:key.use)$()装有对应燃料的桶或燃料罐来进行加油。$(br2)它们可以使用熔岩、任何种类的油（食用油和石油均可）、杂酚油和生物质作为燃料。$(br2)注意，杂酚油和生物质的效果比其他燃料稍弱。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.title": "维修",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.repairing.text": "如果你不好好保养，载具可是会报废的！如果载具的生命值降至0，它就会烧毁成一堆残骸。$(br2)如果发生这种情况，你可以用$(item)修理包$()来修复它。修理包还会恢复20点生命值。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.9.text": "如果你的载具没有彻底报废，但仍然需要一些关爱，$(item)喷灯$()可以为其恢复200点生命值，但它无法修复完全摧毁的载具。$(br2)两件物品在使用后都会被消耗。",
