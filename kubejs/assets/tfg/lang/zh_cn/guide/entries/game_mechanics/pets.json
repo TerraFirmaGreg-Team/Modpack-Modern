@@ -2,7 +2,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.pets.name": "宠物",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.index.text": "$(li)$(bold)$(l:game_mechanics/pets#dogs)狗$()$(li)$(bold)$(l:game_mechanics/pets#cats)猫$()$(li)$(bold)$(l:game_mechanics/pets#foxes)狐狸$()$(li)$(bold)$(l:game_mechanics/pets#pigeons)鸽子$()$(li)$(bold)$(l:game_mechanics/pets#commands)指令$()$(li2)$(l:game_mechanics/pets#relax)放松$()$(li2)$(l:game_mechanics/pets#home)我们到家了$()$(li2)$(l:game_mechanics/pets#hunt)与我狩猎$()$(li)$(bold)$(l:game_mechanics/pets#treat)宠物零食$()$(li)$(bold)$(l:game_mechanics/pets#name_tag)命名牌$()$(li)$(bold)$(l:game_mechanics/pets#lead)拴绳$()",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.title": "简介",
-    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.text": "$(thing)宠物$()是作用类似$(l:agriculture/animal_husbandry)牲畜$()的动物。不过宠物提供的不是产品，而是听从指令、陪伴、除虫和协助狩猎。$(br)宠物会认定某个玩家作为它的$(thing)主人$()。要成为宠物的主人，喂食它直到亲密度超过 $(item)15%$()。宠物只会听从主人下达的指令。$(br)拿着$(thing)染料$()点击宠物可以改变它项圈的颜色。",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.text": "$(thing)宠物$()是作用类似$(l:agriculture/animal_husbandry)牲畜$()的动物。不过宠物提供的不是产品，而是听从指令、陪伴、除虫和协助狩猎。$(br)宠物会认定某个玩家作为它的$(thing)主人$()。要成为宠物的主人，喂食它直到亲密度超过 $(item)15%%$()。宠物只会听从主人下达的指令。$(br)拿着$(thing)染料$()点击宠物可以改变它项圈的颜色。",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.title": "狗",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.text": "狗是一种吃谷物、蔬菜和肉类的宠物，腐坏与否都能吃。它们会帮你猎捕几乎任何陆地捕食者或猎物。$(br)狗有多个变种，取决于它是由哪种$(l:the_world/wild_animals#wolf)狼$()驯化而来的。",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.3.text": "从 $(item)Minecraft 1.20.5$() 回移植而来！",

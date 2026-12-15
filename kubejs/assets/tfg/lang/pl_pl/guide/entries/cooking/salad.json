@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.cooking.salad.name": "Tworzenie sałatek",
     "guide.tfg.field_guide.entries.cooking.salad.pages.salads.title": "Sałatki",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.text": "Sałatki to dynamiczne dania. Użyte składniki decydują o tym, jaka sałatka powstanie i jakie $(l:cooking/food_and_water#nutrients)składniki odżywcze$() będzie zawierać.$(br2)$(t:§70.75§r§l∑§r§7Składniki§r)Aby obliczyć wartość odżywczą, zsumuj wartości odżywcze wszystkich składników i pomnóż wynik przez 0.75",
     "guide.tfg.field_guide.entries.cooking.salad.pages.relations.title": "Czytaj dalej"
 }

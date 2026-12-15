@@ -19,7 +19,7 @@
     "guide.tfg.field_guide.entries.agriculture.composting.pages.rotten_compost.text": "腐爛的堆肥箱。",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.compost_tumbler.text": "$(thing)堆肥滾筒$()能生產更多肥料，必須從側面接上$(item)機械動力$()的動力才能運作。滾筒的$(thing)RPM$()上限為 16，應力容量為 8 $(thing)SU$()。只有在沒有動力時才能互動，可以考慮接上離合器！",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.11.text": "堆肥滾筒的特點是能接受更多種類的材料，也不需要精確比例。$(br2)滾筒可以像一般堆肥箱一樣放入綠色和棕色物品，也能放入少量陶器碎片、木炭、魚和骨頭。",
-    "guide.tfg.field_guide.entries.agriculture.composting.pages.12.text": "綠色和棕色物品計算方式相同，數值為 1-4，但魚等新增材料一律計為 1。加入太多奇怪的東西會產出腐爛堆肥，而且直到最後才會知道！骨頭、魚或陶器超過 15%，或木炭超過 20%，堆肥就會腐爛；綠色單位比棕色多 10 個以上也會腐爛。",
+    "guide.tfg.field_guide.entries.agriculture.composting.pages.12.text": "綠色和棕色物品計算方式相同，數值為 1-4，但魚等新增材料一律計為 1。加入太多奇怪的東西會產出腐爛堆肥，而且直到最後才會知道！骨頭、魚或陶器超過百分之 15，或木炭超過百分之 20，堆肥就會腐爛；綠色單位比棕色多 10 個以上也會腐爛。",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.13.text": "適量的特定添加物可延長或縮短堆肥時間。轉速不影響處理速度！$(br)堆肥中有 32 個單位會產出 3 份堆肥，至少 24 個產出 2 份，16 個以上產出 1 份，低於 16 個則不會產出。",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.relations.title": "延伸閱讀"
 }

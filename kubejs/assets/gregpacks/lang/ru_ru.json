@@ -1,0 +1,16 @@
+{
+	"block.gregpacks.advanced_omnipack": "§eПродвинутый рюкзак",
+	"block.gregpacks.basic_omnipack": "§bБазовый рюкзак",
+	"block.gregpacks.elite_omnipack": "§cЭлитный рюкзак",
+	"block.gregpacks.primitive_omnipack": "§7Примитивный рюкзак",
+	"config.jade.plugin_gregpacks": "Интеграция с GregPacks",
+	"config.jade.plugin_gregpacks.omnipack_provider": "Информация о рюкзаке",
+	"container.gregpacks.charging.per_item": "Скорость зарядки:",
+	"container.gregpacks.charging.rate": "§e%s§rEU/т",
+	"container.gregpacks.crafting.replace_items": "Заменять предметы",
+	"container.gregpacks.crafting.tooltip.replace.1": "§7Восполняет использованные предметы из рюкзака теми же предметами",
+	"container.gregpacks.crafting.tooltip.replace.2": "§7Сломанные инструменты заменяются инструментов того же типа",
+	"container.gregpacks.feeding.priority": "Приоритет:",
+	"container.gregpacks.feeding.tooltip.priority": "§7Еда этого типа будет съедена в первую очередь",
+	"container.gregpacks.omnipack": "Инвентарь рюкзака"
+}

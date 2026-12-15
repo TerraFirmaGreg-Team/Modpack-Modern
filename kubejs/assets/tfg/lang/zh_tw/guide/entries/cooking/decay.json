@@ -30,7 +30,7 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.large_vessels.text": "密封的大缸。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cooking.text": "另一個輕鬆保存某些食物的方法是烹煮。所有$(thing)肉類$()煮熟後都比生的更慢過期。$(br2)某些溫度極高的裝置，例如$(l:craftsmanship/charcoal_forge)木炭爐$()或$(l:craftsmanship/crucible)坩堝$()，$(bold)不適合$()烹煮食物，會讓食物更快過期！$(br)它們會給予修正值 2.5 的$(c)$(bold)燒成焦炭！$()特性。$(br2)記得先$(l:cooking/decay#smoking)煙燻$()$(thing)肉類$()再烹煮！",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cooking.title": "烹煮",
-    "guide.tfg.field_guide.entries.cooking.decay.pages.11.text": "相反地，$(l:cooking/cooking_methods#firepit)篝火$()或$(l:cooking/cooking_methods#grill)烤架$()甚至能提供增益！例如，在$(thing)篝火$()中烹煮羊肉(如上圖)會讓它的保存期限增加約 42%，而用$(thing)烤架$()烹煮則會給予修正值為 0.8 的$(5)$(bold)柴燒$()特性。",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.11.text": "相反地，$(l:cooking/cooking_methods#firepit)篝火$()或$(l:cooking/cooking_methods#grill)烤架$()甚至能提供增益！例如，在$(thing)篝火$()中烹煮羊肉(如上圖)會讓它的保存期限增加約 42%%，而用$(thing)烤架$()烹煮則會給予修正值為 0.8 的$(5)$(bold)柴燒$()特性。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.smoking.title": "煙燻",
     "guide.tfg.field_guide.entries.cooking.decay.pages.smoking.text": "煙燻可保存$(thing)肉類$()和$(l:cooking/cheese)起司$()，修正值為 0.7。肉類必須先和$(thing)鹽水$()一起密封在$(thing)大桶$()中$(thing)鹽漬$()才能煙燻，起司則不需要。$(br)將物品掛到篝火上方四格內的毛線上即可開始煙燻，運作正常時線上會開始冒煙。$(br)注意：篝火只能燃燒$(thing)原木$()！",
     "guide.tfg.field_guide.entries.cooking.decay.pages.13.text": "毛線用來吊掛要$(thing)煙燻$()的物品，兩側都需要支撐方塊。手持物品對毛線按 $(item)$(k:key.use)$() 即可掛上，最多 8 個。",

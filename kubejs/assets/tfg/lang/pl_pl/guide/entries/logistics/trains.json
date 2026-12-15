@@ -7,6 +7,7 @@
     "guide.tfg.field_guide.entries.logistics.trains.pages.detecting.title": "Wykrywanie ładunku",
     "guide.tfg.field_guide.entries.logistics.trains.pages.conductors.title": "Konduktorzy",
     "guide.tfg.field_guide.entries.logistics.trains.pages.schedule.title": "Zautomatyzowane dostawy",
+    "guide.tfg.field_guide.entries.logistics.trains.pages.schedule.text": "Kliknij $(item)$(k:key.use)$() w powietrze, trzymając $(item)rozkład jazdy pociągu$(), aby wybrać $(l:logistics/trains#station)stację kolejową$(), do której ma jechać $(thing)pociąg$(), oraz czas postoju na danej stacji.",
     "guide.tfg.field_guide.entries.logistics.trains.pages.solid_fuel.title": "Tankowanie pociągu",
     "guide.tfg.field_guide.entries.logistics.trains.pages.liquid_fuel.title": "Paliwo płynne dla pociągów",
     "guide.tfg.field_guide.entries.logistics.trains.pages.loco.title": "Parowa imersja",

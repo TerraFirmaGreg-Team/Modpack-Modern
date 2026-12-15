@@ -24,7 +24,7 @@
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.distributor.text": "到目前為止你也許還活著，但你想真正$(italic)安居樂業$()嗎？如果你想建立更永久的基地，$(item)可呼吸空氣分配器$()就是你要的！給它前面提到的任一種壓縮氣體，它就會為一大片封閉區域「供氧」。",
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.15.text": "任何$(item)實心方塊$()都可以用來建造基地，但你需要一個像樣的氣閘，確保氣體不會因為$(thing)漩渦$()全部散逸。搭配$(item)熱泵$()後，封閉空間就適合居住，可以脫下頭盔、種植作物，放置水源也不會結冰。$(br2)$(o)(下頁續……)$()",
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.turbine_rotor.title": "渦輪轉子",
-    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.turbine_rotor.text": "和$(item)熱泵$()一樣，你需要一個$(item)渦輪轉子$()才能讓可呼吸空氣分配器運作。渦輪轉子會同時降低 EU/t 與可呼吸氣體 mB/t 的消耗量。$(br2)$(italic)如果$(thing)效率$()或$(thing)功率$()低於 100%，轉子就不會帶來任何好處。$()",
+    "guide.tfg.field_guide.entries.the_moon.the_moon.pages.turbine_rotor.text": "和$(item)熱泵$()一樣，你需要一個$(item)渦輪轉子$()才能讓可呼吸空氣分配器運作。渦輪轉子會同時降低 EU/t 與可呼吸氣體 mB/t 的消耗量。$(br2)$(italic)如果$(thing)效率$()或$(thing)功率$()低於 100%%，轉子就不會帶來任何好處。$()",
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.17.text": "渦輪轉子裝在$(item)排氣口$()中時$(thing)永遠不會損耗耐久度$()，而且任何轉子都能用。在這個階段，我們建議使用 R-鋁鋼或鈷基超合金。$(br2)能源消耗會隨房間大小而增加，所以請為分配器配置適當的能源倉，並隨著進度推進改用更好的渦輪轉子。",
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.18.text": "$(item)通風口$()是一種實心方塊，也能讓可呼吸空氣通過而不產生漩渦。",
     "guide.tfg.field_guide.entries.the_moon.the_moon.pages.sliding_doors.title": "滑門",
