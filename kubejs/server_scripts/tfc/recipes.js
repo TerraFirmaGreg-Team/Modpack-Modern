@@ -440,7 +440,7 @@ const registerTFCRecipes = (event) => {
 		'MLM'
 	], {
 		S: '#forge:plates/steel',
-		R: '#forge:rods/wooden',
+		R: '#forge:shafts',
 		M: '#forge:small_gears/brass',
 		L: '#tfc:looms'
 	}).id('tfg:shaped/power_loom')
