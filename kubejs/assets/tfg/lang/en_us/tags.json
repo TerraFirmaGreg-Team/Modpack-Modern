@@ -6,5 +6,7 @@
 	"tag.fluid.tfg.clean_garnet_slurry": "Any Clean Garnet Slurry",
 	"tag.fluid.tfg.compressed_air": "Compressed Air",
 	"tag.fluid.tfg.breathable_air": "Breathable Air",
-	"fluid.tag.tfg.water_boiler_t2": "Distilled Water"
+	"fluid.tag.tfg.water_boiler_t2": "Distilled Water",
+
+	"tag.item.tfg.backpack_converting": "§e⚠ §cThis will consume your entire backpack/toolbelt. Make sure you empty it first! §e⚠§r"
 }

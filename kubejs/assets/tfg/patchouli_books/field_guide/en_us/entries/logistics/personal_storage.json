@@ -1,7 +1,7 @@
 {
     "name": "guide.tfg.field_guide.entries.logistics.personal_storage.name",
     "category": "tfg:logistics",
-    "icon": "sophisticatedbackpacks:backpack",
+    "icon": "gregpacks:primitive_omnipack",
     "pages": [
         {
             "type": "patchouli:text",
@@ -79,14 +79,14 @@
             "type": "patchouli:spotlight",
             "anchor": "backpack",
             "title": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.title",
-            "item": "sophisticatedbackpacks:backpack,sophisticatedbackpacks:iron_backpack,sophisticatedbackpacks:gold_backpack,sophisticatedbackpacks:diamond_backpack,sophisticatedbackpacks:netherite_backpack",
+            "item": "gregpacks:primitive_omnipack,gregpacks:basic_omnipack,gregpacks:advanced_omnipack,gregpacks:elite_omnipack",
             "text": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "tool_belt",
             "title": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title",
-            "item": "toolbelt:belt,toolbelt:pouch",
+            "item": "gregpacks:toolbelt_module",
             "text": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text"
         },
         {
@@ -111,12 +111,10 @@
         "sns:seed_pouch": 8,
         "sns:frame_pack": 9,
         "sns:quiver": 10,
-        "sophisticatedbackpacks:backpack": 11,
-        "sophisticatedbackpacks:iron_backpack": 11,
-        "sophisticatedbackpacks:gold_backpack": 11,
-        "sophisticatedbackpacks:diamond_backpack": 11,
-        "sophisticatedbackpacks:netherite_backpack": 11,
-        "toolbelt:belt": 12,
-        "toolbelt:pouch": 12
+        "gregpacks:primitive_omnipack": 11,
+        "gregpacks:basic_omnipack": 11,
+        "gregpacks:advanced_omnipack": 11,
+        "gregpacks:elite_omnipack": 11,
+        "gregpacks:toolbelt_module": 12
     }
 }

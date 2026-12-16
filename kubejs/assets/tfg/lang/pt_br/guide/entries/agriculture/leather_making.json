@@ -1,3 +1,8 @@
 {
+    "guide.tfg.field_guide.entries.agriculture.leather_making.name": "Produção de Couro",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.raw_hide.title": "Pele Crua",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.scraping.title": "Raspagem",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.pineapple_leather.title": "Alternativa ao Couro Animal",
+    "guide.tfg.field_guide.entries.agriculture.leather_making.pages.pineapple_leather.text": "Uma alternativa ao couro animal é o $(item)Couro de Abacaxi$(). Ele pode ser produzido  ao $(l:cooking/decay#drying)secar$() $(l:the_world/wild_fruits#pineapple)Abacaxis$(), desfiá-los em cordas, e então $(l:agriculture/weaving)Tecer$() as cordas para obter o couro de abacaxi.",
     "guide.tfg.field_guide.entries.agriculture.leather_making.pages.relations.title": "Leitura Complementar"
 }

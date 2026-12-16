@@ -1,9 +1,14 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "ダメージタイプ",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.intro.text": "$(thing)物理ダメージタイプ$()は、プレイヤーとモブが与えることができるダメージの性質を示します。$(bold)刺突$()、$(bold)斬撃$()、$(bold)打撃$()の3つのタイプがあります。一部のエンティティは特定の種類のダメージに耐性を持つため、武器によってはそれらを退治することが困難または不可能になる場合があります。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.text": "$(thing)刺突$()ダメージは、$(thing)ナイフ$()などの尖った武器、$(thing)矢$()や$(thing)槍$()などの発射物、$(thing)クモ$()などの牙のあるモンスター、そして$(thing)サボテン$()によって与えられます。$(thing)スケルトン$()は刺突ダメージに対して無敵ですが、$(thing)ゾンビ$()は刺突ダメージで傷をつけることができます。",
     "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "刺突",
     "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "$(thing)斬撃$()ダメージは、$(thing)斧$()や$(thing)剣$()などの長く鋭い刃を持つ武器や、大きな$(l:the_world/wild_animals#predators)クマやピューマのような捕食者$()によって与えられます。$(thing)クリーパー$()には斬撃ダメージが有効です。",
     "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "斬撃",
-    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "$(thing)打撃$()ダメージは、$(thing)ハンマー$()や$(thing)メイス$()などの鈍器によって与えられます。基本的な$(thing)ゾンビ$()からの攻撃も打撃ダメージに分類されます。そして、$(thing)ゾンビ$()と$(thing)クリーパー$()は打撃ダメージに対してある程度の耐性を持っています。$(thing)スケルトン$()は打撃ダメージが有効です。",
-    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "$(thing)色付きの鋼$()装備の場合、$(thing)青鋼$()装備は$(thing)打撃$()ダメージに耐えるのが優れていて、$(thing)赤鋼$()装備は$(thing)刺突$()ダメージに耐えるのに優れています。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "$(thing)打撃$()ダメージは、$(thing)ハンマー$()や$(thing)メイス$()などの鈍器によって与えられます。基本的な$(thing)ゾンビ$()からの攻撃も打撃ダメージに分類されます。そして、$(thing)クリーパー$()は打撃ダメージに対してある程度の耐性を持っています$()。$(thing)スケルトン$()は打撃ダメージが有効です。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.title": "打撃",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.title": "防具",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.text": "$(thing)防具$()には独自のダメージ耐性があります。これらの耐性は鎧の等級に応じて変化しますが、同じ等級の金属の鎧ではそれぞれの耐性が異なる場合があります。青銅の中でも、$(thing)蒼鉛青銅$()装備は$(thing)打撃$()に対する耐性に最も優れており、$(thing)黒青銅$()装備は$(thing)刺突$()に対する耐性に最も優れています。$(thing)青銅$()装備は、どのようなダメージにも臨機応変に対応できます。",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "$(thing)色付きの鋼$()装備の場合、$(thing)青鋼$()装備は$(thing)打撃$()ダメージ耐性に優れていて、$(thing)赤鋼$()装備は$(thing)刺突$()ダメージ耐性に優れています。",
     "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "関連項目"
 }
