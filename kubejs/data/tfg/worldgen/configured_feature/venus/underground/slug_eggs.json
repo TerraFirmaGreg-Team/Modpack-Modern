@@ -18,7 +18,10 @@
 						"source": {
 							"type": "minecraft:simple_state_provider",
 							"state": {
-								"Name": "opposing_force:slug_eggs"
+								"Name": "opposing_force:slug_eggs",
+								"Properties": {
+									"facing": "down"
+								}
 							}
 						}
 					}
