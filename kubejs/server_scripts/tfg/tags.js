@@ -150,6 +150,7 @@ const registerTFGItemTags = (event) => {
     ['grossular',    'brown',      'gtceu:grossular_lens',    'gtceu:brown_glass_lens'],
     ['armalcolite',  'gray',       'gtceu:armalcolite_lens',  'gtceu:gray_glass_lens'],
     ['coal',         'black',      'gtceu:coal_lens',         'gtceu:black_glass_lens'],
+	['rose_quartz',  'pink',       'gtceu:rose_quartz_lens',  'gtceu:pink_glass_lens'],
 	];
 
 	LENS_TAGS.forEach(([material, colour, gemLens, glassLens]) => {

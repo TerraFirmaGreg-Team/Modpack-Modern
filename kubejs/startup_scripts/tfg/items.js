@@ -113,4 +113,13 @@ const registerTFGItems = (event) => {
 	event.create('tfg:synthetic_leather')
 		.tag('forge:leather')
 		.tag('tfc:any_knapping')
+
+	// New Boule
+
+	event.create('tfg:zirconia_boule')
+		.tooltip(Text.translatable('item.gtceu.neutronium_boule.tooltip'))
+
+	event.create('tfg:zirconia_wafer')
+		.tooltip(Text.translatable('item.gtceu.neutronium_wafer.tooltip'))
+
 }
