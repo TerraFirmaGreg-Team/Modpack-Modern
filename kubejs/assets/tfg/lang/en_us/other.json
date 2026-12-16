@@ -193,6 +193,7 @@
     "tfg.recipe.crucible": "Crucible required:",
     "tfg.tooltip.recipe_condition.crucible": "Requires a %s or better in the structure",
     "tfg.multiblock.precision_fabricator.crucible": "Crucible: %s",
+    "tfg.recipe.crucible_break_chance": "Crucible break chance: %s%%",
 
     "tfg.machine.me_assembler.budding_tier": "Catalyst Acceleration: %s",
     "tfg.recipe.me_assembler.budding_hint": "Faster with better Budding",

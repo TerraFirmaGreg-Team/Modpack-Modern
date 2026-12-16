@@ -129,18 +129,17 @@ function registerTFGBouleRecipes(event) {
 	// Boules
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:silicon_boule')
-		.chancedInput('tfg:quartz_crucible', 500) // 5% chance
 		.itemInputs('1x tfg:silicon_seed_crystal', '#forge:small_dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 32 * 144))
 		.itemOutputs('gtceu:silicon_boule')
 		.circuit(1)
 		.duration(450 * 20)
 		.addData("ebf_temp", 1784)
+		.addData("crucible_break_chance", 500) // 5% chance
 		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.MV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:silicon_boule_cleanroom')
-		.chancedInput('tfg:quartz_crucible', 500) // 5% chance
 		.itemInputs('1x tfg:silicon_seed_crystal', '#forge:small_dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 32 * 144))
 		.itemOutputs('gtceu:silicon_boule')
@@ -149,11 +148,11 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(300 * 20)
 		.addData("ebf_temp", 1784)
+		.addData("crucible_break_chance", 500) // 5% chance
 		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.MV])
 			
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:phosphorus_boule')
-		.chancedInput('tfg:quartz_crucible', 2000) // 20% chance
 		.itemInputs('4x tfg:silicon_seed_crystal', '8x #forge:dusts/phosphorus', '2x #forge:small_dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 64 * 144), 'gtceu:nitrogen 8000')
 		.itemOutputs('gtceu:phosphorus_boule')
@@ -161,11 +160,11 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(600 * 20)
 		.addData("ebf_temp", 2484)
+		.addData("crucible_break_chance", 2000) // 20% chance
 		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.EUt(GTValues.VA[GTValues.HV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:zirconia_boule')
-		.chancedInput('tfg:cold_crucible', 1000) // 10% chance
 		.itemInputs('8x tfg:silicon_seed_crystal', '16x #forge:dusts/zirconium', '#forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 128 * 144), Fluid.of('tfg:yttria_stabilized_zirconia', 144 * 8), 'gtceu:helium 8000')
 		.itemOutputs('tfg:zirconia_boule')
@@ -173,11 +172,11 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(800 * 20)
 		.addData("ebf_temp", 4500)
+		.addData("crucible_break_chance", 1000) // 10% chance
 		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.IV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:naquadah_boule')
-		.chancedInput('tfg:cold_crucible', 2000) // 20% chance
 		.itemInputs('16x tfg:silicon_seed_crystal', '2x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 256 * 144), 'gtceu:naquadah 144', 'gtceu:argon 8000')
 		.itemOutputs('gtceu:naquadah_boule')
@@ -185,11 +184,11 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(750 * 20)
 		.addData("ebf_temp", 5400)
+		.addData("crucible_break_chance", 2000) // 20% chance
 		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.LuV])
 
 	event.recipes.tfg.high_temperature_precision_fabricator('tfg:neutronium_boule')
-		.chancedInput('tfg:cold_crucible', 5000) // 50% chance
 		.itemInputs('32x tfg:silicon_seed_crystal', '4x #forge:dusts/gallium_arsenide', '#tfg:precision_fabricator_holder_rods')
 		.inputFluids(Fluid.of('tfg:polysilicon', 512 * 144), Fluid.of('gtceu:neutronium', 144 * 4), 'gtceu:xenon 8000')
 		.itemOutputs('gtceu:neutronium_boule')
@@ -197,6 +196,7 @@ function registerTFGBouleRecipes(event) {
 		.cleanroom(CleanroomType.CLEANROOM)
 		.duration(900 * 20)
 		.addData("ebf_temp", 6484)
+		.addData("crucible_break_chance", 5000) // 50% chance
 		.addCondition(TFGConditions.crucible('tfg:cold_crucible'))
 		.EUt(GTValues.VA[GTValues.ZPM])
 
