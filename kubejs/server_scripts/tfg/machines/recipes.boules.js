@@ -65,7 +65,7 @@ function registerTFGBouleRecipes(event) {
 		.EUt(GTValues.VA[GTValues.LV])
 
 	event.recipes.gtceu.assembler('tfg:cold_crucible')
-		.itemInputs('tfg:quartz_crucible', '8x #forge:small_fluid_pipes/copper', '8x #forge:foils/annealed_copper', '4x #forge:double_wires/rtm_alloy')
+		.itemInputs('tfg:quartz_crucible', '8x #forge:small_fluid_pipes/copper', '8x #forge:foils/annealed_copper', Item.of('gtceu:rtm_alloy_single_wire', 2))
 		.inputFluids('minecraft:water 1000')
 		.itemOutputs('tfg:cold_crucible')
 		.duration(30 * 20)
