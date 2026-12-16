@@ -70,6 +70,12 @@ function registerTFGIconSets(event) {
 
     // Credits to Flare from the Cosmic Frontiers team
     event.create('chonky').parent('shiny')
+
+    // Microbes
+    event.create('microbe_flagella').parent('dull')
+    event.create('microbe_nonmotile').parent('dull')
+    event.create('microbe_pilis').parent('dull')
+    event.create('microbe_static').parent('dull')
 }
 
 function modifyTFGIconSets(event) {

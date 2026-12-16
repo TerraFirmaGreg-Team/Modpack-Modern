@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "item": "firmalife:food/garlic_bread"
+  },
+  "category": "other",
+  "hunger": 4,
+  "saturation": 2.5,
+  "decay_modifier": 2,
+  "vegetables": 2,
+  "grain": 1,
+  "dairy": 0.3
+}

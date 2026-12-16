@@ -52,6 +52,10 @@ const registerTFCDataForImmersiveVehicles = (event) => {
 	event.itemSize('#mts:paragon', 'huge', 'very_heavy');
 	event.itemSize('#mts:starfish', 'huge', 'very_heavy');
 
+	event.itemSize('mts:mtsofficialpack.aa_base', 'huge', 'very_heavy');
+	event.itemSize('mts:mtsofficialpack.aa_turret_37', 'huge', 'very_heavy');
+	event.itemSize('mts:mtsofficialpack.aa_turret_762', 'huge', 'very_heavy');
+
 	event.itemSize('#mts:brigtrailers', 'huge', 'very_heavy');
     event.itemSize('mts:mtsofficialpack.auxiliary_tank', 'normal', 'heavy');
     event.itemSize('mts:mtsofficialpack.barrelbell47g', 'normal', 'heavy');

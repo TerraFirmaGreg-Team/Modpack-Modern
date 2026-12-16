@@ -23,7 +23,39 @@ and Platinum, EV uses Titanium and Palladium, etc...
 
 ## Unreleased
 ### Changes
-#### Immersive Vehicles
+### Bug fixes
+
+## [0.13.21] - 13-12-2026
+Be sure to check the [changelog](https://github.com/TerraFirmaGreg-Team/Modpack-Modern/releases/tag/0.13.20) of the previous release, as it was an alpha and contains important information about Immersive Aircraft, Sophisticated Backpacks, and Toolbelt!
+### Changes
+- Added recipes for converting Sophisticated Backpacks into Gregpacks, and Toolbelts into toolbelt backpack modules. Be sure to empty out your backpack and toolbelt first! @Pyritie
+### Bug fixes
+- Fixed only being able to use chemical dyes with the paint palette @Pyritie
+- Fixed not being able to craft Hexotl @Pyritie
+- Removed usual sorting buttons from Gregpacks because they were also sorting the modules and causing the toolbelt to void its items @Pyritie
+- Fixed a crash involving additional placements and trapdoors (#4089, #4362, #5452) @ashleney
+- Fixed the Unposter EMI tab being very laggy (#5445) @Pyritie
+### Mods
+#### GregPacks
+- Upgrade modules now update the omnipack properly while its a block entity
+- Scrollbar and other features are now much smoother to use
+- Fixed Primitive Backpack not being usable in the curios slot
+- The toolbelt now can fill recipes from EMI and will return the tools to your belt afterwards
+- Implemented our own sorting button in the GUI
+- UI scaling can now be changed in gregpacks_client.yaml
+- Autoswap on the toolbelt is now called autoreplace, and autoswap now swaps to the type of tool best suited for the block you're mining
+- Added an NBT limit to prevent chunk bans
+- Fixed a handful of other small bugs that came up in testing
+- Other significant optimizations
+#### AE2
+- Make recipe transfers non-destructive by default, add config to switch between transfer modes
+- IO port: only move the cell if work was done
+- Support different fonts properly in the encoded pattern tooltips
+#### Better P2P
+- Support many-to-many p2p networks and rework the memory card GUI
+
+## [0.13.20] - 11-12-2026
+### Immersive Vehicles
 Added a vehicle mod, Immersive Vehicles (IV), to gradually replace Immersive Aircraft (IA). On top of adding more than just airplanes, this mod also has a nice API for us to make our own custom TFG-specific vehicles in the future. @BlueBoat29 @Pyritie
 
 Both IV and IA will coexist for a little while (likely until a couple versions into 0.14) to allow time to transition from one to the other. All IA vehicles have crafting recipes to be converted into a corresponding IV vehicle, with the exception of the Airship. IV will be adding its own airship, at which point the IA one will get its own conversion recipe.
@@ -36,13 +68,13 @@ After this period is over, IA will be converted into an optional mod, so if you 
 - Added a new multiblock for crafting all of the vehicles, and the Ad Astra Rover and Rockets have been moved to it too @Redeix
 - Please send us any balancing feedback about the vehicles!
 - If you'd like to send us recipes etc for any other vehicle packs, we can add them to our [Optional Mods](https://wiki.terrafirmagreg.team/modern/en_us/modpack/optional-mods) page.
-#### Jetpacks
+### Jetpacks
 Because of the Quadcopter no longer being craftable, and Immersive Vehicles not having a replacement, the jetpacks have all been changed.
 - The Liquid Fuel Jetpack is now available in the steam age and takes the same fuels as the Create Combustion Engine. You will also need to craft the GregTech liquid fuel jetpack into a new TerraFirmaGreg liquid fuel jetpack.
 - All jetpacks are much better at hovering. The liquid fuel jetpack and first electric jetpack now have the same hover that the advanced nanosuit had, and the advanced electric jetpack and nanosuit now have perfect hovers.
 - Fuel consumption in all jetpacks has been doubled so they are worse at long distance travel. Remember that you can make a wireless charger to keep them charged while in your base!
 - In 0.14 we plan on making jetpacks only usable on Earth or within oxygenated areas.
-#### GregPacks
+### GregPacks
 Added a new backpack mod with the intention of eventually replacing Sophisticated Backpacks. Similar to vehicles, both will be present for a while before eventually dropping support for Sophisticated. In addition, the devs behind GregPacks are the same people who made GT Terminals, so we have close contact with them to fix any issues or add any features.
 
 It also has many of the same upgrades, but has more new ones that are relevant to us, such as:
@@ -57,7 +89,7 @@ We're switching away from Sophisticated Backpacks for a couple reasons:
 - Licensing issues
 
 Because GregPacks has a toolbelt upgrade, we will also be eventually removing the existing Toolbelt mod at the same time we remove Sophisticated Backpacks.
-#### Other Changes
+### Other Changes
 - The Reinforced Glider and Elytra are now available much earlier @Pyritie
 - Jade will now show a crop's preferred nutrient when looking at a crop or a planter (#5326) @danshat
 - Added braced wood girders and struts (#5369) @blackheart612
@@ -72,15 +104,16 @@ Because GregPacks has a toolbelt upgrade, we will also be eventually removing th
 - Metal foils are now also craftable on an anvil @Pyritie
 - Changed the recipe and name of Create's Metal Girder to match the other girders (#4948) @Pyritie
 - Fixed some tipped arrows being uncraftable, and added crafts for ones based off Salvos @Pyritie
-- Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides. Increased clothing durability to compensate @Pyritie
+- Changed a lot of clothing recipes so the cloth ones don't require quite as much cloth and can also accept leather/certain hides as substitutes, and made caribou, polar bear, sabertooth, and red elk require more hides @Pyritie
 - Increased spawns of red elk @Pyritie
+- Changed the recipe of the house tester to be more accessible @Pyritie
 ### Bug fixes
 - Fixed coconuts not working @Redeix
 - Fixed alabaster polishing and other alabaster-related recipes (#5364) @ATXss
 - Fixed Craft Presence showing "the nether" instead of "the beneath" (#5380) @Excavon
 - Fixed sometimes being able to find vanilla torches dropped on the ground in mineshafts @Pyritie
-- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612
-- Fixed the Order Terminal causing huge client lag on large AE networks @ko-lja
+- Fixed rope ladders only being able to "place" one stack at once (#4664) @MagiMagiMagiMagiMagiMagiMagiMagiMagi @blackheart612 @DrAfdch
+- Fixed the Order Terminal causing huge client lag on large AE networks (#5374) @ko-lja
 ### Mods
 #### ArborFirmaCraft + Roads and Roofs
 - Fixed a rare crash involving liquid concrete and syrups with AE2

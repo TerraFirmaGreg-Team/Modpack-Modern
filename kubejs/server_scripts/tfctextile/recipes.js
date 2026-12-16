@@ -236,7 +236,7 @@ function registerTFCTextileRecipes(event) {
 		], {
 			B: `tfc_textile:${hide}_fur`,
 			C: ['tfcambiental:wool_hat', 'tfc_textile:cotton_hat'],
-			D: ['#tfg:feathers', 'tfc:wool'],
+			D: ['#forge:feathers', 'tfc:wool'],
 			E: '#tfc:sewing_needles',
 			F: 'sns:reinforced_fiber'
 		}).keepIngredient('#tfc:sewing_needles').id(`tfg:shaped/${hide}_hat`)
@@ -248,7 +248,7 @@ function registerTFCTextileRecipes(event) {
 		], {
 			B: `tfc_textile:${hide}_fur`,
 			C: ['tfcambiental:wool_sweater', 'tfc_textile:cotton_shirt'],
-			D: ['#tfg:feathers', 'tfc:wool'],
+			D: ['#forge:feathers', 'tfc:wool'],
 			E: '#tfc:sewing_needles',
 			F: 'sns:reinforced_fabric'
 		}).keepIngredient('#tfc:sewing_needles').id(`tfg:shaped/${hide}_shirt`)
@@ -260,7 +260,7 @@ function registerTFCTextileRecipes(event) {
 		], {
 			B: `tfc_textile:${hide}_fur`,
 			C: ['tfcambiental:wool_pants', 'tfc_textile:cotton_pants'],
-			D: ['#tfg:feathers', 'tfc:wool'],
+			D: ['#forge:feathers', 'tfc:wool'],
 			E: '#tfc:sewing_needles',
 			F: 'sns:reinforced_fabric'
 		}).keepIngredient('#tfc:sewing_needles').id(`tfg:shaped/${hide}_pants`)
@@ -273,7 +273,7 @@ function registerTFCTextileRecipes(event) {
 			A: '#forge:string',
 			B: `tfc_textile:${hide}_fur`,
 			C: ['tfcambiental:wool_boots', 'tfc_textile:cotton_socks'],
-			D: ['#tfg:feathers', 'tfc:wool'],
+			D: ['#forge:feathers', 'tfc:wool'],
 			E: '#tfc:sewing_needles',
 			F: 'sns:bound_leather_strip'
 		}).keepIngredient('#tfc:sewing_needles').id(`tfg:shaped/${hide}_boots`)

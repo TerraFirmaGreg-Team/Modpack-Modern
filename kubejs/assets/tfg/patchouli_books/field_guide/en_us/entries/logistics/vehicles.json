@@ -52,6 +52,10 @@
             "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.text"
         },
         {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling_2.text"
+        },
+        {
             "type": "patchouli:spotlight",
             "item": "mts:mtsofficialpack.repairkit,mts:automotives.blowtorch",
             "anchor": "repairing",
@@ -240,5 +244,7 @@
         }
     ],
     "read_by_default": true,
-    "extra_recipe_mappings": {}
+    "extra_recipe_mappings": {
+        "tag:mts:all_vehicles": 0
+    }
 }
