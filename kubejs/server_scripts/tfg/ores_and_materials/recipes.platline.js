@@ -7,6 +7,23 @@ function registerTFGPlatlineRecipes(event) {
 
 	const RICH_PGM_ORES = ['irarsite', 'ruarsite', 'ferhodsite'];
 
+	/*
+	* These two recipes are the best way to balance the amount of materials you get from Platline and should be modified here to decide how much
+	* Platline should reward of ores.
+	* Au - 2,5
+	* Pt - 5
+	* Pd - 15
+	* Ru and Rh - 60
+	* Ir and Os - 120
+	* Se and Te - 45
+	* Cu and Ni - 2,5
+	* Co - 5
+	* 
+	* To get closer to actual GTm Values:
+	* you would need to multiply the PGM Cement by 6 to get the same amount of Iridium/Ostrum which would go along a tiny buff to Ru/Rh as they are more likely to be a bottleneck.
+	* It would come along with a massive buff to Pd and Pt though but that's intended because they are now part casings.
+	*/
+
 	RICH_PGM_ORES.forEach(ore => {
 		event.recipes.gtceu.electric_blast_furnace(`tfg:pgm_calcine_from_${ore}`)
 			.itemInputs(Item.of(`gtceu:${ore}_dust`, 1))
@@ -143,6 +160,7 @@ function registerTFGPlatlineRecipes(event) {
 		.circuit(2)
 		.EUt(GTValues.VA[GTValues.HV])
 
+	// Can be lowered to 1 gold dust if it's giving out too much
 	event.recipes.gtceu.chemical_reactor('tfg:gold_from_pgm_chloride_solution')
 		.itemInputs(Item.of('tfg:ferrous_sulfate_dust', 12))
 		.inputFluids(Fluid.of('tfg:pgm_chloride_solution', 5000))
