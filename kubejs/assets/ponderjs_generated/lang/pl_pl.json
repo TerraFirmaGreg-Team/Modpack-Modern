@@ -1,5 +1,6 @@
 {
   "kubejs.ponder.blastfurnace.header": "Używanie pieca hutniczego",
+  "kubejs.ponder.blastfurnace.text_1": "Piec hutniczy to multiblok, służący do wytwarzania surówki hutniczej, prekursora stali",
   "kubejs.ponder.blastfurnace.text_10": "Roztopiona surówka hutnicza będzie wylewać się z pieca hutniczego do dowolnego zbiornika pod nim",
   "kubejs.ponder.blastfurnace.text_11": "Najprostszym sposobem zbierania jest tygiel",
   "kubejs.ponder.blastfurnace.text_12": "Roztopiona surówka hutnicza zacznie stygnąć w tyglu, więc pamiętaj, aby go podgrzewać",
@@ -19,6 +20,7 @@
   "kubejs.ponder.bloomery.text_4": "Dymarka mieści 16 przedmiotów na warstwę (np. 8 węgla drzewnego i 8 przedmiotów z żelazem), łącznie maksymalnie 48 przedmiotów",
   "kubejs.ponder.bloomery.text_5": "Dymarkę można zbudować z niemal dowolnego typu cegieł",
   "kubejs.ponder.bloomery.text_6": "Wrzucaj do niej tylko żelazo i węgiel drzewny we właściwych proporcjach (zalecane: 25 rudy i 22 węgla)",
+  "kubejs.ponder.bloomery.text_7": "Po pewnym czasie dymarka przestanie się palić i będziesz mógł zbierać surówkę",
   "kubejs.ponder.steam_engine.header": "Silnik parowy",
   "kubejs.ponder.steam_engine.text_1": "Silniki parowe generują siłę obrotową, gdy dostarczasz im parę",
   "kubejs.ponder.steam_engine.text_2": "Aby silnik działał, musi być podłączony do koła zamachowego, a para musi być doprowadzana rurami",

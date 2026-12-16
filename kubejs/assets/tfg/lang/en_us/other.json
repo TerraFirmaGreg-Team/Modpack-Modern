@@ -190,8 +190,18 @@
     "tfg.machine.ore_processing_beneath.fluid_consumption": "%s: %s",
     "tfg.machine.ore_processing_beneath.fluid_consumption.tooltip": "The more parallels are running, the less fluid is consumed per recipe",
 
+    "tfg.recipe.crucible": "Crucible required:",
+    "tfg.tooltip.recipe_condition.crucible": "Requires a %s or better in the structure",
+    "tfg.multiblock.precision_fabricator.crucible": "Crucible: %s",
+    "tfg.recipe.crucible_break_chance": "Crucible break chance: %s%%",
+
     "tfg.machine.me_assembler.budding_tier": "Catalyst Acceleration: %s",
     "tfg.recipe.me_assembler.budding_hint": "Faster with better Budding",
+
+    "tfg.machine.continuous_operation.efficiency": "Efficiency: %s",
+    "tfg.machine.continuous_operation.efficiency.tooltip": "Rises while the machine runs without interruption and drops when it stops.",
+    "tfg.machine.continuous_operation.parallels": "Parallels: %s",
+    "tfg.machine.continuous_operation.parallels.tooltip": "Up to %s parallels at full efficiency, depending on the available input.",
 
     "tfg.machine.budding_missing": "No Budding Certus detected",
     "tfg.machine.budding_charger.max": "Exquisite Buds Reached",

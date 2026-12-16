@@ -56,6 +56,20 @@ function registerTFGSpaceSuitRecipes(event) {
 		.duration(100)
 		.EUt(GTValues.VA[GTValues.HV])
 
+	event.recipes.tfg.gas_pressurizer('compressed_microaerobic_mix')
+		.inputFluids(Fluid.of('gtceu:nitrogen', 8000), Fluid.of('gtceu:oxygen', 1000), Fluid.of('gtceu:carbon_dioxide', 1000))
+		.outputFluids(Fluid.of('tfg:compressed_microaerobic_mix', 1000))
+		.circuit(3)
+		.duration(20*5)
+		.EUt(GTValues.VA[GTValues.IV])
+
+	event.recipes.tfg.gas_pressurizer('compressed_anaerobic_mix')
+		.inputFluids(Fluid.of('gtceu:nitrogen', 8000), Fluid.of('gtceu:carbon_dioxide', 1000), Fluid.of('gtceu:hydrogen', 1000))
+		.outputFluids(Fluid.of('tfg:compressed_anaerobic_mix', 1000))
+		.circuit(4)
+		.duration(20*5)
+		.EUt(GTValues.VA[GTValues.IV])
+
 	//#region space suits
 
 	event.recipes.gtceu.forming_press('space_suit_fabric')

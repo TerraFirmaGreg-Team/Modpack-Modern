@@ -19,7 +19,7 @@ function registerTFGPreservationFoodRecipes(event) {
 			circuit: 7,
 			itemInputs: [`2x ${fruit.id}`, 'tfg:foil_pack', 'tfg:dry_ice'],
 			itemOutputs: ['tfg:food/freeze_dried_fruit'],
-			itemOutputProvider: TFC.isp.of('tfg:food/freeze_dried_fruit').mergeTag({"dynamic_color": fruit.color.toString()}).meal(
+			itemOutputProvider: TFC.isp.of('tfg:food/freeze_dried_fruit').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.freeze_dried_fruit.dynamic']}).meal(
 				(food) => food.hunger(4).decayModifier(fruit.decay).water(0).microplastics(0.5),
 				[(portion) => portion.nutrientModifier(0.9).saturationModifier(0.8).waterModifier(0)]
 			).removeTrait('firmalife:dried').addTrait('tfg:freeze_dried')

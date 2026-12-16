@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "Tipos de Dano",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.intro.text": "$(thing)Tipos de Dano Físico$() descrevem a natureza do dano que pode ser causado por jogadores e monstros. Há três tipos: $(bold)Perfurante$(), $(bold)Cortante$()e $(bold)Esmagador$(). Algumas entidades são capazes de resistir a certos tipos de danos, tornando difícil ou impossível matá-los com determinados métodos.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.text": "Dano $(thing)Perfurante$() é causado por armas pontiagudas como $(thing)Facas$(), projéteis como $(thing)Flechas$() e $(thing)Lanças$(), Monstros com presas como $(thing)Aranhas$()e $(thing)Cactos$(). $(thing)Esqueletos$() são invulneráveis a dano perfurante, enquanto $(thing)Zumbis$() são ligeiramente vulneráveis.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "Perfurante",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "Cortante",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.title": "Esmagador",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.title": "Armaduras",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "Leitura Complementar"
+}

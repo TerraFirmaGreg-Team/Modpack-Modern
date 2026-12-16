@@ -14,7 +14,19 @@ function registerImmersiveVehiclesToolsRecipes(event) {
 		C: '#forge:rods/wooden',
 		D: '#forge:tools/screwdrivers',
 		E: '#forge:tools/files'
-	}).id('mts:shaped/ratchet')
+	}).id('mts:shaped/ratchet_iron')
+
+	event.shaped('mts:automotives.ratchet', [
+		'ABD',
+		'EC ',
+		' C '
+	], {
+		A: '#forge:rings/steel',
+		B: '#forge:small_gears/steel',
+		C: '#forge:rods/wooden',
+		D: '#forge:tools/screwdrivers',
+		E: '#forge:tools/files'
+	}).id('mts:shaped/ratchet_steel')
 
 	event.shaped('mts:mts.partscanner', [
 		' C ',
@@ -86,7 +98,7 @@ function registerImmersiveVehiclesToolsRecipes(event) {
 		'BBB'
 	], {
 		A: '#tfg:rubber_rings',
-		B: '#forge:plates/polyethylene'
+		B: '#forge:foils/polyethylene'
 	}).id('mts:mts.jerrycan_pe')
 
 	event.shaped('mts:mts.jerrycan', [
@@ -95,8 +107,11 @@ function registerImmersiveVehiclesToolsRecipes(event) {
 		'BBB'
 	], {
 		A: '#tfg:rubber_rings',
-		B: '#forge:plates/bakelite'
+		B: '#forge:foils/bakelite'
 	}).id('mts:mts.jerrycan_bakelite')
+
+	event.shapeless('mts:mts.jerrycan', ['mts:mts.jerrycan'])
+		.id('tfg:shapeless/jerrycan_empty')
 
 	event.shaped('mts:mts.jumperpack', [
 		'BAB',

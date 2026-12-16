@@ -402,20 +402,20 @@ function TFGWoodBuilder(event, name, lumber, logs, log, stripped_log, plank, sta
 			.id(`tfg:shaped/${name}_lectern`)
 	};
 
-	// Scribing Table
-	if (scribing_table && plank && slab && name) {
-		event.shaped(scribing_table, [
-			'A B',
-			'CCC',
-			'D D'
-		], {
-			A: '#tfg:feathers',
-			B: 'minecraft:black_dye',
-			C: slab,
-			D: plank
-		})
-			.id(`tfg:shaped/${name}_scribing_table`)
-	};
+		// Scribing Table
+		if (scribing_table && plank && slab && name) {
+			event.shaped(scribing_table, [
+				'A B',
+				'CCC',
+				'D D'
+			], {
+				A: '#forge:feathers',
+				B: 'minecraft:black_dye',
+				C: slab,
+				D: plank
+			})
+				.id(`tfg:shaped/${name}_scribing_table`)
+		};
 
 	// Sewing Table
 	if (sewing_table && log && plank && name) {

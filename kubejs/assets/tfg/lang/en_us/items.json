@@ -143,6 +143,7 @@
     "item.tfg.food.raw_moon_rabbit": "Raw Moon Rabbit",
     "item.tfg.food.cooked_moon_rabbit": "Cooked Moon Rabbit",
     "item.tfg.food.freeze_dried_fruit": "Freeze Dried Fruit",
+    "item.tfg.food.freeze_dried_fruit.dynamic": "Freeze Dried %s",
     "item.tfg.food.calorie_paste": "Calorie Paste",
     "item.tfg.food.meal_bag": "Meal Bag",
     "item.tfg.food.ice_soup": "Ice Soup",
@@ -196,9 +197,14 @@
     "item.tfg.food.raw_bison_meat": "Raw Bison Meat",
     "item.tfg.food.cooked_bison_meat": "Cooked Bison Meat",
     "item.tfg.food.fruit_yogurt": "Fruit Yogurt",
+    "item.tfg.food.fruit_yogurt.dynamic": "%s Yogurt",
     "item.tfg.food.yogurt": "Yogurt",
     "item.tfg.food.juice": "Fruit Juice",
+    "item.tfg.food.fruit_juice.dynamic": "%s Juice",
     "item.tfg.food.smoothie": "Fruit Smoothie",
+    "item.tfg.food.fruit_smoothie.dynamic": "%s Smoothie",
+    "item.tfg.food.fruitade": "Fruitade",
+    "item.tfg.food.fruitade.dynamic": "%sade",
 
     "item.tfg.spice.bay_leaf": "Bay Leaf",
     "item.tfg.spice.cardamom_pods": "Cardamom Pods",
@@ -497,7 +503,6 @@
 
     "item.tfg.food.lavacado": "Lavacado",
     "item.tfg.food.magmango": "Magmango",
-    "item.tfg.food.freeze_dried.magmango": "Freeze Dried Magmango",
     "item.tfg.food.fly_agaric": "Fly Agaric",
     "item.tfg.food.crude_gelatin": "Crude Gelatin",
 
@@ -581,6 +586,8 @@
     "item.tfg.electric_flask.filled": "%s Electric Flask",
     "item.tfg.hexotol": "Hexotol",
 
+    "item.tfg.pgm_cement": "PGM Cement",
+
     "item.tfg.baking_dish_unfired": "Unfired Baking Dish",
     "item.tfg.baking_dish_brown_unfired": "Brown Unfired Baking Dish",
     "item.tfg.baking_dish_red_unfired": "Red Unfired Baking Dish",
@@ -603,5 +610,32 @@
 
     "item.tfg.whisk": "Whisk",
     "item.tfg.spatula": "Spatula",
-    "item.tfg.ladle": "Ladle"
+    "item.tfg.ladle": "Ladle",
+
+    "item.tfg.food.raw_alkali_noodles": "Raw Alkali Noodles",
+    "item.tfg.food.curry_roux": "Curry Roux",
+    "item.tfg.food.jar_of_eggs": "Jar of Eggs",
+
+    "item.tfg.food.clear_soup": "Clear Soup",
+    "item.tfg.food.cream_soup": "Cream Soup",
+    "item.tfg.food.light_soup": "Light Soup",
+    "item.tfg.food.rich_soup": "Rich Soup",
+    "item.tfg.food.fishermans_stew": "Fisherman's Stew",
+    "item.tfg.food.bisque": "Bisque",
+    "item.tfg.food.borscht": "Borscht",
+    "item.tfg.food.cold_borscht": "Cold Borscht",
+    "item.tfg.food.chowder": "Chowder",
+    "item.tfg.food.french_onion_soup": "French Onion Soup",
+    "item.tfg.food.moqueca": "Moqueca",
+    "item.tfg.food.pho": "Phở",
+    "item.tfg.food.ramen": "Ramen",
+    "item.tfg.food.rice_curry": "Rice Curry",
+    "item.tfg.food.egg_drop_soup": "Egg Drop Soup",
+    "item.tfg.food.egg_noodle_soup": "Egg Noodle Soup",
+    "item.tfg.food.miso_soup": "Miso Soup",
+    "item.tfg.food.chili": "Chili",
+
+    "item.tfg.cold_crucible": "Cold Crucible",
+    "item.tfg.zirconia_boule": "Zirconia Boule",
+    "item.tfg.zirconia_wafer": "Zirconia Wafer"
 }

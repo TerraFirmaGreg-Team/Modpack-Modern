@@ -36,11 +36,10 @@ function registerSNSItemTags(event) {
 	
 	event.add('sns:prevented_in_item_containers', '#tfc:fired_vessels')
 	
-	event.add('sns:prevented_in_frame_pack','sophisticatedbackpacks:backpack')
-	event.add('sns:prevented_in_frame_pack','sophisticatedbackpacks:iron_backpack')
-	event.add('sns:prevented_in_frame_pack','sophisticatedbackpacks:gold_backpack')
-	event.add('sns:prevented_in_frame_pack','sophisticatedbackpacks:diamond_backpack')
-	event.add('sns:prevented_in_frame_pack','sophisticatedbackpacks:netherite_backpack')
+	event.add('sns:prevented_in_frame_pack','gregpacks:primitive_omnipack')
+	event.add('sns:prevented_in_frame_pack','gregpacks:basic_omnipack')
+	event.add('sns:prevented_in_frame_pack','gregpacks:advanced_omnipack')
+	event.add('sns:prevented_in_frame_pack','gregpacks:elite_omnipack')
 
 	event.add('sns:prevented_in_frame_pack','#forge:repair_kit_materials')
 	

@@ -71,6 +71,12 @@ const registerAdAstraRecipes = (event) => {
 		.EUt(GTValues.VA[GTValues.MV])
 		.duration(100)
 
+	event.recipes.gtceu.laser_engraver('ad_astra:photovoltaic_etrium_cell_zirconia')
+		.itemInputs('tfg:zirconia_wafer', '#forge:glass_panes', 'gtceu:carbon_fiber_plate')
+		.itemOutputs('3x tfg:photo_cell_t1')
+		.EUt(GTValues.VA[GTValues.MV])
+		.duration(100)
+
 	event.recipes.gtceu.laser_engraver('ad_astra:photovoltaic_etrium_cell_naquadah')
 		.itemInputs('gtceu:naquadah_wafer', '#forge:glass_panes', 'gtceu:carbon_fiber_plate')
 		.itemOutputs('4x tfg:photo_cell_t1')

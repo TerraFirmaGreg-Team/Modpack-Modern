@@ -1,7 +1,19 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.panning.name": "ふるいと流し樋",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.title": "ふるい",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.text": "$(thing)ふるい$()は、川や用水路で選鉱して特定の鉱石の粉を取得する方法です。$(br2)湖や川の底にある鉱石が混ざった砂利として見つかる$(t:#tfc:ore_deposits)$(6)鉱床$()を利用します。$(br2)選鉱を始めるには、$(item)空のふるい$()が必要です。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "上に示したように、粘土を未焼成のふるいに$(l:craftsmanship/pottery)加工$()することができます。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.2.text": "ふるいを$(thing)加工$()したら、$(l:game_mechanics/heating)焼成$()して$(thing)ふるい$()を作成できます。$(br2)次に$(t:#tfc:ore_deposits)$(6)鉱石が混ざった砂利$()を見つける必要があります。自然銅、自然銀、自然金、錫石など、いくつかの異なる鉱石が砂利などと混ざって生成されます。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "鉱石が混ざった砂利の例",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "鉱石が混ざった砂利。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.4.text": "すべての準備が整ったら選鉱を始められます!$(br2)$(bold)1.$()ふるいを手に持って、鉱石の混ざったブロック上で$(item)$(k:key.use)$()します。$(br2)$(bold)2.$()水の中に立ち、$(item)$(k:key.use)$()を押し続けると選鉱が始まります。$(br2)$(bold)3.$()しばらくすると、運が良ければ、インベントリに小さな鉱石の粉が入ってくるかもしれません。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "流し樋",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)流し樋$()は鉱石が混ざった砂利である$(thing)鉱床$()から金属のみを取り出す装置であり、$(l:craftsmanship/panning#panning)ふるい$()と同じ様に機能しますが確率が異なります。",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.7.text": "流し樋を設置すると、2ブロックが占有されます。使うには水が内部を通って先端から流れ出る必要があります。流し樋は、内部で水が流れているように見えるときに正常に機能します。水を正しく流すには、水流の最後のブロックでなければなりません。水が先端から排出されるには、流し樋の先端には何もない空間が必要です。",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "水を適切に配置した流し樋。",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.9.text": "流し樋を使用するには、水流を使って鉱床を流し桶に入れ込みます。入れ込まれたアイテムは見た目にも表示され、しばらくすると確率で加工されたアイテムが吐き出されます。",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "内部にアイテムが入った稼働中の流し樋。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.text": "ふるいや流し樋による選鉱を行うと、$(thing)鉱石の粉$()、$(thing)小さな鉱石の粉$()、$(thing)小石$()、$(thing)宝石$()といったアイテムがいくつか入手できる可能性があります。$(br)特定のドロップアイテムが入手できる確率は、$(emi)上で鉱石が混ざった砂利を調べることで確認できます。",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "期待される生産物",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.relations.title": "関連項目"
 }
