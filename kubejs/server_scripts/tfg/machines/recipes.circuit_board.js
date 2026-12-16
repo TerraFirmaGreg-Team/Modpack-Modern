@@ -90,6 +90,7 @@ function registerTFGCircuitBoardsRecipes(event) {
 		.inputFluids(Fluid.of(`minecraft:water`, 1000))
 		.itemOutputs(Item.of(`#forge:lenses/magenta`, 1))
 		.addData("ebf_temp", 2410)
+		.addData("crucible_break_chance", 50)
 		.addCondition(TFGConditions.crucible('tfg:quartz_crucible'))
 		.duration(20 * 120)
 		.EUt(GTValues.VA[GTValues.HV]);
@@ -100,6 +101,7 @@ function registerTFGCircuitBoardsRecipes(event) {
 			.inputFluids(Fluid.of(`tfg:${slurry}_${fluid}_slurry`, 1000))
 			.itemOutputs(Item.of(`#forge:lenses/${colour}`, 1))
 			.addData("ebf_temp", temp)
+			.addData("crucible_break_chance", 50)
 			.addCondition(TFGConditions.crucible(crucible))
 			.duration(20 * 120)
 			.EUt(GTValues.VA[energy]);
