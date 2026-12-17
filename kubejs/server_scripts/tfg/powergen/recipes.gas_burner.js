@@ -56,9 +56,15 @@ const gasBurnerFuels = [
 		temp: $Heat.VERY_HOT.getMin()
 	},
 	{
+		fluid: '#tfg:distilled_alcohols',
+		qty: 10,
+		duration: 400,
+		temp: $Heat.VERY_HOT.getMin()
+	},
+	{
 		fluid: '#tfg:vintage_alcohols',
 		qty: 10,
-		duration: 300,
+		duration: 600,
 		temp: $Heat.VERY_HOT.getMin()
 	},
 	// ========== FAINT RED ============

@@ -91,9 +91,13 @@ const registerTFGBiolineMaterials = (event) => {
 	//#endregion
 	//#region Triglycerides
 
-	event.create('tfg:triglyceride_oil')
-		.liquid(new GTFluidBuilder().customStill().temperature(293))
-		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+    global.ORGANIC_OILS.forEach(oil => {
+		if (oil.generate) {
+			event.create(oil.id)
+				.liquid(new GTFluidBuilder().customStill().temperature(293))
+				.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+		}
+	});
 
 	event.create('tfg:cholesterol')
 		.dust()

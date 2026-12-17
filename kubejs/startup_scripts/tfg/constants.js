@@ -105,6 +105,18 @@ global.LAB_EQUIPMENT_CONTAINERS = [
 	{type: 'vial', capacity: 16}
 ];
 
+/** @type {organicOils[]} */
+global.ORGANIC_OILS = [
+	{ id: 'gtceu:seed_oil', highQuality: false, generate: false},
+	{ id: 'gtceu:fish_oil', highQuality: false, generate: false},
+	{ id: 'tfg:peanut_oil', highQuality: false, generate: true},
+	{ id: 'tfg:palm_oil', highQuality: true, generate: true},
+	{ id: 'tfc:olive_oil', highQuality: true, generate: false},
+	{ id: 'firmalife:soybean_oil', highQuality: true, generate: false},
+	{ id: 'tfc:tallow', highQuality: false, generate: false},
+	{ id: 'tfg:triglyceride_oil', highQuality: true, generate: true}
+];
+
 /**
  * @typedef {Object} FishIndex
  * @property {string} id - Fish mob ID.

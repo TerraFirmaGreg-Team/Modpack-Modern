@@ -135,10 +135,12 @@ const registerFirmaLifeFluidTags = (event) => {
     event.add('firmalife:mixable', 'afc:maple_syrup')
     event.add('firmalife:mixable', 'afc:birch_syrup')
 
-    event.add('firmalife:oils', 'tfc:tallow')
-    event.add('firmalife:oils', 'gtceu:seed_oil')
-    event.add('firmalife:oils', 'gtceu:fish_oil')
-    event.add('firmalife:oils', 'tfg:triglyceride_oil')
-    event.add('firmalife:oils', 'tfg:peanut_oil')
-    event.add('firmalife:oils', 'tfg:palm_oil');
+    global.ORGANIC_OILS.forEach(oil => {
+        event.add('firmalife:oils', oil.id);
+        if (oil.highQuality) {
+            event.add('tfg:high_quality_organic_oils', oil.id);
+        } else {
+            event.add('tfg:low_quality_organic_oils', oil.id);
+        }
+    });
 }

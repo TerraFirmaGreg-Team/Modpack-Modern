@@ -73,11 +73,19 @@ const registerTFCLampFuels = (event) => {
 	event.lampFuel('gtceu:oil_light', '#tfc:lamps', 1000)
 	event.lampFuel('gtceu:oil_medium', '#tfc:lamps', 1000)
 	event.lampFuel('gtceu:oil_heavy', '#tfc:lamps', 1000)
+	event.lampFuel("gtceu:glowstone", "#tfc:lamps", -1)
 	event.lampFuel('gtceu:seed_oil', '#tfc:lamps', 7000)
 	event.lampFuel('gtceu:fish_oil', '#tfc:lamps', 7000)
-	event.lampFuel('tfg:peanut_oil', '#tfc:lamps', 7000)
-	event.lampFuel('tfg:palm_oil', '#tfc:lamps', 7000)
-	event.lampFuel("gtceu:glowstone", "#tfc:lamps", -1)
+	
+    global.ORGANIC_OILS.forEach(oil => {
+		if (oil.generate) {
+        	if (oil.highQuality) {
+				event.lampFuel(oil.id, '#tfc:lamps', 9000)
+			} else (
+				event.lampFuel(oil.id, '#tfc:lamps', 7000)
+			)
+		}
+	});
 }
 
 
