@@ -1,7 +1,7 @@
 {
     "guide.tfg.field_guide.entries.cooking.alcohol.name": "Alcohol Production",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.title": "Index",
-    "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.text": "$(li)$(bold)$(l:cooking/drinks#alcohol)Alcohol$()$(li)$(bold)$(l:cooking/drinks#aged_alcohol)Aged Alcohol$()$(li)$(bold)$(l:cooking/drinks#vintage_alcohol)Vintage Alcohol$()$(li)$(bold)$(l:cooking/alcohol#wine_making)Wine Making$()$(li2)$(l:cooking/alcohol#wine_properties)Wine Properties$()$(li)$(bold)$(l:cooking/alcohol#wine_shelf)Wine Shelf$()",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.text": "$(li)$(bold)$(l:cooking/drinks#alcohol)Alcohol$()$(li)$(bold)$(l:cooking/drinks#aged_alcohol)Aged Alcohol$()$(li)$(bold)$(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$()$(li2)$(l:cooking/alcohol#distillation)Distillation$()$(li)$(bold)$(l:cooking/drinks#vintage_alcohol)Vintage Alcohol$()$(li)$(bold)$(l:cooking/alcohol#wine_making)Wine Making$()$(li2)$(l:cooking/alcohol#wine_properties)Wine Properties$()$(li)$(bold)$(l:cooking/alcohol#wine_shelf)Wine Shelf$()",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.title": "Wine Making",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.text": "$(thing)Wine-making$() is the science of turning $(thing)grapes$() into alcohol. You must first find $(l:the_world/wild_fruits#red_grapes)Red Grapes$() or $(l:the_world/wild_fruits#white_grapes)White Grapes$() in the wild and cultivate their seeds on $(thing)Trellises$() to obtain $(item)Grapes$(). Wine effects can be viewed $(l:cooking/drinks#wine)Here$()",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.grape_smashing.title": "Grape Smashing",

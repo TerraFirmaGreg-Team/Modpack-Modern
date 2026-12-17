@@ -25,10 +25,21 @@
         },
         {
             "type": "patchouli:spotlight",
+            "title": "Distilled Alcohol",
+            "text": "$(thing)Distilled Alcohol$() is produced by heating alcohol in a $(l:cooking/cooking_methods#copper_pot)Copper Pot$() with a $(l:cooking/cooking_methods#condenser)Condenser$() attached. Distilled alcohols provide stronger buffs at lower durations. However, they have a chance to cause blindness, and consuming distilled spirits too often can cause $(l:game_mechanics/mob_effects#intoxicated)Intoxication$().$(br)Read more about distillation $(l:cooking/alcohol#distillation)Here$().",
+            "item": "tfg:distilled_beer_bucket,tfg:distilled_cider_bucket,tfg:distilled_rum_bucket,tfg:distilled_sake_bucket,tfg:distilled_vodka_bucket,tfg:distilled_whiskey_bucket,tfg:distilled_corn_whiskey_bucket,tfg:distilled_rye_whiskey_bucket,tfg:distilled_mead_bucket",
+            "anchor": "distilled_alcohol"
+        },
+        {
+            "type": "patchouli:spotlight",
             "title": "guide.tfg.field_guide.entries.cooking.drinks.pages.vintage_alcohol.title",
             "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.vintage_alcohol.text",
             "item": "tfg:vintage_beer_bucket,tfg:vintage_cider_bucket,tfg:vintage_rum_bucket,tfg:vintage_sake_bucket,tfg:vintage_vodka_bucket,tfg:vintage_whiskey_bucket,tfg:vintage_corn_whiskey_bucket,tfg:vintage_rye_whiskey_bucket,tfg:vintage_mead_bucket",
             "anchor": "vintage_alcohol"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "A table detailing alcohol effects is on the next page →"
         },
         {
             "type": "tfg:table",
@@ -43,6 +54,10 @@
                     "bold": true
                 },
                 {
+                    "text": "Distilled",
+                    "bold": true
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.2.text",
                     "bold": true
                 },
@@ -51,6 +66,9 @@
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.4.text"
+                },
+                {
+                    "text": "III (2:40)"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.5.text"
@@ -62,6 +80,9 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.7.text"
                 },
                 {
+                    "text": "II (2:40)"
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.8.text"
                 },
                 {
@@ -69,6 +90,9 @@
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.10.text"
+                },
+                {
+                    "text": "III (1:20)"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.11.text"
@@ -80,6 +104,9 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.13.text"
                 },
                 {
+                    "text": "II (2:40)"
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.14.text"
                 },
                 {
@@ -87,6 +114,9 @@
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.16.text"
+                },
+                {
+                    "text": "III (1:20)"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.17.text"
@@ -98,6 +128,9 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.19.text"
                 },
                 {
+                    "text": "III (1:20)"
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.20.text"
                 },
                 {
@@ -105,6 +138,9 @@
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.22.text"
+                },
+                {
+                    "text": "II (2:40)"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.23.text"
@@ -116,6 +152,9 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.25.text"
                 },
                 {
+                    "text": "II (2:40)"
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.26.text"
                 },
                 {
@@ -125,14 +164,17 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.28.text"
                 },
                 {
+                    "text": "II (2:40)"
+                },
+                {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.29.text"
                 }
             ],
             "title": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.title",
             "legend": [],
-            "columns": 2,
-            "first_column_width": 60,
-            "column_width": 90,
+            "columns": 3,
+            "first_column_width": 90,
+            "column_width": 45,
             "row_height": 10,
             "left_buffer": 2,
             "top_buffer": 12,
@@ -189,6 +231,13 @@
             "item": "tfg:food/juice"
         },
         {
+            "title": "Fruitade",
+            "text": "$(thing)Fruitade$() allows you to preserve $(l:cooking/drinks#juice)Fruit Juice$() for an even longer period of time while gaining some additional effects. Fruitade provides the $(l:cooking/food_and_water#quenching_transient_effect)Quenching Effect$(), which helps stave off thirst, and the $(l:cooking/food_and_water#sugary_transient_effect)Sugary Effect$(), which provides a speed boost with a minor weakness debuff.$(br2)Fruitade will expire over time.$()",
+            "type": "patchouli:spotlight",
+            "anchor": "fruitade",
+            "item": "tfg:food/fruitade"
+        },
+        {
             "title": "guide.tfg.field_guide.entries.cooking.drinks.pages.yogurt.title",
             "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.yogurt.text",
             "type": "patchouli:spotlight",
@@ -240,27 +289,37 @@
         "tfcagedalcohol:bucket/aged_corn_whiskey": 2,
         "tfcagedalcohol:bucket/aged_rye_whiskey": 2,
         "tfcagedalcohol:bucket/aged_mead": 2,
-        "tfg:vintage_beer_bucket": 3,
-        "tfg:vintage_cider_bucket": 3,
-        "tfg:vintage_rum_bucket": 3,
-        "tfg:vintage_sake_bucket": 3,
-        "tfg:vintage_vodka_bucket": 3,
-        "tfg:vintage_whiskey_bucket": 3,
-        "tfg:vintage_corn_whiskey_bucket": 3,
-        "tfg:vintage_rye_whiskey_bucket": 3,
-        "tfg:vintage_mead_bucket": 3,
-        "firmalife:bucket/red_wine": 4,
-        "firmalife:bucket/white_wine": 4,
-        "firmalife:bucket/rose_wine": 4,
-        "firmalife:bucket/sparkling_wine": 4,
-        "firmalife:bucket/dessert_wine": 4,
-        "minecraft:milk_bucket": 6,
-        "firmalife:bucket/yak_milk": 6,
-        "firmalife:bucket/goat_milk": 6,
-        "tfg:food/juice": 10,
-        "tfg:food/yogurt": 11,
-        "tfg:food/fruit_yogurt": 11,
-        "tfg:food/smoothie": 12,
-        "gtceu:ice_bucket": 13
+        "tfg:distilled_beer_bucket": 3,
+        "tfg:distilled_cider_bucket": 3,
+        "tfg:distilled_rum_bucket": 3,
+        "tfg:distilled_sake_bucket": 3,
+        "tfg:distilled_vodka_bucket": 3,
+        "tfg:distilled_whiskey_bucket": 3,
+        "tfg:distilled_corn_whiskey_bucket": 3,
+        "tfg:distilled_rye_whiskey_bucket": 3,
+        "tfg:distilled_mead_bucket": 3,
+        "tfg:vintage_beer_bucket": 4,
+        "tfg:vintage_cider_bucket": 4,
+        "tfg:vintage_rum_bucket": 4,
+        "tfg:vintage_sake_bucket": 4,
+        "tfg:vintage_vodka_bucket": 4,
+        "tfg:vintage_whiskey_bucket": 4,
+        "tfg:vintage_corn_whiskey_bucket": 4,
+        "tfg:vintage_rye_whiskey_bucket": 4,
+        "tfg:vintage_mead_bucket": 4,
+        "firmalife:bucket/red_wine": 6,
+        "firmalife:bucket/white_wine": 6,
+        "firmalife:bucket/rose_wine": 6,
+        "firmalife:bucket/sparkling_wine": 6,
+        "firmalife:bucket/dessert_wine": 6,
+        "minecraft:milk_bucket": 8,
+        "firmalife:bucket/yak_milk": 8,
+        "firmalife:bucket/goat_milk": 8,
+        "tfg:food/juice": 12,
+        "tfg:food/fruitade": 13,
+        "tfg:food/yogurt": 14,
+        "tfg:food/fruit_yogurt": 14,
+        "tfg:food/smoothie": 15,
+        "gtceu:ice_bucket": 16
     }
 }

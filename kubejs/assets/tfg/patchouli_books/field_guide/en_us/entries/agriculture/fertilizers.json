@@ -80,6 +80,14 @@
             "text": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.fertilizer.text"
         },
         {
+            "type": "patchouli:spotlight",
+            "item": "tfg:stillage_dust,tfg:small_stillage_dust,tfg:tiny_stillage_dust",
+            "anchor": "stillage",
+            "title": "Stillage",
+            "link_recipes": false,
+            "text": "Stillage is the concentrated mash left behind during $(l:cooking/alcohol#distillation)Distillation$() of alcohols. $(br)$(li)$(b)Nitrogen: 25$()$(li)$(6)Phosphorous: 35$()"
+        },
+        {
             "type": "patchouli:relations",
             "title": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.relations.title",
             "anchor": "relations",
@@ -103,6 +111,9 @@
           "tfc:pure_nitrogen": 8,
           "tfc:pure_potassium": 8,
           "tfc:pure_phosphorus": 8,
-          "gtceu:fertilizer": 9
+          "gtceu:fertilizer": 9,
+          "tfg:tiny_stillage_dust": 10,
+          "tfg:small_stillage_dust": 10,
+          "tfg:stillage_dust": 10
     }
 }

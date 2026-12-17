@@ -11,6 +11,97 @@
         },
         {
             "type": "patchouli:text",
+            "anchor": "distillation",
+            "title": "Distillation",
+            "text": "$(thing)Distillation$() is used to increase the ethanol concentration in $(item)Alcohol$() by boiling it and condensing the produced vapors. To begin concentrating alcohol you will need to heat a $(l:cooking/cooking_methods#copper_pot)Copper Pot$() with a $(l:cooking/cooking_methods#condenser)Condenser$() attached. Fill the pot with any $(l:cooking/drinks#alcohol)Base Alcohol$(), and fill the condenser with a coolant fluid such as water. When the required temp is reached $(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$() will begin dripping from the condenser spigot and $(l:agriculture/fertilizers#stillage)Stillage$() will be left behind in the pot."
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "$(bold)TIP$(): The lower the temperature (K) of the coolant, the faster the recipe runs. Make sure to have a container ready to catch the condensed alcohol!",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:fire_box",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            "D",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:gas_burner",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "tfg:condenser[facing=east]"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "patchouli:text",
             "title": "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.title",
             "anchor": "wine_making",
             "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.text"
