@@ -2,179 +2,128 @@
 
 function registerTFGBiodieselRecipes(event) {
 
-	// Biofuels
+	// Remove base GT biodiesel recipes.
+	['seed_oil', 'fish_oil'].forEach(oil => {
+		['ethanol', 'methanol'].forEach(alcohol => {
+			event.remove({id: `gtceu:chemical_reactor/glycerol_from_${oil}_${alcohol}`});
+			event.remove({id: `gtceu:large_chemical_reactor/glycerol_from_${oil}_${alcohol}`});
+			event.remove({id: `gtceu:large_chemical_reactor/glycerol_from_${oil}_${alcohol}_9`});
+		});
+	});
 
-	event.recipes.gtceu.chemical_reactor(`tfg:seed_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('gtceu:seed_oil', 6000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+	// Organic Alcohols
+	[{id: '#tfg:proofed_alcohols', amount: 400}, {id: '#tfg:unproofed_alcohols', amount: 1000}].forEach(alcohol => {
+		let id = global.linuxUnfucker(alcohol.id);
 
-	// So you can craft Biodiesel without Chemical Reactor
-	event.recipes.gtceu.mixer(`tfg:seed_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('gtceu:seed_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// ====================== High Quality Oils ======================
+		// Base
+		event.recipes.gtceu.chemical_reactor(`tfg:high_quality_organic_oils/${id}/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount}`, '#tfg:high_quality_organic_oils 4000')
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:peanut_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfg:peanut_oil', 6000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:high_quality_organic_oils/${id}/biodiesel_x9`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount * 9}`, `#tfg:high_quality_organic_oils ${4000 * 9}`)
+			.itemInputs('#forge:dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:palm_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfg:palm_oil', 6000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// Stillage
+		event.recipes.gtceu.chemical_reactor(`tfg:high_quality_organic_oils/${id}/stillage/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount - 100}`, `#tfg:high_quality_organic_oils ${4000 - 500}`)
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide', '#forge:tiny_dusts/stillage')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	// So you can craft Biodiesel without Chemical Reactor
-	event.recipes.gtceu.mixer(`tfg:peanut_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfg:peanut_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
-	event.recipes.gtceu.mixer(`tfg:palm_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfg:palm_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:high_quality_organic_oils/${id}/stillage/biodiesel_x9`)
+			.inputFluids(`${alcohol.id} ${(alcohol.amount - 100) * 9}`, `#tfg:high_quality_organic_oils ${(4000 - 500) * 9}`)
+			.itemInputs('#forge:dusts/sodium_hydroxide', '#forge:dusts/stillage')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:olive_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfc:olive_oil', 4000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// Mixer
+		event.recipes.gtceu.mixer(`tfg:high_quality_organic_oils/${id}/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount}`, '#tfg:high_quality_organic_oils 1000')
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	// So you can craft Biodiesel without Chemical Reactor
-	event.recipes.gtceu.mixer(`tfg:olive_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfc:olive_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// ====================== Low Quality Oils ======================
+		// Base
+		event.recipes.gtceu.chemical_reactor(`tfg:low_quality_organic_oils/${id}/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount}`, '#tfg:low_quality_organic_oils 6000')
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:soybean_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('firmalife:soybean_oil', 4000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:low_quality_organic_oils/${id}/biodiesel_x9`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount * 9}`, `#tfg:low_quality_organic_oils ${6000 * 9}`)
+			.itemInputs('#forge:dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	// So you can craft Biodiesel without Chemical Reactor
-	event.recipes.gtceu.mixer(`tfg:soybean_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('firmalife:soybean_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// Stillage
+		event.recipes.gtceu.chemical_reactor(`tfg:low_quality_organic_oils/${id}/stillage/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount - 100}`, `#tfg:low_quality_organic_oils ${6000 - 500}`)
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide', '#forge:tiny_dusts/stillage')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:fish_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('gtceu:fish_oil', 6000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:low_quality_organic_oils/${id}/stillage/biodiesel_x9`)
+			.inputFluids(`${alcohol.id} ${(alcohol.amount - 100) * 9}`, `#tfg:low_quality_organic_oils ${(6000 - 500) * 9}`)
+			.itemInputs('#forge:dusts/sodium_hydroxide', '#forge:dusts/stillage')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.ULV]);
 
-	event.recipes.gtceu.chemical_reactor(`tfg:tallow_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfc:tallow', 6000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		// Mixer
+		event.recipes.gtceu.mixer(`tfg:low_quality_organic_oils/${id}/biodiesel`)
+			.inputFluids(`${alcohol.id} ${alcohol.amount}`, '#tfg:low_quality_organic_oils 1500')
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.ULV]);
+	});
 
+	// Pure Alcohols
+	['ethanol', 'methanol'].forEach(alcohol => {
+		// High Quality Oils
+		event.recipes.gtceu.chemical_reactor(`tfg:high_quality_organic_oils/${alcohol}/biodiesel`)
+			.inputFluids('#tfg:high_quality_organic_oils 4000', Fluid.of(`gtceu:${alcohol}`, 1000))
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:glycerol', 1000), Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.LV]);
 
-	// So you can craft Biodiesel without Chemical Reactor
-	event.recipes.gtceu.mixer(`tfg:fish_oil_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('gtceu:fish_oil', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:high_quality_organic_oils/${alcohol}/biodiesel_x9`)
+			.inputFluids(`#tfg:high_quality_organic_oils ${4000 * 9}`, Fluid.of(`gtceu:${alcohol}`, 1000 * 9))
+			.itemInputs('#forge:dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:glycerol', 1000 * 9), Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.LV]);
 
+		// Low Quality Oils
+		event.recipes.gtceu.chemical_reactor(`tfg:low_quality_organic_oils/${alcohol}/biodiesel`)
+			.inputFluids('#tfg:low_quality_organic_oils 6000', Fluid.of(`gtceu:${alcohol}`, 1000))
+			.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:glycerol', 1000), Fluid.of('gtceu:bio_diesel', 6000))
+			.duration(20 * 10)
+			.EUt(GTValues.VHA[GTValues.LV]);
 
-	event.recipes.gtceu.mixer(`tfg:tallow_alcohol_biodiesel`)
-		.inputFluids("#tfg:alcohols 1000", Fluid.of('tfc:tallow', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:bio_diesel', 500))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.ULV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:olive_oil_ethanol_biodiesel`)
-		.inputFluids(Fluid.of('tfc:olive_oil', 4000), Fluid.of('gtceu:ethanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:olive_oil_methanol_biodiesel`)
-		.inputFluids(Fluid.of('tfc:olive_oil', 4000), Fluid.of('gtceu:methanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:soybean_oil_ethanol_biodiesel`)
-		.inputFluids(Fluid.of('firmalife:soybean_oil', 4000), Fluid.of('gtceu:ethanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`soybean_oil_methanol_biodiesel`)
-		.inputFluids(Fluid.of('firmalife:soybean_oil', 4000), Fluid.of('gtceu:methanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:tallow_methanol_biodiesel`)
-		.inputFluids(Fluid.of('tfc:tallow', 4000), Fluid.of('gtceu:methanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:tallow_ethanol_biodiesel`)
-		.inputFluids(Fluid.of('tfc:tallow', 4000), Fluid.of('gtceu:ethanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:peanut_oil_ethanol_biodiesel`)
-		.inputFluids(Fluid.of('tfg:peanut_oil', 4000), Fluid.of('gtceu:ethanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:peanut_oil_methanol_biodiesel`)
-		.inputFluids(Fluid.of('tfg:peanut_oil', 4000), Fluid.of('gtceu:methanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:palm_oil_ethanol_biodiesel`)
-		.inputFluids(Fluid.of('tfg:palm_oil', 4000), Fluid.of('gtceu:ethanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
-
-	event.recipes.gtceu.chemical_reactor(`tfg:palm_oil_methanol_biodiesel`)
-		.inputFluids(Fluid.of('tfg:palm_oil', 4000), Fluid.of('gtceu:methanol', 1000))
-		.itemInputs('#forge:tiny_dusts/sodium_hydroxide')
-		.outputFluids(Fluid.of('gtceu:glycerol'), Fluid.of('gtceu:bio_diesel', 6000))
-		.duration(20 * 10)
-		.EUt(GTValues.VHA[GTValues.LV])
+		event.recipes.gtceu.large_chemical_reactor(`tfg:low_quality_organic_oils/${alcohol}/biodiesel_x9`)
+			.inputFluids(`#tfg:low_quality_organic_oils ${6000 * 9}`, Fluid.of(`gtceu:${alcohol}`, 1000 * 9))
+			.itemInputs('#forge:dusts/sodium_hydroxide')
+			.outputFluids(Fluid.of('gtceu:glycerol', 1000 * 9), Fluid.of('gtceu:bio_diesel', 6000 * 9))
+			.duration(20 * 10 * 9)
+			.EUt(GTValues.VHA[GTValues.LV]);
+	});
 }
