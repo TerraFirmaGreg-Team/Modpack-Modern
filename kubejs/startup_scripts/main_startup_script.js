@@ -1,6 +1,8 @@
 // priority: 100
 "use strict";
 
+//#region Utility Functions
+
 /** 
  * Correct strings to replace invalid characters for use in recipe IDs.
  * @param {string} value - The string to correct.
@@ -33,6 +35,46 @@ global.stringFormat = function(format, args) {
             : match;
     });
 };
+
+/**
+ * Lightens a 6-digit hex color by a percentage.
+ * @param {string|number} hex Color as an integer (0xRRGGBB)
+ * @param {number} amount How much to lighten by. (0-1)
+ * @returns {string|number}
+ */
+global.lightenHex = function(hex, amount) {
+	let r = (hex >> 16) & 0xFF;
+	let g = (hex >> 8) & 0xFF;
+	let b = hex & 0xFF;
+
+	r = Math.min(255, Math.round(r + (255 - r) * amount));
+	g = Math.min(255, Math.round(g + (255 - g) * amount));
+	b = Math.min(255, Math.round(b + (255 - b) * amount));
+
+	let result = (r << 16) | (g << 8) | b;
+	return result;
+};
+
+/**
+ * Darkens a 6-digit hex color by a percentage.
+ * @param {string|number} hex Color as an integer (0xRRGGBB)
+ * @param {number} amount How much to darken by. (0-1)
+ * @returns {string|number}
+ */
+global.darkenHex = function(hex, amount) {
+	let r = (hex >> 16) & 0xFF;
+	let g = (hex >> 8) & 0xFF;
+	let b = hex & 0xFF;
+
+	r = Math.max(0, Math.round(r * (1 - amount)));
+	g = Math.max(0, Math.round(g * (1 - amount)));
+	b = Math.max(0, Math.round(b * (1 - amount)));
+
+	let result = (r << 16) | (g << 8) | b;
+	return result;
+};
+
+//#endregion
 
 StartupEvents.registry('item', event => {
     registerTFGItems(event)

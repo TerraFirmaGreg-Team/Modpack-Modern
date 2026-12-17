@@ -28,6 +28,7 @@ function registerTFGAlcoholFoodRecipes(event) {
 		let genBaseBarrelRecipe = (alcohol.genBase !== undefined) ? alcohol.genBase : false;
 		let genBaseProcessorRecipe = true;
 		let genAgedRecipe = (alcohol.genAged !== undefined) ? alcohol.genAged : false;
+		let genDistilledRecipe = (alcohol.genDistilled !== undefined) ? alcohol.genDistilled : true;
 		let genVintageRecipe = (alcohol.genVintage !== undefined) ? alcohol.genVintage : true;
 
 		// Mead produces less to match firmalife barrel recipe. Since honey is cheap.
@@ -42,8 +43,25 @@ function registerTFGAlcoholFoodRecipes(event) {
 			});
 		}
 
-		global.generateAlcoholRecipes(event, alcohol.ingredient, alcohol.id, alcohol.agedId, alcohol.vintageId, genBaseBarrelRecipe, genBaseProcessorRecipe, genAgedRecipe, genVintageRecipe)
+		global.generateAlcoholRecipes(event, alcohol.ingredient, alcohol.id, alcohol.agedId, alcohol.distilledId, alcohol.vintageId, genBaseBarrelRecipe, genBaseProcessorRecipe, genAgedRecipe, genDistilledRecipe, genVintageRecipe)
 	});
+
+	//#endregion
+	//#region Fermenting
+
+	// Yeast starter from stillage.
+	event.recipes.tfc.barrel_sealed(14400) // 12 min.
+		.inputFluid(TFC.fluidStackIngredient('firmalife:yeast_starter', 100))
+		.inputItem('#forge:dusts/stillage')
+		.outputFluid(Fluid.of('firmalife:yeast_starter', 1000))
+		.id('tfg:barrel/yeast_starter_from_stillage')
+
+	event.recipes.gtceu.brewery('tfg:yeast_starter_from_stillage')
+		.itemInputs('#forge:dusts/stillage')
+		.inputFluids('firmalife:yeast_starter 100')
+		.outputFluids('firmalife:yeast_starter 1000')
+		.duration(1200)
+		.EUt(GTValues.VHA[GTValues.ULV]);
 
 	//#endregion
 };
