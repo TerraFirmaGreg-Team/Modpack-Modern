@@ -65,39 +65,36 @@
 					"argument2": {
 						"type": "minecraft:interpolated",
 						"argument": {
-							"type": "minecraft:blend_density",
-							"argument": {
-								"type": "minecraft:add",
-								"argument1": 0.1171875,
+							"type": "minecraft:add",
+							"argument1": 0.1171875,
+							"argument2": {
+								"type": "minecraft:mul",
+								"argument1": {
+									"type": "minecraft:y_clamped_gradient",
+									"from_y": -30,
+									"to_y": -20,
+									"from_value": 0,
+									"to_value": 1
+								},
 								"argument2": {
-									"type": "minecraft:mul",
-									"argument1": {
-										"type": "minecraft:y_clamped_gradient",
-										"from_y": -30,
-										"to_y": -20,
-										"from_value": 0,
-										"to_value": 1
-									},
+									"type": "minecraft:add",
+									"argument1": -0.1171875,
 									"argument2": {
 										"type": "minecraft:add",
-										"argument1": -0.1171875,
+										"argument1": -0.078125,
 										"argument2": {
-											"type": "minecraft:add",
-											"argument1": -0.078125,
+											"type": "minecraft:mul",
+											"argument1": {
+												"type": "minecraft:y_clamped_gradient",
+												"from_y": 340,
+												"to_y": 356,
+												"from_value": 1,
+												"to_value": 0
+											},
 											"argument2": {
-												"type": "minecraft:mul",
-												"argument1": {
-													"type": "minecraft:y_clamped_gradient",
-													"from_y": 340,
-													"to_y": 356,
-													"from_value": 1,
-													"to_value": 0
-												},
-												"argument2": {
-													"type": "minecraft:add",
-													"argument1": 0.078125,
-													"argument2": "tfg:glacio/sloped_cheese"
-												}
+												"type": "minecraft:add",
+												"argument1": 0.078125,
+												"argument2": "tfg:glacio/sloped_cheese"
 											}
 										}
 									}
