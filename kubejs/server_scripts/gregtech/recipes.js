@@ -585,7 +585,7 @@ const registerGTCEURecipes = (event) => {
 	// Glass lens
 	event.recipes.gtceu.lathe('tfg:gt_glass_lens')
 		.itemInputs('#forge:plates/glass')
-		.itemOutputs('#forge:lenses/glass', '#forge:small_dusts/glass')
+		.itemOutputs('gtceu:glass_lens', '#forge:small_dusts/glass')
 		.duration(60 * 20)
 		.EUt(GTValues.VA[GTValues.MV])
 

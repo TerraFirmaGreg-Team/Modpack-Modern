@@ -586,6 +586,8 @@
     "item.tfg.electric_flask.filled": "%s Electric Flask",
     "item.tfg.hexotol": "Hexotol",
 
+    "item.tfg.pgm_cement": "PGM Cement",
+
     "item.tfg.baking_dish_unfired": "Unfired Baking Dish",
     "item.tfg.baking_dish_brown_unfired": "Brown Unfired Baking Dish",
     "item.tfg.baking_dish_red_unfired": "Red Unfired Baking Dish",
@@ -631,5 +633,9 @@
     "item.tfg.food.egg_drop_soup": "Egg Drop Soup",
     "item.tfg.food.egg_noodle_soup": "Egg Noodle Soup",
     "item.tfg.food.miso_soup": "Miso Soup",
-    "item.tfg.food.chili": "Chili"
+    "item.tfg.food.chili": "Chili",
+
+    "item.tfg.cold_crucible": "Cold Crucible",
+    "item.tfg.zirconia_boule": "Zirconia Boule",
+    "item.tfg.zirconia_wafer": "Zirconia Wafer"
 }
