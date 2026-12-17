@@ -12,13 +12,13 @@
         {
             "type": "patchouli:text",
             "anchor": "distillation",
-            "title": "Distillation",
-            "text": "$(thing)Distillation$() is used to increase the ethanol concentration in $(item)Alcohol$() by boiling it and condensing the produced vapors. To begin concentrating alcohol you will need to heat a $(l:cooking/cooking_methods#copper_pot)Copper Pot$() with a $(l:cooking/cooking_methods#condenser)Condenser$() attached. Fill the pot with any $(l:cooking/drinks#alcohol)Base Alcohol$(), and fill the condenser with a coolant fluid such as water. When the required temp is reached $(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$() will begin dripping from the condenser spigot and $(l:agriculture/fertilizers#stillage)Stillage$() will be left behind in the pot."
+            "title": "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.title",
+            "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.text"
         },
         {
             "type": "tfg:multimultiblock",
             "name": "",
-            "text": "$(bold)TIP$(): The lower the temperature (K) of the coolant, the faster the recipe runs. Make sure to have a container ready to catch the condensed alcohol!",
+            "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.2.text",
             "enable_visualize": false,
             "multiblocks": [
                 {

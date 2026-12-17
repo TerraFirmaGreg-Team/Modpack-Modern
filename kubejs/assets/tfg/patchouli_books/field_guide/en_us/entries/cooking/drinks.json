@@ -25,8 +25,8 @@
         },
         {
             "type": "patchouli:spotlight",
-            "title": "Distilled Alcohol",
-            "text": "$(thing)Distilled Alcohol$() is produced by heating alcohol in a $(l:cooking/cooking_methods#copper_pot)Copper Pot$() with a $(l:cooking/cooking_methods#condenser)Condenser$() attached. Distilled alcohols provide stronger buffs at lower durations. However, they have a chance to cause blindness, and consuming distilled spirits too often can cause $(l:game_mechanics/mob_effects#intoxicated)Intoxication$().$(br)Read more about distillation $(l:cooking/alcohol#distillation)Here$().",
+            "title": "guide.tfg.field_guide.entries.cooking.drinks.pages.distilled_alcohol.title",
+            "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.distilled_alcohol.text",
             "item": "tfg:distilled_beer_bucket,tfg:distilled_cider_bucket,tfg:distilled_rum_bucket,tfg:distilled_sake_bucket,tfg:distilled_vodka_bucket,tfg:distilled_whiskey_bucket,tfg:distilled_corn_whiskey_bucket,tfg:distilled_rye_whiskey_bucket,tfg:distilled_mead_bucket",
             "anchor": "distilled_alcohol"
         },
@@ -39,7 +39,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "A table detailing alcohol effects is on the next page →"
+            "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.5.text"
         },
         {
             "type": "tfg:table",
@@ -54,7 +54,7 @@
                     "bold": true
                 },
                 {
-                    "text": "Distilled",
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.2.text",
                     "bold": true
                 },
                 {
@@ -68,7 +68,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.4.text"
                 },
                 {
-                    "text": "III (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.6.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.5.text"
@@ -80,7 +80,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.7.text"
                 },
                 {
-                    "text": "II (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.10.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.8.text"
@@ -92,7 +92,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.10.text"
                 },
                 {
-                    "text": "III (1:20)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.14.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.11.text"
@@ -104,7 +104,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.13.text"
                 },
                 {
-                    "text": "II (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.18.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.14.text"
@@ -116,7 +116,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.16.text"
                 },
                 {
-                    "text": "III (1:20)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.22.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.17.text"
@@ -128,7 +128,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.19.text"
                 },
                 {
-                    "text": "III (1:20)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.26.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.20.text"
@@ -140,7 +140,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.22.text"
                 },
                 {
-                    "text": "II (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.30.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.23.text"
@@ -152,7 +152,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.25.text"
                 },
                 {
-                    "text": "II (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.34.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.26.text"
@@ -164,7 +164,7 @@
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.28.text"
                 },
                 {
-                    "text": "II (2:40)"
+                    "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.38.text"
                 },
                 {
                     "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.29.text"
@@ -231,8 +231,8 @@
             "item": "tfg:food/juice"
         },
         {
-            "title": "Fruitade",
-            "text": "$(thing)Fruitade$() allows you to preserve $(l:cooking/drinks#juice)Fruit Juice$() for an even longer period of time while gaining some additional effects. Fruitade provides the $(l:cooking/food_and_water#quenching_transient_effect)Quenching Effect$(), which helps stave off thirst, and the $(l:cooking/food_and_water#sugary_transient_effect)Sugary Effect$(), which provides a speed boost with a minor weakness debuff.$(br2)Fruitade will expire over time.$()",
+            "title": "guide.tfg.field_guide.entries.cooking.drinks.pages.fruitade.title",
+            "text": "guide.tfg.field_guide.entries.cooking.drinks.pages.fruitade.text",
             "type": "patchouli:spotlight",
             "anchor": "fruitade",
             "item": "tfg:food/fruitade"

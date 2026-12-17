@@ -21,5 +21,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.instant_radiation.text": "This effect quickly damages the player with $(l:game_mechanics/hazards#radioactive_materials)Radiation Damage$().",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.title": "Final Moments",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.text": "This effect starts a timer that counts down your last few minutes. When the clock ends, you die.",
-    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.relations.title": "Further Reading"
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.relations.title": "Further Reading",
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.intoxicated.title": "Intoxicated",
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.intoxicated.text": "$(thing)Intoxicated$() is an effect gained by overconsuming $(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$(). Usually, the effect will only be applied by drinking hard liquor while already somewhat intoxicated (visible in your nutrition screen). While active, your vision and driving/riding skills will be impaired. At level 3 your walking will be impaired, at level 9 you will black out. Drinking distilled spirits while already intoxicated will raise the level of the effect."
 }

@@ -20,5 +20,7 @@
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.pure_fertilizers.text": "Different methods are available for creating or extracting pure fertilizers. These fertilizers can serve as a condensed method of raising farmland nutrients. $(br)$(li)$(d)Potassium: 100$()$(br)Or$(li)$(b)Nitrogen: 100$()$(br)Or$(li)$(6)Phosphorous: 100$()",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.fertilizer.title": "Fertilizer",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.fertilizer.text": "Fertilizer contains an even spread of nutrient types. Crafting it from compost will give an overall higher yield in nutrients. $(br)$(li)$(d)Potassium: 15$()$(li)$(b)Nitrogen: 15$()$(li)$(6)Phosphorous: 15$()",
-    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.relations.title": "Further Reading"
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.relations.title": "Further Reading",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.stillage.title": "Stillage",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.stillage.text": "Stillage is the concentrated mash left behind during $(l:cooking/alcohol#distillation)Distillation$() of alcohols. $(br)$(li)$(b)Nitrogen: 25$()$(li)$(6)Phosphorous: 35$()"
 }
