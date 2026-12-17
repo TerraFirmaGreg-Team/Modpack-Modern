@@ -90,62 +90,50 @@ const registerTFCLampFuels = (event) => {
 
 
 const registerTFCFertilizers = (event) => {
-	event.fertilizer('gtceu:fertilizer', 0.15, 0.15, 0.15)
 
-	event.fertilizer('gtceu:tiny_potassium_dust', null, null, 0.055)
-	event.fertilizer('gtceu:small_potassium_dust', null, null, 0.125)
-	event.fertilizer('gtceu:potassium_dust', null, null, 0.5)
+	event.fertilizer('gtceu:fertilizer', 0.15, 0.15, 0.15);
 
-	event.fertilizer('gtceu:tiny_phosphorus_dust', null, 0.055, null)
-	event.fertilizer('gtceu:small_phosphorus_dust', null, 0.125, null)
-	event.fertilizer('gtceu:phosphorus_dust', null, 0.5, null)
+	event.fertilizer('gtceu:tiny_ender_pearl_dust', 0.055, null, 0.055);
+	event.fertilizer('gtceu:small_ender_pearl_dust', 0.125, null, 0.125);
+	event.fertilizer('ae2:ender_dust', 0.5, null, 0.5);
 
-	event.fertilizer('gtceu:tiny_bone_dust', null, 0.01, null)
-	event.fertilizer('gtceu:small_bone_dust', null, 0.025, null)
+	event.fertilizer('gtceu:tiny_bone_dust', null, 0.01, null);
+	event.fertilizer('gtceu:small_bone_dust', null, 0.025, null);
 
-	event.fertilizer('gtceu:tiny_apatite_dust', null, 0.016, null)
-	event.fertilizer('gtceu:small_apatite_dust', null, 0.037, null)
-	event.fertilizer('gtceu:apatite_dust', null, 0.15, null)
-
-	event.fertilizer('gtceu:tiny_tricalcium_phosphate_dust', null, 0.016, null)
-	event.fertilizer('gtceu:small_tricalcium_phosphate_dust', null, 0.037, null)
-	event.fertilizer('gtceu:tricalcium_phosphate_dust', null, 0.15, null)
-
-	event.fertilizer('gtceu:tiny_phosphate_dust', null, 0.02, null)
-	event.fertilizer('gtceu:small_phosphate_dust', null, 0.05, null)
-	event.fertilizer('gtceu:phosphate_dust', null, 0.2, null)
-
-	event.fertilizer('gtceu:tiny_saltpeter_dust', 0.02, null, 0.06)
-	event.fertilizer('gtceu:small_saltpeter_dust', 0.05, null, 0.15)
-	event.fertilizer('gtceu:saltpeter_dust', 0.2, null, 0.6)
-
-	event.fertilizer('gtceu:tiny_rock_salt_dust', null, null, 0.09)
-	event.fertilizer('gtceu:small_rock_salt_dust', null, null, 0.2)
-	event.fertilizer('gtceu:rock_salt_dust', null, null, 0.8)
-
-	event.fertilizer('gtceu:tiny_potassium_sulfate_dust', null, null, 0.03)
-	event.fertilizer('gtceu:small_potassium_sulfate_dust', null, null, 0.075)
-	event.fertilizer('gtceu:potassium_sulfate_dust', null, null, 0.3)
-
-	event.fertilizer('gtceu:tiny_ammonium_chloride_dust', 0.03, null, null)
-	event.fertilizer('gtceu:small_ammonium_chloride_dust', 0.075, null, null)
-	event.fertilizer('gtceu:ammonium_chloride_dust', 0.30, null, null)
 	
-	event.fertilizer('gtceu:tiny_ash_dust', null, 0.01, 0.03)
-	event.fertilizer('gtceu:small_ash_dust', null, 0.025, 0.075)
-	event.fertilizer('gtceu:ash_dust', null, 0.1, 0.3)
+	/**
+	 * GT material dusts as fertilizers. Automatically handles dividing for small and tiny dusts.
+	 * 
+	 * @param {String} name Material name.
+	 * @param {Number} n Nitrogen value. 0-1
+	 * @param {Number} p Phosphorus value. 0-1
+	 * @param {Number} k Potassium value. 0-1
+	 */
+	const fertilizerDusts = [
+		{ name: 'potassium', k: 0.5 },
+		{ name: 'phosphorus', p: 0.5 },
+		{ name: 'apatite', p: 0.15 },
+		{ name: 'tricalcium_phosphate', p: 0.15 },
+		{ name: 'phosphate', p: 0.2 },
+		{ name: 'saltpeter', n: 0.2, k: 0.6 },
+		{ name: 'rock_salt', k: 0.8 },
+		{ name: 'potassium_sulfate', k: 0.3 },
+		{ name: 'ammonium_chloride', n: 0.3 },
+		{ name: 'ash', p: 0.1, k: 0.3 },
+		{ name: 'dark_ash', p: 0.1, k: 0.3 },
+		{ name: 'ammonium_nitrate', n: 0.55 },
+		{ name: 'stillage', n: 0.25, p: 0.35 }
+	];
 
-	event.fertilizer('gtceu:tiny_dark_ash_dust', null, 0.01, 0.03)
-	event.fertilizer('gtceu:small_dark_ash_dust', null, 0.025, 0.075)
-	event.fertilizer('gtceu:dark_ash_dust', null, 0.1, 0.3)
+	function scaleNutrient(val, mult) {
+		return val != null ? Math.round((val * mult) * 1000) / 1000 : null;
+	};
 
-	event.fertilizer('gtceu:tiny_ender_pearl_dust', 0.055, null, 0.055)
-	event.fertilizer('gtceu:small_ender_pearl_dust', 0.125, null, 0.125)
-	event.fertilizer('ae2:ender_dust', 0.5, null, 0.5)
-	
-	event.fertilizer('tfg:tiny_ammonium_nitrate_dust', 0.055, null, null)
-	event.fertilizer('tfg:small_ammonium_nitrate_dust', 0.138, null, null)
-	event.fertilizer('tfg:ammonium_nitrate_dust', 0.55, null, null)
+	fertilizerDusts.forEach(f => {
+		event.fertilizer(`#forge:dusts/${f.name}`, f.n || null, f.p || null, f.k || null);
+		event.fertilizer(`#forge:small_dusts/${f.name}`, scaleNutrient(f.n, 0.25), scaleNutrient(f.p, 0.25), scaleNutrient(f.k, 0.25));
+		event.fertilizer(`#forge:tiny_dusts/${f.name}`, scaleNutrient(f.n, 1 / 9), scaleNutrient(f.p, 1 / 9), scaleNutrient(f.k, 1 / 9));
+	});
 }
 
 

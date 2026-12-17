@@ -25,6 +25,13 @@ function registerTFGFoodMaterials(event) {
 		.components('6x carbon', '8x hydrogen', '7x oxygen')
 		.color('0xE3AD18');
 
+	event.create('tfg:stillage')
+		.dust()
+		.flags(GTMaterialFlags.DISABLE_DECOMPOSITION)
+		.iconSet(GTMaterialIconSet.FINE)
+		.color(0x92AA6B)
+		.secondaryColor(0x4D782E)
+
 	//#endregion
 	//#region Liquids
 
