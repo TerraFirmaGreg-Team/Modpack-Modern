@@ -351,6 +351,8 @@
 
     "tfg.predicate_error.dynamic_tank.too_large": "The tank interior can't be larger than %s blocks on any side",
     "tfg.tooltip.machine.dynamic_tank": "Stores %s mB per block of interior space, up to %s blocks on each side",
+    "tfg.tooltip.machine.dynamic_tank.size": "Interior up to %sx%sx%s, any size works",
+    "tfg.tooltip.machine.dynamic_tank.tier": "%s: %s per block of interior space",
 
     "tfg.tooltip.machine.wireless_charger.short_range": "§7Super Charged mode: §f%s§7 block radius, 8A",
     "tfg.tooltip.machine.wireless_charger.long_range": "§7Long Range mode: §f%s§7 block radius, 1A",

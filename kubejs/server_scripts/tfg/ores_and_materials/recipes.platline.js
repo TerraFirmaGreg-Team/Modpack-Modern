@@ -244,7 +244,7 @@ function registerTFGPlatlineRecipes(event) {
 		.duration(20 * 24)
 		.EUt(GTValues.VA[GTValues.EV])
 
-	event.recipes.gtceu.evaporation_tower('tfg:osmium_tetroxide_from_fused_pgm_mass')
+	event.recipes.tfg.evaporation_tower('tfg:osmium_tetroxide_from_fused_pgm_mass')
 		.itemInputs(Item.of('tfg:flawed_fused_pgm_mass_gem', 1))
 		.inputFluids(Fluid.of('gtceu:chlorine', 8000))
 		.itemOutputs(Item.of('gtceu:osmium_tetroxide_dust', 5))
