@@ -9,5 +9,8 @@
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "布料",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "每 16 卷$(thing)羊毛纱$()能够织成一匹$(thing)羊毛布$()。首先，手持羊毛纱对准织机按$(item)$(k:key.use)$()。接着持续$(item)$(k:key.use)$()点击织机。待织机处理完整匹毛布后再次按$(item)$(k:key.use)$()就可以取下布匹了。",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "织机织布的几个不同阶段。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "动力织机",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "$(thing)动力织机$()是一种织机，可以通过向其右侧提供$(thing)机械动力$()来实现自动化。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "像填充普通织机一样填充动力织机，它就会为你织出布料。在 16 $(thing)RPM$()（其最高速度）下，它的织造速度与手动操作的织机一样快；在 8 RPM 时速度减半，在 4 RPM 时速度为四分之一。可以用漏斗从侧面填入材料，并从下方取出布料。动力织机无法手动操作。",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "延伸阅读"
 }

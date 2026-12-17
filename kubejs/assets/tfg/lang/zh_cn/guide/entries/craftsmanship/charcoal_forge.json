@@ -11,7 +11,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.5.text": "炉子底部的五个槽位用来放燃料。炉子运行时会周期性消耗 $(t:#tfc:forge_fuels)$(6)燃料$()，可以是 $(thing)木炭、煤炭、焦煤或泥炭煤球$()。顶部的五个槽位会加热物品，最高可加热到左侧指示器显示的温度。右侧的槽位用来放置能盛装液态金属的容器，比如 $(l:craftsmanship/pottery#vessel)小缸$()和 $(l:craftsmanship/pottery#mold)模具$()。在炉中熔化的物品会流进这些容器，否则熔融流体将被 $(bold)清除$()。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.title": "风箱",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.text": "$(thing)风箱$()可以通过改善氧气供应来提高设备的温度。不过由于燃烧温度更高，燃料消耗也会更快。风箱可以给它正前方的方块以及再下面一格的方块供气。这样它就能为 $(l:craftsmanship/blast_furnace)高炉$()或 $(l:craftsmanship/charcoal_forge#charcoal_forge)木炭炉$()之类的设备鼓风。",
-    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.7.text": "要使用风箱，只需让它朝向目标加热设备放置，然后 $(item)$(k:key.use)$()。风箱会向设备泵入空气，在短时间内提高其最高温度。给风箱背面输入 <16RPM 的 $(thing)机械旋转$()（比如用一根 $(item)传动杆$()）即可实现自动化，但这会禁用手动操作。可以考虑用 $(item)离合器$()来启用/禁用机械动力。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.7.text": "要使用风箱，只需让它朝向目标加热设备放置，然后 $(item)$(k:key.use)$()。风箱会向设备泵入空气，在短时间内提高其最高温度。给风箱背面输入 $(thing)机械动力$()（比如用一根 $(item)传动杆$()）即可实现自动化，但这会禁用手动操作。可以考虑用 $(item)离合器$()来启用/禁用机械动力。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.8.text": "风箱鼓一次风可以为设备供气 200 刻。不过大多数设备一次最多能缓冲 600 刻的供氧量。$(br2)无论剩余供气时间多长，设备的燃料消耗都会翻倍，所以过度使用风箱不会有额外的惩罚。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.title": "自动化提示",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.text": "$(li)木炭炉会自动收集掉落在它侧面的燃料。（按 $(item)$(k:key.drop)$()，或使用 $(item)投掷器$()、$(item)发射器$()或 $(item)漏斗$()。）$(li)$(item)机械手$()也能为炉子补充燃料。$(li)$(item)置物台$()可以算作炉子的隔热层，如果你想自动化 $(item)工作盆$()的话。",

@@ -1,0 +1,11 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.heating.name": "Aquecimento de itens",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.index.title": "Conteúdo",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.temps.text": "A temperatura de um item é representada por uma cor, que mudará segundo a escala:$(br2)$(7)$(bold)Aquecendo$(): 1 - 80 °C$(br)$(7)$(bold)Quente$(): 80 - 210 °C$(br)$(7)$(bold)Muito Quente$(): 210 - 480 °C$(br)$(4)$(bold)Vermelho Fraco$(): 480 - 580 °C$(br)$(bold)$(4)Vermelho Escuro$(): 580 - 730 °C$(br)$(c)$(bold)Vermelho Vivo$(): 730 - 930 °C$(br)$(6)$(bold)Laranja$(): 930 - 1100 °C$(br)$(e)$(bold)$(t:Yellow)Amarelo$(): 1100 - 1300 °C$(br)$(e)$(t:Yellow White)$(bold)Amarelo Esbranquiçado$(): 1300 - 1400 °C$(br)$(d)$(bold)$(t:White)Branco$(): 1400 - 1500 °C$(br)$(d)$(bold)$(t:Brilliant White)Branco Brilhante$(): >1500 °C",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.tongs.title": "Tenazes",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.4.text": "$(bold)Nota:$() Mesmo usando tenazes, segurar itens quentes ou frios no inventário afetará a $(l:game_mechanics/player_temperature)temperatura do jogador$().",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.metal_tong_parts.title": "Partes de Tenaz de Metal",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.cloth.title": "Opções de Roupas",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.equipment.title": "Outros Equipamentos",
+    "guide.tfg.field_guide.entries.game_mechanics.heating.pages.relations.title": "Leitura Complementar"
+}

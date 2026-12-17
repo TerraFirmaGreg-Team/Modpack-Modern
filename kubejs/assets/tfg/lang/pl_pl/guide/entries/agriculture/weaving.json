@@ -9,5 +9,6 @@
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "Do wytworzenia $(thing)wełnianej tkaniny$() potrzeba 16 sztuk $(thing)wełnianej przędzy$(). Przędzę wkłada się do krosna klikając $(item)$(k:key.use)$(). Następnie przytrzymaj $(item)$(k:key.use)$(), aby zacząć tkać. Gdy tkanina będzie gotowa, naciśnij $(item)$(k:key.use)$(), aby ją wyjąć.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Etapy pracującego krosna.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "Auto-krosno",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "$(thing)Auto-krosno$() można zautomatyzować, podłączając do jego prawej strony $(thing)siłę mechaniczną$().",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Czytaj dalej"
 }
