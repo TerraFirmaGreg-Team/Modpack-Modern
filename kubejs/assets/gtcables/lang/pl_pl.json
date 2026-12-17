@@ -17,6 +17,7 @@
 	"message.gtcables.cable_obstructed": "Na drodze kabla znajdują się bloki.",
 	"message.gtcables.connected": "Kabel podłączony.",
 	"message.gtcables.no_space": "Zanim przetniesz kabel, zrób miejsce na pustych lub pasujących szpulach.",
+	"message.gtcables.cut_first": "Zanim zniszczysz to złącze, odzyskaj podłączone kable nożycami do drutu.",
 	"message.gtcables.recovered": "Odzyskano kabel na szpule.",
 	"config.gtcables.spool_max_capacity": "Maksymalna pojemność szpuli",
 	"config.gtcables.connection_max_length": "Maksymalna długość połączenia",

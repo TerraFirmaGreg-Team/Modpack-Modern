@@ -1,6 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.quern.name": "手推磨",
-    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text": "$(thing)手推磨$()是一种研磨物品的设备。它可以把原矿粉碎以便$(l:game_mechanics/mining#processing)加工$()，还能制作粉末、$(thing)染料$()和其他一些物品。它由$(thing)底座$()和$(thing)磨盘$()组装而成。$(br)从手推磨的顶面输入低于 32RPM 的$(thing)机械动力$()即可实现自动化。",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text": "$(thing)手推磨$()是一种研磨物品的设备。它可以把原矿粉碎以便$(l:game_mechanics/mining#processing)加工$()，还能制作粉末、$(thing)染料$()和其他一些物品。它由$(thing)底座$()和$(thing)磨盘$()组装而成。$(br)从手推磨的顶面输入$(thing)机械动力$()即可实现自动化。",
     "guide.tfg.field_guide.entries.craftsmanship.quern.pages.1.text": "手推磨的底座可以用三块$(t:#forge:smooth_stone)$(6)平滑石头$()和三块任意其他$(t:#forge:stone)$(6)石头$()合成。$(br2)原始石方块可以通过$(l:craftsmanship/anvils#raw_rock)开采$()获得，平滑方块则用$(l:craftsmanship/chisel)凿子$()加工。",
     "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "手推磨还需要一个$(thing)磨盘$()才能使用。",
     "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "对准手推磨底座的顶面按$(item)$(k:key.use)$()放上磨盘。",
