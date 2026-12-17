@@ -25,8 +25,8 @@ function registerTFGBiomassRecipes(event) {
 		{ id: '#tfc:fallen_leaves', biomass: 20 },
 		{ id: '#createaddition:plants', biomass: 20, plantBall: 10 },
 		{ id: '#minecraft:wart_blocks', biomass: 100, plantBall: 4 },
-		{ id: '#forge:dusts/stillage', biomass: 100, plantBall: 4 },
-		{ id: '#forge:small_dusts/stillage', biomass: 25, plantBall: 1 },
+		{ id: '#forge:dusts/stillage', biomass: 100, plantBall: 1 },
+		{ id: '#forge:small_dusts/stillage', biomass: 25, plantBall: 4 },
 		{ id: 'gtceu:bio_chaff', biomass: 750, plantBall: 1 }
 	];
 
