@@ -61,7 +61,9 @@
 		[],
 		"#tfg:venus_veins",
 		"#tfg:venus_underground_decoration",
-		[],
+		[
+			"tfg:venus/underground/heat_emitter"
+		],
 		[
 			"tfg:venus/underground/bloodthorn",
 			"tfg:venus/underground/cobwebs",

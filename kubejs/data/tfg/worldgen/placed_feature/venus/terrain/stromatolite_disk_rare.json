@@ -1,0 +1,31 @@
+{
+	"feature": {
+		"type": "tfc:if_then",
+		"config": {
+			"if": {
+				"feature": "tfg:venus/terrain/stromatolite_disk",
+				"placement": []
+			},
+			"then": {
+				"feature": "tfg:venus/surface/stromatolite_tower",
+				"placement": []
+			}
+		}
+	},
+	"placement": [
+		{
+			"type": "minecraft:rarity_filter",
+			"chance": 4
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:heightmap",
+			"heightmap": "WORLD_SURFACE"
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

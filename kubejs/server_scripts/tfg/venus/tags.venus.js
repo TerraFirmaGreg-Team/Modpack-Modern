@@ -161,6 +161,7 @@ function registerTFGVenusBlockTags(event) {
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/aragonite')
 	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:infernal_spire_block')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:ancient_debris')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:raw_sandstone/black')
 
 	event.add('tfc:can_carve', '#ad_astra:venus_stone_replaceables')
 	event.add('minecraft:animals_spawnable_on', '#ad_astra:venus_stone_replaceables')
