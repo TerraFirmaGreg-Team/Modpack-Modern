@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:interpolated",
+	"argument": {
+		"type": "minecraft:flat_cache",
+		"argument": {
+			"type": "minecraft:noise",
+			"noise": "tfg:mercury_continentalness",
+			"xz_scale": 1,
+			"y_scale": 1
+		}
+	}
+}
