@@ -404,12 +404,14 @@ const registerGTCEURecipes = (event) => {
 
 	//#region Multiblock Tanks
 
-	event.recipes.gtceu.assembler('tfg:assembler/wood_wall')
-		.itemInputs('4x #forge:treated_wood', ChemicalHelper.get(TagPrefix.plate, GTMaterials.Copper, 1))
+	event.recipes.gtceu.welder('tfg:assembler/wood_wall')
+		.itemInputs('4x #forge:treated_wood', Item.of('gtceu:copper_foil'))
 		.itemOutputs('gtceu:wood_wall')
 		.circuit(4)
 		.duration(100)
 		.EUt(GTValues.VA[GTValues.ULV])
+
+	/*
 
 	event.recipes.gtceu.assembler('tfg:assembler/wooden_multiblock_tank')
 		.itemInputs('gtceu:wood_wall', ChemicalHelper.get(TagPrefix.ring, GTMaterials.Copper, 2))
@@ -436,6 +438,8 @@ const registerGTCEURecipes = (event) => {
 		.itemOutputs('gtceu:steel_tank_valve')
 		.duration(200)
 		.EUt(GTValues.VA[GTValues.ULV])
+
+	*/
 
 	//#endregion
 
@@ -921,4 +925,8 @@ const registerGTCEURecipes = (event) => {
 		F: '#forge:rotors/lead',
 		G: '#forge:small_fluid_pipes/potin'
 	}).id('tfg:shaped/fluid_jetpack_greate')
+
+	// Lower the cost of the Wooden Tank casing due to its nerf on size
+
+	event.replaceInput({ id: 'gtceu:shaped/wood_wall' }, 'create:copper_sheet', Item.of('gtceu:copper_foil'))
 }
