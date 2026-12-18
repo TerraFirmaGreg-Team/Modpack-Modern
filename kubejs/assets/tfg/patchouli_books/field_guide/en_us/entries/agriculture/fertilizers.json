@@ -80,6 +80,14 @@
             "text": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.fertilizer.text"
         },
         {
+            "type": "patchouli:spotlight",
+            "item": "tfg:stillage_dust,tfg:small_stillage_dust,tfg:tiny_stillage_dust",
+            "anchor": "stillage",
+            "title": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.stillage.title",
+            "link_recipes": false,
+            "text": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.stillage.text"
+        },
+        {
             "type": "patchouli:relations",
             "title": "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.relations.title",
             "anchor": "relations",
@@ -94,15 +102,18 @@
     "read_by_default": true,
     "sortnum": 6,
     "extra_recipe_mappings": {
-          "tfc:compost": 2,
-          "minecraft:bone_meal": 3,
-          "tfc:groundcover/guano": 5,
-          "firmalife:jar/guano": 5,
-          "tfc:powder/wood_ash": 6,
-          "gtceu:rock_salt_dust": 7,
-          "tfc:pure_nitrogen": 8,
-          "tfc:pure_potassium": 8,
-          "tfc:pure_phosphorus": 8,
-          "gtceu:fertilizer": 9
+        "tfc:compost": 2,
+        "minecraft:bone_meal": 3,
+        "tfc:groundcover/guano": 5,
+        "firmalife:jar/guano": 5,
+        "tfc:powder/wood_ash": 6,
+        "gtceu:rock_salt_dust": 7,
+        "tfc:pure_nitrogen": 8,
+        "tfc:pure_potassium": 8,
+        "tfc:pure_phosphorus": 8,
+        "gtceu:fertilizer": 9,
+        "tfg:tiny_stillage_dust": 10,
+        "tfg:small_stillage_dust": 10,
+        "tfg:stillage_dust": 10
     }
 }

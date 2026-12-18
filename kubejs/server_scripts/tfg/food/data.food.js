@@ -185,6 +185,86 @@ function registerTFGFoodData(event) {
 	//#endregion
 	//#region Drinkables
 
+	global.ALCOHOLS.forEach(alcohol => {
+
+		// Base Alcohols
+		if (alcohol.genBase) {
+			event.drinkable(alcohol.id, (data) => {
+				data.thirst(50)
+				data.intoxication(4000)
+				data.mayDrinkWhenFull(true)
+				if (alcohol.effects) {
+					alcohol.effects.forEach(mobEffect => {
+						data.effect(mobEffect.id, (effect) => {
+							effect.amplifier(mobEffect.strength || 0);
+							effect.duration(mobEffect.duration || 1600);
+							effect.chance(mobEffect.chance || 1);
+						});
+					});
+				}
+			});
+		}
+
+		// Aged Alcohols
+		if (alcohol.genAged) {
+			event.drinkable(alcohol.agedId, (data) => {
+				data.thirst(50)
+				data.intoxication(4000)
+				data.mayDrinkWhenFull(true)
+				if (alcohol.agedEffects) {
+					alcohol.agedEffects.forEach(mobEffect => {
+						data.effect(mobEffect.id, (effect) => {
+							effect.amplifier(mobEffect.strength || 0);
+							effect.duration(mobEffect.duration || 1600);
+							effect.chance(mobEffect.chance || 1);
+						});
+					});
+				}
+			});
+		}
+
+		// Distilled Alcohols
+		if (alcohol.genDistilled) {
+			event.drinkable(alcohol.distilledId, (data) => {
+				data.thirst(30)
+				data.intoxication(6000)
+				data.mayDrinkWhenFull(true)
+				if (alcohol.distilledEffects) {
+					alcohol.distilledEffects.forEach(mobEffect => {
+						data.effect(mobEffect.id, (effect) => {
+							effect.amplifier(mobEffect.strength || 0);
+							effect.duration(mobEffect.duration || 1600);
+							effect.chance(mobEffect.chance || 1);
+						});
+					});
+				}
+				data.effect('minecraft:blindness', (effect) => {
+					effect.amplifier(0);
+					effect.duration(400);
+					effect.chance(0.2);
+				});
+			});
+		}
+
+		// Vintage Alcohols
+		if (alcohol.genVintage) {
+			event.drinkable(alcohol.vintageId, (data) => {
+				data.thirst(50)
+				data.intoxication(4000)
+				data.mayDrinkWhenFull(true)
+				if (alcohol.vintageEffects) {
+					alcohol.vintageEffects.forEach(mobEffect => {
+						data.effect(mobEffect.id, (effect) => {
+							effect.amplifier(mobEffect.strength || 0);
+							effect.duration(mobEffect.duration || 1600);
+							effect.chance(mobEffect.chance || 1);
+						});
+					});
+				}
+			});
+		}
+	});
+
 	// Proto Growth Medium
 	event.drinkable("tfg:proto_growth_medium", (data) => {
 		data.thirst(10);

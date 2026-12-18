@@ -2,156 +2,54 @@
 
 function registerTFGBiomassRecipes(event) {
 
-	//#region Biomass
+	event.replaceOutput({ id: 'gtceu:distillery/distill_biomass_to_water' }, 'gtceu:wood_dust', 'gtceu:carbon_dust');
+	event.replaceOutput({ id: 'gtceu:distillery/distill_biomass_to_ethanol' }, 'gtceu:wood_dust', 'gtceu:carbon_dust');
+	event.replaceOutput({ id: 'gtceu:distillation_tower/distill_biomass' }, 'gtceu:wood_dust', 'gtceu:carbon_dust');
+	event.remove({ id: 'gtceu:brewery/biomass_from_glow_berries' });
+	event.remove({ id: 'gtceu:brewery/biomass_from_sapling' });
+	event.remove({ id: 'gtceu:brewery/biomass_from_bio_chaff' });
 
-	event.recipes.gtceu.brewery('biomass_from_tfc_seeds')
-		.itemInputs('#tfc:seeds')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
+	//#region Biomass & Plant Ball
 
-	event.recipes.gtceu.brewery('biomass_from_tfc_food')
-		.itemInputs('#tfc:foods')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
+	const biomassInputs = [
+		{ id: '#forge:seeds', biomass: 100, plantBall: 4 },
+		{ id: '#minecraft:saplings', biomass: 100, plantBall: 1 },
+		{ id: '#tfc:foods', biomass: 100, plantBall: 8 },
+		{ id: '#tfc:plants', biomass: 100, plantBall: 4 },
+		{ id: '#tfg:moon_plants', biomass: 100, plantBall: 4 },
+		{ id: '#tfg:mars_plants', biomass: 100, plantBall: 4 },
+		{ id: '#tfg:venus_plants', biomass: 100, plantBall: 4 },
+		{ id: '#tfc:corals', biomass: 100, plantBall: 4 },
+		{ id: 'minecraft:spider_eye', biomass: 100 },
+		{ id: '#minecraft:leaves', biomass: 20 },
+		{ id: '#tfc:fallen_leaves', biomass: 20 },
+		{ id: '#createaddition:plants', biomass: 20, plantBall: 10 },
+		{ id: '#minecraft:wart_blocks', biomass: 100, plantBall: 4 },
+		{ id: '#forge:dusts/stillage', biomass: 100, plantBall: 1 },
+		{ id: '#forge:small_dusts/stillage', biomass: 25, plantBall: 4 },
+		{ id: 'gtceu:bio_chaff', biomass: 750, plantBall: 1 }
+	];
 
-	event.recipes.gtceu.brewery('biomass_from_tfc_plants')
-		.itemInputs('#tfc:plants')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
+	biomassInputs.forEach(entry => {
+		let recipeId = global.linuxUnfucker(entry.id);
 
-	event.recipes.gtceu.brewery('biomass_from_moon_plants')
-		.itemInputs('#tfg:moon_plants')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
+		if (entry.biomass) {
+			event.recipes.gtceu.brewery(`tfg:biomass_from_${recipeId}`)
+				.itemInputs(entry.id)
+				.inputFluids(`#tfc:any_water ${entry.biomass}`)
+				.outputFluids(Fluid.of('gtceu:biomass', entry.biomass))
+				.duration(100)
+				.EUt(3);
+		}
 
-	event.recipes.gtceu.brewery('biomass_from_mars_plants')
-		.itemInputs('#tfg:mars_plants')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_venus_plants')
-		.itemInputs('#tfg:venus_plants')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_tfc_corals')
-		.itemInputs('#tfc:corals')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_spider_eyes')
-		.itemInputs('minecraft:spider_eye')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_leaves')
-		.itemInputs('#minecraft:leaves')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 20))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_fallen_leaves')
-		.itemInputs('#tfc:fallen_leaves')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 20))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_minecraft_plants')
-		.itemInputs('#createaddition:plants')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 20))
-		.duration(100)
-		.EUt(3)
-
-	event.recipes.gtceu.brewery('biomass_from_wart_blocks')
-		.itemInputs('#minecraft:wart_blocks')
-		.inputFluids("#tfc:any_water 20")
-		.outputFluids(Fluid.of('gtceu:biomass', 100))
-		.duration(100)
-		.EUt(3)
-
-	event.replaceOutput({ id: 'gtceu:distillery/distill_biomass_to_water' }, 'gtceu:wood_dust', 'gtceu:carbon_dust')
-	event.replaceOutput({ id: 'gtceu:distillery/distill_biomass_to_ethanol' }, 'gtceu:wood_dust', 'gtceu:carbon_dust')
-	event.replaceOutput({ id: 'gtceu:distillation_tower/distill_biomass' }, 'gtceu:wood_dust', 'gtceu:carbon_dust')
-
-	//#endregion
-
-	//#region Plant ball
-
-	event.recipes.gtceu.compressor('plant_ball_from_tfc_seeds')
-		.itemInputs('4x #tfc:seeds')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	let food = Ingredient.of('#tfc:foods')
-		.withCount(8)
-
-	event.recipes.gtceu.compressor('plant_ball_from_tfc_food')
-		.itemInputs(food)
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_tfc_plants')
-		.itemInputs('4x #tfc:plants')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_moon_plants')
-		.itemInputs('4x #tfg:moon_plants')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_mars_plants')
-		.itemInputs('4x #tfg:mars_plants')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_venus_plants')
-		.itemInputs('4x #tfg:venus_plants')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_tfc_corals')
-		.itemInputs('4x #tfc:corals')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_misc_plants')
-		.itemInputs('10x #createaddition:plants')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
-
-	event.recipes.gtceu.compressor('plant_ball_from_wart_blocks')
-		.itemInputs('4x #minecraft:wart_blocks')
-		.itemOutputs('gtceu:plant_ball')
-		.duration(300)
-		.EUt(2)
+		if (entry.plantBall) {
+			event.recipes.gtceu.compressor(`tfg:plant_ball_from_${recipeId}`)
+				.itemInputs(`${entry.plantBall}x ${entry.id}`)
+				.itemOutputs('gtceu:plant_ball')
+				.duration(300)
+				.EUt(2);
+		}
+	});
 
 	//#endregion
 

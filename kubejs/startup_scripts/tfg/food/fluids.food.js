@@ -24,10 +24,13 @@ const registerTFGFoodFluids = (event) => {
 			createAlcohol(alcohol.id, alcohol.color);
 		}
 		if (alcohol.agedId && alcohol.genAged && alcohol.color) {
-			createAlcohol(alcohol.agedId, alcohol.color);
+			createAlcohol(alcohol.agedId, global.darkenHex(alcohol.color, 0.1));
+		}
+		if (alcohol.distilledId && alcohol.genDistilled && alcohol.color) {
+			createAlcohol(alcohol.distilledId, global.lightenHex(alcohol.color, 0.4));
 		}
 		if (alcohol.vintageId && alcohol.genVintage && alcohol.color) {
-			createAlcohol(alcohol.vintageId, alcohol.color);
+			createAlcohol(alcohol.vintageId, global.darkenHex(alcohol.color, 0.2));
 		}
 	});
 

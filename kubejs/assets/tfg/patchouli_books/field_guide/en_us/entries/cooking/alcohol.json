@@ -11,6 +11,97 @@
         },
         {
             "type": "patchouli:text",
+            "anchor": "distillation",
+            "title": "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.title",
+            "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.text"
+        },
+        {
+            "type": "tfg:multimultiblock",
+            "name": "",
+            "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.2.text",
+            "enable_visualize": false,
+            "multiblocks": [
+                {
+                    "pattern": [
+                        [
+                            "D",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:fire_box",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            "D",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "tfg:gas_burner",
+                        "C": "tfg:condenser[facing=east]",
+                        "D": "gtceu:bronze_drum"
+                    }
+                },
+                {
+                    "pattern": [
+                        [
+                            " ",
+                            "C"
+                        ],
+                        [
+                            " ",
+                            "A"
+                        ],
+                        [
+                            " ",
+                            "B"
+                        ],
+                        [
+                            " ",
+                            "0"
+                        ]
+                    ],
+                    "mapping": {
+                        "A": "tfg:copper_pot",
+                        "B": "firmalife:cured_rustic_oven_bottom",
+                        "C": "tfg:condenser[facing=east]"
+                    }
+                }
+            ]
+        },
+        {
+            "type": "patchouli:text",
             "title": "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.title",
             "anchor": "wine_making",
             "text": "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.text"
