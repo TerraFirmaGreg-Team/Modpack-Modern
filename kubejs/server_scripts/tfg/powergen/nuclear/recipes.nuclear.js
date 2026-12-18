@@ -1290,8 +1290,15 @@ function registerTFGNuclearRecipes(event) {
 
 	//#region Epoxidized Isosorbide Linolenate
 
-	event.recipes.gtceu.distillery('tfg:linolenic_from_organic_oils')
-		.inputFluids('#firmalife:oils 1000')
+	event.recipes.gtceu.distillery('tfg:linolenic_from_high_quality_organic_oils')
+		.inputFluids('#tfg:high_quality_organic_oils 1000')
+		.outputFluids(Fluid.of('tfg:linolenic_acid', 30))
+		.circuit(2)
+		.duration(100)
+		.EUt(GTValues.VA[GTValues.MV])
+
+	event.recipes.gtceu.distillery('tfg:linolenic_from_low_quality_organic_oils')
+		.inputFluids('#tfg:low_quality_organic_oils 1000')
 		.outputFluids(Fluid.of('tfg:linolenic_acid', 10))
 		.circuit(2)
 		.duration(100)
