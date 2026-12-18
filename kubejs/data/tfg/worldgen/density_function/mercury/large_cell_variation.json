@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:cache_once",
+	"argument": {
+		"type": "minecraft:noise",
+		"noise": "tfg:mercury_large_cells",
+		"xz_scale": 1,
+		"y_scale": 1
+	}
+}

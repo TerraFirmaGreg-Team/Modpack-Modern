@@ -14,39 +14,55 @@
 		"size_horizontal": 4,
 		"size_vertical": 4,
 		"min_y": 0,
-		"height": 512
+		"height": 384
 	},
 	"noise_router": {
 		"barrier": 0,
-		"continents": 0,
+		"continents": "tfg:mercury/large_cell_variation",
 		"depth": "tfg:mercury/depth",
-		"erosion": 0,
+		"erosion": "tfg:mercury/boundaries",
 		"final_density": {
-			"type": "tfg:cellular3d",
-			"noise_threshold": {
-				"type": "minecraft:spline",
-				"spline": {
-					"coordinate": "tfg:mercury/depth",
-					"points": [
-						{
-							"derivative": 0.0,
-							"location": -1,
-							"value": 1
+			"type": "minecraft:add",
+			"argument1": "tfg:mercury/boundaries",
+			"argument2": {
+				"type": "minecraft:add",
+				"argument1": {
+					"__comment__": "large, primary cells",
+					"type": "minecraft:mul",
+					"argument1": 1.5,
+					"argument2": {
+						"type": "minecraft:add",
+						"argument1": {
+							"type": "minecraft:mul",
+							"argument1": 0.5,
+							"argument2": "tfg:mercury/large_cell_variation"
 						},
-						{
-							"derivative": 0.0,
-							"location": 0,
-							"value": -1
-						},
-						{
-							"derivative": 0.0,
-							"location": 1,
-							"value": 1
+						"argument2": {
+							"type": "tfg:cellular3d",
+							"noise_threshold": "tfg:mercury/large_cell_variation",
+							"scale_factor": 0.02
 						}
-					]
+					}
+				},
+				"argument2": {
+					"__comment__": "small secondary cells",
+					"type": "minecraft:mul",
+					"argument1": 1.0,
+					"argument2": {
+						"type": "minecraft:add",
+						"argument1": {
+							"type": "minecraft:mul",
+							"argument1": 0.5,
+							"argument2": "tfg:mercury/small_cell_variation"
+						},
+						"argument2": {
+							"type": "tfg:cellular3d",
+							"noise_threshold": "tfg:mercury/small_cell_variation",
+							"scale_factor": 0.04
+						}
+					}
 				}
-			},
-			"scale_factor": 0.03
+			}
 		},
 		"fluid_level_floodedness": 0,
 		"fluid_level_spread": 0,
@@ -62,6 +78,8 @@
 	"spawn_target": [],
 	"surface_rule": {
 		"type": "minecraft:sequence",
-		"sequence": []
+		"sequence": [
+			
+		]
 	}
 }

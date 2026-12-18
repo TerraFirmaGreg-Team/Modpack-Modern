@@ -1,0 +1,29 @@
+{
+	"__comment__": "Shrinks the cells as they approach the top and bottom",
+	"type": "minecraft:spline",
+	"spline": {
+		"coordinate": "tfg:mercury/depth",
+		"points": [
+			{
+				"derivative": 0.0,
+				"value": -1,
+				"location": -1
+			},
+			{
+				"derivative": 0.0,
+				"value": 0,
+				"location": -0.6
+			},
+			{
+				"derivative": 0.0,
+				"value": 0,
+				"location": 0.6
+			},
+			{
+				"derivative": 0.0,
+				"value": -1,
+				"location": 1
+			}
+		]
+	}
+}
