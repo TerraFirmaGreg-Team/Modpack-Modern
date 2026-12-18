@@ -1,0 +1,80 @@
+{
+	"feature": {
+		"type": "tfc:multiple",
+		"config": {
+			"features": [
+				{
+					"feature": "tfg:venus/terrain/thermal_disk",
+					"placement": []
+				},
+				{
+					"feature": "tfg:venus/underground/thermal_columns",
+					"placement": []
+				},
+				{
+					"feature": "tfg:venus/underground/thermal_vents",
+					"placement": []
+				},
+				{
+					"feature": "tfg:venus/terrain/thermal_tube_worms",
+					"placement": []
+				}
+			]
+		}
+	},
+	"placement": [
+		{
+			"type": "minecraft:rarity_filter",
+			"chance": 3
+		},
+		{
+			"type": "minecraft:count",
+			"count": {
+				"type": "minecraft:uniform",
+				"value": {
+					"max_inclusive": 5,
+					"min_inclusive": 2
+				}
+			}
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 50
+				},
+				"min_inclusive": {
+					"absolute": -32
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		},
+		{
+			"type": "minecraft:environment_scan",
+			"allowed_search_condition": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:air",
+					"minecraft:lava",
+					"tfg:fluid/sulfur_fumes"
+				]
+			},
+			"direction_of_search": "down",
+			"max_steps": 12,
+			"target_condition": {
+				"type": "minecraft:solid"
+			}
+		},
+		{
+			"type": "minecraft:random_offset",
+			"xz_spread": 0,
+			"y_spread": -1
+		}
+	]
+}

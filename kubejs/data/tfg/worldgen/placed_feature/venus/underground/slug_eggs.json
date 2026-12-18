@@ -1,0 +1,43 @@
+{
+	"feature": "tfg:venus/underground/slug_eggs",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 6
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 60
+				},
+				"min_inclusive": {
+					"absolute": -30
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		},
+		{
+			"type": "minecraft:environment_scan",
+			"allowed_search_condition": {
+				"type": "minecraft:matching_blocks",
+				"blocks": [
+					"minecraft:air"
+				]
+			},
+			"direction_of_search": "down",
+			"max_steps": 6,
+			"target_condition": {
+				"type": "minecraft:has_sturdy_face",
+				"offset": [ 0, -1, 0 ],
+				"direction": "down"
+			}
+		}
+	]
+}

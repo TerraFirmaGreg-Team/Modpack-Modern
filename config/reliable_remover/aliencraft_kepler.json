@@ -140,19 +140,6 @@
 			"aliencraft_kepler:alienshroomlight",
 			"aliencraft_kepler:kepler_grass",
 			"aliencraft_kepler:mossy_kepler_granite",
-			"aliencraft_kepler:kepler_granite",
-			"aliencraft_kepler:red_kepler_granite",
-			"aliencraft_kepler:alien_granite_bricks",
-			"aliencraft_kepler:alien_granite_bricks_stairs",
-			"aliencraft_kepler:alien_granite_slabs",
-			"aliencraft_kepler:alien_granite_cracked_bricks",
-			"aliencraft_kepler:alien_granite_mossy_bricks",
-			"aliencraft_kepler:chiseled_alien_granite",
-			"aliencraft_kepler:red_alien_granite_bricks",
-			"aliencraft_kepler:red_alien_granite_cracked_bricks",
-			"aliencraft_kepler:red_chiseled_alien_granite",
-			"aliencraft_kepler:red_alien_granite_stairs",
-			"aliencraft_kepler:red_alien_granite_slab",
 			"aliencraft_kepler:kepler_iron",
 			"aliencraft_kepler:kepler_coal",
 			"aliencraft_kepler:kepler_lapis",
@@ -164,8 +151,6 @@
 			"aliencraft_kepler:kepler_dirt",
 			"aliencraft_kepler:hive_burrow",
 			"aliencraft_kepler:embeddedsoldier",
-			"aliencraft_kepler:hive_grass",
-			"aliencraft_kepler:hive_spores",
 			"aliencraft_kepler:thorn_flower_branch",
 			"aliencraft_kepler:savanna_crystal_block",
 			"aliencraft_kepler:red_alien_crystal",
@@ -173,7 +158,13 @@
 			"aliencraft_kepler:savanna_redstone",
 			"aliencraft_kepler:savanna_stone",
 			"aliencraft_kepler:savanna_dirt",
-			"aliencraft_kepler:alien_savanna_leaves"
+			"aliencraft_kepler:alien_savanna_leaves",
+			"aliencraft_kepler:rostre_spear",
+			"aliencraft_kepler:biogenerator",
+			"aliencraft_kepler:xenoscorpion_chitin",
+			"aliencraft_kepler:rostre_shard",
+			"aliencraft_kepler:rhinobug_rostre",
+			"aliencraft_kepler:bio_core"
 		]
 	}
 ]

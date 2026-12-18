@@ -16,66 +16,105 @@ function registerTFGVenusItemTags(event) {
 	event.add('tfg:venus_plants', 'aliencraft_kepler:crawling_lily')
 	event.add('tfg:venus_plants', 'aliencraft_kepler:desertgrass_3')
 	event.add('tfg:venus_plants', 'aliencraft_kepler:alien_vines')
+	event.add('tfg:venus_plants', 'aliencraft_kepler:alien_cone_flower')
 	event.add('tfc:compost_greens_low', '#tfg:venus_plants')
+
+	event.add('tfg:stone_composition/igneous_felsic', 'betterend:lucernia_bark')
+	event.add('tfg:stone_composition/igneous_felsic', 'minecraft:ancient_debris')
+	event.add('tfg:stone_composition/igneous_felsic', 'ad_astra:infernal_spire_block')
 }
 
 
 function registerTFGVenusBlockTags(event) {
 	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:venus_stone')
+	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:venus_cobblestone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_venus_stone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_venus')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/venus_stone')
 	event.add('ad_astra:venus_stone_replaceables', 'gtceu:red_granite')
+	event.add('ad_astra:venus_stone_replaceables', 'gtceu:red_granite_cobblestone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_red_granite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_red_granite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/red_granite')
 	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:moon_deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_moon_deepslate')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_moon_deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_moon_deepslate')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/moon_deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:deepslate')
+	event.add('ad_astra:venus_stone_replaceables', 'minecraft:cobbled_deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_deepslate')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/deepslate')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:dripstone_block')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_dripstone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_dripstone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_dripstone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/granite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/granite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/granite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/granite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/granite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/diorite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/diorite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/diorite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/diorite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/diorite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/gabbro')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/gabbro')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/gabbro')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/gabbro')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/gabbro')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/rhyolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/rhyolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/rhyolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/rhyolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/rhyolite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/basalt')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/basalt')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/basalt')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/basalt')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/basalt')
-	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/rhyolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/andesite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/andesite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/andesite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/andesite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/andesite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/dacite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/dacite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/dacite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/dacite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/magma/dacite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/slate')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/slate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/slate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/slate')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/schist')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/schist')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/schist')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/schist')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/gneiss')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/gneiss')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/gneiss')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/gneiss')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/phyllite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/phyllite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/phyllite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/phyllite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/raw/quartzite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/cobble/quartzite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/hardened/quartzite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:rock/gravel/quartzite')
 	event.add('ad_astra:venus_stone_replaceables', 'betterend:flavolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_flavolite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_flavolite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_flavolite')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/flavolite')
 	event.add('ad_astra:venus_stone_replaceables', 'betterend:sandy_jadestone')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_sandy_jadestone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_sandy_jadestone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_sandy_jadestone')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/sandy_jadestone')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:sand/fluorapatite/blue')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:sandstone/raw/fluorapatite/blue')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:sand/fluorapatite/green')
@@ -90,11 +129,14 @@ function registerTFGVenusBlockTags(event) {
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:sandstone/raw/fluorapatite/yellow')
 	event.add('ad_astra:venus_stone_replaceables', 'tfc:sand/black')
 	event.add('ad_astra:venus_stone_replaceables', 'create:scoria')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_scoria')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_scoria')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_scoria')
 	event.add('ad_astra:venus_stone_replaceables', 'create:scorchia')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_scorchia')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_scorchia')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_scorchia')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:magma/scorchia')
 	event.add('ad_astra:venus_stone_replaceables', 'create:ochrum')
 	event.add('ad_astra:venus_stone_replaceables', 'create:crimsite')
 	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:conglomerate')
@@ -102,6 +144,12 @@ function registerTFGVenusBlockTags(event) {
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:tuff')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:tuff_gravel')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_tuff')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_tuff')
+	event.add('ad_astra:venus_stone_replaceables', 'minecraft:blackstone')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/gravel_blackstone')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/hardened_blackstone')
+	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/cobble_blackstone')
+	event.add('ad_astra:venus_stone_replaceables', 'minecraft:magma_block')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:calcite')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:basalt')
 	event.add('ad_astra:venus_stone_replaceables', 'minecraft:smooth_basalt')
@@ -111,6 +159,9 @@ function registerTFGVenusBlockTags(event) {
 	event.add('ad_astra:venus_stone_replaceables', 'vintageimprovements:sulfur_block')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/glauberite')
 	event.add('ad_astra:venus_stone_replaceables', 'tfg:rock/aragonite')
+	event.add('ad_astra:venus_stone_replaceables', 'ad_astra:infernal_spire_block')
+	event.add('ad_astra:venus_stone_replaceables', 'minecraft:ancient_debris')
+	event.add('ad_astra:venus_stone_replaceables', 'tfc:raw_sandstone/black')
 
 	event.add('tfc:can_carve', '#ad_astra:venus_stone_replaceables')
 	event.add('minecraft:animals_spawnable_on', '#ad_astra:venus_stone_replaceables')
@@ -180,9 +231,6 @@ function registerTFGVenusEntityTypeTags(event) {
 		'arthropocolypse:platerodrilus',
 		'arthropocolypse:mealworm_beetle',
 		'arthropocolypse:mealworm',
-		'arthropocolypse:millipede_head',
-		'arthropocolypse:millipede_body',
-		'arthropocolypse:millipede_tail',
 		'opposing_force:slug',
 		'opposing_force:trembler',
 		'opposing_force:guzzler',
@@ -194,6 +242,7 @@ function registerTFGVenusEntityTypeTags(event) {
 		'aliencraft_kepler:tree_mite',
 		'aliencraft_kepler:xenoscorpion_surface',
 		'aliencraft_kepler:ancient_beetle',
+		'aliencraft_kepler:rhinobug',
 		'tfg:silk_moth',
 		'tfg:dragonfly'
 	]
@@ -208,8 +257,6 @@ function registerTFGVenusEntityTypeTags(event) {
 	})
 
 	const venusPrey = [
-		'minecraft:strider',
-		'species:trooper',
 		'arthropocolypse:scarab',
 		'arthropocolypse:prairie_grasshopper',
 		'arthropocolypse:field_cricket',
@@ -240,7 +287,6 @@ function registerTFGVenusEntityTypeTags(event) {
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:wharf_roach')
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:platerodrilus')
 	event.add('tfc:deals_piercing_damage', 'arthropocolypse:mealworm_beetle')
-	event.add('tfc:deals_piercing_damage', 'arthropocolypse:millipede_head')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:slug')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:trembler')
 	event.add('tfc:deals_crushing_damage', 'opposing_force:guzzler')
@@ -252,6 +298,7 @@ function registerTFGVenusEntityTypeTags(event) {
 	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:tree_mite')
 	event.add('tfc:deals_slashing_damage', 'aliencraft_kepler:xenoscorpion_surface')
 	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:ancient_beetle')
+	event.add('tfc:deals_piercing_damage', 'aliencraft_kepler:rhinobug')
 }
 
 function registerTFGVenusPlacedFeatures(event) {
@@ -263,6 +310,8 @@ function registerTFGVenusPlacedFeatures(event) {
 	event.add('tfg:venus_underground_decoration', 'tfc:large_cave_spike')
 	event.add('tfg:venus_underground_decoration', 'tfg:venus/underground/noise_cave_stalagmite')
 	event.add('tfg:venus_underground_decoration', 'tfg:venus/underground/noise_cave_stalagtite')
+	event.add('tfg:venus_underground_decoration', 'minecraft:spring_open')
+	event.add('tfg:venus_underground_decoration', 'minecraft:spring_closed')
 
 	event.add("tfg:venus_top_layer_modification", "tfc:surface_loose_rocks")
 }

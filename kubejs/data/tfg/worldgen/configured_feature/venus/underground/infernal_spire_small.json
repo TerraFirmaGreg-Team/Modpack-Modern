@@ -1,0 +1,37 @@
+{
+	"type": "tfg:block_column",
+	"config": {
+		"source": {
+			"type": "minecraft:weighted_state_provider",
+			"entries": [
+				{
+					"weight": 2,
+					"data": {
+						"Name": "ad_astra:infernal_spire_block"
+					}
+				},
+				{
+					"weight": 5,
+					"data": {
+						"Name": "minecraft:ancient_debris"
+					}
+				}
+			]
+		},
+		"blocks": {
+			"type": "minecraft:matching_blocks",
+			"blocks": [
+				"minecraft:ancient_debris",
+				"ad_astra:infernal_spire_block"
+			]
+		},
+		"height": {
+			"type": "minecraft:uniform",
+			"value": {
+				"max_inclusive": 5,
+				"min_inclusive": 1
+			}
+		},
+		"reach": 1
+	}
+}

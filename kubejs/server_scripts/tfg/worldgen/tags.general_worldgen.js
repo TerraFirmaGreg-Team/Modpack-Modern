@@ -119,6 +119,12 @@ function registerTFGGeneralWorldgenBlockTags(event) {
 		}
 	});
 
+	event.add('tfg:magma', 'minecraft:magma_block');
+	global.TFC_MAGMA_BLOCKS.forEach(magma => {
+        event.add('tfg:magma', magma)
+    })
+	// TFG magmas are handled via core datagen
+
 	event.add('tfc:can_landslide', '#forge:sand')
 
 	event.add('minecraft:mushroom_grow_block', '#tfc:dirt')

@@ -51,8 +51,6 @@ const NEW_MOB_MAX_HP = {
 	'arthropocolypse:wharf_roach': 20,
 	'arthropocolypse:mealworm_beetle': 50,
 	'arthropocolypse:mealworm': 14,
-	'arthropocolypse:millipede_body': 120,
-	'arthropocolypse:millipede_tail': 120,
 
 	// europa mobs
 	"endermanoverhaul:ice_spikes_enderman": 90,
@@ -74,8 +72,6 @@ const NEW_MOB_ARMOR = {
 	"ad_astra:sulfur_creeper": 4,
 	'arthropocolypse:wharf_roach': 6,
 	'arthropocolypse:mealworm_beetle': 8,
-	'arthropocolypse:millipede_body': 16,
-	'arthropocolypse:millipede_tail': 16,
 };
 
 const NEW_MOB_ARMOR_TOUGHNESS = {
@@ -92,9 +88,7 @@ const NEEDS_FIREPROOFING = [
 	'arthropocolypse:stag_beetle_larva',
 	'arthropocolypse:wharf_roach',
 	'arthropocolypse:mealworm_beetle',
-	'arthropocolypse:mealworm',
-	'arthropocolypse:millipede_body',
-	'arthropocolypse:millipede_tail'
+	'arthropocolypse:mealworm'
 ];
 
 const VENUS_DAMAGE_BUFFING = {

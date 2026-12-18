@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "part=base": { "model": "betterend:block/lucernia_spike_base" },
+        "part=middle": { "model": "betterend:block/lucernia_spike_middle" },
+        "part=tip": { "model": "betterend:block/lucernia_spike_tip" }
+    }
+}

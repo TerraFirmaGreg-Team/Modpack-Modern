@@ -1,0 +1,66 @@
+{
+	"type": "minecraft:random_patch",
+	"config": {
+		"feature": {
+			"feature": {
+				"type": "minecraft:block_column",
+				"config": {
+					"direction": "up",
+					"allowed_placement": {
+						"type": "minecraft:matching_blocks",
+						"blocks": [
+							"minecraft:air",
+							"tfg:fluid/sulfur_fumes",
+							"tfg:fluid/geyser_slurry",
+							"minecraft:lava"
+						]
+					},
+					"prioritize_tip": false,
+					"layers": [
+						{
+							"height": {
+								"type": "minecraft:uniform",
+								"value": {
+									"min_inclusive": 1,
+									"max_inclusive": 4
+								}
+							},
+							"provider": {
+								"type": "minecraft:simple_state_provider",
+								"state": {
+									"Name": "betterend:sulphuric_rock"
+								}
+							}
+						}
+					]
+				}
+			},
+			"placement": [
+				{
+					"type": "minecraft:random_offset",
+					"xz_spread": 0,
+					"y_spread": 4
+				},
+				{
+					"type": "minecraft:environment_scan",
+					"allowed_search_condition": {
+						"type": "minecraft:matching_blocks",
+						"blocks": [
+							"minecraft:air",
+							"minecraft:lava",
+							"tfg:fluid/sulfur_fumes"
+						]
+					},
+					"direction_of_search": "down",
+					"max_steps": 6,
+					"target_condition": {
+						"type": "minecraft:solid"
+					}
+				}
+			]
+		},
+		"tries": 32,
+		"xz_spread": 3,
+		"y_spread": 0
+	}
+}

@@ -65,6 +65,9 @@ function registerRealmRpgBlockTags(event) {
 	global.TFC_MAGMA_BLOCKS.forEach(magma => {
 		event.add('realmrpg_skeletons:lava_skeletons_can_generate_on', magma)
 	})
+	global.TFG_MAGMA_BLOCKS.forEach(magma => {
+		event.add('realmrpg_skeletons:lava_skeletons_can_generate_on', magma)
+	})
 
 	event.removeAll('realmrpg_skeletons:drops_undergarden_loot')
 	event.removeAll('realmrpg_skeletons:drops_twilight_loot')

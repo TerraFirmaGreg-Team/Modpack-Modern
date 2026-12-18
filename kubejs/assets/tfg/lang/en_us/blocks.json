@@ -600,6 +600,8 @@
 	"block.tfg.natural_gas_emitter": "Natural Gas Vent",
 	"block.tfg.natural_gas_bubble_emitter": "Natural Gas Vent",
 	"block.tfg.steam_emitter": "Steam Vent",
+	"block.tfg.haze_emitter": "Sulfuric Haze",
+	"block.tfg.heat_emitter": "Volcanic Haze",
 
 	"block.tfg.carbonate_hornfels": "Carbonate Hornfels",
 	"block.tfg.mafic_hornfels": "Mafic Hornfels",
@@ -1754,5 +1756,13 @@
 
 	"block.tfg.wood.watercraft_frame.angled.beech": "Beech Sloped Shipwright's Scaffolding",
 	"block.tfg.wood.watercraft_frame.angled.mahoe": "Mahoe Sloped Shipwright's Scaffolding",
-	"block.tfg.wood.watercraft_frame.angled.glacian": "Glacian Sloped Shipwright's Scaffolding"
+	"block.tfg.wood.watercraft_frame.angled.glacian": "Glacian Sloped Shipwright's Scaffolding",
+
+	"block.tfg.magma.deepslate": "Migmatite Magma",
+	"block.tfg.magma.venus_stone": "Trachyte Magma",
+	"block.tfg.magma.moon_deepslte": "Norite Magma",
+	"block.tfg.magma.red_granite": "Red Granite Magma",
+	"block.tfg.magma.scorchia": "Scorchia Magma",
+	"block.tfg.magma.flavolite": "Ignimbrite Magma",
+	"block.tfg.magma.sandy_jadestone": "Lamproite Magma"
 }

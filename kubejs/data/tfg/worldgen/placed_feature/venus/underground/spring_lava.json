@@ -1,0 +1,28 @@
+{
+	"feature": "tfg:venus/underground/spring_lava",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 10
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:biased_to_bottom",
+				"inner": 8,
+				"max_inclusive": {
+					"absolute": 0
+				},
+				"min_inclusive": {
+					"above_bottom": 10
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

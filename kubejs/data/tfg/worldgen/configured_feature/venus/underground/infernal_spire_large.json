@@ -1,0 +1,49 @@
+{
+	"type": "tfg:block_column",
+	"config": {
+		"source": {
+			"type": "minecraft:weighted_state_provider",
+			"entries": [
+				{
+					"weight": 5,
+					"data": {
+						"Name": "ad_astra:infernal_spire_block"
+					}
+				},
+				{
+					"weight": 2,
+					"data": {
+						"Name": "minecraft:ancient_debris"
+					}
+				},
+				{
+					"weight": 1,
+					"data": {
+						"Name": "betterend:lucernia_bark"
+					}
+				}
+			]
+		},
+		"blocks": {
+			"type": "minecraft:matching_blocks",
+			"blocks": [
+				"minecraft:ancient_debris",
+				"ad_astra:infernal_spire_block"
+			]
+		},
+		"height": {
+			"type": "minecraft:uniform",
+			"value": {
+				"max_inclusive": 15,
+				"min_inclusive": 5
+			}
+		},
+		"reach": {
+			"type": "minecraft:uniform",
+			"value": {
+				"max_inclusive": 3,
+				"min_inclusive": 2
+			}
+		}
+	}
+}

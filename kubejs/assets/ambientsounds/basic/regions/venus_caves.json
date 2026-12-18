@@ -1,0 +1,53 @@
+{
+    "name": "venus",
+    "bad-regions": [
+        "rain"
+    ],
+    "biomes": [
+        "venus_caves"        
+    ],
+    "bad_biomes": [
+        "arachnoids",
+        "stromatolite_beach",
+        "fractured_pools",
+        "geysers",
+        "tfg:venus/salt_flats",
+        "sulfuric_ravine",
+        "fumaroles",
+        "jagged_tablelands",
+        "scorching_volcanoes"
+    ],
+    "sounds": [
+        {
+            "name": "basalt-deltas",
+            "files": [
+                "minecraft:ambient.basalt_deltas.loop"
+            ],
+            "category": "suspense",
+            "volume": 0.8
+        },
+        {
+            "name": "other-nether",
+            "files": [
+                "minecraft:ambient.nether_wastes.loop",
+                "minecraft:ambient.soul_sand_valley.loop",
+                "minecraft:ambient.crimson_forest.loop"
+            ],
+            "category": "suspense",
+            "transition": 100,
+            "volume": 1.0
+        },
+        {
+            "name": "plode",
+            "files": [
+                "tfg:ambient.venus_plode"
+            ],
+            "category": "weather",
+            "pause": {
+                "min": 200,
+                "max": 1000
+            },
+            "volume": 1.0
+        }
+    ]
+}

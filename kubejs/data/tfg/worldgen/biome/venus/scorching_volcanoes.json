@@ -77,7 +77,6 @@
 		[
 			"tfg:venus/terrain/lava_fill",
 			"tfg:venus/surface/inklight",
-			"tfg:venus/surface/bloodthorn",
 			"tfg:venus/surface/volcano_smoke_random"
 		],
 		"#tfg:venus_top_layer_modification"
@@ -116,10 +115,6 @@
 			"energy_budget": 0.15,
 			"charge": 0.6
 		},
-		"arthropocolypse:millipede_head": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
 		"aliencraft_kepler:ancient_beetle": {
 			"energy_budget": 0.15,
 			"charge": 0.7
@@ -149,10 +144,6 @@
 			"charge": 0.7
 		},
 		"aliencraft_kepler:xenoscorpion_surface": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
-		"aliencraft_kepler:tree_mite": {
 			"energy_budget": 0.15,
 			"charge": 0.7
 		}
@@ -226,12 +217,6 @@
 				"weight": 100
 			},
 			{
-				"type": "arthropocolypse:millipede_head",
-				"maxCount": 1,
-				"minCount": 1,
-				"weight": 100
-			},
-			{
 				"type": "primitive_creatures:golem_2",
 				"maxCount": 3,
 				"minCount": 1,
@@ -246,12 +231,6 @@
 			{
 				"type": "opposing_force:guzzler",
 				"maxCount": 2,
-				"minCount": 1,
-				"weight": 100
-			},
-			{
-				"type": "aliencraft_kepler:tree_mite",
-				"maxCount": 1,
 				"minCount": 1,
 				"weight": 100
 			},

@@ -39,19 +39,19 @@
 				"replace": "tfc:rock/hardened/rhyolite"
 			},
 			{
-				"with": "tfc:rock/magma/basalt",
+				"with": "tfg:magma/moon_deepslate",
 				"replace": "ad_astra:moon_deepslate"
 			},
 			{
-				"with": "tfc:rock/magma/granite",
+				"with": "tfg:magma/red_granite",
 				"replace": "gtceu:red_granite"
 			},
 			{
-				"with": "tfc:rock/magma/gabbro",
+				"with": "tfg:magma/deepslate",
 				"replace": "minecraft:deepslate"
 			},
 			{
-				"with": "tfc:rock/magma/dacite",
+				"with": "tfg:magma/venus_stone",
 				"replace": "minecraft:dripstone_block"
 			},
 			{
@@ -59,12 +59,16 @@
 				"replace": "minecraft:calcite"
 			},
 			{
-				"with": "tfc:rock/magma/rhyolite",
+				"with": "tfg:magma/sandy_jadestone",
 				"replace": "betterend:sandy_jadestone"
 			},
 			{
-				"with": "tfc:rock/magma/rhyolite",
+				"with": "tfg:magma/flavolite",
 				"replace": "betterend:flavolite"
+			},
+			{
+				"with": "tfg:magma/venus_stone",
+				"replace": "ad_astra:venus_stone"
 			}
 		]
 	}

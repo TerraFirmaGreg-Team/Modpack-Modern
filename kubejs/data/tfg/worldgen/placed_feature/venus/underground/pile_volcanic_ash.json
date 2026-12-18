@@ -1,0 +1,27 @@
+{
+	"feature": "tfg:venus/underground/pile_volcanic_ash",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 8
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 60
+				},
+				"min_inclusive": {
+					"absolute": -50
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

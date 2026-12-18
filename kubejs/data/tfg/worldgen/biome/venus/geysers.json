@@ -73,7 +73,6 @@
 			"tfg:venus/surface/thornflower",
 			"tfg:venus/surface/inklight",
 			"tfg:venus/surface/fused_pillar_rare",
-			"tfg:venus/surface/bloodthorn",
 			"tfg:venus/surface/volcano_smoke_random",
 			"tfg:venus/surface/slurry_slime_mold"
 		],
@@ -113,10 +112,6 @@
 			"energy_budget": 0.15,
 			"charge": 0.8
 		},
-		"arthropocolypse:millipede_head": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
 		"aliencraft_kepler:ancient_beetle": {
 			"energy_budget": 0.15,
 			"charge": 0.7
@@ -146,10 +141,6 @@
 			"charge": 0.7
 		},
 		"aliencraft_kepler:xenoscorpion_surface": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
-		"aliencraft_kepler:tree_mite": {
 			"energy_budget": 0.15,
 			"charge": 0.7
 		}
@@ -260,12 +251,6 @@
 				"weight": 70
 			},
 			{
-				"type": "arthropocolypse:millipede_head",
-				"maxCount": 1,
-				"minCount": 1,
-				"weight": 70
-			},
-			{
 				"type": "opposing_force:fire_slime",
 				"maxCount": 4,
 				"minCount": 2,
@@ -300,12 +285,6 @@
 				"maxCount": 1,
 				"minCount": 1,
 				"weight": 50
-			},
-			{
-				"type": "aliencraft_kepler:tree_mite",
-				"maxCount": 1,
-				"minCount": 1,
-				"weight": 40
 			}
 		],
 		"underground_water_creature": [],

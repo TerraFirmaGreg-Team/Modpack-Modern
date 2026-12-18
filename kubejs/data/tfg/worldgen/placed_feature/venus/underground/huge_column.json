@@ -1,0 +1,33 @@
+{
+	"feature": "tfg:venus/underground/huge_column",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": {
+				"type": "minecraft:uniform",
+				"value": {
+					"max_inclusive": 5,
+					"min_inclusive": 3
+				}
+			}
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:uniform",
+				"max_inclusive": {
+					"absolute": 50
+				},
+				"min_inclusive": {
+					"above_bottom": 5
+				}
+			}
+		},
+		{
+			"type": "minecraft:biome"
+		}
+	]
+}

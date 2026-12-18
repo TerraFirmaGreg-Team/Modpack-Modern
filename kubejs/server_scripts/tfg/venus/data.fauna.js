@@ -109,15 +109,6 @@ function registerVenusFauna(event) {
 	event.fauna(
 		climate => {
 			climate.minTemp(400)
-		},
-		faunaData => {
-			faunaData.solidGround(true)
-		},
-		"arthropocolypse:millipede_head")
-
-	event.fauna(
-		climate => {
-			climate.minTemp(400)
 			climate.maxForest('edge')
 		},
 		faunaData => {
@@ -148,7 +139,7 @@ function registerVenusFauna(event) {
 	event.fauna(
 		climate => {
 			climate.minTemp(400)
-			climate.minForest('normal')
+			climate.minForest('edge')
 		},
 		faunaData => {
 			faunaData.solidGround(true)
@@ -158,7 +149,7 @@ function registerVenusFauna(event) {
 	event.fauna(
 		climate => {
 			climate.minTemp(400)
-			climate.minForest('edge')
+			climate.minForest('normal')
 		},
 		faunaData => {
 			faunaData.solidGround(true)
@@ -174,16 +165,6 @@ function registerVenusFauna(event) {
 			faunaData.solidGround(true)
 		},
 		"aliencraft_kepler:xenoscorpion_surface")
-
-	event.fauna(
-		climate => {
-			climate.minTemp(400)
-			climate.minForest('edge')
-		},
-		faunaData => {
-			faunaData.solidGround(true)
-		},
-		"aliencraft_kepler:tree_mite")
 	
 	event.fauna(
 		climate => {

@@ -75,6 +75,18 @@
 						"block": "tfc:rock/magma/basalt"
 					}
 				]
+			},
+			{
+				"replace": [
+					"minecraft:deepslate",
+					"tfg:rock/hardened_deepslate"
+				],
+				"with": [
+					{
+						"weight": 1,
+						"block": "tfg:magma/deepslate"
+					}
+				]
 			}
 		]
 	}

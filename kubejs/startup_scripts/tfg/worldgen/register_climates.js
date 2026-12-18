@@ -104,9 +104,11 @@ global.getMarsClimateController = function () {
  * (ex: if average is 0c and min is -15 and max is 15, tempRange should be 15)
  * @param {number} coreTemp Constant temperature at bedrock level
  * @param {number} coreTempMult How much the coreTemp affects the bedrock level. 0 for a dead planet, 1 for the earth.
+ * @param {number} transitionY The Y level at which the current temp = the average temp
+ * @param {number} bedrockY The Y level of the planet's bedrock level
  * @returns {number}
  */
-function calcCurrentTemp(averageTemp, seaLevel, playerY, calendarTicks, tempRange, coreTemp, coreTempMult) {
+function calcCurrentTemp(averageTemp, seaLevel, playerY, calendarTicks, tempRange, coreTemp, coreTempMult, transitionY, bedrockY) {
 
 	let dayTicks = ((calendarTicks - SIX_TIMES_TICKS_IN_HOUR) % TICKS_IN_DAY);
 	let dayPercent = dayTicks / TICKS_IN_DAY
@@ -118,16 +120,13 @@ function calcCurrentTemp(averageTemp, seaLevel, playerY, calendarTicks, tempRang
 		// This is taken from TFC's OverworldClimateModel.java
 		let elevationTemp = clamp((playerY - seaLevel) * 0.16225, 0, 17.822);
 		return averageTemp - elevationTemp + tempDiff;
-	} else if (playerY > 20) {
-
-		return averageTemp + (tempDiff * (playerY / seaLevel));
+	} else if (playerY > transitionY) {
+		let depthInfluence = invLerp(transitionY, seaLevel, playerY)
+		return averageTemp + (tempDiff * depthInfluence);
 	} else {
-
-		let depthPercent = 1 - (playerY / 20);
-
 		let bedrockTemp = lerp(averageTemp, coreTemp, coreTempMult);
-
-		return lerp(bedrockTemp, averageTemp, depthPercent);
+		let depthInfluence = invLerp(bedrockY, transitionY, playerY);
+		return lerp(bedrockTemp, averageTemp, depthInfluence);
 	}
 }
 
@@ -188,7 +187,7 @@ TFCEvents.registerClimateModel(event => {
 	event.register('tfg:moon_climate', builder => {
 		// A source says the moon's equator is 120c at day and -130c at night
 		builder.setCurrentTemperatureCalculation((level, pos, calendarTicks, daysInMonth) => {
-			return calcCurrentTemp(-5, 60, pos.y, calendarTicks, 125, 0, 0)
+			return calcCurrentTemp(-5, 60, pos.y, calendarTicks, 125, 0, 0, 20, 0)
 		})
 
 		builder.setAverageTemperatureCalculation((level, pos) => -5)
@@ -204,7 +203,7 @@ TFCEvents.registerClimateModel(event => {
 			// average of -110 at night, -15 at day
 			let avgTemp = calcAverage(pos.z, global.MARS_PLANET_SIZE, global.MARS_MIN_AVG_TEMP, global.MARS_MAX_AVG_TEMP);
 			// +- 45 based on latitude, down to -10 at bedrock
-			return calcCurrentTemp(avgTemp, 88, pos.y, calendarTicks, 45, -10, 0.5);
+			return calcCurrentTemp(avgTemp, 88, pos.y, calendarTicks, 45, -10, 0.5, 0, -32);
 		})
 
 		builder.setAverageTemperatureCalculation((level, pos) => {
@@ -229,7 +228,7 @@ TFCEvents.registerClimateModel(event => {
 
 		builder.setCurrentTemperatureCalculation((level, pos, calendarTicks, daysInMonth) => {
 			let avgTemp = calcAverage(pos.z, global.VENUS_PLANET_SIZE, global.VENUS_MIN_AVG_TEMP, global.VENUS_MAX_AVG_TEMP);
-			return calcCurrentTemp(avgTemp, 58, pos.y, calendarTicks, 10, 670, 1);
+			return calcCurrentTemp(avgTemp, 58, pos.y, calendarTicks, 10, 670, 0.9, 0, -64);
 		})
 
 		// Add a little variation for these
@@ -270,7 +269,7 @@ TFCEvents.registerClimateModel(event => {
 	event.register('tfg:europa_climate', builder => {
 		// Wikipedia says -223 to -148
 		builder.setCurrentTemperatureCalculation((level, pos, calendarTicks, daysInMonth) => {
-			//return calcCurrentTemp(-185, 400, pos.y, calendarTicks, 37.5, -50, 0.5)
+			//return calcCurrentTemp(-185, 400, pos.y, calendarTicks, 37.5, -50, 0.5, 300, -32)
 
 			// TODO: Figure out how to make surface water freeze but below-surface water stay liquid
 			// (change the number in ad_astra/planets/glacio.json too)

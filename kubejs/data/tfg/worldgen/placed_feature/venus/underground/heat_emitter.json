@@ -1,0 +1,58 @@
+{
+	"feature": "tfg:venus/underground/heat_emitter",
+	"placement": [
+		{
+			"type": "minecraft:count",
+			"count": 3
+		},
+		{
+			"type": "minecraft:in_square"
+		},
+		{
+			"type": "minecraft:height_range",
+			"height": {
+				"type": "minecraft:constant",
+				"value": {
+					"absolute": -54
+				}
+			}
+		},
+		{
+			"type": "minecraft:block_predicate_filter",
+			"predicate": {
+				"type": "minecraft:all_of",
+				"predicates": [
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [ 0, 4, 0 ],
+						"blocks": "minecraft:air"
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [ 0, 3, 0 ],
+						"blocks": "minecraft:air"
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [ 0, 2, 0 ],
+						"blocks": "minecraft:air"
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [ 0, 1, 0 ],
+						"blocks": "minecraft:air"
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"blocks": "minecraft:air"
+					},
+					{
+						"type": "minecraft:matching_blocks",
+						"offset": [ 0, -1, 0 ],
+						"blocks": "minecraft:lava"
+					}
+				]
+			}
+		}
+	]
+}

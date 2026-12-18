@@ -171,13 +171,8 @@
 					{
 						"id": "middle",
 						"layers": {
-							"gabbro": "bottom",
 							"granite": "bottom",
-							"slate": "schist_or_gneiss",
-							"phyllite": "schist_or_gneiss",
 							"basalt": "bottom",
-							"schist": "bottom",
-							"gneiss": "bottom",
 							"quartzite": "bottom",
 							"flavolite": "bottom",
 							"venus": "bottom",
@@ -212,7 +207,8 @@
 					"gabbro",
 					"norite",
 					"blackstone",
-					"deepslate"
+					"deepslate",
+					"scorchia"
 				],
 				"ocean_floor": [
 					"top"

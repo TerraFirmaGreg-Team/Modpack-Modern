@@ -15,7 +15,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/white_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -57,7 +57,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/yellow_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -99,7 +99,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/red_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -141,7 +141,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/pink_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -183,7 +183,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/brown_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -225,7 +225,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/green_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}
@@ -267,7 +267,7 @@
 											"type": "minecraft:simple_state_provider",
 											"state": {
 												"Name": "tfg:pile/black_sand",
-												"Property": {
+												"Properties": {
 													"layers": 1
 												}
 											}

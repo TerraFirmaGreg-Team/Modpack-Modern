@@ -41,7 +41,8 @@
 			"tfg:venus/terrain/sulfur_fumes_fill",
 			"tfg:venus/terrain/sulfur_fumes_spring",
 			"tfg:venus/surface/glauberite_formation",
-			"tfg:venus/surface/aragonite_formation"
+			"tfg:venus/surface/aragonite_formation",
+			"tfg:venus/terrain/stromatolite_disk_rare"
 		],
 		[
 
@@ -54,7 +55,12 @@
 		[],
 		[],
 		"#tfg:venus_veins",
-		[],
+		[
+			"tfg:venus/surface/haze_emitter"
+		],
+		[
+			"tfg:venus/surface/stromatolite_cluster_patch_rare"
+		],
 		[
 			"tfg:venus/terrain/sulfur_blob",
 			"tfg:venus/vein_manual/sulfur",
@@ -64,10 +70,8 @@
 			"tfg:venus/surface/sulfur_patch",
 			"tfg:venus/surface/hydralux",
 			"tfg:venus/surface/loose_scoria",
-			"tfg:venus/surface/fused_pillar",
-			"tfg:venus/surface/bloodthorn"
+			"tfg:venus/surface/fused_pillar"
 		],
-		[],
 		"#tfg:venus_top_layer_modification"
 	],
 	"has_precipitation": true,
@@ -104,10 +108,6 @@
 			"energy_budget": 0.15,
 			"charge": 0.7
 		},
-		"arthropocolypse:millipede_head": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
 		"aliencraft_kepler:ancient_beetle": {
 			"energy_budget": 0.15,
 			"charge": 0.7
@@ -137,10 +137,6 @@
 			"charge": 0.7
 		},
 		"aliencraft_kepler:xenoscorpion_surface": {
-			"energy_budget": 0.15,
-			"charge": 0.7
-		},
-		"aliencraft_kepler:tree_mite": {
 			"energy_budget": 0.15,
 			"charge": 0.7
 		}
@@ -202,12 +198,6 @@
 				"weight": 50
 			},
 			{
-				"type": "arthropocolypse:millipede_head",
-				"maxCount": 1,
-				"minCount": 1,
-				"weight": 100
-			},
-			{
 				"type": "opposing_force:whizz",
 				"maxCount": 3,
 				"minCount": 2,
@@ -224,12 +214,6 @@
 				"maxCount": 1,
 				"minCount": 1,
 				"weight": 30
-			},
-			{
-				"type": "aliencraft_kepler:tree_mite",
-				"maxCount": 1,
-				"minCount": 1,
-				"weight": 100
 			}
 		],
 		"underground_water_creature": [],

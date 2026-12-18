@@ -1,0 +1,96 @@
+{
+	"type": "minecraft:random_patch",
+	"config": {
+		"feature": {
+			"feature": {
+				"type": "minecraft:block_column",
+				"config": {
+					"allowed_placement": {
+						"type": "minecraft:matching_blocks",
+						"blocks": "minecraft:air"
+					},
+					"direction": "down",
+					"layers": [
+						{
+							"height": {
+								"type": "minecraft:uniform",
+								"value": {
+									"max_inclusive": 3,
+									"min_inclusive": 1
+								}
+							},
+							"provider": {
+								"type": "minecraft:simple_state_provider",
+								"state": {
+									"Name": "betterend:lucernia_bark"
+								}
+							}
+						},
+						{
+							"height": 1,
+							"provider": {
+								"type": "minecraft:simple_state_provider",
+								"state": {
+									"Name": "betterend:lucernia_bark_spike",
+									"Properties": {
+										"part": "base"
+									}
+								}
+							}
+						},
+						{
+							"height": 1,
+							"provider": {
+								"type": "minecraft:simple_state_provider",
+								"state": {
+									"Name": "betterend:lucernia_bark_spike",
+									"Properties": {
+										"part": "middle"
+									}
+								}
+							}
+						},
+						{
+							"height": 1,
+							"provider": {
+								"type": "minecraft:simple_state_provider",
+								"state": {
+									"Name": "betterend:lucernia_bark_spike",
+									"Properties": {
+										"part": "tip"
+									}
+								}
+							}
+						}
+					],
+					"prioritize_tip": true
+				}
+			},
+			"placement": [
+				{
+					"type": "minecraft:block_predicate_filter",
+					"predicate": {
+						"type": "minecraft:any_of",
+						"predicates": [
+							{
+								"type": "minecraft:matching_block_tag",
+								"offset": [ 0, 1, 0 ],
+								"tag": "ad_astra:venus_stone_replaceables"
+							}
+						]
+					}
+				},
+				{
+					"type": "minecraft:block_predicate_filter",
+					"predicate": {
+						"type": "minecraft:matching_blocks",
+						"blocks": "minecraft:air"
+					}
+				}
+			]
+		},
+		"tries": 16,
+		"xz_spread": 8,
+		"y_spread": 1
+	}
+}

@@ -10,12 +10,13 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 		.box(3, 0, 3, 13, 10, 13)
 		.resistance(6)
 		.hardness(1.5)
+		.noDrops()
 		.particles(a => a
 			.range(0.3, 1, 0.3)
 			.velocity(0, 0.1, 0)
 			.particle('tfg:geyser_poof')
 			.count(5)
-			.forced(true));
+			.forced(false));
 
 	event.create('tfg:geyser_source_small', 'tfg:particle_emitter_decoration')
 		.soundType('dripstone_block')
@@ -23,6 +24,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 		.box(3, 0, 3, 13, 10, 13)
 		.resistance(6)
 		.hardness(1.5)
+		.noDrops()
 		.particles(a => a
 			.range(0.3, 1, 0.3)
 			.velocity(0, 0.05, 0)
@@ -37,6 +39,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 		.resistance(6)
 		.hardness(1.5)
 		.tagBlock('tfcambiental:warm_stuff')
+		.noDrops()
 		.particles(a => a
 			.range(0.3, 1, 0.3)
 			.velocity(0, 0.05, 0)
@@ -51,6 +54,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 		.resistance(6)
 		.hardness(1.5)
 		.tagBlock('tfcambiental:warm_stuff')
+		.noDrops()
 		.particles(a => a
 			.range(0.3, 0.5, 0.3)
 			.velocity(0, 0, 0)
@@ -61,6 +65,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 	event.create('betterend:sulphur_crystal', 'tfg:particle_emitter_decoration')
 		.soundType('deepslate')
 		.mapColor('gold')
+		.noDrops()
 		.box(3, 0, 3, 13, 6, 13)
 		.effect('minecraft:nausea')
 		.particles(a => a
@@ -77,6 +82,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 		.tagBlock('minecraft:mineable/pickaxe')
 		.opaque(false)
 		.fullBlock(false)
+		.noDrops()
 		.box(1, 0, 1, 15, 16, 15)
 		.notSolid()
 		.particles(a => a
@@ -85,6 +91,36 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 			.particle('tfg:large_smoke')
 			.count(2)
 			.forced(false));
+
+	event.create('tfg:haze_emitter', 'tfg:particle_emitter')
+		.soundType('dripstone_block')
+		.mapColor('none')
+		.requiresTool(false)
+		.noDrops()
+		.noItem()
+		.hardness(0.1)
+		.box(0, 0, 0, 16, 1, 16)
+		.particles(a => a
+			.range(2, 2.0, 2)
+			.particle('tfg:flat_haze')
+			.forced(true))
+		.emitDelay(2000)
+		.hasTicker(true);
+
+	event.create('tfg:heat_emitter', 'tfg:particle_emitter')
+		.soundType('dripstone_block')
+		.mapColor('none')
+		.requiresTool(false)
+		.noDrops()
+		.noItem()
+		.hardness(0.1)
+		.box(0, 0, 0, 16, 1, 16)
+		.particles(a => a
+			.range(5, 5.0, 5)
+			.particle('tfg:heat_haze')
+			.forced(true))
+		.emitDelay(2000)
+		.hasTicker(true);
 
 	//Geyserite
 
@@ -199,10 +235,15 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 
 	event.create('betterend:lucernia_bark')
 		.soundType('netherrack')
-		.mapColor('wood')
+		.mapColor('podzol')
 		.requiresTool(true)
 		.tagBlock('minecraft:mineable/pickaxe')
-
+	event.create('betterend:lucernia_bark_spike', 'tfc:rock_spike')
+		.soundType('netherrack')
+		.mapColor('podzol')
+		.requiresTool(true)
+		.tagBlock('minecraft:mineable/pickaxe')
+		.noDrops()
 
 	event.create(`betterend:flavolite`, 'tfc:raw_rock')
 		.soundType('deepslate')

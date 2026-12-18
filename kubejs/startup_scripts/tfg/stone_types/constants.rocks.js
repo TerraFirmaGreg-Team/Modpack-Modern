@@ -328,7 +328,24 @@ global.BIG_ROCK_TABLE = /** @type {{String, RockType}} */ ({
 			generateForms('granite', 'create:cut_%s'),
 			generateForms('granite', 'create:polished_cut_%s'),
 			generateFormsExisting('granite', 'create:cut_%s_brick', { block: 'create:cut_granite_bricks' }),
-			generateFormsExisting('granite', 'create:small_%s_brick', { block: 'create:small_granite_bricks' })
+			generateFormsExisting('granite', 'create:small_%s_brick', { block: 'create:small_granite_bricks' }),
+			{ block: "aliencraft_kepler:kepler_granite" },
+			{ block: "aliencraft_kepler:red_kepler_granite" },
+			{ 
+				block: "aliencraft_kepler:alien_granite_bricks", 
+				stairs: "aliencraft_kepler:alien_granite_bricks_stairs",
+				slab: "aliencraft_kepler:alien_granite_slabs",
+				cracked: { block: "aliencraft_kepler:alien_granite_cracked_bricks" },
+				mossy: { block: "aliencraft_kepler:alien_granite_mossy_bricks" }
+			},
+			{ block: "aliencraft_kepler:chiseled_alien_granite" },
+			{ 
+				block: "aliencraft_kepler:red_alien_granite_bricks", 
+				stairs: "aliencraft_kepler:red_alien_granite_stairs",
+				slab: "aliencraft_kepler:red_alien_granite_slab",
+				cracked: { block: "aliencraft_kepler:red_alien_granite_cracked_bricks" }
+			},
+			{ block: "aliencraft_kepler:red_chiseled_alien_granite" }
 		]
 	}),
 	"slate": generateTFC('slate', {

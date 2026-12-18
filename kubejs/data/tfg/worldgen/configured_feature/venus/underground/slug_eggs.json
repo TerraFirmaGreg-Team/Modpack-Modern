@@ -1,0 +1,54 @@
+{
+	"type": "minecraft:random_patch",
+	"config": {
+		"feature": {
+			"feature": {
+				"type": "minecraft:simple_block",
+				"config": {
+					"to_place": {
+						"type": "minecraft:randomized_int_state_provider",
+						"property": "eggs",
+						"values": {
+							"type": "minecraft:uniform",
+							"value": {
+								"min_inclusive": 1,
+								"max_inclusive": 3
+							}
+						},
+						"source": {
+							"type": "minecraft:simple_state_provider",
+							"state": {
+								"Name": "opposing_force:slug_eggs",
+								"Properties": {
+									"facing": "down"
+								}
+							}
+						}
+					}
+				}
+			},
+			"placement": [
+				{
+					"type": "minecraft:block_predicate_filter",
+					"predicate": {
+						"type": "minecraft:all_of",
+						"predicates": [
+							{
+								"type": "minecraft:matching_block_tag",
+								"offset": [ 0, -1, 0 ],
+								"tag": "ad_astra:venus_stone_replaceables"
+							},
+							{
+								"type": "minecraft:matching_blocks",
+								"blocks": "minecraft:air"
+							}
+						]
+					}
+				}
+			]
+		},
+		"tries": 12,
+		"xz_spread": 4,
+		"y_spread": 1
+	}
+}
