@@ -30,5 +30,8 @@
 	"container.gregpacks.void.mode": "Режим:",
 	"container.gregpacks.void.normal": "Обычный",
 	"container.gregpacks.void.off": "Выкл",
-	"container.gregpacks.void.on": "Вкл"
+	"container.gregpacks.void.on": "Вкл",
+	"item.gregpacks.omnipack.tooltip.slots": "§6Слоты для предметов:§r %s",
+	"item.gregpacks.omnipack.tooltip.upgrades": "§aМаксимальное кол-во улучшений:§r %s",
+	"item.gregpacks.oversize_module": "Модуль увеличенного размера"
 }

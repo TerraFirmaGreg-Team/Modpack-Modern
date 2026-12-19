@@ -4,6 +4,7 @@
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.clock.text": "Pierwszym urządzeniem jest $(thing)precyzyjny zegar$(). Wykrywa aktualną godzinę, a po przełączeniu za pomocą $(item)$(k:key.use)$() aktualny miesiąc.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.thermometer.text": "Następnym urządzeniem jest $(thing)termometr$(), który mierzy temperaturę otoczenia albo urządzenia, na którym go umieszczono.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.7.text": "Szklaną fiolkę, podobnie jak $(item)drewniane wiadro$(), można napełniać różnymi ilościami płynów. Można w niej również bezpiecznie przechowywać $(thing)kwasy$().",
+    "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.9.text": "$(thing)Anemometr$() mierzy prędkość wiatru. Wysyła silny sygnał analogowy, w którym sygnał 0 oznacza 0 km/h, a sygnał 15 oznacza 115 km/h.$(br2)Do odczytania siły sygnału anemometru nie potrzebujesz komparatora.",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.morered.title": "Więcej redstone",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.morered.text": "Chcesz wykorzystać redstone w pełni? Sprawdź, co oferuje mod $(item)More Red$(). Ma np. przewód, który można mocować do ścian i sufitów i który nie traci siły sygnału.$(br2)Wszystkie jego bloki możesz zobaczyć, wyszukując $(6)@morered$() w $(emi).",
     "guide.tfg.field_guide.entries.logistics.redstone_devices.pages.more_comparators.title": "Bramki i przerzutniki",

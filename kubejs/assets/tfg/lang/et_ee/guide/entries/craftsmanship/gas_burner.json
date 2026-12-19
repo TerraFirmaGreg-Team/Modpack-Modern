@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.name": "Gaasipõleti",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.title": "Gaasipõleti",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.text": "$(thing)Gaasipõleti$() on seade, mis suudab põletada vedelikke ja gaase — nagu $(thing)õli$(), $(l:cooking/alcohol)alkoholi$() ja $(thing)naftakütuseid$() —, et toota $(l:game_mechanics/heating)soojust$().$(br)Erinevalt teistest soojusallikatest saab põleti maksimaalset temperatuuri määrata $(l:craftsmanship/gas_burner#redstone)redstone'i$() abil. See võimaldab täpsemat kontrolli $(l:cooking/cooking_methods)toiduvalmistamise$() ja $(l:craftsmanship/crucible)sulatamise$() üle.$(br)Gaasipõleti temperatuur ei tõuse $(l:craftsmanship/charcoal_forge#bellows)lõõtsa$() õhuvoolu mõjul.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.name": "Gaasipõleti",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.text": "$(thing)Gaasipõletid$() näitavad oma maksimaalset temperatuuritaset ühel küljel asuva näidikuga.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.title": "Redstone'iga juhtimine",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.redstone.text": "Sellel seadmel on palju funktsioone, mida saab juhtida $(bold)$(c)redstone'iga$():$(li)Signaalitugevuse $(3)15$() andmine $(italic)süütab$() põleti.$(li)Kõigi redstone'i signaalide eemaldamine $(italic)kustutab$() põleti.$(li)Põleti $(italic)maksimaalset temperatuuri$() saab määrata redstone'i signaalidega vahemikus $(3)3–14$().$(li)Komparaatori väljund loeb praegust $(italic)kütusetaset$().",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.title": "Funktsioonid",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.functions.text": "Gaasipõleteid saab varustada automaatselt $(thing)vedelikutorude$() abil või käsitsi klahviga $(item)$(k:key.use)$(), hoides käes vedelikumahutit.$(br)Nende kasutajaliideses kuvatakse:$(li)Kuumustase koos ribaga, mis näitab määratud maksimaalset temperatuuri.$(li)Leegi edenemisriba, mis kuvab järelejäänud aega, ja hiirekursori peale viimisel kütuse põlemistemperatuuri.$(li)Kütusepaak koos ämbri sisend- ja väljundpesadega.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.4.text": "Põletitel on palju kasulikke rakendusi. Saad neid kasutada mistahes seadme all, mida saab altpoolt soojusega varustada — nagu $(l:craftsmanship/crucible)tiiglid$(), $(l:cooking/cooking_methods#grill)grillid$(), $(l:cooking/cooking_methods#pot)potid$() ja $(l:cooking/cooking_methods#top_oven)ahjud$() —, samuti mistahes Create'i mehaaniliste masinate all, mis vajavad soojusallikat.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.5.text": "$(thing)Gaasipõleti$() koos tiigliga",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.6.text": "$(thing)Gaasipõleti$() koos toiduvalmistamisseadmetega.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.7.text": "$(thing)Gaasipõleti$() koos mehaaniliste masinatega.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.relations.title": "Lisalugemist"
+}

@@ -1,7 +1,9 @@
 {
     "guide.tfg.field_guide.entries.logistics.tack.name": "Rząd koński i wozy",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.index.text": "$(li)$(bold)$(l:logistics/tack#saddle)Siodło$()$(li)$(bold)$(l:logistics/tack#armor)Zbroje końskie$()$(li)$(bold)$(l:logistics/tack#horseshoes)Podkowy$()$(li)$(bold)$(l:logistics/tack#supply_cart)Wóz zaopatrzeniowy$()$(li)$(bold)$(l:logistics/tack#plow)Pług$()$(li)$(bold)$(l:logistics/tack#animal_cart)Wóz do zwierząt$()$(li)$(bold)$(l:logistics/tack#paving_cart)Wóz brukarski$()",
     "guide.tfg.field_guide.entries.logistics.tack.pages.index.title": "Indeks",
     "guide.tfg.field_guide.entries.logistics.tack.pages.saddle.title": "Siodło",
+    "guide.tfg.field_guide.entries.logistics.tack.pages.saddle.text": "$(item)Siodło$() można założyć każdemu dorosłemu $(l:agriculture/animal_husbandry#equines)koniowatemu$() lub $(l:agriculture/animal_husbandry#camelides)wielbłądowi$(), gdy jego dojrzałość jest powyżej 15%%. Siodła wytwarza się ze $(l:agriculture/leather_making)skóry$(). Pozwalają jeździć na odpowiednich zwierzętach i sterować nimi.",
     "guide.tfg.field_guide.entries.logistics.tack.pages.armor.title": "Zbroje końskie",
     "guide.tfg.field_guide.entries.logistics.tack.pages.horseshoes.title": "Podkowy",
     "guide.tfg.field_guide.entries.logistics.tack.pages.supply_cart.title": "Wóz zaopatrzeniowy",

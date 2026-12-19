@@ -286,5 +286,17 @@
 	"key.sophisticatedcore.transfer_to_storage": "Перенести в инвентарь хранилища",
 	"upgrade_group.sophisticatedcore.cooking_upgrades": "Печные улучшения",
 	"upgrade_group.sophisticatedcore.jukebox_upgrades": "Музыкальные улучшения",
-	"upgrade_group.sophisticatedcore.stack_upgrades": "Улучшения стака"
+	"upgrade_group.sophisticatedcore.stack_upgrades": "Улучшения стака",
+	"itemGroup.sophisticatedcore": "Усовершенствованное ядро",
+	"gui.sophisticatedcore.status.ender_linker.already_linked": "Хранилище уже соединено",
+	"gui.sophisticatedcore.status.ender_linker.unsupported_endpoint": "Невозможно соединить хранилище",
+	"gui.sophisticatedcore.status.ender_linker.incompatible_endpoint": "Хранилище несовместимо с этой группой соединённых хранилищ",
+	"gui.sophisticatedcore.status.ender_linker.endpoint_has_contents": "Хранилище содержит предметы",
+	"item.sophisticatedcore.storage.tooltip.linked_storage_group": "Группа соединенных хранилищ: %s",
+	"item.sophisticatedcore.storage.tooltip.linked_storage_endpoint": "Конечная точка соединённого хранилища: %s",
+	"tooltip.sophisticatedcore.linked_storage.primary": "Основное соединение",
+	"tooltip.sophisticatedcore.linked_storage.secondary": "Соединено",
+	"item.sophisticatedcore.storage.tooltip.fluid_xp": "%s уровней опыта %s",
+	"item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s мБ %s",
+	"item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s уровней опыта %s"
 }

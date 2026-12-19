@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.agriculture.composting.name": "Kompostowanie",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.agriculture.composting.pages.index.text": "$(li)$(bold)$(l:agriculture/composting#compostables)Materiały kompostowalne$()$(li2)$(l:agriculture/composting#green_compost)Zielony kompost$()$(li2)$(l:agriculture/composting#brown_compost)Brązowy kompost$()$(li2)$(l:agriculture/composting#compost_poisons)Zgniły kompost$()$(li)$(bold)$(l:agriculture/composting#compost_tumbler)Kompostownik obrotowy$()",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.intro.title": "Wprowadzenie do kompostowania",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.3.text": "Kompostownik w swoich trzech stanach: pusty, pracujący i gotowy do odbioru",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.compostables.title": "Materiały kompostowalne",

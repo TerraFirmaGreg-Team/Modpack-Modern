@@ -7,7 +7,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.title": "予防と防護策",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.prevention_and_cures.text": "$(li)$(l:game_mechanics/hazards#containers)格納容器$()$(li)$(l:game_mechanics/hazards#mask)フェイスマスク$()$(li)$(l:game_mechanics/hazards#gloves)ゴム手袋$()$(li)$(l:game_mechanics/hazards#hazmat)危険物用スーツ$()$(li)$(l:game_mechanics/hazards#medicine)丸薬、錠剤、軟膏$()$(li)$(l:game_mechanics/hazards#rad_away)RadAwayᵗᵐ 錠$()$(li)$(l:game_mechanics/hazards#respawn)想定外の事態に…$()",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title": "確保、収容、保護",
-    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.text": "有害物質がダメージを与えるのは$(thing)インベントリ内$()にあるときだけで、ストレージ内にあるときには影響を受けません。$(br)$(l:logistics/personal_storage)リュック$()や$(l:craftsmanship/pottery#vessel)壺$()といった容器に入れておけば、安全に保管できます。$(item)$(k:key.use)$()で壺の中身を他のストレージに直接入れることも可能です。",
+    "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.text": "有害物質からの影響を受けるのは$(thing)インベントリ内$()にあるときだけで、ストレージ内にあるときには影響を受けません。$(br)$(l:logistics/personal_storage)リュック$()や$(l:craftsmanship/pottery#vessel)壺$()といった容器に入れておけば、安全に保管できます。$(item)$(k:key.use)$()で壺の中身を他のストレージに直接入れることも可能です。",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.title": "フェイスマスク",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.mask.text": "$(thing)フェイスマスク$()は、ヒ素中毒などの$(item)吸入$()系の有害効果から身を守ることができます。",
     "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.gloves.title": "ゴム手袋",

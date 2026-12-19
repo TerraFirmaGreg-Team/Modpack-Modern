@@ -1,13 +1,16 @@
 {
 	"ali.description.count": "Qtd: %s",
 	"ali.property.branch.dimensions": "Dimensões:",
+	"ali.property.value.amount": "Quantidade: %s",
 	"ali.property.value.biome": "Bioma: %s",
 	"ali.property.value.count": "Qtd: %s",
 	"ali.property.value.dimension": "Dimensão: %s",
 	"ali.property.value.fluid": "Fluido: %s",
 	"ali.property.value.id": "ID: %s",
+	"ali.property.value.item": "Item: %s",
 	"ali.property.value.name": "Nome: %s",
 	"ali.property.value.range": "Alcance: %s",
 	"ali.property.value.size": "Tamanho: %s",
-	"ali.util.advanced_loot_info.accepts": "Aceita:"
+	"ali.util.advanced_loot_info.accepts": "Aceita:",
+	"ali/loot_table/gameplay/fishing": "Pesca"
 }

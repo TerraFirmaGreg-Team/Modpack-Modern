@@ -9,5 +9,8 @@
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "布料",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "$(thing)羊毛布$()的配方需要 16 條$(thing)毛線$()。按 $(item)$(k:key.use)$() 將材料放入紡織機，接著按住 $(item)$(k:key.use)$() 開始織布，完成後按 $(item)$(k:key.use)$() 取出物品。",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "紡織機運作的各個階段。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "動力織布機",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "$(thing)動力織布機$()是種可以從右側提供$(thing)機械動力$()來自動化織布的機器。",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "像普通織布機一樣填滿動力織布機就會編織布料給你。最高轉速 16$(thing)RPM$()能像手動編織般快速，一半轉速是 8，四分之一轉速是 4。漏斗可以從側面填充並從下方取出布料。動力織布機不能手動操作。",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "延伸閱讀"
 }
