@@ -1,0 +1,18 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.quern.name": "Käsikivi",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.0.text": "$(thing)Käsikivi$() on seade esemete jahvatamiseks. See suudab purustada toormaake $(l:game_mechanics/mining#processing)töötlemiseks$(), samuti valmistada pulbreid, $(thing)värvaineid$() ja muid esemeid. See koosneb $(thing)alusest$() ja $(thing)veskikivist$().$(br)Käsikive saab automatiseerida, suunates nende ülemisele küljele $(thing)mehaanilist energiat$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.1.text": "Käsikivi alust saab meisterdada kolmest $(t:#forge:smooth_stone)$(6)siledast kivist$() ja kolmest mistahes muust $(t:#forge:stone)$(6)kiviplokist$().$(br2)Töötlemata kivimi plokke saab hankida $(l:craftsmanship/anvils#raw_rock)väljaraiumise$() teel ja siledaid plokke $(l:craftsmanship/chisel)meisliga$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.2.text": "Käsikivi vajab töötamiseks $(thing)veskikivi$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.3.text": "Sihi käsikivi ploki ülaosa ja vajuta klahvi $(item)$(k:key.use)$(), et veskikivi paigaldada.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.4.text": "Vajuta veskikivi ülaosal klahvi $(item)$(k:key.use)$(), et esemeid lisada.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.5.text": "Vajuta käepidemel klahvi $(item)$(k:key.use)$(), et veskikivi keerlema panna.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.6.text": "Saadus peaks ilmuma käsikivi alusele. Vajuta ükskõik kus alusel klahvi $(item)$(k:key.use)$(), et see kätte saada.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.text": "$(l:game_mechanics/mining#processing)Maake$() saab purustada, et saada rohkem metalli.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.crushed_ore.title": "Purustatud maak",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.text": "Käsikivi kasutatakse tolmust mitmesuguste $(thing)pulbrite$() valmistamiseks, nagu näiteks $(thing)väävel$(). Ka $(thing)vääriskive$() saab pulbriks jahvatada.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.powders.title": "Pulbrid",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.text": "$(thing)Värvainet$() saab mitmesugustest lilledest.",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.dyes.title": "Värvained",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.10.text": "$(thing)Põllukultuure$() saab töödelda noa või käsikiviga, et saada $(thing)teravilja$(), mida saab omakorda jahvatada $(thing)jahuks$().",
+    "guide.tfg.field_guide.entries.craftsmanship.quern.pages.relations.title": "Lisalugemist"
+}

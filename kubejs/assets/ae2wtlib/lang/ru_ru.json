@@ -42,5 +42,8 @@
 	"key.ae2.wireless_pattern_access_terminal": "Открыть беспроводной терминал шаблонов",
 	"key.ae2.wireless_pattern_encoding_terminal": "Открыть беспроводной терминал интерфейса",
 	"text.autoconfig.de/mari_023/ae2wtlib.option.magnetCardRange": "Диапазон магнитной карты",
-	"text.autoconfig.de/mari_023/ae2wtlib.title": "AE2 Беспроводные терминалы"
+	"text.autoconfig.de/mari_023/ae2wtlib.title": "AE2 Беспроводные терминалы",
+	"gui.ae2wtlib.current_terminal": "Текущий терминал: %s",
+	"item.ae2wtlib.wireless_filter_terminal": "Беспроводной терминал фильтрации",
+	"key.ae2.wireless_filter_terminal": "Открыть беспроводной терминал фильтрации"
 }

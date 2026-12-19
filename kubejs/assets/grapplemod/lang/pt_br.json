@@ -20,6 +20,7 @@
   "grapplecustomization.motormaxspeed.desc": "Velocidade Máxima do Motor",
   "grapplecustomization.playermovementmult": "Velocidade de Balanço",
   "grapplecustomization.rocket": "Foguete",
+  "grapplecustomization.sticky": "Corda Grudenta",
   "grapplemod.upgradecategories.double": "Gancho Duplo",
   "grapplemod.upgradecategories.forcefield": "Campo de Força",
   "grapplemod.upgradecategories.limits": "Limites",
@@ -47,5 +48,12 @@
   "grappletooltip.repelleritemon.desc": " - Ativar",
   "item.grapplemod.grapplinghook": "Gancho",
   "item.grapplemod.magnethook": "Gancho Magnético",
-  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.doublehook.angle": "Ângulo"
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.doublehook.angle": "Ângulo",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.doublehook.oneropepull.enabled": "ativado",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope": "corda",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope.climbkey.enabled": "ativado",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope.maxlen": "Comprimento da Corda",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope.maxlen.@Tooltip": "O Comprimento da Corda",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope.maxlen.enabled": "ativado",
+  "text.autoconfig.grapplemod.option.options.grapplinghook.custom.rope.sticky.enabled": "ativado"
 }

@@ -8,7 +8,7 @@
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.soaked_papyrus_strip.title": "Leotatud papüüruseriba",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.soaked_papyrus_strip.text": "Seejärel leotatakse papüüruseribasid $(thing)veega$() täidetud $(l:craftsmanship/barrels)tünnis$().",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.unrefined_paper.title": "Töötlemata paber",
-    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.unrefined_paper.text": "Seejärel kootakse leotatud papüüruseribad $(l:agriculture/weaving#loom)kangaspuul$() kokku, et valmistada $(thing)töötlemata paber$(). Lõpuks tuleb see asetada palgile ja $(l:agriculture/leather_making#scraping)kaapida$(), et saada $(thing)paber$().",
+    "guide.tfg.field_guide.entries.agriculture.papermaking.pages.unrefined_paper.text": "Seejärel kootakse leotatud papüüruseribad $(l:agriculture/weaving#loom)kangastelgedel$() kokku, et valmistada $(thing)töötlemata paber$(). Lõpuks tuleb see asetada palgile ja $(l:agriculture/leather_making#scraping)kaapida$(), et saada $(thing)paber$().",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.parchment.text": "$(thing)Pärgamentpaberi$() valmistamine algab $(l:agriculture/leather_making#scraping)kaabitud nahaga$(). Pärgament vajab töötlemist mitme erineva esemega. Esmalt on vaja $(thing)pimssi$(). Pimssi leidub maapinnal $(l:the_world/geology)vulkaanide$() läheduses, harva $(l:craftsmanship/panning)uhtmisel$() või kohalike kirstude rüüstamisel.",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.parchment.title": "Pärgament",
     "guide.tfg.field_guide.entries.agriculture.papermaking.pages.treated_hide.title": "Töödeldud nahk",

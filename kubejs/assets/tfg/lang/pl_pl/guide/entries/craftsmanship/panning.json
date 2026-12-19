@@ -5,6 +5,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "Przykładowe złoże",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "Złoża rudy w żwirze.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "Płuczki",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)Płuczka$() to urządzenie do automatycznego przetwarzania $(thing)złóż rud$(). Daje te same produkty co $(l:craftsmanship/panning#panning)płukanie$(), z nieco większym prawdopodobieństwem.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "Prawidłowo ustawiona płuczka.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "Pracująca płuczka z przedmiotami w środku.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "Możliwe produkty",

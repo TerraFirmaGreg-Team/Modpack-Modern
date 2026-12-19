@@ -11,7 +11,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.5.text": "木炭爐底部的五個欄位放燃料。運作時會定期消耗$(t:#tfc:forge_fuels)$(6)燃料$()，可以是$(thing)木炭、煤炭、焦炭或泥炭磚$()。上方五個欄位會加熱物品，最高可達左側指示器顯示的溫度。右側欄位放可裝液態金屬的容器，例如$(l:craftsmanship/pottery#vessel)小缸$()和$(l:craftsmanship/pottery#mold)模具$()，在爐中熔化的物品會填入這些容器；沒有容器時，熔化的流體會被$(bold)清除$()。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.title": "風箱",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.bellows.text": "$(thing)風箱$()可藉由改善氧氣供應提高裝置溫度，但燃燒溫度更高，燃料也消耗得更快。風箱能為正前方的方塊及其下方一格供氣，例如$(l:craftsmanship/blast_furnace)高爐$()或$(l:craftsmanship/charcoal_forge#charcoal_forge)木炭爐$()。",
-    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.7.text": "使用時，將風箱朝向目標加熱裝置放置，再按 $(item)$(k:key.use)$() 即可。風箱會將空氣送入裝置，短時間內提高最高溫度。例如用$(item)傳動桿$()從背面提供 <16RPM 的$(thing)機械轉動$()，即可自動化風箱，但手動操作會因此停用。可以考慮用$(item)離合器$()啟用/停用機械動力。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.7.text": "要使用風箱先朝向目標加熱裝置放置，再按 $(item)$(k:key.use)$()。風箱會將空氣泵入裝置，短時間內提高最高溫度。風箱能對其後面的$(item)傳動桿$()提供$(thing)機械動力$()做到自動化，但這將不能再手動操作。可以考慮用$(item)離合器$()啟用/停用機械動力。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.8.text": "風箱鼓一次風可為裝置供氣 200 刻，大多數裝置一次最多可累積 600 刻。$(br2)無論剩餘供氣時間多長，燃料消耗都是加倍，所以過度使用風箱沒有額外懲罰。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.title": "自動化技巧",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.automation.text": "$(li)丟在木炭爐側面附近的燃料會被自動收集。(按 $(item)$(k:key.drop)$()，或使用$(item)投擲器$()、$(item)發射器$()或$(item)漏斗口$()。)$(li)$(item)機械手臂$()也能持續為木炭爐補充燃料。$(li)想自動化$(item)工作盆$()的話，$(item)置物台$()也算木炭爐的隔熱方塊。",

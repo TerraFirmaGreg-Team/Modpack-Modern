@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.panning.name": "Uhtmine ja sõelumisrennid",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.title": "Uhtmine",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.text": "$(thing)Uhtmine$() on viis teatud looduslike maakide maagitolmu saamiseks jõgedest ja teistest veekogudest otsimise teel.$(br2)Uhtmisel kasutatakse $(t:#tfc:ore_deposits)$(6)maagisetteid$(), mida leidub järvede ja jõgede põhjas kruusalaikudes.$(br2)Uhtmise alustamiseks vajad $(item)tühja uhtumispanni$().",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "Savist saab $(l:craftsmanship/pottery)voolida$() panni, nagu ülal näidatud.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.2.text": "Kui pann on $(thing)voolitud$(), tuleb see $(l:game_mechanics/heating)põletada$(), et valmistada $(thing)keraamiline uhtumispann$().$(br2)Järgmisena pead leidma mõne $(t:#tfc:ore_deposits)$(6)maagisette$(). Maagisetted võivad koosneda mitmest erinevast maagist: ehe vask, ehe hõbe, ehe kuld ja kassiteriit.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "Näidissete",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "Maagisetted kruusas.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.4.text": "Nüüd saad uhtmist alustada!$(br2)$(bold)1.$() Pann käes, vajuta maagisette plokil klahvi $(item)$(k:key.use)$().$(br2)$(bold)2.$() Vees seistes ja panni käes hoides hoia all klahvi $(item)$(k:key.use)$() ning alustadki uhtmist.$(br2)$(bold)3.$() Mõne hetke pärast võid õnne korral leida oma seljakotist veidi maagitolmu.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "Sõelumisrennid",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)Sõelumisrenni$() kasutatakse $(thing)maagisetete$() automaatseks töötlemiseks, andes samu tulemusi nagu $(l:craftsmanship/panning#panning)uhtmine$(), kuid veidi suurema tõenäosusega.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.7.text": "Paigaldatuna võtab sõelumisrenn enda alla kaks plokki. Töötamiseks peab vesi voolama sõelumisrenni ülaosast sisse ja alaosast välja. Sõelumisrenn saab töötada siis, kui näib, et vesi voolab sellest läbi. Sõelumisrenni voolav vesi peab olema veevoolu viimane plokk. Sõelumisrenni alaosa all peab olema tühi plokk, kuhu vesi saab voolata.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "Õige veeühendusega sõelumisrenn.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.9.text": "Sõelumisrenni kasutamiseks viska setteplokid veevoolu ja lase neil sellesse kanduda. Need ilmuvad sõelumisrennile ning mõne aja pärast on võimalus, et töödeldud esemed sülitatakse alaosast välja.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "Töötav sõelumisrenn koos sees olevate esemetega.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.text": "Uhtmine ja sõelumine võivad anda mitmeid saadusi: $(thing)maagitolme$(), $(thing)väikeseid maagitolmukuhjasid$(), $(thing)lahtisi kive$() ja $(thing)vääriskive$().$(br)Teatud saaduste saamise tõenäosusi saab vaadata, uurides maagisetet $(emi)-s.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "Oodatavad saadused",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.relations.title": "Lisalugemist"
+}

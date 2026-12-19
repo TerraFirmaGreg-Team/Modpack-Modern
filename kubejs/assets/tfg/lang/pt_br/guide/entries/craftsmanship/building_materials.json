@@ -1,3 +1,17 @@
 {
-    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.wattle_and_daub.title": "Pau-a-pique"
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.name": "Materiais de Construção",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.index.title": "Índice",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.primitive_materials.title": "Materiais Primitivos",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.thatch.title": "Palha",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.mud_bricks.title": "Tijolos de Barro",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.4.text": "Podem ser colocados no chão em um local seco, e após um dia endurecerão, transformando-se em $(thing)Tijolos de Barro$().",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.mud_brick_blocks.title": "Blocos de Tijolos de Barro",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.wattle_and_daub.title": "Pau-a-pique",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.advanced_materials.title": "Materiais Avançados",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.alabaster.title": "Alabastro",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.alabaster_decor.title": "Alabastro Decorativo",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.roof_building.title": "Construção de Telhado",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.thatching_a_roof.title": "Cobrindo um telhado com Palha",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.modern.title": "Materiais Modernos",
+    "guide.tfg.field_guide.entries.craftsmanship.building_materials.pages.relations.title": "Leitura Complementar"
 }

@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.name": "Õmbluslaud",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.0.text": "$(thing)Õmbluslauda$() kasutatakse lipumustrite, sepisemallide ja muude riideesemete valmistamiseks. See vajab $(t:#tfc:sewing_light_cloth)$(6)heledat riiet$(), $(t:#tfc:sewing_dark_cloth)$(6)tumedat riiet$(), $(t:#forge:string)$(6)nööri$() ning $(item)nõela$().$(br)Õmblusnõela saab valmistada luust. Purunematu nõela saab hiljem valmistada roostevabast terasest.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.1.text": "Õmbluslaua inventar sarnaneb töölaua omaga. Kui teed kunagi vea, saad lihtsalt inventarist väljuda ja esemed tagastatakse sulle. Kasutajaliideses on saadaval retseptiraamat. Raamatu valimine avab menüü, kust saad valida retsepti. See asetab tööpinnale väikesed juhised, milliseid samme teha.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.sewing_screen.title": "Õmblusekraan",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.sewing_screen.text": "Retsepti eelvaade ja täidetud retsept.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.3.text": "Vasakpoolsed pesad on mõeldud nööri ja nõela jaoks. Kaks alumist pesa mahutavad mistahes kombinatsiooni tumedast ja heledast riidest. Parempoolne pesa näitab tulemust, kui see on valmis võtmiseks. Tulemuse väljavõtmine tulemuspesast viib meisterdamise lõpule ja kulutab esemed ära.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.4.text": "Iga riideese võimaldab asetada õmbluspinnale 8 ruutu seda materjali. Samamoodi võimaldab iga nööriese teha 16 pistet. Kui oled retsepti valinud, kasuta ekraani ülaosas paremal asuvaid nuppe, et asetada ruudud ja need vastavalt juhisele kokku õmmelda. Soovid pisteid eemaldada? Kasuta punast X-nuppu, et ruutudest vabaneda.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.banner_loom.title": "Lipukangasteljed",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.banner_loom.text": "Lipukangastelgi, millega saab teha lipumustritega esemeid, saab meisterdada lipumustritega töötamiseks.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.armor_trim.title": "Rüükaunistused",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.armor_trim.text": "Rüükaunistusi saab kanda mistahes $(t:#minecraft:trimmable_armor)$(6)kaunistatavale rüüle$(), õmmeldes valmis $(item)sepisemalli$(). Ühenda see $(item)sepislaual$() $(t:#minecraft:trim_materials)$(6)kaunistusmaterjali$() (nagu $(thing)luksuslikud vääriskivid$() või $(thing)ehtemetall$()) ja rüüga.",
+    "guide.tfg.field_guide.entries.craftsmanship.sewing_table.pages.relations.title": "Lisalugemist"
+}

@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "Kahjutüübid",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.intro.text": "$(thing)Füüsilised kahjutüübid$() kirjeldavad mängijate ja olendite tekitatud kahju iseloomu. Neid on kolm tüüpi: $(bold)torkav$(), $(bold)lõikav$() ja $(bold)purustav$(). Mõned olendid on teatud kahjutüüpide suhtes vastupidavad, mistõttu on neid teatud viisidel raske või võimatu tappa.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.text": "$(thing)Torkavat$() kahju teevad terava otsaga relvad, nagu $(thing)noad$(), viskerelvad, nagu $(thing)nooled$() ja $(thing)viskeodad$(), kihvadega koletised, nagu $(thing)ämblikud$(), ning $(thing)kaktused$(). $(thing)Luukered$() on torkava kahju suhtes haavamatud ja $(thing)zombid$() on selle suhtes kergelt haavatavad.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "Torkav",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "$(thing)Lõikavat$() kahju teevad pika terava servaga relvad, nagu $(thing)kirved$() ja $(thing)mõõgad$(), samuti suured $(l:the_world/wild_animals#predators)kiskjad$(), nagu karud ja puumad. $(thing)Creeperid$() on lõikava kahju suhtes haavatavad.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "Lõikav",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "$(thing)Purustavat$() kahju teevad tömbid relvad, nagu $(thing)vasarad$() ja $(thing)nuidad$(). $(thing)Zombid$() teevad purustavat kahju ja on selle suhtes mõnevõrra vastupidavad. Ka $(thing)creeperid$() peavad teatud määral purustavale kahjule vastu$(). $(thing)Luukered$() on selle suhtes haavatavad.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.title": "Purustav",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.title": "Rüü",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.text": "$(thing)Rüül$() on oma kahjukindluste komplekt. Need kindlused kasvavad koos rüü kvaliteediga, kuid võivad erineda sama astme rüüde vahel. Pronkside seas peab $(thing)vismutpronksist$() rüü kõige paremini vastu $(thing)purustavale$() kahjule, $(thing)mustpronksist$() rüü $(thing)torkavale$() kahjule ning tavaline $(thing)pronks$() peab mõõdukalt hästi vastu igale kahjule.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "$(thing)Värvilise terase$() puhul peab $(thing)siniteras$() paremini vastu $(thing)purustavale$() kahjule, samas kui $(thing)punateras$() peab paremini vastu $(thing)torkavale$() kahjule.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "Lisalugemist"
+}
