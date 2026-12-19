@@ -50,71 +50,92 @@
 							"argument1": {
 								"type": "minecraft:spline",
 								"spline": {
-									"coordinate": "tfg:mercury/depth",
+									"coordinate": "tfg:mercury/continentalness",
 									"points": [
 										{
 											"derivative": 0.0,
 											"value": 0,
-											"location": -1
+											"location": 0.6
 										},
 										{
 											"derivative": 0.0,
 											"value": 1,
-											"location": 0
-										},
-										{
-											"derivative": 0.0,
-											"value": 0,
-											"location": 1
+											"location": 0.8
 										}
 									]
-								}								
+								}
 							},
 							"argument2": {
-								"type": "minecraft:add",
+								"type": "minecraft:mul",
 								"argument1": {
 									"type": "minecraft:spline",
 									"spline": {
-										"coordinate": "tfg:mercury/continentalness",
+										"coordinate": "tfg:mercury/depth",
 										"points": [
 											{
 												"derivative": 0.0,
 												"value": 0,
-												"location": 0.6
+												"location": -1
 											},
 											{
 												"derivative": 0.0,
 												"value": 1,
-												"location": 0.8
+												"location": 0
+											},
+											{
+												"derivative": 0.0,
+												"value": 0,
+												"location": 1
 											}
 										]
 									}
 								},
 								"argument2": {
-									"type": "minecraft:clamp",
-									"min": 0,
-									"max": 3.5,
-									"input": {
-										"type": "minecraft:add",
-										"argument1": {
-											"type": "minecraft:mul",
-											"argument1": 4,
-											"argument2": {
-												"type": "minecraft:add",
-												"argument1": -0.7,
-												"argument2": "tfg:mercury/continentalness"
-											}
-										},
-										"argument2": {
-											"type": "minecraft:mul",
-											"argument1": 5,
-											"argument2": {
-												"type": "tfg:cellular3d",
-												"noise_threshold": {
-													"type": "minecraft:constant",
-													"argument": -0.95
+									"type": "minecraft:add",
+									"argument1": {
+										"type": "minecraft:spline",
+										"spline": {
+											"coordinate": "tfg:mercury/continentalness",
+											"points": [
+												{
+													"derivative": 0.0,
+													"value": 0,
+													"location": 0.6
 												},
-												"scale_factor": 0.008
+												{
+													"derivative": 0.0,
+													"value": 1,
+													"location": 0.8
+												}
+											]
+										}
+									},
+									"argument2": {
+										"type": "minecraft:clamp",
+										"min": 0,
+										"max": 3.5,
+										"input": {
+											"type": "minecraft:add",
+											"argument1": {
+												"type": "minecraft:mul",
+												"argument1": 4,
+												"argument2": {
+													"type": "minecraft:add",
+													"argument1": -0.7,
+													"argument2": "tfg:mercury/continentalness"
+												}
+											},
+											"argument2": {
+												"type": "minecraft:mul",
+												"argument1": 5,
+												"argument2": {
+													"type": "tfg:cellular3d",
+													"noise_threshold": {
+														"type": "minecraft:constant",
+														"argument": -0.95
+													},
+													"scale_factor": 0.008
+												}
 											}
 										}
 									}
