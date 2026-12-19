@@ -48,7 +48,8 @@
 						"argument2": {
 							"type": "minecraft:range_choice",
 							"input": "tfg:mercury/continentalness",
-							"__comment__": "this min_inclusive number decides the cutoff point for the continents",
+							"__comment__": "This min_inclusive number decides the cutoff point for the continents.",
+							"__comment2__": "Also subtract this number from the below reference to tfg:mercury/continentalness",
 							"min_inclusive": 0.7,
 							"max_exclusive": 1000,
 							"when_out_of_range": 0,
@@ -79,7 +80,7 @@
 								},
 								"argument2": {
 									"type": "minecraft:clamp",
-									"min": -0.2,
+									"min": 0,
 									"max": 3.5,
 									"input": {
 										"type": "minecraft:add",
@@ -87,14 +88,9 @@
 											"type": "minecraft:mul",
 											"argument1": 4,
 											"argument2": {
-												"type": "minecraft:clamp",
-												"min": 0,
-												"max": 1000,
-												"input": {
-													"type": "minecraft:add",
-													"argument1": -0.7,
-													"argument2": "tfg:mercury/continentalness"
-												}
+												"type": "minecraft:add",
+												"argument1": -0.7,
+												"argument2": "tfg:mercury/continentalness"
 											}
 										},
 										"argument2": {
@@ -264,7 +260,7 @@
 					"type": "noise_threshold",
 					"noise": "tfg:mercury_continentalness",
 					"min_threshold": 0.5,
-					"max_threshold": 0.75,
+					"max_threshold": 0.68,
 					"is_3d": true
 				},
 				"then_run": {
@@ -279,14 +275,30 @@
 				"if_true": {
 					"type": "noise_threshold",
 					"noise": "tfg:mercury_continentalness",
-					"min_threshold": 0.75,
-					"max_threshold": 1,
+					"min_threshold": 0.68,
+					"max_threshold": 0.72,
 					"is_3d": true
 				},
 				"then_run": {
 					"type": "minecraft:block",
 					"result_state": {
 						"Name": "minecraft:purple_concrete"
+					}
+				}
+			},
+			{
+				"type": "minecraft:condition",
+				"if_true": {
+					"type": "noise_threshold",
+					"noise": "tfg:mercury_continentalness",
+					"min_threshold": 0.72,
+					"max_threshold": 1,
+					"is_3d": true
+				},
+				"then_run": {
+					"type": "minecraft:block",
+					"result_state": {
+						"Name": "minecraft:magenta_concrete"
 					}
 				}
 			},
@@ -302,7 +314,7 @@
 				"then_run": {
 					"type": "minecraft:block",
 					"result_state": {
-						"Name": "minecraft:magenta_concrete"
+						"Name": "minecraft:pink_concrete"
 					}
 				}
 			}
