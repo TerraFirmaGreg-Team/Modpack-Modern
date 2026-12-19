@@ -46,34 +46,46 @@
 							}
 						},
 						"argument2": {
-							"type": "minecraft:range_choice",
-							"input": "tfg:mercury/continentalness",
-							"__comment__": "This min_inclusive number decides the cutoff point for the continents.",
-							"__comment2__": "Also subtract this number from the below reference to tfg:mercury/continentalness",
-							"min_inclusive": 0.7,
-							"max_exclusive": 1000,
-							"when_out_of_range": 0,
-							"when_in_range": {
+							"type": "minecraft:mul",
+							"argument1": {
+								"type": "minecraft:spline",
+								"spline": {
+									"coordinate": "tfg:mercury/depth",
+									"points": [
+										{
+											"derivative": 0.0,
+											"value": -2,
+											"location": -1
+										},
+										{
+											"derivative": 0.0,
+											"value": 0.5,
+											"location": 0
+										},
+										{
+											"derivative": 0.0,
+											"value": -2,
+											"location": 1
+										}
+									]
+								}								
+							},
+							"argument2": {
 								"type": "minecraft:add",
 								"argument1": {
 									"type": "minecraft:spline",
 									"spline": {
-										"coordinate": "tfg:mercury/depth",
+										"coordinate": "tfg:mercury/continentalness",
 										"points": [
 											{
 												"derivative": 0.0,
-												"value": -2,
-												"location": -1
+												"value": 0,
+												"location": 0.6
 											},
 											{
 												"derivative": 0.0,
-												"value": 0.5,
-												"location": 0
-											},
-											{
-												"derivative": 0.0,
-												"value": -2,
-												"location": 1
+												"value": 1,
+												"location": 0.8
 											}
 										]
 									}
