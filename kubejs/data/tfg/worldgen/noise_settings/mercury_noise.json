@@ -46,12 +46,12 @@
 							}
 						},
 						"argument2": {
-							"__comment__": "continents",
 							"type": "minecraft:range_choice",
 							"input": "tfg:mercury/continentalness",
-							"__comment2__": "this min_inclusive number decides the cutoff point for the continents",
+							"__comment__": "this min_inclusive number decides the cutoff point for the continents",
 							"min_inclusive": 0.7,
 							"max_exclusive": 1000,
+							"when_out_of_range": 0,
 							"when_in_range": {
 								"type": "minecraft:add",
 								"argument1": {
@@ -61,7 +61,7 @@
 										"points": [
 											{
 												"derivative": 0.0,
-												"value": -1.5,
+												"value": -2,
 												"location": -1
 											},
 											{
@@ -71,45 +71,47 @@
 											},
 											{
 												"derivative": 0.0,
-												"value": -1.5,
+												"value": -2,
 												"location": 1
 											}
 										]
 									}
 								},
 								"argument2": {
-									"type": "minecraft:add",
-									"__comment__": "tfg:mercury/speckle",
-									"argument1": 0,
-									"argument2": {
-										"type": "minecraft:mul",
-										"argument1": 1,
-										"argument2": {
-											"type": "minecraft:add",
-											"argument1": {
-												"type": "minecraft:mul",
-												"argument1": 5,
-												"argument2": {
-													"type": "minecraft:clamp",
-													"min": 0,
-													"max": 1000,
-													"input": {
-														"type": "minecraft:add",
-														"argument1": -0.7,
-														"argument2": "tfg:mercury/continentalness"
-													}
+									"type": "minecraft:clamp",
+									"min": -0.2,
+									"max": 3.5,
+									"input": {
+										"type": "minecraft:add",
+										"argument1": {
+											"type": "minecraft:mul",
+											"argument1": 4,
+											"argument2": {
+												"type": "minecraft:clamp",
+												"min": 0,
+												"max": 1000,
+												"input": {
+													"type": "minecraft:add",
+													"argument1": -0.7,
+													"argument2": "tfg:mercury/continentalness"
 												}
-											},
+											}
+										},
+										"argument2": {
+											"type": "minecraft:mul",
+											"argument1": 5,
 											"argument2": {
 												"type": "tfg:cellular3d",
-												"noise_threshold": "tfg:mercury/continentalness",
+												"noise_threshold": {
+													"type": "minecraft:constant",
+													"argument": -0.95
+												},
 												"scale_factor": 0.008
 											}
 										}
 									}
 								}
-							},
-							"when_out_of_range": 0
+							}
 						}
 					}
 				},
