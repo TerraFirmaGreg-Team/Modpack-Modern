@@ -27,40 +27,41 @@
 			"argument2": {
 				"type": "minecraft:add",
 				"argument1": {
-					"type": "minecraft:add",
-					"argument1": {
-						"type": "minecraft:mul",
-						"argument1": 1.5,
-						"argument2": {
+					"type": "minecraft:mul",
+					"argument1": 1.5,
+					"argument2": {
+						"type": "minecraft:add",
+						"argument1": {
+							"__comment__": "large, primary cells",
 							"type": "minecraft:add",
 							"argument1": {
-								"__comment__": "large, primary cells",
-								"type": "minecraft:add",
-								"argument1": {
-									"type": "minecraft:mul",
-									"argument1": 0.5,
-									"argument2": "tfg:mercury/large_cell_variation"
-								},
-								"argument2": {
-									"type": "tfg:cellular3d",
-									"noise_threshold": "tfg:mercury/large_cell_variation",
-									"scale_factor": 0.02
-								}
+								"type": "minecraft:mul",
+								"argument1": 0.5,
+								"argument2": "tfg:mercury/large_cell_variation"
 							},
 							"argument2": {
-								"__comment__": "continents",
-								"type": "minecraft:range_choice",
-								"input": "tfg:mercury/continentalness",
-								"min_inclusive": 0.2,
-								"max_exclusive": 3,
-								"when_in_range": {
+								"type": "tfg:cellular3d",
+								"noise_threshold": "tfg:mercury/large_cell_variation",
+								"scale_factor": 0.02
+							}
+						},
+						"argument2": {
+							"__comment__": "continents",
+							"type": "minecraft:range_choice",
+							"input": "tfg:mercury/continentalness",
+							"min_inclusive": 0.2,
+							"max_exclusive": 3,
+							"when_in_range": {
+								"type": "minecraft:add",
+								"argument1": "tfg:mercury/boundaries",
+								"argument2": {
 									"type": "minecraft:mul",
 									"argument1": 0.5,
 									"argument2": {
 										"type": "minecraft:add",
 										"argument1": {
 											"type": "minecraft:add",
-											"argument1": 3,
+											"argument1": 3.5,
 											"argument2": "tfg:mercury/continentalness"
 										},
 										"argument2": {
@@ -69,28 +70,26 @@
 											"scale_factor": 0.008
 										}
 									}
-								},
-								"when_out_of_range": 0
-							}							
-						}
-					},
-					"argument2": {
-						"__comment__": "small secondary cells",
-						"type": "minecraft:add",
-						"argument1": {
-							"type": "minecraft:mul",
-							"argument1": 0.5,
-							"argument2": "tfg:mercury/small_cell_variation"
-						},
-						"argument2": {
-							"type": "tfg:cellular3d",
-							"noise_threshold": "tfg:mercury/small_cell_variation",
-							"scale_factor": 0.04
+								}
+							},
+							"when_out_of_range": 0
 						}
 					}
 				},
-				"__comment__": "new 4 - doesn't really seem to do much? doesn't change cont alignment",
-				"argument2": 0
+				"argument2": {
+					"__comment__": "small secondary cells",
+					"type": "minecraft:add",
+					"argument1": {
+						"type": "minecraft:mul",
+						"argument1": 0.5,
+						"argument2": "tfg:mercury/small_cell_variation"
+					},
+					"argument2": {
+						"type": "tfg:cellular3d",
+						"noise_threshold": "tfg:mercury/small_cell_variation",
+						"scale_factor": 0.04
+					}
+				}
 			}
 		},
 		"fluid_level_floodedness": 0,
