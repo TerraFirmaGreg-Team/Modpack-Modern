@@ -49,25 +49,62 @@
 							"__comment__": "continents",
 							"type": "minecraft:range_choice",
 							"input": "tfg:mercury/continentalness",
-							"min_inclusive": 0.2,
-							"max_exclusive": 3,
+							"__comment2__": "this min_inclusive number decides the cutoff point for the continents",
+							"min_inclusive": 0.7,
+							"max_exclusive": 1000,
 							"when_in_range": {
 								"type": "minecraft:add",
-								"argument1": "tfg:mercury/boundaries",
+								"argument1": {
+									"type": "minecraft:spline",
+									"spline": {
+										"coordinate": "tfg:mercury/depth",
+										"points": [
+											{
+												"derivative": 0.0,
+												"value": -1.5,
+												"location": -1
+											},
+											{
+												"derivative": 0.0,
+												"value": 0.5,
+												"location": 0
+											},
+											{
+												"derivative": 0.0,
+												"value": -1.5,
+												"location": 1
+											}
+										]
+									}
+								},
 								"argument2": {
-									"type": "minecraft:mul",
-									"argument1": 0.5,
+									"type": "minecraft:add",
+									"__comment__": "tfg:mercury/speckle",
+									"argument1": 0,
 									"argument2": {
-										"type": "minecraft:add",
-										"argument1": {
-											"type": "minecraft:add",
-											"argument1": 3.5,
-											"argument2": "tfg:mercury/continentalness"
-										},
+										"type": "minecraft:mul",
+										"argument1": 1,
 										"argument2": {
-											"type": "tfg:cellular3d",
-											"noise_threshold": "tfg:mercury/continentalness",
-											"scale_factor": 0.008
+											"type": "minecraft:add",
+											"argument1": {
+												"type": "minecraft:mul",
+												"argument1": 5,
+												"argument2": {
+													"type": "minecraft:clamp",
+													"min": 0,
+													"max": 1000,
+													"input": {
+														"type": "minecraft:add",
+														"argument1": -0.7,
+														"argument2": "tfg:mercury/continentalness"
+													}
+												}
+											},
+											"argument2": {
+												"type": "tfg:cellular3d",
+												"noise_threshold": "tfg:mercury/continentalness",
+												"scale_factor": 0.008
+											}
 										}
 									}
 								}
@@ -98,7 +135,7 @@
 		"lava": 0,
 		"ridges": 0,
 		"temperature": "tfg:mercury/large_cell_variation",
-		"vegetation": 0,
+		"vegetation": "tfg:mercury/small_cell_variation",
 		"vein_gap": 0,
 		"vein_ridged": 0,
 		"vein_toggle": 0

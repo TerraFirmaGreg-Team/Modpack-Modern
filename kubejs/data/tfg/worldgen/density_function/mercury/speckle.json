@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:interpolated",
+	"argument": {
+		"type": "minecraft:cache_once",
+		"argument": {
+			"type": "minecraft:noise",
+			"noise": "tfg:mercury_speckle",
+			"xz_scale": 1,
+			"y_scale": 1
+		}
+	}
+}
