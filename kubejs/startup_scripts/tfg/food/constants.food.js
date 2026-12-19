@@ -1070,46 +1070,55 @@ global.ALCOHOLS = [
 	{
 		id: 'tfc:beer',
 		agedId: 'tfcagedalcohol:aged_beer', agedEffects: [{id: 'minecraft:absorption', strength: 2, duration: 6400}], //5:20
+		distilledId: 'tfg:distilled_beer', genDistilled: true, distilledEffects: [{id: 'minecraft:absorption', strength: 3, duration: 3200}], //2:40
 		vintageId: 'tfg:vintage_beer', genVintage: true, vintageEffects: [{id: 'minecraft:absorption', strength: 3, duration: 9600}], //8:00
 		ingredient: 'tfc:food/barley_flour', name: 'beer', color: 0x6b5d21
 	},{
 		id: 'tfc:cider',
 		agedId: 'tfcagedalcohol:aged_cider', agedEffects: [{id: 'minecraft:speed', strength: 1, duration: 6400}],
+		distilledId: 'tfg:distilled_cider', genDistilled: true, distilledEffects: [{id: 'minecraft:speed', strength: 2, duration: 3200}], //2:40
 		vintageId: 'tfg:vintage_cider', genVintage: true, vintageEffects: [{id: 'minecraft:speed', strength: 2, duration: 9600}],
 		ingredient: '#tfc:foods/apples', name: 'cider', color: 0x62651f
 	},{
 		id: 'tfc:rum',
 		agedId: 'tfcagedalcohol:aged_rum', agedEffects: [{id: 'minecraft:speed', strength: 2, duration: 3200}], //2:40
+		distilledId: 'tfg:distilled_rum', genDistilled: true, distilledEffects: [{id: 'minecraft:speed', strength: 3, duration: 1600}], //1:20
 		vintageId: 'tfg:vintage_rum', genVintage: true, vintageEffects: [{id: 'minecraft:speed', strength: 3, duration: 4800}], // 4:00
 		ingredient: '#tfg:sugars', name: 'rum', color: 0x461519
 	},{
 		id: 'tfc:sake',
 		agedId: 'tfcagedalcohol:aged_sake', agedEffects: [{id: 'minecraft:resistance', strength: 1, duration: 6400}],
+		distilledId: 'tfg:distilled_sake', genDistilled: true, distilledEffects: [{id: 'minecraft:resistance', strength: 2, duration: 3200}],
 		vintageId: 'tfg:vintage_sake', genVintage: true, vintageEffects: [{id: 'minecraft:resistance', strength: 2, duration: 9600}],
 		ingredient: 'tfc:food/rice_flour', name: 'sake', color: 0x65785e
 	},{
 		id: 'tfc:vodka',
 		agedId: 'tfcagedalcohol:aged_vodka', agedEffects: [{id: 'minecraft:resistance', strength: 2, duration: 3200}],
+		distilledId: 'tfg:distilled_vodka', genDistilled: true, distilledEffects: [{id: 'minecraft:resistance', strength: 3, duration: 1600}],
 		vintageId: 'tfg:vintage_vodka', genVintage: true, vintageEffects: [{id: 'minecraft:resistance', strength: 3, duration: 4800}],
 		ingredient: 'tfc:food/potato', name: 'vodka', color: 0x76796d
 	},{
 		id: 'tfc:whiskey',
 		agedId: 'tfcagedalcohol:aged_whiskey', agedEffects: [{id: 'minecraft:haste', strength: 2, duration: 3200}],
+		distilledId: 'tfg:distilled_whiskey', genDistilled: true, distilledEffects: [{id: 'minecraft:haste', strength: 3, duration: 1600}],
 		vintageId: 'tfg:vintage_whiskey', genVintage: true, vintageEffects: [{id: 'minecraft:haste', strength: 3, duration: 4800}],
 		ingredient: 'tfc:food/wheat_flour', name: 'whiskey', color: 0x392e14
 	},{
 		id: 'tfc:corn_whiskey',
 		agedId: 'tfcagedalcohol:aged_corn_whiskey', agedEffects: [{id: 'minecraft:haste', strength: 1, duration: 6400}],
+		distilledId: 'tfg:distilled_corn_whiskey', genDistilled: true, distilledEffects: [{id: 'minecraft:haste', strength: 2, duration: 3200}],
 		vintageId: 'tfg:vintage_corn_whiskey', genVintage: true, vintageEffects: [{id: 'minecraft:haste', strength: 2, duration: 9600}],
 		ingredient: 'tfc:food/maize_flour', name: 'corn_whiskey', color: 0x75705c
 	},{
 		id: 'tfc:rye_whiskey',
 		agedId: 'tfcagedalcohol:aged_rye_whiskey', agedEffects: [{id: 'minecraft:haste', strength: 1, duration: 6400}],
+		distilledId: 'tfg:distilled_rye_whiskey', genDistilled: true, distilledEffects: [{id: 'minecraft:haste', strength: 2, duration: 3200}],
 		vintageId: 'tfg:vintage_rye_whiskey', genVintage: true, vintageEffects: [{id: 'minecraft:haste', strength: 2, duration: 9600}],
 		ingredient: 'tfc:food/rye_flour', name: 'rye_whiskey', color: 0x6c4e2d
 	},{
 		id: 'firmalife:mead',
 		agedId: 'tfcagedalcohol:aged_mead', agedEffects: [{id: 'minecraft:regeneration', strength: 1, duration: 6400}],
+		distilledId: 'tfg:distilled_mead', genDistilled: true, distilledEffects: [{id: 'minecraft:regeneration', strength: 2, duration: 3200}],
 		vintageId: 'tfg:vintage_mead', genVintage: true, vintageEffects: [{id: 'minecraft:regeneration', strength: 2, duration: 9600}],
 		ingredient: 'firmalife:raw_honey', name: 'mead', color: 0x6c5d1a
 	}

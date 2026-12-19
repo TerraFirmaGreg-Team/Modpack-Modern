@@ -145,12 +145,6 @@ function registerTFGBoilerRecipes(event) {
 		.dimension('minecraft:overworld')
 		.dimension('minecraft:the_nether')
 
-	event.recipes.gtceu.steam_boiler('tfg:fish_oil')
-		.inputFluids(Fluid.of('gtceu:fish_oil', 160))
-		.duration(200)
-		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
-
 	// These aren't in base GT, but they have the same stats as oil
 	event.recipes.gtceu.steam_boiler('tfg:raw_oil')
 		.inputFluids(Fluid.of('gtceu:oil_medium', 200))
@@ -164,37 +158,11 @@ function registerTFGBoilerRecipes(event) {
 		.dimension('minecraft:overworld')
 		.dimension('minecraft:the_nether')
 
-	// Same stats as fish oil
-
-	event.recipes.gtceu.steam_boiler('tfg:seed_oil')
-		.inputFluids(Fluid.of('gtceu:seed_oil', 160))
+	event.recipes.gtceu.steam_boiler('tfg:organic_oils')
+		.inputFluids('#firmalife:oils 160')
 		.duration(200)
 		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
-
-	event.recipes.gtceu.steam_boiler('tfg:peanut_oil')
-		.inputFluids(Fluid.of('tfg:peanut_oil', 160))
-		.duration(200)
-		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
-
-	event.recipes.gtceu.steam_boiler('tfg:palm_oil')
-		.inputFluids(Fluid.of('tfg:palm_oil', 160))
-		.duration(200)
-		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
-
-	event.recipes.gtceu.steam_boiler('tfg:soybean_oil')
-		.inputFluids(Fluid.of('firmalife:soybean_oil', 160))
-		.duration(200)
-		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
-
-	event.recipes.gtceu.steam_boiler('tfg:tallow')
-		.inputFluids(Fluid.of('tfc:tallow', 160))
-		.duration(200)
-		.dimension('minecraft:overworld')
-		.dimension('minecraft:the_nether')
+		.dimension('minecraft:the_nether');
 
 	// Super Fuel Boiler
 	// Weird test

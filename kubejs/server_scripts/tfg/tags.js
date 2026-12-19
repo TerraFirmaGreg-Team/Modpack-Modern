@@ -405,6 +405,8 @@ const registerTFGFluidTags = (event) => {
 			event.add('tfg:alcohols', alcohol.id);
 			event.add('tfg:base_alcohols', alcohol.id);
 			event.add(`tfg:alcohols/${alcohol.name}`, alcohol.id);
+			event.add('tfg:unfermented_alcohols', alcohol.id);
+			event.add('tfg:unproofed_alcohols', alcohol.id);
 			if (alcohol.genBase) {
 				event.add('tfc:drinkables', alcohol.id);
 			}
@@ -413,26 +415,41 @@ const registerTFGFluidTags = (event) => {
 		if (alcohol.agedId) { 
 			event.add('tfg:alcohols', alcohol.agedId);
 			event.add(`tfg:alcohols/${alcohol.name}`, alcohol.agedId);
-			event.add('tfg:proofed_alcohols', alcohol.agedId);
+			event.add('tfg:fermented_alcohols', alcohol.agedId);
+			event.add('tfg:unproofed_alcohols', alcohol.agedId);
 			if (alcohol.genAged) {
 				event.add('tfc:drinkables', alcohol.agedId);
 				event.add('tfcagedalcohol:aged_alcohols', alcohol.agedId);
 			}
 		}
 
+		if (alcohol.distilledId) {
+			event.add('tfg:alcohols', alcohol.distilledId);
+			event.add(`tfg:alcohols/${alcohol.name}`, alcohol.distilledId);
+			event.add('tfg:unfermented_alcohols', alcohol.distilledId);
+			event.add('tfg:proofed_alcohols', alcohol.distilledId);
+			if (alcohol.genDistilled) {
+				event.add('tfc:drinkables', alcohol.distilledId);
+				event.add('tfg:distilled_alcohols', alcohol.distilledId);
+				event.add('tfg:hard_liquor', alcohol.distilledId);
+			}
+		}
+
 		if (alcohol.vintageId) {
 			event.add('tfg:alcohols', alcohol.vintageId);
 			event.add(`tfg:alcohols/${alcohol.name}`, alcohol.vintageId);
+			event.add('tfg:fermented_alcohols', alcohol.vintageId);
 			event.add('tfg:proofed_alcohols', alcohol.vintageId);
-			 if (alcohol.genVintage) {
+			if (alcohol.genVintage) {
 				event.add('tfc:drinkables', alcohol.vintageId);
 				event.add('tfg:vintage_alcohols', alcohol.vintageId);
-			 }
+				event.add('tfg:hard_liquor', alcohol.vintageId);
+			}
 		}
-
-		event.add('tfc:drinkables', 'tfg:jellie_milk');
-		event.add('tfc:milks', 'tfg:jellie_milk')
 	});
+
+	event.add('tfc:drinkables', 'tfg:jellie_milk');
+	event.add('tfc:milks', 'tfg:jellie_milk')
 	
 	event.add('tfc:drinkables', 'gtceu:ice')
 	event.add('tfc:any_drinkables', 'gtceu:ice')

@@ -543,27 +543,31 @@ global.generateFoodCookingRecipes = function(event, inputItem, outputItem, genOv
  * @param {*} event 
  * @param {Item|Item<tag>} ingredient Ingredient used for the base alcohol recipe.
  * @param {Fluid} baseId Fluid ID for the base alcohol. Required if `genBaseProcessorRecipe` or `genBaseBarrelRecipe` or `genAgedRecipe` is true.
- * @param {Fluid} agedId Fluid ID for the aged alcohol. Required if `genAgedRecipe` or `genVintageRecipe` is true.
+ * @param {Fluid} agedId Fluid ID for the aged alcohol. Required if `genAgedRecipe` is true.
+ * @param {Fluid} distilledId Fluid ID for the distilled alcohol. Required if `genDistilledRecipe` or `genVintageRecipe` is true.
  * @param {Fluid} vintageId Fluid ID for the vintage alcohol. Required if `genVintageRecipe` is true.
  * @param {Boolean} genBaseBarrelRecipe Whether to generate a base barrel recipe. Defaults to `false`.
  * @param {Boolean} genBaseProcessorRecipe Whether to generate a base processor recipe. Defaults to `true`.
  * @param {Boolean} genAgedRecipe Whether to generate an aged recipe. Defaults to `false`.
+ * @param {Boolean} genVintageRecipe Whether to generate a distilled recipe. Defaults to `true`.
  * @param {Boolean} genVintageRecipe Whether to generate a vintage recipe. Defaults to `true`.
  */
-global.generateAlcoholRecipes = function(event, ingredient, baseId, agedId, vintageId, genBaseBarrelRecipe, genBaseProcessorRecipe, genAgedRecipe, genVintageRecipe) {
+global.generateAlcoholRecipes = function(event, ingredient, baseId, agedId, distilledId, vintageId, genBaseBarrelRecipe, genBaseProcessorRecipe, genAgedRecipe, genDistilledRecipe, genVintageRecipe) {
 	genBaseBarrelRecipe = genBaseBarrelRecipe === true;
 	genBaseProcessorRecipe = genBaseProcessorRecipe !== false;
 	genAgedRecipe = genAgedRecipe === true;
+	genDistilledRecipe = genDistilledRecipe !== false;
 	genVintageRecipe = genVintageRecipe !== false;
 
 	const unfuckedBaseId = global.linuxUnfucker(baseId);
 	const unfuckedAgedId = global.linuxUnfucker(agedId);
+	const unfuckedDistilledId = global.linuxUnfucker(distilledId);
 	const unfuckedVintageId = global.linuxUnfucker(vintageId);
 
 	if (genBaseProcessorRecipe) {
 		global.processorRecipe(event, `processor_alcohol/${unfuckedBaseId}`, 2400, 1, {
 			itemInputs: [ingredient],
-			fluidInputs: ['#tfg:clean_water 500', 'firmalife:yeast_starter 10'],
+			fluidInputs: ['#tfg:clean_water 500'],
 			fluidOutputs: [Fluid.of(baseId, 500)],
 			circuit: 11,
 			notConsumable: ['#tfc:barrels']
@@ -585,11 +589,37 @@ global.generateAlcoholRecipes = function(event, ingredient, baseId, agedId, vint
 			.id(`tfg:barrel_alcohol/${unfuckedAgedId}`)
 	}
 
+	if (genDistilledRecipe) {
+		event.recipes.tfg.copper_pot()
+			.fluidInputs(Fluid.of(baseId, 100))
+			.attachment('condenser', x => x
+				.fluidOutput(Fluid.of(distilledId, 40))
+				.coolant(330, 5, '#tfg:condenser_coolants')
+			)
+			.itemOutputs('tfg:tiny_stillage_dust')
+			.duration(200)
+			.temperature(100)
+			.id(`tfg:copper_pot/alcohol/${unfuckedDistilledId}`);
+
+		event.recipes.gtceu.distillery(`tfg:alcohol/${unfuckedDistilledId}`)
+			.inputFluids(Fluid.of(baseId, 100))
+			.outputFluids(Fluid.of(distilledId, 40))
+			.itemOutputs('tfg:tiny_stillage_dust')
+			.duration(200)
+			.EUt(GTValues.VHA[GTValues.LV]);
+	}
+
 	if (genVintageRecipe) {
 		event.recipes.tfc.barrel_sealed(24000 * 24) // 24 days.
-			.inputFluid(Fluid.of(agedId, 1000))
-			.outputFluid(Fluid.of(vintageId, 750))
-			.id(`tfg:barrel_alcohol/${unfuckedVintageId}`)
+			.inputFluid(Fluid.of(distilledId, 100))
+			.outputFluid(Fluid.of(vintageId, 100))
+			.id(`tfg:barrel_alcohol/${unfuckedVintageId}`);
+
+		event.recipes.gtceu.distillery(`tfg:alcohol/${unfuckedVintageId}`)
+			.inputFluids(Fluid.of(distilledId, 100))
+			.outputFluids(Fluid.of(vintageId, 100))
+			.duration(12000)
+			.EUt(GTValues.VHA[GTValues.LV]);
 	}
 };
 

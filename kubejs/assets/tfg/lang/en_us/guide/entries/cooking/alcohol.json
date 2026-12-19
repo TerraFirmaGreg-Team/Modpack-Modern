@@ -1,7 +1,7 @@
 {
     "guide.tfg.field_guide.entries.cooking.alcohol.name": "Alcohol Production",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.title": "Index",
-    "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.text": "$(li)$(bold)$(l:cooking/drinks#alcohol)Alcohol$()$(li)$(bold)$(l:cooking/drinks#aged_alcohol)Aged Alcohol$()$(li)$(bold)$(l:cooking/drinks#vintage_alcohol)Vintage Alcohol$()$(li)$(bold)$(l:cooking/alcohol#wine_making)Wine Making$()$(li2)$(l:cooking/alcohol#wine_properties)Wine Properties$()$(li)$(bold)$(l:cooking/alcohol#wine_shelf)Wine Shelf$()",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.text": "$(li)$(bold)$(l:cooking/drinks#alcohol)Alcohol$()$(li)$(bold)$(l:cooking/drinks#aged_alcohol)Aged Alcohol$()$(li)$(bold)$(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$()$(li2)$(l:cooking/alcohol#distillation)Distillation$()$(li)$(bold)$(l:cooking/drinks#vintage_alcohol)Vintage Alcohol$()$(li)$(bold)$(l:cooking/alcohol#wine_making)Wine Making$()$(li2)$(l:cooking/alcohol#wine_properties)Wine Properties$()$(li)$(bold)$(l:cooking/alcohol#wine_shelf)Wine Shelf$()",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.title": "Wine Making",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.text": "$(thing)Wine-making$() is the science of turning $(thing)grapes$() into alcohol. You must first find $(l:the_world/wild_fruits#red_grapes)Red Grapes$() or $(l:the_world/wild_fruits#white_grapes)White Grapes$() in the wild and cultivate their seeds on $(thing)Trellises$() to obtain $(item)Grapes$(). Wine effects can be viewed $(l:cooking/drinks#wine)Here$()",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.grape_smashing.title": "Grape Smashing",
@@ -19,5 +19,8 @@
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.10.text": "Wine begins aging as soon as it is bottled, and stops aging when the cork is removed. The cork can be removed by $(item)$(k:key.use)$() on the bottle item with a knife item. Otherwise, wine bottles work a little like buckets, and can be emptied into barrels or other devices.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_shelf.title": "Wine Shelf",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_shelf.text": "The $(thing)Wine Shelf$() is the perfect accessory for your vinery, allowing you to display and store your wine bottles in style.",
-    "guide.tfg.field_guide.entries.cooking.alcohol.pages.relations.title": "Further Reading"
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.relations.title": "Further Reading",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.title": "Distillation",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.distillation.text": "$(thing)Distillation$() is used to increase the ethanol concentration in $(item)Alcohol$() by boiling it and condensing the produced vapors. To begin concentrating alcohol you will need to heat a $(l:cooking/cooking_methods#copper_pot)Copper Pot$() with a $(l:cooking/cooking_methods#condenser)Condenser$() attached. Fill the pot with any $(l:cooking/drinks#alcohol)Base Alcohol$(), and fill the condenser with a coolant fluid such as water. When the required temp is reached $(l:cooking/drinks#distilled_alcohol)Distilled Alcohol$() will begin dripping from the condenser spigot and $(l:agriculture/fertilizers#stillage)Stillage$() will be left behind in the pot.",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.2.text": "$(bold)TIP$(): The lower the temperature (K) of the coolant, the faster the recipe runs. Make sure to have a container ready to catch the condensed alcohol!"
 }

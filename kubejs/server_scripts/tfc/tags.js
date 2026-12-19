@@ -412,6 +412,9 @@ function registerTFCItemTags(event) {
 	event.add('forge:tools/knives', 'tfc:stone/knife/igneous_extrusive')
 
 	//greens and browns
+	event.add('tfc:compost_browns_high', '#forge:dusts/stillage');
+	event.add('tfc:compost_browns_low', '#forge:small_dusts/stillage');
+
 	event.remove('tfc:compost_browns_low', '#tfc:fallen_leaves')
 	event.add('tfc:compost_greens_low', '#tfc:fallen_leaves')
 	event.add('tfc:compost_greens_low', '#minecraft:leaves')
@@ -866,6 +869,7 @@ function registerTFCFluidTags(event) {
 
 	// Can use any liquid.
 	event.add('tfc:usable_in_pot', '#forge:neutral_fluids')
+	event.add('tfg:condenser_coolants', '#forge:neutral_fluids')
 
 	// Can use only neutral fluids.
 	event.add('tfc:usable_in_barrel', '#forge:neutral_fluids');
@@ -882,8 +886,6 @@ function registerTFCFluidTags(event) {
 
 	event.add("tfc:ingredients", "tfc:spring_water");
 	event.add('tfc:drinkables', 'tfc:spring_water')
-
-	event.add("tfg:alcohols", "tfc_gourmet:nalivka");
 
 	// Добавляем тег для скрытия в EMI
 	event.add("c:hidden_from_recipe_viewers", "tfc:metal/bismuth");

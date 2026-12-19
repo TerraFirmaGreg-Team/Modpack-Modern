@@ -71,6 +71,12 @@
             "text": "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.text"
         },
         {
+            "type": "patchouli:text",
+            "anchor": "intoxicated",
+            "title": "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.intoxicated.title",
+            "text": "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.intoxicated.text"
+        },
+        {
             "type": "patchouli:relations",
             "title": "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.relations.title",
             "anchor": "relations",
