@@ -168,7 +168,10 @@ global.ORE_BEARING_STONES = /** @type {const} */ ([
 	"glacio_stone",
 	"red_granite",
 	"flavolite",
-	"sandy_jadestone"
+	"sandy_jadestone",
+	"purple_granite",
+	"umbralith",
+	"violecite"
 ]);
 //#endregion
 

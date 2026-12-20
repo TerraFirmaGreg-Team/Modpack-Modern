@@ -44,15 +44,15 @@
 						"spike": "tfg:spike/crackrack_spike",
 						"loose": "tfg:loose/crackrack"
 					},
-					"scoria": {
-						"raw": "create:scoria",
-						"hardened": "tfg:rock/hardened_scoria",
-						"gravel": "tfg:rock/gravel_scoria",
-						"cobble": "tfg:rock/cobble_scoria",
-						"sand": "tfc:sand/brown",
-						"sandstone": "tfc:raw_sandstone/brown",
-						"spike": "tfg:spike/scoria_spike",
-						"loose": "tfg:loose/scoria"
+					"scorchia": {
+						"raw": "create:scorchia",
+						"hardened": "tfg:rock/hardened_scorchia",
+						"gravel": "tfg:rock/gravel_scorchia",
+						"cobble": "tfg:rock/cobble_scorchia",
+						"sand": "tfc:sand/black",
+						"sandstone": "tfc:raw_sandstone/black",
+						"spike": "tfg:spike/scorchia_spike",
+						"loose": "tfg:loose/scorchia"
 					},
 					"blackstone": {
 						"raw": "minecraft:blackstone",
@@ -65,11 +65,49 @@
 						"spike": "tfg:spike/blackstone_spike",
 						"loose": "beneath:blackstone_pebble"
 					},
+					"violecite": {
+						"raw": "betterend:violecite",
+						"hardened": "tfg:rock/hardened_violecite",
+						"gravel": "tfg:rock/gravel_violecite",
+						"cobble": "tfg:rock/cobble_violecite",
+						"sand": "tfc:sand/pink",
+						"sandstone": "tfc:raw_sandstone/pink",
+						"spike": "tfg:spike/violecite_spike",
+						"loose": "tfg:loose/violecite"
+					},
+					"umbralith": {
+						"raw": "betterend:umbralith",
+						"hardened": "tfg:rock/hardened_umbralith",
+						"gravel": "tfg:rock/gravel_umbralith",
+						"cobble": "tfg:rock/cobble_umbralith",
+						"sand": "tfc:sand/black",
+						"sandstone": "tfc:raw_sandstone/black",
+						"spike": "tfg:spike/umbralith_spike",
+						"loose": "tfg:loose/umbralith"
+					},
+					"purple_granite": {
+						"raw": "aliencraft_kepler:kepler_granite",
+						"hardened": "tfg:rock/hardened_purple_granite",
+						"gravel": "tfg:rock/gravel_purple_granite",
+						"cobble": "tfg:rock/cobble_purple_granite",
+						"sand": "tfc:sand/pink",
+						"sandstone": "tfc:raw_sandstone/pink",
+						"spike": "tfg:spike/purple_granite_spike",
+						"loose": "tfg:loose/purple_granite"
+					},
 					"basalt": "tfc:basalt"
 				},
 				"layers": [],
 				"bottom": [
-					"mercury"
+					"mercury",
+					"red_granite",
+					"crackrack",
+					"scorchia",
+					"blackstone",
+					"violecite",
+					"umbralith",
+					"purple_granite",
+					"basalt"
 				],
 				"ocean_floor": [
 					"bottom"
@@ -118,9 +156,9 @@
 						}
 					},
 					{
-						"biome": "tfg:mercury/large_shards",
+						"biome": "tfg:mercury/shards",
 						"parameters": {
-							"temperature": [ -1, 0 ],
+							"temperature": [ -1.5, 0 ],
 							"humidity": 0,
 							"continentalness": [ 0.6, 0.8 ],
 							"erosion": 0,
@@ -130,9 +168,9 @@
 						}
 					},
 					{
-						"biome": "tfg:mercury/small_shards",
+						"biome": "tfg:mercury/void",
 						"parameters": {
-							"temperature": [ -2, -1 ],
+							"temperature": [ -2, -1.5 ],
 							"humidity": 0,
 							"continentalness": [ 0.6, 0.8 ],
 							"erosion": 0,
@@ -145,21 +183,9 @@
 
 
 					{
-						"biome": "tfg:mercury/large_shards",
+						"biome": "tfg:mercury/shards",
 						"parameters": {
-							"temperature": [ 0, 2 ],
-							"humidity": 0,
-							"continentalness": [ -2, 0.6 ],
-							"erosion": 0,
-							"weirdness": 0,
-							"depth": 0,
-							"offset": 0
-						}
-					},
-					{
-						"biome": "tfg:mercury/small_shards",
-						"parameters": {
-							"temperature": [ -0.5, 0 ],
+							"temperature": [ -0.5, 2 ],
 							"humidity": 0,
 							"continentalness": [ -2, 0.6 ],
 							"erosion": 0,

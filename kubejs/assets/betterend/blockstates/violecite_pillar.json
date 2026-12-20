@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"axis=y": {
+			"model": "betterend:block/violecite_pillar"
+		},
+		"axis=z": {
+			"model": "betterend:block/violecite_pillar",
+			"x": 90
+		},
+		"axis=x": {
+			"model": "betterend:block/violecite_pillar",
+			"x": 90,
+			"y": 90
+		}
+	}
+}

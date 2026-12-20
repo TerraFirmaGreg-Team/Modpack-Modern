@@ -328,24 +328,7 @@ global.BIG_ROCK_TABLE = /** @type {{String, RockType}} */ ({
 			generateForms('granite', 'create:cut_%s'),
 			generateForms('granite', 'create:polished_cut_%s'),
 			generateFormsExisting('granite', 'create:cut_%s_brick', { block: 'create:cut_granite_bricks' }),
-			generateFormsExisting('granite', 'create:small_%s_brick', { block: 'create:small_granite_bricks' }),
-			{ block: "aliencraft_kepler:kepler_granite" },
-			{ block: "aliencraft_kepler:red_kepler_granite" },
-			{ 
-				block: "aliencraft_kepler:alien_granite_bricks", 
-				stairs: "aliencraft_kepler:alien_granite_bricks_stairs",
-				slab: "aliencraft_kepler:alien_granite_slabs",
-				cracked: { block: "aliencraft_kepler:alien_granite_cracked_bricks" },
-				mossy: { block: "aliencraft_kepler:alien_granite_mossy_bricks" }
-			},
-			{ block: "aliencraft_kepler:chiseled_alien_granite" },
-			{ 
-				block: "aliencraft_kepler:red_alien_granite_bricks", 
-				stairs: "aliencraft_kepler:red_alien_granite_stairs",
-				slab: "aliencraft_kepler:red_alien_granite_slab",
-				cracked: { block: "aliencraft_kepler:red_alien_granite_cracked_bricks" }
-			},
-			{ block: "aliencraft_kepler:red_chiseled_alien_granite" }
+			generateFormsExisting('granite', 'create:small_%s_brick', { block: 'create:small_granite_bricks' })
 		]
 	}),
 	"slate": generateTFC('slate', {
@@ -1108,7 +1091,88 @@ global.BIG_ROCK_TABLE = /** @type {{String, RockType}} */ ({
 			wall: 'tfg:rock/chiseled_bricks_mercury_wall'
 		}
 	}),
-
+	"purple_granite": generateMissing('purple_granite', {
+		isTFC: false,
+		material: 'tfg:igneous_felsic',
+		tfcTag: 'tfc:igneous_intrusive_items',
+		gravelTag: 'tfc:red_gravel',
+		sound: 'stone',
+		mapColor: 'terracotta_magenta',
+		collapsible: true,
+		dimensions: ['ad_astra:mercury'],
+		stonecutterTag: "tfg:stonecutting/purple_granite",
+		isStone: true,
+		raw: generateFormsExisting('purple_granite', 'tfg:rock/%s', {
+			block: 'aliencraft_kepler:kepler_granite',
+			texture: "aliencraft_kepler:block/kepler_granite_purple"
+		}),
+		cobble: generateForms('purple_granite', 'tfg:rock/cobble_%s'),
+		bricks: {
+			block: "aliencraft_kepler:alien_granite_bricks",
+			stair: "aliencraft_kepler:alien_granite_bricks_stairs",
+			slab: "aliencraft_kepler:alien_granite_slabs",
+			wall: "tfg:rock/bricks_purple_granite_wall",
+			cracked: { block: "aliencraft_kepler:alien_granite_cracked_bricks" },
+			mossy: { block: "aliencraft_kepler:alien_granite_mossy_bricks" },
+			texture: "aliencraft_kepler:block/granite_bricks"
+		},
+		chiseled: { block: "aliencraft_kepler:chiseled_alien_granite" },
+		stonecutting: [
+			{ block: "aliencraft_kepler:red_kepler_granite" },
+			{ block: "aliencraft_kepler:red_chiseled_alien_granite" },
+			{
+				block: "aliencraft_kepler:red_alien_granite_bricks",
+				stair: "aliencraft_kepler:red_alien_granite_stairs",
+				slab: "aliencraft_kepler:red_alien_granite_slab",
+				wall: "tfg:rock/red_alien_granite_wall",
+				texture: "aliencraft_kepler:block/red_granite_bricks"
+			},
+			{ block: "aliencraft_kepler:red_alien_granite_cracked_bricks" }
+		]
+	}),
+	// Basanite
+	"violecite": generateMissing('violecite', {
+		isTFC: false,
+		material: 'tfg:igneous_ultramafic',
+		tfcTag: 'tfc:igneous_extrusive_items',
+		sound: 'calcite',
+		mapColor: 'warped_hyphae',
+		collapsible: true,
+		gravelTag: 'tfc:pink_gravel',
+		dimensions: ['ad_astra:mercury'],
+		pillar: 'betterend:violecite_pillar',
+		support: 'tfg:violecite_support',
+		raw: generateFormsExisting('violecite', 'tfg:rock/%s', { block: 'betterend:violecite' }),
+		cobble: generateForms('violecite', 'tfg:rock/cobble_%s'),
+		bricks: generateFormsExisting('violecite', 'tfg:rock/bricks_%s', { block: 'betterend:violecite_bricks' }),
+		polished: generateFormsExisting('violecite', 'tfg:rock/polished_%s', { block: 'betterend:violecite_polished' }),
+		chiseled: generateFormsExisting('violecite', 'tfg:rock/chiseled_%s', { block: 'betterend:violecite_tiles' })
+	}),
+	// Vitrophyre
+	"umbralith": generateMissing('umbralith', {
+		isTFC: false,
+		material: 'tfg:igneous_intermediate',
+		tfcTag: 'tfc:igneous_extrusive_items',
+		sound: 'nether_bricks',
+		mapColor: 'terracotta_blue',
+		collapsible: true,
+		gravelTag: 'tfc:black_gravel',
+		dimensions: ['ad_astra:mercury'],
+		pillar: 'betterend:umbralith_pillar',
+		pillar2: 'betterend:umbralith_chiseled',
+		support: 'tfg:umbralith_support',
+		raw: generateFormsExisting('umbralith', 'tfg:rock/%s', { block: 'betterend:umbralith' }),
+		cobble: generateForms('umbralith', 'tfg:rock/cobble_%s'),
+		bricks: generateFormsExisting('umbralith', 'tfg:rock/bricks_%s', { block: 'betterend:umbralith_bricks' }),
+		polished: generateFormsExisting('umbralith', 'tfg:rock/polished_%s', { block: 'betterend:umbralith_polished' }),
+		chiseled: generateFormsExisting('umbralith', 'tfg:rock/chiseled_%s', { block: 'betterend:umbralith_tiles' }),
+		stonecutting: [
+			{ block: 'betterend:pallidium_full' },
+			{ block: 'betterend:pallidium_heavy' },
+			{ block: 'betterend:pallidium_thin' },
+			{ block: 'betterend:pallidium_tiny' },
+		]
+	}),
 
 	/////////////////////////////////////////////////////////////////////////////////////////////
 	// EUROPA ROCKS

@@ -150,6 +150,33 @@ const registerTFGRocksTagPrefixes = (event) => {
 
 	TFGHelpers.registerCobbleBlock('sandy_jadestone', 'tfg:rock/cobble_sandy_jadestone');
 
+	event.create('violecite', 'ore')
+		.stateSupplier(() => Block.getBlock('tfg:rock/hardened_violecite').defaultBlockState())
+		.baseModelLocation('betterend:block/violecite')
+		.unificationEnabled(true)
+		.materialIconType(GTMaterialIconType.ore)
+		.generationCondition(shouldGenerateOre)
+		
+	TFGHelpers.registerCobbleBlock('violecite', 'tfg:rock/cobble_violecite');
+
+	event.create('umbralith', 'ore')
+		.stateSupplier(() => Block.getBlock('tfg:rock/hardened_umbralith').defaultBlockState())
+		.baseModelLocation('betterend:block/umbralith')
+		.unificationEnabled(true)
+		.materialIconType(GTMaterialIconType.ore)
+		.generationCondition(shouldGenerateOre)
+		
+	TFGHelpers.registerCobbleBlock('umbralith', 'tfg:rock/cobble_umbralith');
+
+	event.create('purple_granite', 'ore')
+		.stateSupplier(() => Block.getBlock('tfg:rock/hardened_purple_granite').defaultBlockState())
+		.baseModelLocation('aliencraft_kepler:block/kepler_granite')
+		.unificationEnabled(true)
+		.materialIconType(GTMaterialIconType.ore)
+		.generationCondition(shouldGenerateOre)
+		
+	TFGHelpers.registerCobbleBlock('purple_granite', 'tfg:rock/cobble_purple_granite');
+
 	global.SAND_COLORS.forEach(color => {
 		event.create(`${color}_sand`, 'ore')
 			.stateSupplier(() => Block.getBlock('minecraft:red_sand').defaultBlockState())

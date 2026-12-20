@@ -1,0 +1,8 @@
+{
+	"parent": "tfg:block/rock/cube_magma",
+	"ambientocclusion": true,
+	"textures": {
+		"all": "betterend:block/umbralith_3",
+		"overlay": "betterend:block/umbralith_3_e"
+	}
+}

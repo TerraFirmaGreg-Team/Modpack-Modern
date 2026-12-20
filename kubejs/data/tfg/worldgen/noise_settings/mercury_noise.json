@@ -201,25 +201,12 @@
 				"type": "minecraft:condition",
 				"if_true": {
 					"type": "minecraft:biome",
-					"biome_is": [ "tfg:mercury/large_shards" ]
+					"biome_is": [ "tfg:mercury/shards" ]
 				},
 				"then_run": {
 					"type": "minecraft:block",
 					"result_state": {
 						"Name": "beneath:crackrack"
-					}
-				}
-			},
-			{
-				"type": "minecraft:condition",
-				"if_true": {
-					"type": "minecraft:biome",
-					"biome_is": [ "tfg:mercury/small_shards" ]
-				},
-				"then_run": {
-					"type": "minecraft:block",
-					"result_state": {
-						"Name": "create:scorchia"
 					}
 				}
 			},

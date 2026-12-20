@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"axis=y": {
+			"model": "betterend:block/umbralith_pillar"
+		},
+		"axis=z": {
+			"model": "betterend:block/umbralith_pillar",
+			"x": 90
+		},
+		"axis=x": {
+			"model": "betterend:block/umbralith_pillar",
+			"x": 90,
+			"y": 90
+		}
+	}
+}

@@ -2,9 +2,7 @@
 
 function registerTFGVenusItemTags(event) {
 
-	// TODO: foods for bugs with tfg:venusian_arthropod_foods
-	event.add('tfg:venusian_arthropod_foods', 'arthropocolypse:beetle_fragment')
-	event.add('tfg:venusian_arthropod_foods', 'arthropocolypse:gilded_scale')
+	event.add('tfg:venusian_arthropod_foods', 'aliencraft_kepler:cactus_flower')
 
 	event.add('tfg:sulfie_food', 'minecraft:gunpowder')
 	event.add('tfg:sulfie_food', '#forge:dusts/sulfur')

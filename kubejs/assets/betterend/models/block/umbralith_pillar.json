@@ -1,0 +1,7 @@
+{
+	"parent": "block/cube_column",
+	"textures": {
+		"end": "betterend:block/umbralith_pillar_top",
+		"side": "betterend:block/umbralith_pillar_side"
+	}
+}

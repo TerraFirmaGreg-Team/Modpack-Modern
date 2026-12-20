@@ -19,6 +19,7 @@ const registerTFGBlocks = (event) => {
 	registerTFGWorldGenMoonDecoBlocks(event)
 	registerTFGWorldGenMarsDecoBlocks(event)
 	registerTFGWorldGenVenusDecoBlocks(event)
+	registerTFGWorldGenMercuryDecoBlocks(event)
 	registerTFGWorldGenEuropaDecoBlocks(event)
 
 	registerTFGMaterialBlocks(event)

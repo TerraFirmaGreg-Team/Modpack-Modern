@@ -255,7 +255,7 @@ function registerTFGWorldGenVenusDecoBlocks(event) {
 	event.create(`betterend:flavolite_pillar`)
 		.property(BlockProperties.AXIS)
 		.placementState((event) => event.set(BlockProperties.AXIS, event.clickedFace.axis))
-		.soundType('netherrack')
+		.soundType('deepslate')
 		.mapColor('sand')
 		.requiresTool(true)
 		.tagBlock('minecraft:mineable/pickaxe')
