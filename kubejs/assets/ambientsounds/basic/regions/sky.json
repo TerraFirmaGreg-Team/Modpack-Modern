@@ -1,0 +1,36 @@
+{
+    "name": "sky",
+    "relative-height": {
+        "min": 15,
+        "fade": 20
+    },
+    "absolute-height": {
+        "max": 4000,
+        "fade": 20
+    },
+    "bad-regions": [
+        "end",
+        "mercury",
+        "moon"
+    ],
+    "sound-collections": [
+        "wind"
+    ],
+    "bad-biomes": [
+        "orbit",
+        "lunar_asurine_dense",
+        "lunar_asurine_sparse",
+        "lunar_chorus_dense",
+        "lunar_chorus_sparse",
+        "lunar_corals_dense",
+        "lunar_corals_sparse",
+        "lunar_lights_dense",
+        "lunar_lights_sparse",
+        "lunar_plains",
+        "lunar_sands",
+        "shattered_planet",
+        "shattered_planet_edge",
+        "mercurial_shards",
+        "mercurial_void"
+    ]
+}

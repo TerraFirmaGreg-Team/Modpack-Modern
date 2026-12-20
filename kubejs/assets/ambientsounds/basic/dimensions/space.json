@@ -1,0 +1,38 @@
+{
+    "name": "ad_astra_mercury",
+    "dimension-names": [
+        "mercury",
+        "moon",
+        "earth_orbit",
+        "moon_orbit",
+        "mars_orbit",
+        "venus_orbit",
+        "mercury_orbit",
+        "glacio_orbit"
+    ],
+    "rain": false,
+    "storm": false,
+    "average-height": 0,
+    "biome-selector": {
+        "always": true
+    },
+    "surface-selector": {
+        "regions": [
+            "space_suspense"
+        ]
+    },
+    "regions": [
+        {
+            "name": "space_suspense",
+            "volume": 0.2,
+            "sound-collections": [
+                "suspense"
+            ]
+        }
+    ],
+    "bad-regions": [
+        "wind",
+        "sky",
+        "cold"
+    ]
+}

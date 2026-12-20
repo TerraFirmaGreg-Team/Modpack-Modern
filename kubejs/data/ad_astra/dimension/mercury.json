@@ -156,7 +156,7 @@
 						}
 					},
 					{
-						"biome": "tfg:mercury/shards",
+						"biome": "tfg:mercury/mercurial_shards",
 						"parameters": {
 							"temperature": [ -1.5, 0 ],
 							"humidity": 0,
@@ -168,7 +168,7 @@
 						}
 					},
 					{
-						"biome": "tfg:mercury/void",
+						"biome": "tfg:mercury/mercurial_void",
 						"parameters": {
 							"temperature": [ -2, -1.5 ],
 							"humidity": 0,
@@ -183,7 +183,7 @@
 
 
 					{
-						"biome": "tfg:mercury/shards",
+						"biome": "tfg:mercury/mercurial_shards",
 						"parameters": {
 							"temperature": [ -0.5, 2 ],
 							"humidity": 0,
@@ -195,7 +195,7 @@
 						}
 					},
 					{
-						"biome": "tfg:mercury/void",
+						"biome": "tfg:mercury/mercurial_void",
 						"parameters": {
 							"temperature": [ -2, -0.5 ],
 							"humidity": 0,
