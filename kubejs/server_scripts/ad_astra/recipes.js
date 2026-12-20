@@ -40,11 +40,6 @@ const registerAdAstraRecipes = (event) => {
 	//#endregion
 
 	//#region Machines
-	event.shapeless('tfg:oxygen_distributor', ['ad_astra:oxygen_distributor'])
-		.id('tfg:shapeless/ad_astra_oxygen_distributor_to_tfg')
-
-	event.shapeless('tfg:higgs_emitter', ['ad_astra:gravity_normalizer'])
-		.id('tfg:shapeless/ad_astra_gravity_normalizer_to_tfg')
 
 	event.recipes.gtceu.shaped('ad_astra:oxygen_sensor', [
 		'AEA',
@@ -221,44 +216,6 @@ const registerAdAstraRecipes = (event) => {
 		A: '#forge:rods/wooden',
 		C: '#tfg:paint_canvases',
 	}).id('tfg:shaped/space_painting')
-
-	//#endregion
-
-	//#region Convert whatever fluids we want into the breathable gas needed for the Oxygen Distributor
-
-	event.custom({
-		type: 'ad_astra:oxygen_loading',
-		cookingtime: 1,
-		energy: 30,
-		input: {
-			ingredient: {
-				fluid: 'gtceu:air'
-			},
-			millibuckets: 1
-		},
-		result: {
-			fluid: 'ad_astra:oxygen',
-			millibuckets: 100
-		}
-	}).id('ad_astra:oxygen_loading/air_from_air')
-
-	global.BREATHABLE_COMPRESSED_AIRS.forEach(x => {
-		event.custom({
-			type: 'ad_astra:oxygen_loading',
-			cookingtime: 1,
-			energy: 30,
-			input: {
-				ingredient: {
-					fluid: x
-				},
-				millibuckets: 1
-			},
-			result: {
-				fluid: 'ad_astra:oxygen',
-				millibuckets: 1000
-			}
-		}).id(`ad_astra:oxygen_loading/air_from_${x.split(':')[1]}`)
-	})
 
 	//#endregion
 

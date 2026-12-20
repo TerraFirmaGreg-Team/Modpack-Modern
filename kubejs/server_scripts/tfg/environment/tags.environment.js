@@ -42,8 +42,6 @@ const registerTFGEnvironmentBlockTags = (event) => {
 
         // Environment machines
         'ad_astra:vent',
-        'ad_astra:oxygen_distributor',
-        'ad_astra:gravity_normalizer',
         'tfg:oxygen_distributor',
 
         // Frames, bars, fences
