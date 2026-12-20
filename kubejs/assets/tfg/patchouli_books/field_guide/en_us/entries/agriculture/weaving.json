@@ -46,6 +46,17 @@
             "border": true
         },
         {
+            "type": "patchouli:crafting",
+            "anchor": "power_loom",
+            "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title",
+            "recipe": "tfg:shaped/power_loom",
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text"
+        },
+        {
             "type": "patchouli:relations",
             "title": "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title",
             "anchor": "relations",
@@ -65,6 +76,7 @@
         "tag:forge:cloth": 0,
         "tag:tfg:tools/spindles": 1,
         "tag:forge:string": 2,
-        "tag:tfc:looms": 3
+        "tag:tfc:looms": 3,
+        "tfc:power_loom": 6
     }
 }

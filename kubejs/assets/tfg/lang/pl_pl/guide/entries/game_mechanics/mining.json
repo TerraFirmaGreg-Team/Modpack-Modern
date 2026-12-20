@@ -4,6 +4,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.tools.title": "Narzędzia",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.collapses.title": "Zawały",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.gravity.title": "Grawitacja",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.gravity.text": "Ziemia, trawa, glina, żwir, bruk i piasek również podlegają grawitacji. Jednak w przeciwieństwie do zwykłych spadających bloków zsuwają się po zboczach i bez podparcia z boków nie da się ich ułożyć wyżej niż na jeden blok. $(l:craftsmanship/panning)Złoża rud$() też się osuwają, ale nie tracą na jakości.",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.supports.title": "Podpory",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.7.text": "$(bold)WSKAZÓWKA:$() Drewniane pionowe podpory można łączyć z poziomymi podporami wyższej jakości, np. betonowymi.",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.support_3d.title": "Obszar podparcia",
@@ -19,5 +20,6 @@
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.explosives.title": "Materiały wybuchowe",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.processing.title": "Podstawowe przetwarzanie rudy",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.purifying.title": "Oczyszczanie pyłu",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.purifying.text": "Aby z pokruszonej rudy wytopić jeszcze więcej mB, najpierw połóż ją w siatce wytwarzania razem z $(thing)młotem$(), by uzyskać $(thing)zanieczyszczony pył$(). Aby go oczyścić, wrzuć go do wody lub do beczki napełnionej wodą.$(br)Po wytopieniu tak uzyskany pył daje około $(bold)4x$() więcej metalu niż surowa ruda.",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.relations.title": "Czytaj dalej"
 }

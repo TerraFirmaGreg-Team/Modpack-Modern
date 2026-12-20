@@ -2,6 +2,7 @@
     "guide.tfg.field_guide.entries.beneath.beneath.name": "Czym są Głębiny?",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.3.text": "Tak nie rób!",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.entering.title": "Wejście do Głębin",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.5.text": "Pojawisz się w Głębinach na tych samych współrzędnych X i Z, w wolnej przestrzeni 3x2x3, w której w razie potrzeby możesz postawić podpory.$(br2)Jeśli nie będzie podłoża, pod tobą pojawi się tymczasowa chmura. Dotatkowo otrzymasz efekt $(thing)powolnego opadania$() i $(thing)ochrony przed ogniem$(), które zapobiegną wypadkom.",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.exiting.title": "Wyjście z Głębin",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.7.text": "Po powrocie pojawisz się na wysokości $(thing)Y=-54$(), nad ewentualnymi jeziorami lawy, ponownie w przestrzeni 3x2x3. Dwa środkowe bloki, w których stoi gracz, zawsze zostaną zastąpione powietrzem, więc lepiej nie stawiać tam drabin.",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.biomes.title": "Biomy",
@@ -31,7 +32,7 @@
     "guide.tfg.field_guide.entries.beneath.beneath.pages.basalt_deltas.text": "Twój ulubiony netherowy biom powraca i jest tak samo niebezpieczny do przechodzenia, jak zwykle.",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.geology.title": "Geologia",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.geology.text": "Podobnie jak na powierzchni, w Głębinach występują warstwy skalne. Na samej górze możesz znaleźć fyllit, łupek metamorficzny, gnejs, marmur, łupek szarogłazowy, migmatyt i trawertyn.$(br2)Zaś pod nimi łupek metamorficzny, gnejs, tuf, migmatyt, trawertyn i dioryt.",
-    "guide.tfg.field_guide.entries.beneath.beneath.pages.22.text": "Niżej może być gabro, granit, tuf, dioryt lub migmatyt.$(br2)Na niższych poziomach Głębin występuje warstwa złożona wyłącznie z migmatytu, a na samym dole — piroksenit.",
+    "guide.tfg.field_guide.entries.beneath.beneath.pages.22.text": "Niżej może być gabro, granit, tuf, dioryt lub migmatyt.$(br2)Na niższych poziomach Głębin występuje warstwa złożona wyłącznie z migmatytu, a na samym dole – piroksenit.",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.more_rocks.title": "Więcej skał",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.more_rocks.text": "Inne skały można znaleźć w innych miejscach.$(br2)Małe jeziora lawy otacza $(item)piroksenit$(), a $(item)kalcyt$() występuje w zbiornikach wody źródlanej.$(br2)$(item)Keratofir$() można znaleźć w całych Głębinach w postaci wysokich, dużych kolumn.",
     "guide.tfg.field_guide.entries.beneath.beneath.pages.relations.title": "Czytaj dalej"

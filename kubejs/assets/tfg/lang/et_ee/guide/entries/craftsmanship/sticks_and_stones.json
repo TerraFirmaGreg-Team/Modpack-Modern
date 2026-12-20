@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "Kivid ja kaikad",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "Modipakis $(tfg) on esimesed asjad, mida saad hankida, pulgad, oksaraod, tulekivi ja lahtised kivid. Neid võib leida peaaegu igas kliimas maapinnal laiali pillutatuna. Vajuta neil klahvi $(item)$(k:key.use)$() või purusta need, et neid üles korjata.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "Näide",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "Peotäis tavalisi kive ja kaikaid.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knapping.text": "Lisaks pulkade ja oksaraagude korjamisele maast saab pulki ka lehti rusikaga lõhkudes. Kui sul on piisavalt kive ja pulki, oled valmis alustama $(thing)tahumist$(). Tahumine on protsess, kus kahte kivi lüüakse üksteise vastu, et anda neile kindel kuju. Tahumiseks hoia esmalt käes vähemalt kahte kivi ja tee seejärel paremklõps õhus, mis avab $(thing)tahumisliidese$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "Tahumisliides.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.4.text": "Konkreetse eseme tahumiseks eemalda ruute klahviga $(item)$(k:key.attack)$(), kuni moodustub soovitud muster. Näiteks valmista noatera, järgides paremal näidatud retsepti.$(br2)Nagu meisterdamisretseptide puhulgi, ei ole soovitud mustri asukoht tulemuse jaoks oluline ja mõnel retseptil on mitu kehtivat varianti.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "Mitmest erinevast kivimitüübist valmistatud noatera.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "Tulekivi tahumine",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.text": "Tulekivist saab meisterdada paljusid samu esemeid, mida kivist tahutakse, aga ka unikaalseid esemeid, näiteks nooleotsi. Tulekivist esemed on näitajate poolest sageli kivist esemetest tunduvalt paremad. Tulekivi on lihtne leida, kui otsida jõgede ja järvede põhjast maapinnal lebavaid lahtisi tulekivitükke.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.7.text": "Kõiki kivist tööriistapäid saab meisterdada koos pulga, oksarao, luu või muu vardaga, et panna neist kokku tööriist.$(br2)Kivinuga saab kasutada $(thing)põhu$() kogumiseks, lõhkudes sellega rohtu.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.8.text": "$(thing)Kirveid$() saab kasutada tervete puude langetamiseks, kaasa arvatud tüvi ja lehed. Kirved on vajalikud $(l:the_world/wild_fruits#fruit_trees)viljapuude istikute$() hankimiseks.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "$(thing)Labidaid$() saab kasutada mullatüüpi plokkide kaevamiseks. Neid saab kasutada ka $(thing)radade$() loomiseks, $(item)kasutades$() neid $(thing)mullal$() või $(thing)rohul$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "$(thing)Kõplad$() on kasulikud tööriistad $(l:agriculture/growing_crops)põlluharimiseks$(), kuid neid saab kasutada ka lehtede ja muu taimse materjali lõikamiseks nagu nuge.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "$(thing)Vasaraid$() saab kasutada $(l:game_mechanics/damage_types)purustavate$() relvadena, kuid need on veelgi tähtsamad $(l:craftsmanship/anvils)sepistamiseks$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "Viimaks saab $(thing)viskeoda$() kasutada algelise relvana, mida visata sihtmärkide pihta või kasutada $(l:game_mechanics/damage_types)torkava$() relvana.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "Lisalugemist"
+}

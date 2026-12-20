@@ -30,7 +30,7 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.large_vessels.text": "一个密封的大缸。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cooking.text": "另一种轻松保存某些食物的方法是烹饪。$(thing)肉类$()煮熟后都比生的时候腐坏得慢。$(br2)某些加热温度极高的设备，比如$(l:craftsmanship/charcoal_forge)木炭炉$()或$(l:craftsmanship/crucible)坩埚$()，$(bold)不适合$()用来烹饪食物，反而会让食物更快变质！$(br)它们会给予$(c)$(bold)一堆黑灰，恶心死了！$()特性，修正值为 2.5。$(br2)记得在烹饪$(thing)肉类$()前先进行 $(l:cooking/decay#smoking)烟熏$()！",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cooking.title": "烹饪",
-    "guide.tfg.field_guide.entries.cooking.decay.pages.11.text": "相反，$(l:cooking/cooking_methods#firepit)篝火$()或$(l:cooking/cooking_methods#grill)烤架$()甚至能为食物提供保存加成！例如，在$(thing)篝火$()里烹煮羊肉（如上图）能将其保存期限延长约 +42%，而在$(thing)烤架$()上烹饪则会给予$(5)$(bold)烤制$()特性，修正值为 0.8。",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.11.text": "相反，$(l:cooking/cooking_methods#firepit)篝火$()或$(l:cooking/cooking_methods#grill)烤架$()甚至能为食物提供保存加成！例如，在$(thing)篝火$()里烹煮羊肉（如上图）能将其保存期限延长约 +42%%，而在$(thing)烤架$()上烹饪则会给予$(5)$(bold)烤制$()特性，修正值为 0.8。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.smoking.title": "烟熏",
     "guide.tfg.field_guide.entries.cooking.decay.pages.smoking.text": "烟熏可用于保存$(thing)肉类$()和$(l:cooking/cheese)奶酪$()，修正值为 0.7。要熏制肉类，必须先将其$(thing)盐渍$()——与$(thing)卤水$()一起密封在$(thing)大桶$()中。奶酪没有这个要求。$(br)开始烟熏时，把物品挂到篝火上方四格内的羊毛纱上。如果正常工作，毛线就会开始冒烟。$(br)注意：篝火只能用$(thing)原木$()作燃料！",
     "guide.tfg.field_guide.entries.cooking.decay.pages.13.text": "羊毛纱用于悬挂物品进行$(thing)烟熏$()。两侧都需要支撑方块。手持物品对毛线按$(item)$(k:key.use)$()即可存放最多 8 件物品进行熏制。",

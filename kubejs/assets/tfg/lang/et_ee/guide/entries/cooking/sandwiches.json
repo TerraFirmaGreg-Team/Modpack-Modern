@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "Võileibade valmistamine",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "$(thing)Võileivad$() on roog, mis võimaldab ühendada kaks $(thing)$(n)$(t:Leib, lameleib või leivaviil)leiva$()eset ja kolm $(n)$(thing)$(t:tfc:#usable_in_sandwich)võileivakoostisosa$().$(br2)Võileiva koostisosad ei tohi olla mädanenud, kuid kui võileib on valmis, loetakse see värskeks ja see rikneb nagu uus.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "Võileib",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "Võileivad on dünaamilised toiduesemed. Kasutatud koostisosad määravad, milliseid $(l:cooking/food_and_water#nutrients)toitaineid$() see sisaldab.$(br2)$(t:§70.8§r§l∑§r§7Koostisosad §r+ §70.5§r§l∑§r§7Leib§r)Toiteväärtuse arvutamiseks liida kõigi koostisosade toiteväärtused ja korruta tulemus 0,8-ga, välja arvatud leib, mis korrutatakse 0,5-ga$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "Moosivõileib",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "Moosivõileivad on samuti dünaamilised toiduesemed, mis kasutavad sama arvutusviisi nagu tavalised võileivad.$(br)Moosivõileiva valmistamisel jääb järele tühi purk.$(br2)Moosivõileiva tegemiseks saab moosi ühendada ainult $(thing)küpsetatud liha ja kalaga$() või $(thing)juustuga$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "Lisalugemist"
+}

@@ -2,7 +2,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.pets.name": "寵物",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.index.text": "$(li)$(bold)$(l:game_mechanics/pets#dogs)狗$()$(li)$(bold)$(l:game_mechanics/pets#cats)貓$()$(li)$(bold)$(l:game_mechanics/pets#foxes)狐狸$()$(li)$(bold)$(l:game_mechanics/pets#pigeons)鴿子$()$(li)$(bold)$(l:game_mechanics/pets#commands)指令$()$(li2)$(l:game_mechanics/pets#relax)放鬆$()$(li2)$(l:game_mechanics/pets#home)回家$()$(li2)$(l:game_mechanics/pets#hunt)狩獵$()$(li)$(bold)$(l:game_mechanics/pets#treat)邪火點心$()$(li)$(bold)$(l:game_mechanics/pets#name_tag)命名牌$()$(li)$(bold)$(l:game_mechanics/pets#lead)拴繩$()",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.title": "簡介",
-    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.text": "$(thing)寵物$()是功能類似$(l:agriculture/animal_husbandry)牲畜$()的動物，但不提供產物，而是能聽從指令、陪伴你、防治害蟲和協助狩獵。$(br)寵物會認定某位玩家為$(thing)主人$()。餵食寵物讓熟悉度超過$(item)15%$()，就能成為牠的主人。寵物只聽從主人的指令。$(br)手持$(thing)染料$()點擊寵物可以改變項圈顏色。",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.text": "$(thing)寵物$()是功能類似$(l:agriculture/animal_husbandry)牲畜$()的動物，但不提供產物，而是能聽從指令、陪伴你、防治害蟲和協助狩獵。$(br)寵物會認定某位玩家為$(thing)主人$()。餵食寵物讓熟悉度超過$(item)15%%$()，就能成為牠的主人。寵物只聽從主人的指令。$(br)手持$(thing)染料$()點擊寵物可以改變項圈顏色。",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.title": "狗",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.text": "狗吃穀物、蔬菜和肉類，不論是否腐爛。牠們會幫你獵捕幾乎所有陸地掠食者或獵物。$(br)狗有多種變體，取決於是由哪種$(l:the_world/wild_animals#wolf)狼$()馴化而來。",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.3.text": "從$(item)Minecraft 1.20.5$()向下移植！",

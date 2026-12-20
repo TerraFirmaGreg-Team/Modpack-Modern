@@ -1,6 +1,15 @@
 {
+  "config.group.value": "Valor",
   "ftblibrary.empty": "Vazio",
   "ftblibrary.mb": "%d mB de %s",
+  "ftblibrary.select_fluid.list_mode.all": "Todos os Fluidos",
+  "ftblibrary.select_image.all_images": "Todas as Imagens",
+  "gui.accept": "Aceitar",
+  "gui.add": "Adicionar",
+  "gui.added": "Adicionado",
   "gui.blacklist": "Lista Negra",
+  "gui.close": "Fechar",
+  "gui.update": "Atualizar",
+  "gui.updated": "Atualizado",
   "gui.whitelist": "Lista Branca"
 }

@@ -1,0 +1,10 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.name": "Meislid",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.0.text": "Meislid on tööriistad teistest plokkidest dekoratiivsete vormide, sealhulgas plaatide ja treppide loomiseks. Alustamiseks läheb sul vaja $(thing)meislit$() ja mistahes tüüpi $(thing)vasarat$(). Meislid tuleb valada $(thing)vormidesse$() või sepistada $(l:craftsmanship/anvils)alasil$(). Meiseldamise alustamiseks hoia meislit oma põhikäes ja vasarat abikäes ning sihi maailmas asuvat plokki.",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.1.text": "Kui seda plokki saab meiseldada, kuvatakse meiseldamiseks valitud ploki ümber $(c)punane piirjoon$() vastavalt sinu valitud $(thing)režiimile$().$(br2)Meislil on kolm režiimi, mida saab vahetada klahviga $(item)$(k:tfc.key.cycle_chisel_mode)$(): $(thing)plaat$(), $(thing)trepp$() ja $(thing)sile$(). Kiirvalikuriba kõrvale peaks ilmuma sinu meislirežiimi näidik.",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.2.text": "Vajuta klahvi $(item)$(k:key.use)$(), et muuta plokk punasega esile tõstetud kujule. Kui meiseldasid plaadi, hüppab meiseldamisel eemaldatud plokipool lahti ja saad selle üles korjata. Muuda oma mängija ja hiire suunda, et muuta meiseldatud ploki suunda. Rusikareeglina on meiseldatud ploki suund sama, nagu oleksid selle ise selles suunas asetanud.",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.3.text": "$(bold)Õpetuse slaidiseanss:$() Kolm meislirežiimi, mida saab kasutada $(thing)töötlemata lubjakivi$() plokil.",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.4.text": "Meislit saab kasutada ka mõnes meisterdamisretseptis otseteena suurte koguste puhul.",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.5.text": "Ole ettevaatlik! Kaevanduskäigus meiseldamine ei ole ohutu. Iga kord, kui meiseldad, on oht $(l:game_mechanics/mining#supports)varinguks$().",
+    "guide.tfg.field_guide.entries.craftsmanship.chisel.pages.relations.title": "Lisalugemist"
+}

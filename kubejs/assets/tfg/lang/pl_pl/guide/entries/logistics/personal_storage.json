@@ -19,7 +19,7 @@
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.title": "Kołczan",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.text": "$(bold)Sloty$(): 8$(br)$(bold)Rozmiar stosu$(): 32$(br)$(bold)Największy rozmiar$(): Bardzo duży$(br)$(bold)Podnoszenie przedmiotów$(): $(2)Tak$()$(br)$(bold)Usuwanie przedmiotów$(): $(c)Nie$()$(br)$(bold)Ograniczenia$(): $(6)$(t:#sns:allowed_in_quiver)strzały, oszczepy$()",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.title": "Plecaki",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)Sloty$(): 36-120$(br)$(bold)Rozmiar stosu$(): 64-128$(br)$(bold)Największy rozmiar$(): Bardzo duży$(br)$(bold)Podnoszenie przedmiotów$(): Z ulepszeniami$(br)$(bold)Usuwanie przedmiotów$(): Z ulepszeniami$(br)$(bold)Ograniczenia$(): Brak",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "Pas na narzędzia",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)Sloty$(): 27-108$(br)$(bold)Rozmiar stosu$(): 64$(br)$(bold)Największy rozmiar$(): Bardzo duży (Wielki z $(item)modułem nadwymiaru$())$(br)$(bold)Podnoszenie przedmiotów$(): Z modułami$(br)$(bold)Usuwanie przedmiotów$(): Z modułami$(br)$(bold)Ograniczenia$(): Brak$(br2)Obsługuje wiele $(thing)modułów$() dodających funkcje",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "Moduł pasa narzędziowego",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.relations.title": "Czytaj dalej"
 }

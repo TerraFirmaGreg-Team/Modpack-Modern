@@ -46,7 +46,7 @@
     "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.title": "玫瑰石英",
     "guide.tfg.field_guide.entries.logistics.create.pages.rose_quartz.text": "品质高到足以轻松制成$(item)透镜$()的$(item)玫瑰石英$()，其唯一天然产地在遥远的极北方，那里酷寒无比（低于$(3)-10°C$()）。是不是让你回想起了找高岭土的那段经历？",
     "guide.tfg.field_guide.entries.logistics.create.pages.31.text": "玫瑰石英只在远古冰川的核心生成。冰川虽然不算常见，但凭其$(9)蓝冰$()外壳很容易辨认。$(br2)除温度要求外，它们只生成于$(thing)冰盖$()或$(thing)冰川$()生物群系。$(br2)$(item)玫瑰石英$()就在冰川内部——先是矿石，在最中心则是压缩的原矿方块。",
-    "guide.tfg.field_guide.entries.logistics.create.pages.exquisite.text": "我们需要的是$(item)精致玫瑰石英$()。把你挖到的原矿$(thing)破碎、清洗，然后再筛选$()即可获得。筛出精致宝石的概率是 3%，不过你只需要一颗就能继续。$(br2)$(c)千万别熔炼矿石，那样只会得到普通品质的玫瑰石英$()！",
+    "guide.tfg.field_guide.entries.logistics.create.pages.exquisite.text": "我们需要的是$(item)精致玫瑰石英$()。把你挖到的原矿$(thing)破碎、清洗，然后再筛选$()即可获得。筛出精致宝石的概率是 3%%，不过你只需要一颗就能继续。$(br2)$(c)千万别熔炼矿石，那样只会得到普通品质的玫瑰石英$()！",
     "guide.tfg.field_guide.entries.logistics.create.pages.33.text": "当年你可能为$(l:craftsmanship/pottery#kaolin_clay)高岭土$()做过的那些准备，在这里同样适用：备好大量$(l:cooking)食物$()、可随身携带的$(l:cooking/drinking_containers)饮用水$()、$(thing)保暖衣物$()，以及一些交通工具。（$(l:logistics/boats)船$()不错，不过$(thing)飞行器$()此时对你来说也完全不在话下）。",
     "guide.tfg.field_guide.entries.logistics.create.pages.a_glaciar_core.text": "$(thing)冰川核心$()周围环绕着一簇簇小小的玫瑰石英晶芽，在地图上很容易辨认。",
     "guide.tfg.field_guide.entries.logistics.create.pages.a_glaciar_core.title": "一座冰川核心",

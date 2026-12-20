@@ -10,6 +10,7 @@
     "guide.tfg.field_guide.entries.logistics.storage.pages.vaults.title": "Kontenery",
     "guide.tfg.field_guide.entries.logistics.storage.pages.7.text": "$(bold)WSKAZÓWKA$(): $(item)kontenery transportowe$() są kolorową alternatywą dla kontenerów.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.super_chests.title": "Super skrzynie",
+    "guide.tfg.field_guide.entries.logistics.storage.pages.super_chests.text": "Super skrzynie i skrzynie kwantowe to najlepszy sposób na przechowywanie absurdalnych ilości jednego rodzaju przedmiotu. Pojemność rośnie z każdym poziomem: od 10 000 do 1 024 000 000. Super skrzynie mają też wbudowane usuwanie, blokowanie i automatyczne wyjście przedmiotów.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.9.text": "$(bold)WSKAZÓWKA$(): Super skrzynie mogą być podniesione z przedmiotami w środku.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.ae2.title": "Magazyn ME",
     "guide.tfg.field_guide.entries.logistics.storage.pages.11.text": "$(bold)WSKAZÓWKA$(): Lepsze magazyny mogą przechowywać więcej typów przedmiotów i więcej \"bajtów\".",
@@ -24,6 +25,7 @@
     "guide.tfg.field_guide.entries.logistics.storage.pages.multiblock_tanks.title": "Zbiorniki multiblokowe",
     "guide.tfg.field_guide.entries.logistics.storage.pages.21.text": "$(bold)WSKAZÓWKA$(): Zbiorniki multiblokowe automatycznie wypompowują płyny przez zawory znajdujące się na ich dolnej ścianie.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.super_tanks.title": "Super zbiorniki",
+    "guide.tfg.field_guide.entries.logistics.storage.pages.super_tanks.text": "Super zbiorniki i zbiorniki kwantowe działają podobnie jak $(l:logistics/storage#super_chests)super skrzynie$(). Mogą przechowywać absurdalną ilość jednego rodzaju płynu – od 1 000 000 do 1 024 000 000 mB, zależnie od poziomu.$(br)Super zbiorniki mają opcje automatycznego wyjścia, usuwania i blokowania.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.23.text": "$(bold)WSKAZÓWKA$(): Super zbiorniki mogą być podniesione z płynem w środku.",
     "guide.tfg.field_guide.entries.logistics.storage.pages.relations.title": "Czytaj dalej"
 }

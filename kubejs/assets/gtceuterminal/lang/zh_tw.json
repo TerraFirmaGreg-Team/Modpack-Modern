@@ -242,7 +242,7 @@
   "gui.gtceuterminal.manager_settings.repeat_count.tooltip": "§7結構重複的次數",
   "gui.gtceuterminal.manager_settings.tier_mode.hint_scroll_type": "§8↑↓ 捲動或輸入",
   "gui.gtceuterminal.manager_settings.tier_mode.label": "§7等級模式",
-  "gui.gtceuterminal.manager_settings.tier_mode.tooltip": "§7元件等級(1=LV，2=§bMV§7，……)",
+  "gui.gtceuterminal.manager_settings.tier_mode.tooltip": "§7元件等級(1=LV，2=MV，……)",
   "gui.gtceuterminal.manager_settings.title": "§l管理器設定",
   "gui.gtceuterminal.manager_settings.use_ae2.hint_use_materials": "§8← 從 AE2 取得材料",
   "gui.gtceuterminal.manager_settings.use_ae2.label": "§7使用 AE2",

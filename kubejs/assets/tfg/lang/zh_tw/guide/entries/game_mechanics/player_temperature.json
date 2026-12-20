@@ -22,7 +22,7 @@
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.heat_pump.text": "取得$(b)MV$()$(thing) 電路$()後，就能製作$(item)熱泵$()，這種多方塊結構能為大得多的建築加熱或降溫。$(br2)還需要在$(item)排氣口$()中裝入渦輪轉子，熱泵才能運作。$(br2)$(o)(下頁續……)$()",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.turbine_rotor.title": "渦輪轉子",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.turbine_rotor.text": "裝在排氣口中的$(item)渦輪轉子$()永遠不會損耗耐久度，這項數值可以忽略。渦輪的$(thing)功率$()則會影響$(thing)EU/t 需求$()的折扣。",
-    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.15.text": "現階段最簡單的選擇是$(item)釩渦輪轉子$()，也可以選用$(item)René-41 渦輪轉子$()或$(item)SiC-SiC 渦輪轉子$()。$(br2)$(bold)提示：$()即使門開著，熱泵仍能運作，但除此之外需要由非空氣方塊圍成的封閉區域。$(br2)$(italic)渦輪$(thing)功率$()低於 100% 時，沒有任何增益或減益。$()",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.15.text": "現階段最簡單的選擇是$(item)釩渦輪轉子$()，也可以選用$(item)René-41 渦輪轉子$()或$(item)SiC-SiC 渦輪轉子$()。$(br2)$(bold)提示：$()即使門開著，熱泵仍能運作，但除此之外需要由非空氣方塊圍成的封閉區域。$(br2)$(italic)渦輪$(thing)功率$()低於 100%% 時，沒有任何增益或減益。$()",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.16.text": "如有需要，熱泵最多可以擴充到 10 根熱管！",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.relations.title": "延伸閱讀"
 }

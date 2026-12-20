@@ -1,4 +1,7 @@
 {
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.index.title": "Каталог",
+    "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.digger_helmet.text": "$(thing)Шахтёрская каска$() обеспечивает постоянное окружающее освещение вокруг игрока благодаря свече на голове. Она также имеет полезные модификаторы, такие как $(item)модификатор скорости добычи$(), $(item)модификатор автоматического питья$() или $(thing)шерстяная подкладка$().$(br)Можно носить в $(l:craftsmanship/clothing#curios)слотах аксессуаров$(), но тогда она не обеспечит защиту.",
+    "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.grappling_hook.title": "Крюк-кошка",
+    "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.harpoon.title": "Гарпун",
     "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.relations.title": "Читать далее"
 }

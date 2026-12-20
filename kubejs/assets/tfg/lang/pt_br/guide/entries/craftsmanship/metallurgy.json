@@ -1,5 +1,18 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.name": "Metalurgia & Prospecção",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.intro.title": "Metal Espalhado",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.2.name": "Minério Flutuante",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.extraction.title": "Extração",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.understanding_ore.title": "Entendendo Minérios",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.casting.title": "Fundição",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.9.text": "Cuidado, o vaso estará quente! Fabrique um $(thing)Tenaz de Madeira$() com dois gravetos e uma faca e coloque-o na sua mão secundária para segurar o vaso quente com segurança.",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloying.title": "Ligas",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.text": "Exemplo de receita de liga para bronze mostrando 70-80 % de Cobre + 20-30 % de Estanho = Bronze.",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.title": "Receita de Liga",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.utility_alloys.title": "Ligas de Utilidade",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.propick.title": "Picareta Prospectora",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.pro_pick.title": "Picaretas Prospectoras",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector_view.title": "Visão do Prospector",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector.title": "Prospectores de Minério Digitais",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.relations.title": "Leitura Complementar"
 }

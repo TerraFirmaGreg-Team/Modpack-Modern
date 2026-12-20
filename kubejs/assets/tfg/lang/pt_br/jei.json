@@ -1,8 +1,15 @@
 {
 	"tfc.jei.flint_knapping": "Talhar Sílex",
 	"tfc.jei.straw_knapping": "Trançar Palha",
+	"emi.category.tfg.blaze_burner": "Combustíveis do Queimador Blaze",
+	"emi.category.tfg.combustion_engine": "Combustíveis do Motor a Combustão",
+	"emi.category.tfg.block_interaction": "Modificações de Bloco",
+	"emi.category.tfg.large_boiler_booster": "Acelerador de Caldeira Grande",
+	"emi.category.tfg.artisan_table": "Mesa de Artesão",
 	"emi.category.tfg.bartering_loot": "Troca com Piglins",
 	"emi.category.tfg.panning_loot": "Bateamento",
 	"emi.category.tfg.sluicing_loot": "Lavagem",
-	"emi.category.tfg.item_repair": "Reparo de Equipamento"
+	"emi.category.tfg.item_repair": "Reparo de Equipamento",
+	"emi.category.tfg.ore_vein_info": "Informações do Veio de Minério",
+	"emi.category.tfg.fluid_vein_info": "Informações do Veio de Fluido"
 }

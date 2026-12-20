@@ -1,10 +1,12 @@
 {
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.1.text": "$(li)$(bold)$(l:the_world/earth_tree_index#ipe)Ipê$()$(li)$(bold)$(l:the_world/earth_tree_index#ironwood)Pau-ferro$()$(li)$(bold)$(l:the_world/earth_tree_index#kapok)Samaúma$()$(li)$(bold)$(l:the_world/earth_tree_index#mahogany)Mogno$()$(li)$(bold)$(l:the_world/earth_tree_index#mangrove)Mangue$()$(li)$(bold)$(l:the_world/earth_tree_index#maple)Bordo$()$(li)$(bold)$(l:the_world/earth_tree_index#oak)Carvalho$()$(li)$(bold)$(l:the_world/earth_tree_index#palm)Palmeira$()$(li)$(bold)$(l:the_world/earth_tree_index#pine)Pinheiro$()$(li)$(bold)$(l:the_world/earth_tree_index#rosewood)Jacarandá$()$(li)$(bold)$(l:the_world/earth_tree_index#sequoia)Sequoia$()$(li)$(bold)$(l:the_world/earth_tree_index#spruce)Abeto$()$(li)$(bold)$(l:the_world/earth_tree_index#sycamore)Sicômoro$()$(li)$(bold)$(l:the_world/earth_tree_index#teak)Teca$()$(li)$(bold)$(l:the_world/earth_tree_index#tualang)Tualang$()$(li)$(bold)$(l:the_world/earth_tree_index#willow)Salgueiro$()",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.acacia.title": "Acácia, Goma-arábica",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.aspen.title": "Álamo, Choupo",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.baobob.title": "Baobá",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.birch.title": "Bétula",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.blackwood.title": "Ébano",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.cedar.title": "Cedro",
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.chestnut.title": "Castanheira",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.cypress.title": "Cipreste, Cedro-vermelho",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.eucalyptus.title": "Eucalipto (Arco-Íris)",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.fig.title": "Ficus, Fícus Elástica",
@@ -15,13 +17,16 @@
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.ironwood.title": "Pau-ferro",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.kapok.title": "Sumaúma",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.mahogany.title": "Mogno",
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.mangrove.title": "Mangue",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.maple.title": "Bordo",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.oak.title": "Carvalho, Carvalho Escuro",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.palm.title": "Palmeira",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.pine.title": "Pinheiro",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.rosewood.title": "Jacarandá",
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.sequoia.title": "Sequoia",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.spruce.title": "Abeto",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.sycamore.title": "Sicômoro",
     "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.teak.title": "Teca",
-    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.willow.title": "Salgueiro"
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.willow.title": "Salgueiro",
+    "guide.tfg.field_guide.entries.the_world.earth_tree_index.pages.relations.title": "Leitura Complementar"
 }

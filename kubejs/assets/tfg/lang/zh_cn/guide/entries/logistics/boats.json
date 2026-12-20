@@ -31,7 +31,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.painting.text": "任何用造船工脚手架建造的船都可以上漆，每面船帆也都能单独染色。只需手持染料，看到画笔图标时按$(item)$(k:key.use)$()，即可给船体上漆或给船帆染色。较大的船每种漆色都有独特的图案。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.21.text": "一艘被漆成黄色的单桅纵帆船，船帆也已染色。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.damage.title": "损坏与修复",
-    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受损的船会开始出现裂纹。对于任何用造船工脚手架建造的船，使用相应种类的木板方块即可修复；独木舟则使用木材修复。损伤达到 90% 时，船会开始进水；达到 100% 时，它就会沉没！皮划艇不受此影响。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.damage.text": "受损的船会开始出现裂纹。对于任何用造船工脚手架建造的船，使用相应种类的木板方块即可修复；独木舟则使用木材修复。损伤达到 90%% 时，船会开始进水；达到 100%% 时，它就会沉没！皮划艇不受此影响。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.text": "随着进度的推进，你会接触到各种各样的水上载具。选哪种船，取决于你的需求和手头可用的材料。$(li)$(bold)$(l:logistics/boats#kayak)皮划艇$()：便携而迅捷，最适合单人使用。$(li)$(bold)$(l:logistics/boats#canoe)独木舟$()：便宜，由软木制成，可载两人。$(li)$(bold)$(l:logistics/boats#rowboat)划艇$()：中等大小，运载量可观。$(li)$(bold)$(l:logistics/boats#sloop)单桅纵帆船$()：大型远洋船只，最先进的水上载具。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.watercraft.title": "水上载具",
     "guide.tfg.field_guide.entries.logistics.boats.pages.kayak.text": "单人陆上探险的最佳伙伴。当然，它是唯一能以物品形式随身携带的船，这一点功不可没。它是单人玩家能划的最快的船，而且非常灵活！$(br)划皮划艇时，把$(item)皮划艇桨$()拿在主手或副手即可。要携带皮划艇，直接打破它就行。",
@@ -78,5 +78,7 @@
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.title": "火炮",
     "guide.tfg.field_guide.entries.logistics.boats.pages.cannons.text": "火炮！谁不想要火炮呢？这些强大的海战武器既可以安放在单桅纵帆船上，也可以安置在陆地上，是摧毁敌舰的最佳选择，对船只造成的伤害远超任何其他武器。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.52.text": "要开炮，你还需要由锻铁双锭锻造而成的炮弹，以及火药、粗制纸和打火石。界面上会有一个 UI 元素显示火炮的状态。按$(item)$(k:key.use)$()可以抬高炮管，潜行时按$(item)$(k:key.use)$()则可以压低炮管。",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.title": "汽艇",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.vehicles.text": "到达$(7)LV$()后就能制造 $(thing)汽艇$()。 这种船由 $(item)燃料$()驱动，可以运载多名乘客和货物。查看 $(l:logistics/vehicles)载具$()条目来了解更多信息。",
     "guide.tfg.field_guide.entries.logistics.boats.pages.relations.title": "延伸阅读"
 }

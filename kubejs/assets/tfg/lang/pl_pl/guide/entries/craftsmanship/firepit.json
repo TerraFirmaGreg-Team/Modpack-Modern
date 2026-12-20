@@ -1,10 +1,12 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.firepit.name": "Ogniste jamy",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firestarter.text": "$(thing)Ogień$() to ważne osiągnięcie technologiczne. Do rozpalenia ognia, będziesz potrzebował $(thing)rozpałki$(). Żeby jej użyć, przytrzymaj $(item)$(k:key.use)$(), celując w ziemię. Po chwili pojawi się dym, a potem ogień. Udane rozpalenie może wymagać kilku prób.",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.1.text": "Rozpałkę można wytworzyć z dwóch patyków. Da się jej użyć w każdym zadaniu wymagającym zapalenia, na przykład do zapalenia świecy albo rozpalenia kuźni.",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.firepit.title": "Ognisko",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.name": "Ogień!",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.3.text": "Jeśli ci się uda, utworzysz ognisko.",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.5.text": "Ekran ogniska",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.9.text": "Ognisko z dodanym rusztem lub garnkiem.",
+    "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.10.text": "Paliwa do ogniska różnią się czystością. Od czystości zależy, jak długo pali się paliwo i jaką temperaturę może osiągnąć. Najczystszym paliwem są pnie, a paliwa takie jak słoma czy opadłe liście nie rozgrzewają się na tyle, by gotować, chociaż mogą służyć do ogrzewania.",
     "guide.tfg.field_guide.entries.craftsmanship.firepit.pages.relations.title": "Czytaj dalej"
 }

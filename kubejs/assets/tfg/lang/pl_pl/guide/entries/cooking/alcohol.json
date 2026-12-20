@@ -1,14 +1,16 @@
 {
     "guide.tfg.field_guide.entries.cooking.alcohol.name": "Produkcja alkoholu",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.index.text": "$(li)$(bold)$(l:cooking/drinks#alcohol)Alkohol$()$(li)$(bold)$(l:cooking/drinks#aged_alcohol)Dojrzały alkohol$()$(li)$(bold)$(l:cooking/drinks#vintage_alcohol)Klasyczny alkohol$()$(li)$(bold)$(l:cooking/alcohol#wine_making)Winiarstwo$()$(li2)$(l:cooking/alcohol#wine_properties)Właściwości wina$()$(li)$(bold)$(l:cooking/alcohol#wine_shelf)Półka na wino$()",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_making.title": "Winiarstwo",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.grape_smashing.title": "Rozbijanie winogron",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.barrel_press.title": "Prasa beczkowa",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.barrel_press.text": "Prasa beczkowa jest ostatnim etapem przetwarzania winogron.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.5.text": "Wino należy butelkować w odpowiednią butelkę do wina, wykonaną ze szkła bezkrzemowego.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.title": "Etykieta butelki",
-    "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.text": "$(thing)Etykietom butelek$() można nadać nazwę przy stole pisarskim. Nazwa ta pojawi się w podpowiedzi wina.",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.bottle_label.text": "$(thing)Etykietom butelek$() można nadać nazwę w $(l:craftsmanship/scribing_table)stole pisarskim$(). Nazwa ta pojawi się w podpowiedzi wina.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_properties.title": "Picie wina",
+    "guide.tfg.field_guide.entries.cooking.alcohol.pages.9.text": "Winogrona mogą mieć trzy cechy związane z terenem: „Uprawiane na żwirze”, „Uprawiane na zboczach” i „Uprawiane w ziemi”, zależnie od otoczenia. Wino zapisuje też klasyfikację klimatu Köppena dla obszaru, w którym je zabutelkowano. Winogrona rosnące w pobliżu pszczół mają cechę „Zapylone przez pszczoły”.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_shelf.title": "Półka na wino",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.wine_shelf.text": "$(thing)Półka na wino$() to idealny dodatek do twojej winiarni. Pozwala stylowo wystawiać i przechowywać butelki wina.",
     "guide.tfg.field_guide.entries.cooking.alcohol.pages.relations.title": "Czytaj dalej"

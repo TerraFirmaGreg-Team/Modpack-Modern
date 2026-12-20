@@ -28,7 +28,7 @@
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.top_oven.text": "オーブン本体には、調理中のアイテムを入れます。オーブンかまどから熱を取り込み、時間をかけてゆっくりと放出します。挿入したいアイテムを所持した状態で、$(item)$(k:key.use)$() を押してください。調理後のアイテムを取り出す際は、$(thing)トング$() または $(thing)三トン$() を使用することを忘れないでください。$(br2)オーブンは、より高い温度に達するために断熱処理が必要です。ただし、パンなどの一部のアイテムは高温のまま放置すると灰になってしまうため、必ずしも断熱処理が推奨されるわけではありません。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.17.text": "鍋やグリルは$(thing)オーブンかまど$()の上に置くことができます。これらの器具はオーブンかまどから自動的に熱を得ます。ただし、鍋はスープを作るためにのみ使用でき、通常の鍋レシピを実行することはできません。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.title": "オーブンの硬化",
-    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.text": "オーブンブロックの硬化は簡単ですが、根気が必要です。普段通りオーブンかまどを稼働させ、あとは待つだけです。オーブンブロックが約80秒間$(t:Dark Red **)$(4)600$()度以上を維持すれば、そのブロック自体と周囲のオーブンブロックが自動的に硬化します。この硬化効果は、近くの煙突を伝って上まで広がっていきます。",
+    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_curing.text": "オーブンブロックの硬化は簡単ですが、根気が必要です。普段通りオーブンかまどを稼働させ、あとは待つだけです。オーブンブロックが約80秒間$(t:暗い赤色 **)$(4)600$()度以上を維持すれば、そのブロック自体と周囲のオーブンブロックが自動的に硬化します。この硬化効果は、近くの煙突を伝って上まで広がっていきます。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.name": "硬化していないオーブン",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.19.text": "オーブンは、まず$(n)未焼成$()の状態で組み立てる必要があります。機器の種類やサイズをカスタマイズすることができます。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.name": "硬化したオーブン",

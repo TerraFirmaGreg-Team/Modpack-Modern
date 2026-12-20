@@ -245,6 +245,7 @@
 	"material.tfg.chloroplasts": "葉緑体",
 	"material.tfg.nitrate_rich_water": "富栄養水",
 	"material.tfg.nitrate_rich_semiheavy_ammoniacal_water": "富栄養化したアンモニア交じりの半重水",
+	"material.tfg.weak_steel": "軟鋼",
 	"material.tfg.weak_red_steel": "軟赤鋼",
 	"material.tfg.weak_blue_steel": "軟青鋼",
 	"material.tfg.refractory_clay": "耐火粘土",
@@ -418,5 +419,10 @@
 	"material.tfg.inert_slag": "不活化残渣",
 	"material.tfg.garnet_residual_slag": "ガーネット残渣",
 	"material.tfg.enriched_cr_y_residue": "濃縮クロム・イットリウム残渣",
-	"material.tfg.cr_y_residue": "クロム・イットリウム残渣"
+	"material.tfg.cr_y_residue": "クロム・イットリウム残渣",
+	"material.tfg.diethylhexyl_phthalate": "フタル酸ジエチルヘキシル",
+	"material.tfg.rdx": "トリメチレントリニトロアミン",
+	"material.tfg.methylene_dinitrate": "二硝酸メチレン",
+	"material.tfg.ammonium_nitrate": "硝酸アンモニウム",
+	"material.tfg.hexamine": "ヘキサミン"
 }

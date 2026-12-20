@@ -26,6 +26,8 @@
 	"quests.steam_age.water_wheel.title": "Rodas D'Água",
 	"quests.steam_age.water_wheel.subtitle": "Tomara que tenha feito sua base perto do rio!",
 	"quests.steam_age.water_wheel.desc": "Rodas d'água geram mais energia que a Manivela de Tração, mas exigem água corrente. Você ainda não consegue mover fontes de água, então você vai precisar encontrar um rio ou cachoeira para usá-las.\n\nVocê pode obter madeira tratada embebendo tábuas em creosoto vindo do Forno de Coque.",
+	"quests.steam_age.large_water_wheel.title": "Rodas d'Água Grandes",
+	"quests.steam_age.large_water_wheel.subtitle": "Maiores, mais fortes, mais caras",
 	"quests.steam_age.windmill.title": "Moinhos de Vento",
 	"quests.steam_age.windmill.subtitle": "Combinam com tulipas",
 	"quests.steam_age.windmill.desc": "Se você não estiver perto de água corrente, moinhos de vento são uma ótima alternativa para obter energia. Quanto maior o moinho, maior a produção de estresse e velocidade.\n\nMadeira tratada pode ser obtida embebendo tábuas em creosoto do seu Forno de Coque.",
@@ -210,5 +212,8 @@
 	"quests.steam_age.steel_mech_press.desc.1": "O Martelo de Forja a Vapor de Alta Pressão está logo ali e pode fazer quase tudo o que esta máquina faz, mas se você está desesperado por receitas de soldagem automática de nível superior, esta é a sua chance. Se você não conhece o Martelo de Forja, tanto ele quanto a Prensa Mecânica de Aço podem triturar minérios (sem subprodutos), transformar rocha em pedregulho, em cascalho e em areia e rachar tijolos. No entanto, apenas o Martelo de Forja pode fornecer uma receita &3mais barata para chapas de metal&r...",
 	"quests.steam_age.steel_mech_press.desc.2": "&l&3Lore:&r&o A Prensa Mecânica do Create costumava ser uma peça-chave na progressão da era do vapor tardia antes da versão 0.9 do TerraFirmaGreg, porque produzia placas em uma proporção ainda melhor de 5 para 4. No entanto, sua implementação era, na verdade, \"20 por cento das vezes, você não ganha nada\", o que fez com que muitas pessoas proclamassem o quanto amavam  ficar apostando enquanto a usavam.",
 	"quests.steam_age.cobalt_brass.title": "Latão Cobalto",
-	"quests.steam_age.steel_steam_engine.subtitle": "Colocando o poder na força do vapor"
+	"quests.steam_age.cobalt_brass.subtitle": "Mais uma liga fictícia",
+	"quests.steam_age.steel_steam_engine.title": "Motores a Vapor Compactos",
+	"quests.steam_age.steel_steam_engine.subtitle": "Colocando o poder na força do vapor",
+	"quests.steel_combustion_engine.title": "Motores a Combustão"
 }

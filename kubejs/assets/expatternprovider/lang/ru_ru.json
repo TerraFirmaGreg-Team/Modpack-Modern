@@ -191,5 +191,7 @@
 	"wireless_advanced.mode.add": "§bДобавление",
 	"wireless_advanced.mode.swapped": "Режим переключён на: %s",
 	"wireless_advanced.mode.use": "§dИспользование",
-	"wireless_advanced.port_list": "Сохранённые соединения (%s/%s):"
+	"wireless_advanced.port_list": "Сохранённые соединения (%s/%s):",
+	"wireless_advanced.cleared": "Все сохранённые соединения очищены",
+	"key.ae2.wireless_ex_crafting_terminal": "Открытый беспроводной расширенный терминал для крафта"
 }

@@ -1,11 +1,13 @@
 {
     "guide.tfg.field_guide.entries.agriculture.composting.name": "Kompostowanie",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.agriculture.composting.pages.index.text": "$(li)$(bold)$(l:agriculture/composting#compostables)Materiały kompostowalne$()$(li2)$(l:agriculture/composting#green_compost)Zielony kompost$()$(li2)$(l:agriculture/composting#brown_compost)Brązowy kompost$()$(li2)$(l:agriculture/composting#compost_poisons)Zgniły kompost$()$(li)$(bold)$(l:agriculture/composting#compost_tumbler)Kompostownik obrotowy$()",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.intro.title": "Wprowadzenie do kompostowania",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.3.text": "Kompostownik w swoich trzech stanach: pusty, pracujący i gotowy do odbioru",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.compostables.title": "Materiały kompostowalne",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.green_compost.title": "Zielony kompost",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.brown_compost.title": "Brązowy kompost",
+    "guide.tfg.field_guide.entries.agriculture.composting.pages.brown_compost.text": "Każdej $(4)\"brązowiny\"$() można użyć bezpośrednio na kompostowniku lub przerobić ją, tak jak \"zieleninę\", na kompost uniwersalny. Brązowy kompost uniwersalny daje w kompostowniku wartość 1, a worek brązowego kompostu uniwersalnego wartość 4.",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.compost_poisons.title": "Trucie kompostu",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.rotten_compost.name": "Zgniły kompost",
     "guide.tfg.field_guide.entries.agriculture.composting.pages.rotten_compost.text": "Zgniły kompostownik.",

@@ -4,8 +4,10 @@
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.honey_and_wax.title": "Miód i wosk",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.abilities.text": "$(li)$(thing)Wytrzymałość$(): pozwala pszczołom wytwarzać miód w niższych temperaturach. Wytrzymałość 10 pozwala na to nawet przy -16°C, a Wytrzymałość 1 tylko do 2°C.$()$(li)$(thing)Produkcja$(): zwiększa szybkość wytwarzania miodu.$()$(li)$(thing)Mutacja$(): zwiększa zmienność cech przekazywanych podczas rozmnażania$().",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.abilities.title": "Lista zdolności",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.6.text": "$(li)$(thing)Płodność$(): zwiększa szansę na rozmnażanie.$()$(li)$(thing)Ogrodnik$(): daje szansę na przekazanie uprawom niewielkiej ilości składników odżywczych.$()$()$(li)$(thing)Przywracanie przyrody$(): sprawia, że wokół ula pojawiają się nowe kwiaty i lilie wodne.$()$()$(li)$(thing)Spokój$(): zmniejsza szansę, że pszczoły cię zaatakują$().",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.disease.title": "Choroby",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.disease.text": "Pszczoły z wysoką zdolnością mutacji mają szansę nabawić się $(thing)choroby genetycznej$(). Chore pszczoły przekazują schorzenie potomstwu i nie produkują miodu.",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.tips.title": "Wskazówki dotyczące pszczół",
+    "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.tips.text": "$(li)Pszczoły mogą pomagać w nawożeniu $(l:agriculture/greenhouse#planters)grządek!$()$(li)Nawodnione duże grządki liczą się jako kwiaty.$(li)Bycie mokrym chroni przed atakami pszczół.$(li)Niektóre uprawy, np. słoneczniki i len, liczą się jako kwiaty.$(li)Zasięg zdolności $(thing)ogrodnik$() i $(thing)przywracanie przyrody$() jest taki sam jak zasięg kwiatów.",
     "guide.tfg.field_guide.entries.agriculture.beekeeping.pages.relations.title": "Czytaj dalej"
 }

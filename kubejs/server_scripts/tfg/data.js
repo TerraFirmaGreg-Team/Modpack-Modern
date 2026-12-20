@@ -378,6 +378,7 @@ function registerTFGItemSize(event) {
 	event.itemSize('tfc:calendar_clock', "normal", "medium", "tfc_calendar_clock");
 	event.itemSize('tfc:thermometer', "small", "light", "tfc_thermometer");
 	event.itemSize('tfc:vane', "normal", "medium", "tfc_vane");
+	event.itemSize('tfc:power_loom', "large", "very_heavy", "tfc_power_loom");
 	event.itemSize('create:minecart_contraption', "huge", "very_heavy", "minecart_contraption");
     event.itemSize('firmaciv:anchor', 'huge', 'very_heavy', 'anchor')
 }

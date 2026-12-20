@@ -327,5 +327,9 @@
   "gui.xaero_pac_requested_large_claim": "Началось присвоение большой территории... Нажми ПКМ на %1$s, чтобы отменить.",
   "gui.xaero_pac_requested_large_unclaim": "Началась отмена присвоения большой территории... Нажми ПКМ на %1$s, чтобы отменить.",
   "gui.xaero_pac_requested_large_forceload": "Началась разметка большой территории для принудительной загрузки... Нажми ПКМ на %1$s, чтобы отменить.",
-  "gui.xaero_pac_requested_large_unforceload": "Началось снятие разметки принудительной загрузки с большой территории... Нажми ПКМ на %1$s, чтобы отменить."
+  "gui.xaero_pac_requested_large_unforceload": "Началось снятие разметки принудительной загрузки с большой территории... Нажми ПКМ на %1$s, чтобы отменить.",
+  "gui.xaero_pac_add_claiming_anchor": "Добавить якорь привязки",
+  "gui.xaero_pac_remove_claiming_anchor": "Удалить якорь привязки",
+  "gui.xaero_pac_remove_claiming_anchor_confirm_line1": "Удалить этот якорь привязки и все привязанные к нему участки в пределах его радиуса?",
+  "gui.xaero_pac_remove_claiming_anchor_confirm_line2": "Это действие невозможно отменить! Чанк якоря: %1$s"
 }

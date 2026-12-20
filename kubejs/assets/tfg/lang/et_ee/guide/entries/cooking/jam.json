@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.cooking.jam.name": "Moositegu",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.index.text": "$(li)$(bold)$(l:cooking/jam#jarring_station)Purgitamisjaam$()$(li)$(bold)$(l:cooking/jam#shelves)Purgiriiulid$()$(li)$(bold)$(l:cooking/jam#jarbnets)Purgikapid$()",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.title": "Moosi purgitamine",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.text": "$(thing)Purke$() kasutatakse puuviljade pikemaajaliseks säilitamiseks $(thing)moosi$() keetmise teel. Purgid saavad alguse $(thing)tühjade purkidena$(), mida valmistatakse $(thing)klaasitöö$() abil. Seejärel lisatakse $(thing)purgikaas$(), et luua $(thing)kaanega tühi purk$().$(br)Keeda potis $(thing)suhkrut$() koos 2–4 tükiga $(thing)puuviljadest$(). Kui retsept on valmis, vajuta tühja kaanega purki käes hoides klahvi $(item)$(k:key.use)$(), et valmistada $(thing)suletud moosipurk$().",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.title": "Moositeo automatiseerimine",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.text": "Moosi saab massiliselt toota ka $(l:cooking/cooking_methods#vat)pajas$(), kasutades $(l:cooking/cooking_methods#jarring_station)purgitamisjaama$(). Suuna koostisosad patta, kasuta selle sulgemiseks redstone'i ja võta seejärel saadused purgitamisjaamast välja.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.title": "Avamine",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.text": "Retseptides kasutamiseks ava suletud purk esmalt töölaual. Kaant ei ole võimalik tagasi saada. Avatud purk säilib vaid paar päeva!",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.title": "Purgiriiulid",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.text": "$(thing)Purgiriiuleid$() saab kinnitada tugevatele seintele. Neid saab paigaldada otse või klõpsates olemasoleval asetatud purkide plokil. Purgiriiuli pealmine pind loetakse tugevaks aluspinnaks esemete, uute purkide või teiste plokkide asetamiseks.$(br)Purke saab asetada mistahes tugevale pinnale klahviga $(item)$(k:key.use)$(). Üks plokk mahutab neli mistahes sorti purki.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.title": "Purgikapid",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.text": "Purgikapp on dekoratiivne hoiuplokk $(item)purkide$(), $(item)küünalde$() ja $(item)kannude$() jaoks. Seda saab avada ja sulgeda, klõpsates tühja käega ning hoides all klahvi $(item)$(k:key.sneak)$(). Kui sees on küünlad, saab need süüdata, et anda veidi valgust.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.relations.title": "Lisalugemist"
+}

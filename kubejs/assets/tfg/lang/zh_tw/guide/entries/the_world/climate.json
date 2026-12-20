@@ -9,7 +9,7 @@
     "guide.tfg.field_guide.entries.the_world.climate.pages.seasons.title": "季節",
     "guide.tfg.field_guide.entries.the_world.climate.pages.seasons.text": "群巒傳說有四個季節，天氣和氣候會隨之變化！每個季節分為$(thing)初$()、$(thing)中$()、$(thing)末$()三個月。四個季節分別是：$(br)$(li)$(bold)春季$()：3 月 - 5 月$(li)$(bold)夏季$()：6 月 - 8 月$(li)$(bold)秋季$()：9 月 - 11 月$(li)$(bold)冬季$()：12 月 - 2 月",
     "guide.tfg.field_guide.entries.the_world.climate.pages.5.text": "當前季節會影響該地區的溫度、降水(下雨或下雪)和環境本身，例如樹葉變色等。多留意日曆分頁，會很有用！",
-    "guide.tfg.field_guide.entries.the_world.climate.pages.climate.text": "主物品欄介面的另一個分頁是$(thing)氣候$()介面，顯示目前位置的資訊$(li)第一行是整體$(l:https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification)氣候$()。$(li)第二行是$(l:the_world/climate#temperature)年平均溫度$()。$(li)第三行是$(l:the_world/climate#rainfall)年平均降雨量$()。$(li)最後一行是$(l:the_world/climate#temperature)當地目前溫度$()。",
+    "guide.tfg.field_guide.entries.the_world.climate.pages.climate.text": "主物品欄介面的另一個分頁是$(thing)氣候$()介面，顯示目前位置的資訊$(li)第一行是整體$(l:https://en.wikipedia.org/wiki/K%%C3%%B6ppen_climate_classification)氣候$()。$(li)第二行是$(l:the_world/climate#temperature)年平均溫度$()。$(li)第三行是$(l:the_world/climate#rainfall)年平均降雨量$()。$(li)最後一行是$(l:the_world/climate#temperature)當地目前溫度$()。",
     "guide.tfg.field_guide.entries.the_world.climate.pages.climate.title": "氣候",
     "guide.tfg.field_guide.entries.the_world.climate.pages.7.text": "氣候介面",
     "guide.tfg.field_guide.entries.the_world.climate.pages.temperature.title": "溫度",

@@ -22,8 +22,8 @@
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.title": "箭袋",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.quiver.text": "$(bold)欄位$()：8$(br)$(bold)堆疊數量$()：32$(br)$(bold)最大尺寸$()：非常大$(br)$(bold)物品拾取$()：$(2)是$()$(br)$(bold)欄位銷毀$()：$(c)否$()$(br)$(bold)限制$()：$(6)$(t:#sns:allowed_in_quiver)箭矢、標槍$()",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.title": "背包",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)欄位$()：36-120$(br)$(bold)堆疊數量$()：64-128$(br)$(bold)最大尺寸$()：非常大$(br)$(bold)物品拾取$()：需要升級$(br)$(bold)欄位銷毀$()：需要升級$(br)$(bold)限制$()：無",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "工具腰帶",
-    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text": "$(item)工具腰帶$()很特別：一開始只有 2 格，可用小袋升級到 9 格。裝備在$(l:craftsmanship/clothing#curios)腰帶飾品欄$()後，按住$(item)$(k:key.toolbelt.open)$()即可從環狀選單取用其中物品，非常適合快速切換工具。",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text": "$(bold)欄位$()：27-108$(br)$(bold)堆疊數量$()：64$(br)$(bold)最大尺寸$()：非常大(裝上$(item)超大模組$()後為極大)$(br)$(bold)物品拾取$()：需要模組$(br)$(bold)欄位銷毀$()：需要模組$(br)$(bold)限制$()：無$(br2)可安裝多種$(thing)模組$()，取得額外功能",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title": "工具腰帶模組",
+    "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text": "$(item)工具腰帶$()是背包專用的特殊升級。它有整整 16 格，但只能放$(6)$(t:#gregpacks:toolbelt_allowed)工具$()。安裝在$(item)背包$()後，按住$(item)$(k:key.gregpacks.toolbelt)$()即可從環形選單取用其中物品，非常適合快速切換工具。合成時也會自動取出所需工具。",
     "guide.tfg.field_guide.entries.logistics.personal_storage.pages.relations.title": "延伸閱讀"
 }

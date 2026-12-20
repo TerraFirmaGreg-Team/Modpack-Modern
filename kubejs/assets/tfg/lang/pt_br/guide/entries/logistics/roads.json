@@ -1,6 +1,16 @@
 {
+    "guide.tfg.field_guide.entries.logistics.roads.name": "Rodovias",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.index.title": "Índice",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.intro.title": "Introdução",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.mattock.title": "Enxadões",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.concrete.title": "Concreto",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.concrete_road.title": "Estradas de Concreto",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.asphalt.title": "Asfalto",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.asphalt_road.title": "Estrada de Asfalto",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.asphalt_mix.title": "Mistura de Asfalto",
     "guide.tfg.field_guide.entries.logistics.roads.pages.width_adjustment_slider.title": "Controle de Largura",
     "guide.tfg.field_guide.entries.logistics.roads.pages.variable_width_path.title": "Largura do Caminho",
     "guide.tfg.field_guide.entries.logistics.roads.pages.randomizer_button.title": "Botão Aleatório",
-    "guide.tfg.field_guide.entries.logistics.roads.pages.random_material_path.title": "Materiais Aleatórios"
+    "guide.tfg.field_guide.entries.logistics.roads.pages.random_material_path.title": "Materiais Aleatórios",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.relations.title": "Leitura Complementar"
 }

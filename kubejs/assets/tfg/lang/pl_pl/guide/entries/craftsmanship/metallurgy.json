@@ -10,8 +10,9 @@
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.casting.title": "Odlewanie",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.9.text": "Uważaj, naczynie będzie gorące! Wytwórz $(thing)drewniane szczypce$() z dwóch patyków i noża, a następnie trzymaj je w drugiej ręce, aby bezpiecznie przenosić gorące naczynie.",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.10.text": "Przytrzymaj naczynie i $(item)$(k:key.use)$(), aby otworzyć interfejs $(thing)odlewania$().",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.14.text": "Piła pozwala przerabiać pnie na $(l:game_mechanics/mining#supports)podpory$() i $(thing)deski$(), z których można dalej wytworzyć m.in. bloki desek, stół rzemieślniczy, beczki i skrzynie. Przydaje się też do zrobienia $(l:logistics/boats#canoe)kanoe$().",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloying.title": "Tworzenie stopów",
-    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.text": "Przykładowy przepis na stop brązu: 70-80% miedzi + 20-30% cyny = brąz.",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.text": "Przykładowy przepis na stop brązu: 70-80%% miedzi + 20-30%% cyny = brąz.",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.title": "Przepis na stop",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.utility_alloys.text": "Wiele stopów nie nadaje się do wytwarzania narzędzi, mimo że nadal są potrzebne. Do najważniejszych wczesnych stopów użytkowych należą $(thing)mosiądz$(), $(thing)różowe złoto$(), $(thing)srebro próby 925$(), $(thing)stop cyny$() i $(thing)czerwony stop$().",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.utility_alloys.title": "Stopy użytkowe",
@@ -20,6 +21,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector_view.text": "Kilofy geologiczne z czerwonej i niebieskiej stali: duży symbol $(bold)$(#D68400)❗$() jest wyświetlany w trybie widoku rentgenowskiego „na żyłę”, a mniejsze symbole w trybie „na blok”.",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector_view.title": "Widok kilofa geologicznego",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector.title": "Cyfrowy wykrywacz rud",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.prospector.text": "Nadeszła era technologii! A wraz z nią nowe sposoby szukania żył rud!$(br)$(item)Wykrywacze rud$() to rozwiązanie $(thing)GregTecha$() do znajdowania żył rud i złóż płynów w twoim świecie. Zasięg i możliwości wykrywaczy rud zależą od $(#ff1100)poziomu napięcia$().",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.27.text": "Przykład tego, co możesz zobaczyć za pomocą $(#e373ff)wykrywacza rud AN$(). Pamiętaj o naładowaniu baterii!",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.relations.title": "Czytaj dalej"
 }
