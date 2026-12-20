@@ -93,7 +93,7 @@ body:
         "We recommend always using https://mclo.gs/."
         
         > [!CAUTION]
-        > If you skip this step, this issue might be **labeled** with `please add a reproduction` and **closed.`
+        > If you skip this step, this issue might be **labeled** with `please add a reproduction` and **closed**.
       placeholder: https://mclo.gs/MydIQBu...
 
   - type: textarea
