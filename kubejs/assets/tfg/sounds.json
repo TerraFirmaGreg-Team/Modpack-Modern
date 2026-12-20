@@ -1074,6 +1074,72 @@
 			}
 		]
 	},
+	"ambient.mercury.additions": {
+		"sounds": [
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition1",
+				"pitch": 0.8,
+				"volume": 0.06,
+				"weight": 3
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition2",
+				"pitch": 0.7,
+				"volume": 0.06,
+				"weight": 3
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition3",
+				"pitch": 0.1,
+				"volume": 0.06,
+				"weight": 3
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition4",
+				"volume": 0.07,
+				"weight": 3
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition5",
+				"volume": 0.07,
+				"weight": 3
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/addition6",
+				"volume": 0.15
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/enish1",
+				"pitch": 0.2,
+				"volume": 0.1,
+				"weight": 10
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/enish2",
+				"pitch": 0.2,
+				"volume": 0.1,
+				"weight": 6
+			},
+			{
+				"name": "minecraft:ambient/nether/warped_forest/enish3",
+				"pitch": 0.2,
+				"volume": 0.07,
+				"weight": 6
+			}
+		]
+	},
+	"ambient.mercury.mood": {
+		"sounds": [
+			"minecraft:ambient/nether/warped_forest/mood1",
+			"minecraft:ambient/nether/warped_forest/mood2",
+			"minecraft:ambient/nether/warped_forest/mood3",
+			"minecraft:ambient/nether/warped_forest/mood4",
+			"minecraft:ambient/nether/warped_forest/mood5",
+			"minecraft:ambient/nether/warped_forest/mood6",
+			"minecraft:ambient/nether/warped_forest/mood7",
+			"minecraft:ambient/nether/warped_forest/mood8"
+		]
+	},
 	"music.mercury": {
 		"sounds": [
 			{

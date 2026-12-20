@@ -24,6 +24,47 @@
 						"mossy": "tfg:rock/mossy_cobble_mercury",
 						"loose": "tfg:loose/mercury_stone"
 					},
+					"red_granite": {
+						"raw": "gtceu:red_granite",
+						"hardened": "tfg:rock/hardened_red_granite",
+						"gravel": "tfg:rock/gravel_red_granite",
+						"cobble": "gtceu:red_granite_cobblestone",
+						"sand": "tfc:sand/red",
+						"sandstone": "tfc:raw_sandstone/red",
+						"spike": "tfg:spike/red_granite_spike",
+						"loose": "tfg:loose/red_granite"
+					},
+					"crackrack": {
+						"raw": "beneath:crackrack",
+						"hardened": "tfg:rock/hardened_crackrack",
+						"gravel": "tfg:rock/gravel_crackrack",
+						"cobble": "tfg:rock/cobble_crackrack",
+						"sand": "tfc:sand/pink",
+						"sandstone": "tfc:raw_sandstone/pink",
+						"spike": "tfg:spike/crackrack_spike",
+						"loose": "tfg:loose/crackrack"
+					},
+					"scoria": {
+						"raw": "create:scoria",
+						"hardened": "tfg:rock/hardened_scoria",
+						"gravel": "tfg:rock/gravel_scoria",
+						"cobble": "tfg:rock/cobble_scoria",
+						"sand": "tfc:sand/brown",
+						"sandstone": "tfc:raw_sandstone/brown",
+						"spike": "tfg:spike/scoria_spike",
+						"loose": "tfg:loose/scoria"
+					},
+					"blackstone": {
+						"raw": "minecraft:blackstone",
+						"hardened": "tfg:rock/hardened_blackstone",
+						"gravel": "tfg:rock/gravel_blackstone",
+						"cobble": "tfg:rock/cobble_blackstone",
+						"mossy": "tfg:rock/mossy_cobble_blackstone",
+						"sand": "tfc:sand/black",
+						"sandstone": "tfc:raw_sandstone/black",
+						"spike": "tfg:spike/blackstone_spike",
+						"loose": "beneath:blackstone_pebble"
+					},
 					"basalt": "tfc:basalt"
 				},
 				"layers": [],
@@ -51,11 +92,88 @@
 				"type": "minecraft:multi_noise",
 				"biomes": [
 					{
-						"biome": "tfg:mercury/placeholder_biome",
+						"biome": "tfg:mercury/shattered_planet",
 						"parameters": {
-							"temperature": 0,
+							"temperature": [ -2, 2 ],
 							"humidity": 0,
-							"continentalness": 0,
+							"continentalness": [ 0.8, 2 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+
+
+					{
+						"biome": "tfg:mercury/shattered_planet_edge",
+						"parameters": {
+							"temperature": [ 0, 2 ],
+							"humidity": 0,
+							"continentalness": [ 0.6, 0.8 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+					{
+						"biome": "tfg:mercury/large_shards",
+						"parameters": {
+							"temperature": [ -1, 0 ],
+							"humidity": 0,
+							"continentalness": [ 0.6, 0.8 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+					{
+						"biome": "tfg:mercury/small_shards",
+						"parameters": {
+							"temperature": [ -2, -1 ],
+							"humidity": 0,
+							"continentalness": [ 0.6, 0.8 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+
+
+
+					{
+						"biome": "tfg:mercury/large_shards",
+						"parameters": {
+							"temperature": [ 0, 2 ],
+							"humidity": 0,
+							"continentalness": [ -2, 0.6 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+					{
+						"biome": "tfg:mercury/small_shards",
+						"parameters": {
+							"temperature": [ -0.5, 0 ],
+							"humidity": 0,
+							"continentalness": [ -2, 0.6 ],
+							"erosion": 0,
+							"weirdness": 0,
+							"depth": 0,
+							"offset": 0
+						}
+					},
+					{
+						"biome": "tfg:mercury/void",
+						"parameters": {
+							"temperature": [ -2, -0.5 ],
+							"humidity": 0,
+							"continentalness": [ -2, 0.6 ],
 							"erosion": 0,
 							"weirdness": 0,
 							"depth": 0,

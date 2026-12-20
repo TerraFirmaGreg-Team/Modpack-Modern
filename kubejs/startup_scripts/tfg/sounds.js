@@ -34,6 +34,8 @@ function registerTFGSounds(event) {
     event.create('tfg:ambient.venus_plode')
     event.create('tfg:music.venus')
 
+    event.create('tfg:music.mercury.additions')
+    event.create('tfg:music.mercury.mood')
     event.create('tfg:music.mercury')
 
     event.create('tfg:music.europa')

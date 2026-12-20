@@ -1,5 +1,5 @@
 {
-    "name": "ad_astra_orbit",
+    "name": "ad_astra_mercury",
     "dimension-names": [
         "mercury"
     ],
@@ -22,5 +22,9 @@
                 }
             ]
         }
+    ],
+    "bad-regions": [
+        "cold",
+        "sky"
     ]
 }
