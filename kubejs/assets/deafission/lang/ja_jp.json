@@ -30,5 +30,7 @@
 	"emi.deafission.throttle_component_key": "スロットル:",
 	"material.deafission.flibe": "FLiBe Coolant",
 	"material.deafission.flibe_hot": "FLiBe Coolant（Hot）",
+	"tooltip.deafission.fuelcell.avgheat": "平均熱量: %s heat",
+	"tooltip.deafission.fuelcell.avgheat_none": "平均熱量: §7--- §rheat",
 	"tooltip.deafission.fuelcell.heat": "熱: %s%%"
 }

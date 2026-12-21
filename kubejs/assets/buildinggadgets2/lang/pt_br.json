@@ -2,6 +2,7 @@
   "buildinggadgets2.buttons.save": "Salvar",
   "buildinggadgets2.gui.range": "Alcance",
   "buildinggadgets2.modes.surface": "Superfície",
+  "buildinggadgets2.radialmenu.copypastemenu": "Menu de Configurações",
   "buildinggadgets2.radialmenu.rotate": "Rodar",
   "buildinggadgets2.screen.cancel": "Cancelar",
   "buildinggadgets2.screen.clear": "Limpar",
@@ -12,5 +13,6 @@
   "buildinggadgets2.templatename": "Nome: %s",
   "buildinggadgets2.tooltips.holdshift": "Segure Shift para detalhes",
   "buildinggadgets2.tooltips.range": "Alcance: %d",
-  "key.buildinggadgets2.range": "Alcance"
+  "key.buildinggadgets2.range": "Alcance",
+  "key.buildinggadgets2.settings_menu": "Menu de Configurações"
 }

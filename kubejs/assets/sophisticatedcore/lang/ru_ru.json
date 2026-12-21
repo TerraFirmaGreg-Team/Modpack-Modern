@@ -297,6 +297,6 @@
 	"tooltip.sophisticatedcore.linked_storage.primary": "Основное соединение",
 	"tooltip.sophisticatedcore.linked_storage.secondary": "Соединено",
 	"item.sophisticatedcore.storage.tooltip.fluid_xp": "%s уровней опыта %s",
-	"item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s мБ %s",
+	"item.sophisticatedcore.storage.tooltip.fluid_with_capacity": "%s / %s mB %s",
 	"item.sophisticatedcore.storage.tooltip.fluid_xp_with_capacity": "%s / %s уровней опыта %s"
 }

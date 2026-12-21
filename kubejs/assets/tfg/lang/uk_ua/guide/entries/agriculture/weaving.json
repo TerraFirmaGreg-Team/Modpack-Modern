@@ -9,5 +9,8 @@
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Тканина",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "Рецепт $(thing)вовняної тканини$() вимагає 16 одиниць $(thing)вовняної пряжі$(). Додавання матеріалу до ткацького верстата здійснюється за допомогою натискання $(item)$(k:key.use)$(). Потім утримуй $(item)$(k:key.use)$(), щоб запустити роботу верстата. Коли процес завершиться, натисни $(item)$(k:key.use)$(), щоб отримати готовий предмет.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Стадії роботи ткацького верстата.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "Механічний ткацький верстат",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "$(thing)Механічний ткацький верстат$() можна автоматизувати, подавши $(thing)механічну енергію$() на його правий бік.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "Заповни механічний ткацький верстат так само, як звичайний, і він сам ткатиме для тебе тканину. За швидкості 16 $(thing)об/хв$(), яка є максимальною, він тче так само швидко, як під час ручної роботи на звичайному верстаті, за 8 об/хв удвічі повільніше, а за 4 об/хв вчетверо повільніше. Лійки можуть завантажувати матеріали з боків і забирати готову тканину знизу. Механічні ткацькі верстати не можна використовувати вручну.",
     "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Докладніше"
 }

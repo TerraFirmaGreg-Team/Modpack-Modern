@@ -35,7 +35,7 @@
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.20.text": "硬化後のオーブン構造例。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.21.text": "オーブンかまど用の断熱材を作成すると、側面や背面の断熱処理が不要になります。ただし煙突の設置やオーブン本体の断熱は必要です。$(item)$(k:key.use)$() で適用してください。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.title": "装飾",
-    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.text": "$(thing)カウンター$() および $(thing)仕上げ$() は、オーブンの部品として扱われる外観用ブロックです。仕上げは $(item)$(k:key.use)$() を使用して適用します。仕上げを適用できるのは $(n)レンガ$() オーブンブロックのみです。普通のレンガブロックには石仕上げを適用することはできません。外観を統一するには、$(item)密封レンガ$() を使用してください。",
+    "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.countertop.text": "$(thing)カウンター$() および $(thing)仕上げ$() は、オーブンの部品として扱われる外観用ブロックです。仕上げは $(item)$(k:key.use)$() を使用して適用します。仕上げを適用できるのは $(n)レンガ$() オーブンブロックのみです。普通のレンガブロックには石材仕上げを適用することはできません。外観を統一するには、$(item)密封レンガ$() を使用してください。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.title": "オーブンホッパー",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.oven_hopper.text": "$(thing)オーブンホッパー$()は、対面にあるオーブンかまどに原木を投入します。16本の原木（4つを4スタック）を収納し、インベントリへは上部にアイテムをドロップすることで供給できます。$(br)アイテムパイプでも同じことができますが、断熱材としての役割は果たせません。",
     "guide.tfg.field_guide.entries.cooking.cooking_methods.pages.ashtray.title": "灰受け",

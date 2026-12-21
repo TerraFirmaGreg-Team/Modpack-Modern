@@ -12,7 +12,7 @@
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.hellforge.text": "空へのアクセスがないため、$(l:craftsmanship/charcoal_forge)木炭炉$()は深界では機能しません！$(br2)$(thing)獄炎炉$()は、燃料、製品、加熱能力のすべてにおいて高い容量を誇る、必要以上に巨大な炉です。一度に最大9つの$(l:craftsmanship/crucible)るつぼ$()を加熱でき、さらに空へのアクセスも不要です！$(br2)オーバーワールドでも使用可能です。",
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.9.name": "獄炎炉",
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.9.text": "あらゆるタイプの $(l:agriculture/aqueducts)用水路$() が機能します。",
-    "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.10.text": "獄炎炉を構築するには、用水路の水路に溶岩を流し、さらに21個の獄炎レンガが必要です。中央の3×3のエリアには、それぞれ7個の木炭が入った$(l:craftsmanship/charcoal_pit)木炭の山$()を配置し、火をつけて炉を稼働させる必要があります。$(br2)過熱を防ぐため、下層ではなく深界の上層にある小さな溶岩湖の溶岩を使用することをお勧めします。",
+    "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.10.text": "獄炎炉を構築するには、用水路の水路に溶岩を流し、さらに21個の獄炎レンガブロックが必要です。中央の3×3のエリアには、それぞれ7個の木炭が入った$(l:craftsmanship/charcoal_pit)木炭の山$()を配置し、火をつけて炉を稼働させる必要があります。$(br2)過熱を防ぐため、下層ではなく深界の上層にある小さな溶岩湖の溶岩を使用することをお勧めします。",
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.11.text": "獄炎炉のアイテムスロットには、燃料や精錬対象のアイテムが入る場合がありますが、その区別はありません。入れるものには注意してください！右側のスロットは、木炭炉と同様に、どの金属が溶けてその形になるかを示しています。画面上の溶岩メーターは温度を示しています。",
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.rope_ladder.title": "縄はしご",
     "guide.tfg.field_guide.entries.beneath.beneath_mechanics.pages.rope_ladder.text": "$(thing)縄はしご$()は、深界での移動に最適なアイテムです。通常のはしごと異なり、側面に支えとなるブロックがなくても崖の端からぶら下げる事ができ、スタック全体を一度に設置したり拾ったりすることができます。$(br)$(item)麻の繊維$()は、$(l:beneath/beneath_wild_fruits#oil_palm) アブラヤシ$()から入手でき、$(item)ロープコイル$()は、$(thing)コイル$()や$(thing)その他の布$()からクラフトできます。",
