@@ -26,5 +26,12 @@
   "kubejs.ponder.steam_engine.text_2": "引擎必須連接飛輪，並用管線輸入蒸汽才能運作",
   "kubejs.ponder.steam_engine.text_3": "輸入紅石訊號即可關閉",
   "tfg.ponder.tag.tfg_ponders": "TFG 自訂思索",
-  "tfg.ponder.tag.tfg_ponders.description": "群巒思索中……"
+  "tfg.ponder.tag.tfg_ponders.description": "群巒思索中……",
+  "kubejs.ponder.fan_processing.header": "使用鼓風機加工物品",
+  "kubejs.ponder.fan_processing.text_1": "在§l§5TF§8G§r用鼓風機清洗物品需要將水泵入鼓風機",
+  "kubejs.ponder.fan_processing.text_2": "用蒸餾水可能會有更好的產出",
+  "kubejs.ponder.fan_processing.text_3": "還需要依照使用的流體為鼓風機設置相應的電路編號",
+  "kubejs.ponder.fan_processing.text_4": "將要加工的物品放置到置物台",
+  "kubejs.ponder.fan_processing.text_5": "... 或輸送帶",
+  "kubejs.ponder.fan_processing.text_6": "鼓風機的轉速影響加工的距離以及速度"
 }

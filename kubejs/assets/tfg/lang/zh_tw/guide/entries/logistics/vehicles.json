@@ -57,7 +57,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.36.text": "做法可以很簡單：收油門、放襟翼。$(br2)但有時你還是會落入後者。燃料耗盡是最常見的「快速下降」方式，但不一定致命。$(br2)飛機沒有引擎也能滑翔，給你一小段時間找塊平地充當臨時跑道。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.37.text": "如果找不到平地，水面也是好選擇，重落地時不會爆炸，也能在半空中跳機。絕對要避開丘陵地形。$(br2)最後，多帶幾組$(l:logistics/repairing)修理工具組$()總沒錯。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.title": "使用信標",
-    "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.text": "$(item)信標$()(來自$(9)$(italic)沉浸式載具$()，不是原版的那種)用來設定導航點，供某些飛機上的儀表使用。$(br2)放置信標並$(l:craftsmanship/scribing_table)替它命名$()後，就能在 $(item)U$() $(thing)面板$()中選取。選取的信標存在時顯示綠色，不存在則顯示紅色。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.text": "$(item)信標$()(來自$(9)$(italic)沉浸式載具$()，不是原版那種)用來設定導航點，供某些飛機上的儀表使用。$(br2)放置信標並用$(item)棘輪扳手$()命名後，就能在 $(item)U$() $(thing)面板$()內選取。選取的信標存在時顯示綠色，不存在則顯示紅色。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.39.text": "選取信標後，所有儀表都會以它為基準運作。$(br2)有兩種儀表會用到信標。$(thing)ADF$()(自動定向儀)單純指向選取的信標，$(thing)ILS$()(儀表降落系統)則有點不同。$(br2)$(thing)ILS$() 利用信標的$(thing)方位$()和$(thing)下滑道$()協助你對準降落。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.40.text": "$(thing)下滑道$()是降落角度，$(thing)方位$()是降落航向。$(br2)ILS 上的兩條指示桿會依你偏離信標的程度移動，兩條都置中就代表你在降落航道上。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.title": "結語",

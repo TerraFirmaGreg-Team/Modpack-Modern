@@ -46,7 +46,7 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.oven_baked.title": "オーブン焼き",
     "guide.tfg.field_guide.entries.cooking.decay.pages.oven_baked.text": "$(l:cooking/cooking_methods#top_oven)オーブン$()で食材を焼くことは、調理によって食材を保存する上で2番目に優れた方法です。これは、補正値0.9を持つ$(7)$(bold)オーブン焼き$()という特性を付与するためです。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cellar.title": "貯蔵庫",
-    "guide.tfg.field_guide.entries.cooking.decay.pages.cellar.text": "$(thing)貯蔵庫$() は、$(item)空調機$() によって制御されるマルチブロック設備です。貯蔵庫マルチブロックは、四方を $(thing)$(t:#firmalife:cellar_insulation)密閉レンガ$() で完全に囲まれている必要があります。空調機は、貯蔵庫の最下層で壁に接するように設置する必要があります。$(item)$(k:key.use)$() を使用して空調機を起動してください。構造に何らかの変更を加えた場合は、空調機を再起動する必要があります。$(br)貯蔵庫の最大内部容積は31x31x31ブロックです。",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.cellar.text": "$(thing)貯蔵庫$() は、$(item)空調機$() によって制御されるマルチブロック設備です。貯蔵庫マルチブロックは、四方を $(thing)$(t:#firmalife:cellar_insulation)密閉レンガブロック$() で完全に囲まれている必要があります。空調機は、貯蔵庫の最下層で壁に接するように設置する必要があります。$(item)$(k:key.use)$() を使用して空調機を起動してください。構造に何らかの変更を加えた場合は、空調機を再起動する必要があります。$(br)貯蔵庫の最大内部容積は31x31x31ブロックです。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.21.text": "貯蔵庫は、食品の保存や$(l:cooking/cheese#cheese_wheel)チーズの熟成$()に利用されます。食品を収納するには、$(l:cooking/decay#shelf)食品棚$()や$(l:cooking/decay#shelf)吊り下げ棚$()を使用するか、チーズを床や$(thing)バレルラック$()の上に置くことで行います。 $(l:craftsmanship/barrels)樽$()を使った酢漬けでの保存は、貯蔵庫内で保管することでその効果が高まります。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.22.text": "$(br2)貯蔵庫は、$(l:the_world/climate#temperature)低温環境$()においてより高い性能を発揮します。$(li)$(2)0°C以上：$() 棚 0.4、吊り下げ 0.35$(li)$(2)0°C以下：$() 棚 0.35、吊り下げ 0.3$(li)$(2)-12°C以下：$() 棚 0.25、吊り下げ 0.25$(br2)樽での酢漬けには、温度に関係なく、一律0.35の劣化補正値が適用されます。",
     "guide.tfg.field_guide.entries.cooking.decay.pages.23.text": "貯蔵庫の構造例。",

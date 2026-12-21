@@ -1,6 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.name": "炉とふいご",
-    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.charcoal_forge.text": "$(thing)木炭炉$()は、金属、陶器、レンガなどのアイテムを$(l:game_mechanics/heating)加熱$()したり、溶かしたりするために使用される装置です。$(br)また、炉は、$(l:craftsmanship/crucible)るつぼ$()を機能させるためにも必要です。$(br)5つの $(thing)石$()ブロック（丸石、未加工の石、レンガなど）で、7層または8層の $(l:craftsmanship/charcoal_pit#charcoal_pile)木炭の山$()を囲むように構築し、火をつければ炉が完成します。",
+    "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.charcoal_forge.text": "$(thing)炉$()は、金属、陶器、レンガなどのアイテムを$(l:game_mechanics/heating)加熱$()したり、溶かしたりするために使用される装置です。$(br)また、炉は、$(l:craftsmanship/crucible)るつぼ$()を機能させるためにも必要です。$(br)5つの $(thing)石$()ブロック（丸石、未加工の石、レンガなど）で、7層または8層の $(l:craftsmanship/charcoal_pit#charcoal_pile)木炭の山$()を囲むように構築し、火をつければ炉が完成します。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.name": "炉",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.1.text": "点火準備が整った、完成した炉の構造。",
     "guide.tfg.field_guide.entries.craftsmanship.charcoal_forge.pages.2.text": "炉が機能するには煙道が必要です。炉の真上にあるブロックは空気、または$(l:craftsmanship/crucible)るつぼ$()でなければなりません。そして、真上、または近くの8つのエリアの1つが$(italic)空と通じている必要があります！$()$(br2)$(l:craftsmanship/charcoal_forge#bellows)ふいご$()を炉の1ブロック上、かつ隣接する位置に設置することで、炉が到達できる最高温度を上げることができます。ただし、これは厳密には必須ではありません。",

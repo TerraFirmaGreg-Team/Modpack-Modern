@@ -159,6 +159,7 @@
 	"block.tfg.rock.raw.geyserite": "Geiserita Bruta",
 	"block.tfg.rock.spike.geyserite": "Espinho de Geiserita",
 	"block.tfg.halite": "Enxofre",
+	"block.tfg.rock.pillar_calcite": "Pilar de Calcita",
 	"block.tfg.mushroom_roots": "Raízes de Cogumelo",
 	"block.tfg.mushroom_sprouts": "Brotos de Cogumelo",
 	"block.tfg.charred_log": "Tronco Carbonizado",
@@ -295,6 +296,9 @@
 	"block.tfg.flax": "Linho",
 	"block.tfg.flax_wild": "Linho Silvestre",
 	"block.tfg.flax_dead": "Linho Morto",
+	"block.tfg.cotton": "Algodão",
+	"block.tfg.cotton_wild": "Algodão Selvagem",
+	"block.tfg.cotton_dead": "Algodão Morto",
 	"block.tfg.casings.machine_casing_iron_desh": "Invólucro de Máquina de Desh",
 	"block.tfg.casings.machine_casing_stainless_evaporation": "Invólucro de Máquina Evaporadora de Aço Inox",
 	"block.tfg.casings.machine_casing_vacuum_engine_intake": "Carcaça de Admissão a Vácuo",
@@ -409,5 +413,6 @@
 	"block.tfg.strophar_support_horizontal": "Suporte Horizontal Strophar",
 	"block.tfg.wood.fence.araucaria": "Cerca de Araucária",
 	"block.tfg.wood.fence.beech": "Cerca de Faia",
-	"block.tfg.wood.fence.mahoe": "Cerca de Mahoe"
+	"block.tfg.wood.fence.mahoe": "Cerca de Mahoe",
+	"block.tfg.cotton_block": "Bloco de Algodão"
 }

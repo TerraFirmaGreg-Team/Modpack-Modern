@@ -1,0 +1,19 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.name": "Botok és kövek",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.0.text": "A $(tfg)-ben, az első dologok amit megszerezhetsz azok a botok, gallyak, kovakövek, és felszíni kőzetdarabok. Szinte minden éghajlaton megtalálhatóak, elszórva a földön.$(item)$(k:key.use)$() vagy üsd ki őket a felvevésükhöz.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.name": "Példa",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.1.text": "Néhány gyakori bot és kő.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knapping.text": "Azon kívül, hogy a botokat és gallyakat a földről feltudod szedni, botokat szerezhetsz úgy is, hogy kiütöd a leveleket kézzel. Miután szereztél elég botot és követ, nekikezdhetsz a $(thing)pattintásnak$(). A pattintás olyan folyamat ahol két követ egymásnak ütsz, hogy egy bizonyos formát létrehozzál. A pattintáshoz legalább két követ tarts a kezedben, és jobb klikklej a levegőbe, amivel megfog jelenni a $(thing)kőpattintási felület$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.3.text": "Kőpattintási felület.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.4.text": "Ahhoz, hogy egy bizonyos tárgyat pattintsál, elkell távolítanod a négyzeteket addig még nem éred el a kívánt formát és utána nyomd meg a $(item)$(k:key.attack)$()ot. Példa gyanánt készíts egy késpengét, úgy hogy az egyezzen a jobboldalt lévő recepttel.$(br2)A receptekhez hasonlóan a kívánt formának helye nem számít a kimenetnél, és néhány receptnek több változata is van ami helyes.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.knife.text": "Egy késpenge különböző kövekből pattintva.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.title": "Kovakőpattintás",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.flint.text": "A kovakő használható ugyan azon tárgyak készítéséhez mint a kő, valamint egyedi tárgyakhoz is, mint pl. a nyílhegy. A kovakőtárgyak jobbak a kőtárgyakhoz képest tulajdonságaikat nézve. Könnyedén találhatsz kovakövet folyók és tavak medrében.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.7.text": "Minden kőeszköz fejet össze lehet rakni egy bottal, gallyal, csonttal vagy más rúddal, hogy elkészítsd az eszközödet.$(br2)A kőkést lehet használni $(thing)szalma$() szerzésére a fű levágásával.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.8.text": "A$(thing)baltákat$() fák egészben való kivágásához használhatod, rönkök és levekkel együtt. Szükséges még $(l:the_world/wild_fruits#fruit_trees) gyümölcsfák csemetéinek$() megszerzéséhez.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.9.text": "Az $(thing)ásók$() föld típusú blokkok kiszedésére használható. $(thing)Utakat$() is készíthetsz vele, ha $(thing)földön$() vagy $(thing)füven$() használod.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.10.text": "A $(thing) kapák $() hasznosak a $(l:agriculture/growing_crops)földműveléshez$(), de használhatok levelek levágásához vagy más növényekhez is mint a kések.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.11.text": "A $(thing)kalapácsokat$() használhatod $(l:game_mechanics/damage_types)zúzó$() fegyverként is, de sokkal hasznosabbak a $(l:craftsmanship/anvils)kovácsoláshoz$().",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.12.text": "És végül a $(thing)dárdák$(), amiket primitív fegyverként használhatsz, eldobhatod őket vagy használhatod $(l:game_mechanics/damage_types) szúró$() fegyverként.",
+    "guide.tfg.field_guide.entries.craftsmanship.sticks_and_stones.pages.relations.title": "További olvasnivalók"
+}

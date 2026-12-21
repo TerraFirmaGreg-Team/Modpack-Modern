@@ -20,6 +20,6 @@
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.instant_radiation.title": "即時被曝",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.instant_radiation.text": "この効果により、プレイヤーは$(l:game_mechanics/hazards#radioactive_materials)放射線ダメージ$()を即座に受けます。",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.title": "危篤状態",
-    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.text": "この効果は、残された最後の数分を数えるタイマーを開始します。時間切れになると死亡します。",
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.final_moments.text": "この効果は、あなたにとって残された時間です。時間切れになると死亡します。",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.relations.title": "関連項目"
 }

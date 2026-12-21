@@ -1,12 +1,13 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.panning.name": "Płukanie i płuczki",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.panning.title": "Płukanie",
-    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "Glina może zostać $(l:craftsmanship/pottery)wyrzeźbiona$() do formy miski, jak pokazano powyżej.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.1.text": "Z gliny można $(l:craftsmanship/pottery)wyrzeźbić$() sito, jak pokazano powyżej.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.name": "Przykładowe złoże",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.3.text": "Złoża rudy w żwirze.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.title": "Płuczki",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.sluice.text": "$(thing)Płuczka$() to urządzenie do automatycznego przetwarzania $(thing)złóż rud$(). Daje te same produkty co $(l:craftsmanship/panning#panning)płukanie$(), z nieco większym prawdopodobieństwem.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.8.text": "Prawidłowo ustawiona płuczka.",
+    "guide.tfg.field_guide.entries.craftsmanship.panning.pages.9.text": "Aby użyć płuczki, wrzuć złoża do strumienia wody i pozwól, by woda je do niej zaniosła. Pojawią się na płuczce, a po pewnym czasie z jej dolnej części mogą wypaść przetworzone przedmioty.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.10.text": "Pracująca płuczka z przedmiotami w środku.",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.expected_products.title": "Możliwe produkty",
     "guide.tfg.field_guide.entries.craftsmanship.panning.pages.relations.title": "Czytaj dalej"
