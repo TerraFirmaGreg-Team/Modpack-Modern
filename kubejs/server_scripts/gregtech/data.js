@@ -57,6 +57,12 @@ const registerGTCEUHeats = (event) => {
 			makeItemHeatByTagPrefix(TagPrefix.rawOre, material, tfcProperty, 1.429)
 			makeItemHeatByTagPrefix(TFGTagPrefix.richRawOre, material, tfcProperty, 1.429)
 			makeItemHeatByTagPrefix(TFGTagPrefix.poorRawOre, material, tfcProperty, 1.429)
+			
+			makeItemHeatByTagPrefix(TagPrefix.gemExquisite, material, tfcProperty, 1.429)
+			makeItemHeatByTagPrefix(TagPrefix.gemFlawless, material, tfcProperty, 1.429)
+			makeItemHeatByTagPrefix(TagPrefix.gem, material, tfcProperty, 1.429)
+			makeItemHeatByTagPrefix(TagPrefix.gemFlawed, material, tfcProperty, 1.429)
+			makeItemHeatByTagPrefix(TagPrefix.gemChipped, material, tfcProperty, 1.429)
 
 			// Ore processing stages
 			makeItemHeatByTagPrefix(TagPrefix.dustImpure, material, tfcProperty, 1.429)
