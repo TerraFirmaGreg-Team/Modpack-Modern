@@ -706,6 +706,8 @@ function registerTFCFluidTags(event) {
 	event.add("tfc:usable_in_ingot_mold", "gtceu:cobalt_brass");
 	event.add("tfc:usable_in_ingot_mold", "gtceu:aluminium_silicate");
 	event.add("tfc:usable_in_ingot_mold", "gtceu:electrum");
+	event.add("tfc:usable_in_ingot_mold", "gtceu:cupronickel");
+	event.add("tfc:usable_in_ingot_mold", "tfg:maldonite");
 
 	event.add("tfc:usable_in_ingot_mold", "gtceu:wax");
 
