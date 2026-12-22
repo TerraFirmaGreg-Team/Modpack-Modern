@@ -4,7 +4,8 @@ const registerTFGBlocks = (event) => {
 
 	registerTFGDimensionMarkerBlocks(event)
 	registerTFGCrops(event)
-	registerTFGCeramicBlocks(event)
+	registerTFGVaseBlocks(event)
+	registerTFGRoofBlocks(event)
 	registerTFGMudBrickBlocks(event)
 	registerTFGRockBlocks(event)
 	registerTFGSupportBlocks(event)
