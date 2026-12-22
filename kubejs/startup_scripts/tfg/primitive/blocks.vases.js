@@ -1,6 +1,10 @@
 "use strict";
 
+
+
+
 function registerTFGVaseBlocks(event) {
+
 
 	global.MINECRAFT_DYE_NAMES.forEach(color => {
 		event.create(`tfg:decorative_vase/generated/${color}`, 'cardinal')
@@ -44,6 +48,7 @@ function registerTFGVaseBlocks(event) {
 			.opaque(false)
 			.renderType('cutout')
 	})
+
 	event.create('tfg:decorative_vase', 'cardinal')
 		.model('tfg:block/decorative_vase/vase')
 		.soundType('decorated_pot')

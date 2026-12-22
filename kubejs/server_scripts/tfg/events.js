@@ -142,3 +142,53 @@ BlockEvents.rightClicked(event => {
 		server.runCommandSilent(`execute in ${dim} run setblock ${block.x} ${block.y} ${block.z} tfg:blackstone_anvil`);
 	}
 })
+
+/**
+ *
+ * Re-create the behaviour of roof roof_base_top when adjacent blocks are placed or 
+ * are right-clicked with the roofing hammer
+ * (the roof_base_top in mcw_tfc_aio is broken so this is a replacement)
+ * 
+ */
+const sides = ['north', 'east', 'south', 'west']
+
+function connect(block) {
+	if (block.id != 'tfg:roofs/base_roofs/base_top_roof') 
+		return;
+	let props = { age: String(block.properties.age) }
+	sides.forEach(side => {
+		props[side] = String(block[side].id == 'tfg:roofs/base_roofs/base_top_roof')
+	})
+	block.set('tfg:roofs/base_roofs/base_top_roof', props)
+}
+
+function checkAround(event){
+	let level = event.level
+	let pos = event.block.pos
+
+	event.server.scheduleInTicks(1, () => {
+		let block = level.getBlock(pos)
+		connect(block)
+		sides.forEach(side => connect(level.getBlock(pos)[side]))
+	})
+}
+
+BlockEvents.rightClicked('tfg:roofs/base_roofs/base_top_roof', event => {
+	const { block, item, player, hand } = event
+	if (item.id != 'mcw_tfc_aio:roofing_hammer')
+		return;
+
+	player.swing(hand, true)
+
+	let props = {
+		age: String((Number(block.properties.age) + 1) % 4), 
+		north: String(block.properties.north),
+		east: String(block.properties.east),
+		south: String(block.properties.south),
+		west: String(block.properties.west)
+	}
+	block.set(block.id, props)
+})
+
+BlockEvents.placed('tfg:roofs/base_roofs/base_top_roof', checkAround)
+BlockEvents.broken('tfg:roofs/base_roofs/base_top_roof', checkAround)
