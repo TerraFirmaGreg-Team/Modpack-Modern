@@ -1,6 +1,18 @@
 "use strict";
 
-function registerTFGVaseRecipes(event) {
+function registerTFGCeramicRecipes(event) {
+
+	event.shaped(`2x tfg:roofs/base_roofs/base_top_roof`, [
+		' B ',
+		'A A',
+		'   '
+	], {
+		A: 'minecraft:terracotta',
+		B: '#tfc:lumber'
+	}).id('tfg:shaped/roofs/base_roofs/base_top_roof')
+
+	event.stonecutting(`tfg:roofs/base_roofs/base_top_roof`, `minecraft:terracotta`)
+		.id(`tfg:stonecutting/terracotta_to_base_top_roof`)
 
 	global.MINECRAFT_DYE_NAMES.forEach(color => {
 		event.recipes.gtceu.chemical_bath(`tfg:chemical_bath/dyeing/decorative_vase/unfired/${color}`)

@@ -34,7 +34,7 @@ const registerTFGRecipes = (event) => {
 	registerTFGMedicineRecipes(event)
 	registerTFGFishingNetsRecipes(event)
 	registerTFGSupportRecipes(event)
-	registerTFGVaseRecipes(event)
+	registerTFGCeramicRecipes(event)
 	registerTFGIceRecipes(event)
 	registerTFGBasketRecipes(event)
 	registerTFGArrowRecipes(event)
