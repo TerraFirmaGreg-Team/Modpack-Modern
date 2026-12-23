@@ -168,6 +168,30 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		'betterend:brimstone',
 		'betterend:lacugrove_bark',
 		'betterend:lucernia_bark',
+
+		// create snr
+		'#railways:palettes/dye_groups/riveted',
+		'#railways:palettes/dye_groups/slashed',
+		'#railways:palettes/dye_groups/brass_wrapped_slashed',
+		'#railways:palettes/dye_groups/copper_wrapped_slashed',
+		'#railways:palettes/dye_groups/iron_wrapped_slashed',
+		'#railways:palettes/dye_groups/vent',
+		'#railways:palettes/dye_groups/flat_riveted',
+		'#railways:palettes/dye_groups/flat_slashed',
+		'#railways:palettes/dye_groups/plated',
+		'#railways:palettes/dye_groups/pillar',
+		'#railways:palettes/dye_groups/smokebox'
+		'#railways:palettes/dye_groups/brass_wrapped_smokebox',
+		'#railways:palettes/dye_groups/copper_wrapped_smokebox',
+		'#railways:palettes/dye_groups/iron_wrapped_smokebox',
+		'#railways:palettes/dye_groups/round_pane_window',
+		'#railways:palettes/dye_groups/single_pane_window',
+		'#railways:palettes/dye_groups/two_pane_window',
+		'#railways:palettes/dye_groups/four_pane_window',
+		'#railways:palettes/dye_groups/hazard_striped_diagonal_black',
+		'#railways:palettes/dye_groups/hazard_striped_chevron_black',
+		'#railways:palettes/dye_groups/hazard_striped_diagonal_white',
+		'#railways:palettes/dye_groups/hazard_striped_chevron_white',
 	];
 	
 	const createdeco_bricks_fm = 
@@ -248,7 +272,6 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_metal_sheet`)
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_large_metal_sheet`)
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_studs`)
-		event.add('tfg:whitelisted/facades', `#railways:palettes/cycle_groups/${  facade_material  }`)
 	});
 
 	event.add('tfg:whitelisted/facades', '#railways:palettes/dye_groups/brass_wrapped_slashed')
