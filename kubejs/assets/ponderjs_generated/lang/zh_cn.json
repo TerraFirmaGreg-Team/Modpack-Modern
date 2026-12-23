@@ -26,5 +26,12 @@
   "kubejs.ponder.steam_engine.text_2": "要使其运作，引擎必须连接至飞轮，并且必须输入蒸汽",
   "kubejs.ponder.steam_engine.text_3": "要将其关闭，请输入红石信号",
   "tfg.ponder.tag.tfg_ponders": "TFG自定义思索",
-  "tfg.ponder.tag.tfg_ponders.description": "群峦思索中……"
+  "tfg.ponder.tag.tfg_ponders.description": "群峦思索中……",
+  "kubejs.ponder.fan_processing.header": "使用鼓风机加工物品",
+  "kubejs.ponder.fan_processing.text_1": "在§l§5TF§8G§r中用鼓风机清洗物品需要将水泵入鼓风机。",
+  "kubejs.ponder.fan_processing.text_2": "使用蒸馏水可获得更好的产出。",
+  "kubejs.ponder.fan_processing.text_3": "还需要依据使用的流体为鼓风机设置相应的电路编号。",
+  "kubejs.ponder.fan_processing.text_4": "把要加工的物品放置到置物台",
+  "kubejs.ponder.fan_processing.text_5": "...或传送带。",
+  "kubejs.ponder.fan_processing.text_6": "鼓风机的转速影响加工的距离和速度。"
 }
