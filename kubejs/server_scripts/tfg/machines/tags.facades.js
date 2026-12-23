@@ -180,7 +180,7 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		'#railways:palettes/dye_groups/flat_slashed',
 		'#railways:palettes/dye_groups/plated',
 		'#railways:palettes/dye_groups/pillar',
-		'#railways:palettes/dye_groups/smokebox'
+		'#railways:palettes/dye_groups/smokebox',
 		'#railways:palettes/dye_groups/brass_wrapped_smokebox',
 		'#railways:palettes/dye_groups/copper_wrapped_smokebox',
 		'#railways:palettes/dye_groups/iron_wrapped_smokebox',
