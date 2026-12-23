@@ -18,7 +18,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.preheating.text": "要把铁变成钢，高炉必须把内部的铁加热到 $(d)$(bold)炽白$()。第一次运行时，金属会和高炉一起升温。但之后的每次运行耗时也差不多，即使炉子已经处于高温，因为它需要把冷的金属重新加热。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.14.text": "如果金属放入高炉时已经是热的，达到炽白所需的时间就会更短。为了省时间，可以考虑先把金属放进 $(l:craftsmanship/charcoal_forge)木炭炉$()里加热，再放入已经烧热的高炉，尤其是那些每次处理量较小的高炉。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.title": "自动化生产",
-    "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.text": "$(item)钢$()在 $(thing)蒸汽$()时代和 $(thing)LV$()时代需求巨大。真的非常多。$(thing)电高炉$()还遥遥无期，所以或许该考虑优化一下你的钢铁生产。$(br2)给 $(l:craftsmanship/charcoal_forge#bellows)风箱$()背面提供机械动力就能让它自动工作。不过要小心，使用风箱会消耗更多燃料，还会更快磨坏你的 $(thing)鼓风口$()。",
+    "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.text": "$(item)钢$()在 $(thing)蒸汽$()时代和 $(thing)LV$()时代需求巨大。真的非常多。$(thing)电高炉$()还遥遥无期，所以或许该考虑优化一下你的钢铁生产。$(br2)给 $(l:craftsmanship/charcoal_forge#bellows)风箱$()背面提供$(thing)机械动力$()就能让它自动工作。不过要小心，使用风箱会消耗更多燃料，还会更快磨坏你的 $(thing)鼓风口$()。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.16.text": "用漏斗或物品管道对准高炉，就能自动替换损坏的鼓风口。$(br2)用 Create 的 $(item)动力泵$()可以极快地把液体从高炉里抽出。把它泵入 $(l:craftsmanship/crucible#channel_casting)铸模台$()，再用漏斗或溜槽取出锭子：轻松实现自动化！$(br2)得到的 $(item)生铁$()和 $(item)高碳钢$()可以放进 $(thing)锻造锤$()或 $(l:craftsmanship/anvils#helve_hammer)杠杆锤$()中加工。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.17.text": "一个非常便宜快捷的方案：在高炉下方放一个桶，让它自动输出到下方的铸模台。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.relations.title": "延伸阅读"

@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.name": "Gödörkemence",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.0.text": "A gödörkemence egy korai módszer tárgyak $(l:game_mechanics/heating)hevítésére$(). Használhatod anyag kerámiává való $(thing)égetésére$(). A gödörkemence, körülbelül nyolc órás időtartam alatt (játékbéli) melegszik fel 1400 °C-ra, vagy is $(bold)$(e)$(t:Yellow White)sárgásfehéres izzás$()ra.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.1.text": "A gödörkemence készítéséhez szükséged lesz: $(br)$(li)Egy gödörre fölben, homokban, vagy kőben$(li)Legfeljebb négy tárgyra$(li)Nyolc darab $(thing)szalmára$()$(li)Nyolc $(thing)rönkre$()$(li)Egy tárgyra ami képes tüzet gyújtani mint a $(l:craftsmanship/firepit#firestarter)tűzgyújtó$(), vagy $(thing)fáklya$().$(br2)$(bold)Tipp:$() A fáklyák egyszerűen úgy képesek tüzet gyújtani, hogy gödörkemencére dobod és vársz néhány másodpercet.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.2.text": "A gödörkemence készítése:$(br2)$(bold)1.$() Helyezz legfeljebb négy tárgyat egy 1x1-es gödörbe e gomb megnyomásával: $(item)$(k:tfc.key.place_block)$().$(br)$(bold)2.$() Használj 8 db $(thing)szalmát$() addig még a tárgyakat teljesen le nem fedi.$(br)$(bold)3.$() Használj 8 db $(thing)rönköt$() míg meg nem telik teljesen.$(br)$(bold)4.$() Gyújtsd meg a tetejét!$(br2)Ezután 8 órán keresztül fog égni, és lassan $(l:game_mechanics/heating)felhevíti$() a tárgyakat benne.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.3.text": "$(bold)Útmutató képvetítés:$() Gödörkemence készítése.",
+    "guide.tfg.field_guide.entries.craftsmanship.pit_kiln.pages.relations.title": "További olvasnivalók"
+}

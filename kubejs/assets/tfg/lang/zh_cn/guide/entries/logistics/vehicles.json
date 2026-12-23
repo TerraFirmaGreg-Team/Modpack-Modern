@@ -57,7 +57,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.36.text": "这可以简单到只需降低油门并放下襟翼。$(br2)然而，有时你最终还是会落入第二种情况。燃料耗尽是最常见的快速下降方式，但这不一定会致命。$(br2)飞机可以在没有引擎的情况下滑翔，给你一小段时间来选择一个平坦的地方作为临时跑道。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.37.text": "如果没有平坦的地方，水域也是一个不错的选择，因为它可以防止硬着陆时发生爆炸，并允许你在半空中跳伞逃生。应不惜一切代价避开任何丘陵地带。$(br2)最后，随身带几个$(l:logistics/repairing)修理包$()总没有坏处。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.title": "使用信标",
-    "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.text": "$(item)信标$()（来自$(9)$(italic)沉浸式载具$()，而非原版信标）用于定义航点，这些航点可与某些飞机上的仪表配合使用。$(br2)放置一个信标并$(l:craftsmanship/scribing_table)为其命名$()，即可让你在$(item)U$()$(thing)面板$()中选择它。选中的信标如果为绿色则有效，如果不存在则为红色。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.beacons.text": "$(item)信标$()（来自$(9)$(italic)沉浸式载具$()，而非原版信标）用于定义航点，这些航点可与某些飞机上的仪表配合使用。$(br2)放置一个信标并用$(item)棘轮扳手$()为其命名，即可让你在$(item)U$()$(thing)面板$()中选择它。选中的信标如果为绿色则有效，如果不存在则为红色。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.39.text": "一旦选择了信标，所有仪表都将使用它来执行其功能。$(br2)有两种使用信标的仪表。$(thing)ADF$()（自动定向仪）仅指向选定的信标，而$(thing)ILS$()（仪表着陆系统）则略有不同。$(br2)$(thing)ILS$()使用信标的$(thing)方位角$()和$(thing)下滑道$()来帮助你对准降落。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.40.text": "$(thing)下滑道$()是降落角度，而$(thing)方位角$()是降落航向。$(br2)ILS中的两条横条会根据你偏离信标的程度而移动，如果横条居中，则意味着你正处于降落波束上。",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.notes.title": "最后说明",

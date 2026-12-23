@@ -26,5 +26,10 @@
   "kubejs.ponder.steam_engine.text_2": "Aby silnik działał, musi być podłączony do koła zamachowego, a para musi być doprowadzana rurami",
   "kubejs.ponder.steam_engine.text_3": "Aby go wyłączyć, dostarcz sygnał redstone",
   "tfg.ponder.tag.tfg_ponders": "Rozważania TFG",
-  "tfg.ponder.tag.tfg_ponders.description": "TerraFirmaRozmyślania..."
+  "tfg.ponder.tag.tfg_ponders.description": "TerraFirmaRozmyślania...",
+  "kubejs.ponder.fan_processing.header": "Przetwarzanie przedmiotów za pomocą obudowanych wiatraków",
+  "kubejs.ponder.fan_processing.text_2": "Możesz uzyskać lepsze wyniki używając wody destylowanej.",
+  "kubejs.ponder.fan_processing.text_4": "Przetwarzanie przedmiotów wymaga umieszczenia go na składnicy...",
+  "kubejs.ponder.fan_processing.text_5": "...lub pas.",
+  "kubejs.ponder.fan_processing.text_6": "Prędkość wentylatora wpływa na ODLEGŁOŚĆ i ZASIĘG przetwarzania."
 }
