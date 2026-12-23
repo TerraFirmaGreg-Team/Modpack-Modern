@@ -1,8 +1,8 @@
 {
     "guide.tfg.field_guide.entries.the_world.geology.name": "Geologia Ziemi",
     "guide.tfg.field_guide.entries.the_world.geology.pages.intro.text": "Świat $(tfg) dzieli się na duże kontynenty – lądy szerokie na wiele kilometrów i rozdzielone oceanami. Znajdziesz na nich pasma górskie, rzeki i wiele innych form terenu. Tutaj dowiesz się, jak wygląda geologia Ziemi i od czego zależą warstwy skalne.",
-    "guide.tfg.field_guide.entries.the_world.geology.pages.2.text": "Mapa o powierzchni 65,5 km² przedstawiająca typowe ukształtowanie kontynentu oraz główne rzeki wraz z ich dopływami.",
-    "guide.tfg.field_guide.entries.the_world.geology.pages.3.text": "Mapa o powierzchni 65,5 km² przedstawiająca uśrednione rozmieszczenie biomów zależne od lokalnego $(l:the_world/climate#climate)klimatu$().",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.2.text": "Mapa o powierzchni 65.5 km² przedstawiająca typowe ukształtowanie kontynentu oraz główne rzeki wraz z ich dopływami.",
+    "guide.tfg.field_guide.entries.the_world.geology.pages.3.text": "Mapa o powierzchni 65.5 km² przedstawiająca uśrednione rozmieszczenie biomów zależne od lokalnego $(l:the_world/climate#climate)klimatu$().",
     "guide.tfg.field_guide.entries.the_world.geology.pages.rocks.title": "Warstwy skalne",
     "guide.tfg.field_guide.entries.the_world.geology.pages.6.text": "Przekrój świata TFC.",
     "guide.tfg.field_guide.entries.the_world.geology.pages.metamorphism.title": "Metamorfizm",

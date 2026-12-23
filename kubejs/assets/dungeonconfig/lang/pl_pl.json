@@ -68,7 +68,7 @@
 	"dungeonconfig.screen.ffmpeg.body1": "Ustawione tło lub muzyka menu wymaga FFmpeg, darmowego programu do odtwarzania filmów i większości formatów dźwięku. Dungeon Config może go pobrać do config/dungeonconfig/bin, skąd skorzysta z niego menu ustawień każdego moda.",
 	"dungeonconfig.screen.ffmpeg.from": "Pobierz z: %s",
 	"dungeonconfig.screen.ffmpeg.provider": "Kompilację udostępnia %s, rozmiar ok. %s MB.",
-	"dungeonconfig.screen.ffmpeg.disclaimer": "FFmpeg to zewnętrzne oprogramowanie tworzone przez projekt FFmpeg i udostępniane na licencji GPL. Nie jest częścią Dungeon Config, który jedynie porównuje pobrany plik z sumą kontrolną publikowaną przez dostawcę. Kontynuuj tylko, jeśli ufasz temu źródłu. Możesz też samodzielnie zainstalować FFmpeg.",
+	"dungeonconfig.screen.ffmpeg.disclaimer": "FFmpeg to zewnętrzne oprogramowanie tworzone przez projekt FFmpeg i udostępniane na licencji GPL. Nie jest częścią Dungeon Config, który jedynie porównuje pobrany plik z sumą kontrolną publikowaną przez dostawcę. Kontynuuj, tylko jeśli ufasz temu źródłu. Możesz też samodzielnie zainstalować FFmpeg.",
 	"dungeonconfig.screen.ffmpeg.download": "Pobierz",
 	"dungeonconfig.screen.ffmpeg.never": "Nie pytaj ponownie",
 	"dungeonconfig.screen.ffmpeg.later": "Nie teraz",

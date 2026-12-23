@@ -30,6 +30,14 @@ const registerTFGItemTags = (event) => {
 	registerTFGMaterialItemTags(event)
 	registerTFGMaterialHiddenPipesTags(event)
 	
+	// Base Roof 
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_attic_roof')
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_lower_roof')
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_roof')
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_steep_roof')
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_upper_lower_roof')
+	event.add('mcw_tfc_aio:roofs', 'mcw_tfc_aio:roofs/base_roofs/base_upper_steep_roof')
+
 	// Curios slots for wearables
 	event.add("curios:face", "tfg:snorkel")
 	event.add("curios:clothes_socks", "tfg:flippers")

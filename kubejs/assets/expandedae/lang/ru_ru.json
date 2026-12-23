@@ -1,0 +1,16 @@
+{
+	"group.adv_pattern_provider.name": "МЭ Расширенный поставщик шаблонов",
+	"group.ex_interface.name": "МЭ Расширенный интерфейс",
+	"group.ex_pattern_provider.name": "МЭ Расширенный поставщик шаблонов",
+	"group.exp_io_port.name": "МЭ Расширенный порт ввода/вывода",
+	"group.exp_pattern_provider.name": "МЭ Расширенный поставщик шаблонов",
+	"group.interface.name": "МЭ Интерфейс",
+	"group.mega_pattern_provider.name": "МЭГА Поставщик шаблонов",
+	"group.mod_storage_bus.name": "МЭ Шина хранения по моду",
+	"group.oversize_interface.name": "МЭ Крупногабаритный интерфейс",
+	"group.pattern_encoding_terminal.name": "МЭ Терминал кодирования шаблонов",
+	"group.pattern_provider.name": "МЭ Поставщик шаблона",
+	"group.precise_storage_bus.name": "МЭ Точная шина хранения",
+	"group.storage_bus.name": "МЭ Шина хранения",
+	"group.tag_storage_bus.name": "МЭ Шина хранения по тегам"
+}

@@ -14,9 +14,13 @@
 	"block.createdeco.brass_door": "Porta de Latão",
 	"block.createdeco.brass_sheet_metal": "Chapa Metálica de Latão",
 	"block.createdeco.copper_bars": "Barras de Cobre",
+	"block.createdeco.copper_coinstack": "Pilha de Moedas de Cobre",
 	"block.createdeco.copper_door": "Porta de Cobre",
 	"block.createdeco.copper_sheet_metal": "Chapa Metálica de Cobre",
+	"block.createdeco.copper_support": "Suporte de Cobre",
 	"block.createdeco.copper_trapdoor": "Alçapão de Cobre",
+	"block.createdeco.copper_window": "Janela de Cobre",
+	"block.createdeco.gold_coinstack": "Pilha de Moedas de Ouro",
 	"block.createdeco.green_andesite_lamp": "Lâmpada Verde com Grade de Proteção de Liga de Estanho",
 	"block.createdeco.industrial_iron_bars": "Barras de Aço",
 	"block.createdeco.industrial_iron_door": "Porta de Aço",
@@ -29,5 +33,9 @@
 	"block.createdeco.locked_andesite_door": "Porta de Liga de Estanho Trancada",
 	"block.createdeco.red_andesite_lamp": "Lâmpada Vermelha com Grade de Proteção de Liga de Estanho",
 	"block.createdeco.yellow_andesite_lamp": "Lâmpada Amarela com Grade de Proteção de Liga de Estanho",
-	"block.createdeco.zinc_sheet_metal": "Chapa Metálica de Zinco"
+	"block.createdeco.zinc_sheet_metal": "Chapa Metálica de Zinco",
+	"item.createdeco.copper_coin": "Moeda de Cobre",
+	"item.createdeco.copper_coinstack": "Pilha de Moedas de Cobre",
+	"item.createdeco.gold_coin": "Moeda de Ouro",
+	"item.createdeco.gold_coinstack": "Pilha de Moedas de Ouro"
 }

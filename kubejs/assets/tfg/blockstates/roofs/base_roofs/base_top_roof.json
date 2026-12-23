@@ -1,0 +1,52 @@
+{
+    "variants": {           
+
+        "age=3":  { "model": "mcw_tfc_aio:block/top/base_top_pyramid" },
+		"age=1": { "model": "mcw_tfc_aio:block/top/base_top_roof", "y": 90},
+
+        "age=0,north=false,east=false,south=false,west=true":  { "model": "mcw_tfc_aio:block/top/base_top_roof", "y": 90 },
+        "age=0,north=false,east=true,south=false,west=true": { "model": "mcw_tfc_aio:block/top/base_top_roof", "y": 90},
+        "age=0,north=false,east=true,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof", "y": 90},
+
+        "age=0,north=false,east=false,south=true,west=false":  { "model": "mcw_tfc_aio:block/top/base_top_roof"},
+        "age=0,north=true,east=false,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof"},
+        "age=0,north=false,east=false,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof"},
+		"age=0,north=true,east=false,south=true,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof"},
+
+        "age=2,north=true,east=false,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof_end"},
+        "age=2,north=true,east=false,south=true,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof_end"},
+		"age=2,north=false,east=false,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof_end"},
+		
+		"age=2,north=false,east=true,south=false,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof_end", "y": 90},
+		"age=2,north=false,east=true,south=false,west=true": { "model": "mcw_tfc_aio:block/top/base_top_roof_end", "y": 90},
+		
+		"age=2,north=true,east=true,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_four_way_roof"},
+		"age=0,north=true,east=true,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_four_way_roof"},
+        "age=2,north=false,east=false,south=true,west=false": { "model": "mcw_tfc_aio:block/top/base_top_roof_end"},
+		"age=2,north=false,east=false,south=false,west=true": { "model": "mcw_tfc_aio:block/top/base_top_roof_end"},
+		
+        "age=0,north=true,west=true,east=false,south=false":  { "model": "mcw_tfc_aio:block/top/base_top_outer" },
+        "age=0,north=true,east=true,west=false,south=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":90},
+        "age=0,south=true,east=true,west=false,north=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":180},
+		"age=0,south=true,west=true,east=false,north=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":270},
+
+        "age=2,north=true,west=true,east=false,south=false":  { "model": "mcw_tfc_aio:block/top/base_top_outer" },
+        "age=2,north=true,east=true,west=false,south=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":90},
+        "age=2,south=true,east=true,west=false,north=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":180},
+		"age=2,south=true,west=true,east=false,north=false": { "model": "mcw_tfc_aio:block/top/base_top_outer", "y":270},
+
+        "age=0,north=true,east=true,south=false,west=true":  { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":270 },
+        "age=0,north=false,east=true,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":90},
+        "age=0,north=true,east=true,south=true,west=false": { "model": "mcw_tfc_aio:block/top/base_three_way_roof"},
+		"age=0,north=true,east=false,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":180},
+
+        "age=2,north=true,east=true,south=false,west=true":  { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":270 },
+        "age=2,north=false,east=true,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":90},
+        "age=2,north=true,east=true,south=true,west=false": { "model": "mcw_tfc_aio:block/top/base_three_way_roof"},
+		"age=2,north=true,east=false,south=true,west=true": { "model": "mcw_tfc_aio:block/top/base_three_way_roof", "y":180}
+
+
+		
+		
+    }
+}

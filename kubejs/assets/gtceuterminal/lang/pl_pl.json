@@ -500,7 +500,7 @@
   "gui.gtceuterminal.manager_settings.expand_height.hint_size": "§8Wysokość (0-14, 0 = domyślna)",
   "gui.gtceuterminal.manager_settings.mirror_mode.label": "§7Odbicie lustrzane",
   "gui.gtceuterminal.manager_settings.mirror_mode.hint_toggle": "§8← Kliknij, aby przełączyć",
-  "gui.gtceuterminal.manager_settings.mirror_mode.tooltip": "§7Zbuduj strukturę w odbiciu lustrzanym lewo-prawo. Dostępne tylko, jeśli multiblok to wspiera.",
+  "gui.gtceuterminal.manager_settings.mirror_mode.tooltip": "§7Zbuduj strukturę w odbiciu lustrzanym lewo-prawo. Dostępne, tylko jeśli multiblok to wspiera.",
   "gui.gtceuterminal.inline_upgrade.back": "Wróć",
   "gui.gtceuterminal.inline_upgrade.currently": "Obecnie: %s",
   "gui.gtceuterminal.inline_upgrade.availability.ae2_unavailable": "AE2 niedostępne",

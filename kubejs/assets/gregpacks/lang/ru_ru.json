@@ -6,7 +6,7 @@
 	"config.jade.plugin_gregpacks": "Интеграция с GregPacks",
 	"config.jade.plugin_gregpacks.omnipack_provider": "Информация о рюкзаке",
 	"container.gregpacks.charging.per_item": "Скорость зарядки:",
-	"container.gregpacks.charging.rate": "§e%s§rEU/т",
+	"container.gregpacks.charging.rate": "§e%s§r EU/t",
 	"container.gregpacks.crafting.replace_items": "Заменять предметы",
 	"container.gregpacks.crafting.tooltip.replace.1": "§7Восполняет использованные предметы из рюкзака теми же предметами",
 	"container.gregpacks.crafting.tooltip.replace.2": "§7Сломанные инструменты заменяются инструментов того же типа",

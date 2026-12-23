@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "Szendvics készítés",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "A $(thing)szendvicsek$() olyan ételek amik két $(thing)$(n)$(t:Bread, Flat Bread, or Bread Slice)kenyér$() és három $(n)$(thing)$(t:tfc:#usable_in_sandwich)szendvics alapanyag$() kombinációját teszik lehetővé.$(br2)A szendvics alapanyagok nem lehetnek rohadtak, de amit a szendvics elkészült, frissnek tekinthető, és úgy romlik mint ha új lenne.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "Szendvics",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "A szendvicsek dinamikus ételek. A felhasznált alapanyagok határozzák meg a bennük lévő $(l:cooking/food_and_water#nutrients)tápanyagokat$().$(br2)$(t:§70.8§r§l∑§r§7Ingredients §r+ §70.5§r§l∑§r§7Bread§r)A tápanyagértékek kiszámításához vedd minden alapanyag tápanyagának összegét és szorozd meg 0,8-cal, kivéve a kenyérét amit 0,5-tel kell megszorozni$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "Lekváros szendvics",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "A lekváros szendvicsek is dinamikus ételek, amik ugyanazon számítást használják mint a sima szendvicsek.$(br)Egy lekváros szendvics készítése után, hátra marad  egy üres befőttesüveg.$(br2)A lekvárt csakis $(thing)sülthússal és hallal$() lehet össze kombinálni vagy $(thing)sajttal$(), hogy lekváros szendvicset készíthess.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "További olvasnivalók"
+}

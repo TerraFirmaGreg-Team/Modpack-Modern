@@ -18,7 +18,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.preheating.text": "要把鐵轉化為鋼，高爐必須將內部的鐵加熱到$(d)$(bold)熾白$()。第一次運作時，金屬會隨高爐一起升溫；之後即使高爐已達溫度，所需時間也差不多，因為金屬仍要從冷的狀態加熱。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.14.text": "若金屬放入高爐時已是熱的，達到熾白的時間就會較短。可以先在$(l:craftsmanship/charcoal_forge)木炭爐$()中加熱金屬，再放入已熱好的高爐以節省時間，一次處理量較少的小型高爐尤其適用。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.title": "高爐自動化",
-    "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.text": "在$(thing)蒸汽$()和$(7)LV$()時代需要大量的$(item)鋼$()。非常大量的鋼。$(thing)電力高爐$()還很遙遠，或許該想想如何優化鋼產量。$(br2)從$(l:craftsmanship/charcoal_forge#bellows)風箱$()背面提供機械動力即可將它自動化。但要小心，使用風箱會消耗更多燃料，也會讓$(thing)鼓風口$()更快損壞。",
+    "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.automation.text": "在$(thing)蒸汽$()和$(thing)LV$()時代需要大量的$(item)鋼$()。非常大量的鋼。$(thing)電力高爐$()還很遙遠，或許該想想如何優化鋼產量。$(br2)從$(l:craftsmanship/charcoal_forge#bellows)風箱$()背面提供$(thing)機械動力$()就能自動化。要注意的是，使用風箱會消耗更多燃料，也會讓$(thing)鼓風口$()更快損壞。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.16.text": "用朝向高爐的漏斗或物品管道，可自動更換損壞的鼓風口。$(br2)用機械動力的$(item)機械幫浦$()能以極快速度從高爐抽出液體。抽入$(l:craftsmanship/crucible#channel_casting)模具台$()，再用漏斗或滑槽取出金屬錠：輕鬆自動化！$(br2)產出的$(item)生鐵$()和$(item)高碳鋼$()可以在$(thing)鍛造錘$()或$(l:craftsmanship/anvils#helve_hammer)杵錘$()中加工。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.17.text": "一種非常便宜又快速的配置：在高爐下方放一個桶，讓它自動輸出到下方的模具台。",
     "guide.tfg.field_guide.entries.craftsmanship.blast_furnace.pages.relations.title": "延伸閱讀"
