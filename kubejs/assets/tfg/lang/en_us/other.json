@@ -250,5 +250,13 @@
     "tfg.display_source.environment": "Environment",
     "tfg.display_source.environment.display_mode": "Environment Display Mode",
     "tfg.display_source.me_network": "ME Network",
-    "tfg.display_source.me_network.display_mode": "Network Display Mode"
+    "tfg.display_source.me_network.display_mode": "Network Display Mode",
+
+    "tfg.machine.cleanroom.size": "Size: %sx%sx%s",
+    "tfg.machine.cleanroom.ambient_air": "Gas: ambient air",
+    "tfg.machine.cleanroom.gas": "Gas: %s (%s mB/t)",
+    "tfg.machine.cleanroom.no_gas": "Missing gas",
+    "tfg.machine.cleanroom.target_gas": "Target gas:",
+    "tfg.machine.cleanroom.target_gas.tooltip": "Leave empty to keep the ambient air. Changing it cleans the room again from 0%"
+    
 }

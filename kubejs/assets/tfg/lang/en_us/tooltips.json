@@ -141,6 +141,11 @@
     "tfg.tooltip.machine.rotor_vent": "Requires a Turbine Rotor but doesn't wear down its Durability. Efficiency lowers the input mB/t and Power reduces the EU/t cost.",
     "tfg.tooltip.machine.automotive_workshop_1": "§7Vehicular Garage§r",
     "tfg.tooltip.machine.automotive_workshop_2": "§7Multiblock for crafting boats, cars, trucks, airplanes, and even space rockets§r",
+    
+    "tfg.tooltip.machine.cleanroom_1": "§7Place machines inside to run cleanroom recipes§r",
+    "tfg.tooltip.machine.cleanroom_2": "§7Can be filled with a gas from a §fFluid Input Hatch§7, picked in the controller§r",
+    "tfg.tooltip.machine.cleanroom_3": "§7Overclocking increases the cleaning per cycle§r",
+    "tfg.tooltip.machine.cleanroom_4": "Size: 5x5x4 to 15x15x15",
 
     "tfg.tooltip.rotor_vent.header": "In an Exhaust Vent reduces by:",
     "tfg.tooltip.rotor_vent.energy": "%s Energy Cost",
