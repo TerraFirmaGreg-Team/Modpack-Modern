@@ -169,29 +169,26 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		'betterend:lacugrove_bark',
 		'betterend:lucernia_bark',
 
-		// create snr
-		'#railways:palettes/dye_groups/riveted',
-		'#railways:palettes/dye_groups/slashed',
-		'#railways:palettes/dye_groups/brass_wrapped_slashed',
-		'#railways:palettes/dye_groups/copper_wrapped_slashed',
-		'#railways:palettes/dye_groups/iron_wrapped_slashed',
-		'#railways:palettes/dye_groups/vent',
-		'#railways:palettes/dye_groups/flat_riveted',
-		'#railways:palettes/dye_groups/flat_slashed',
-		'#railways:palettes/dye_groups/plated',
-		'#railways:palettes/dye_groups/pillar',
-		'#railways:palettes/dye_groups/smokebox',
-		'#railways:palettes/dye_groups/brass_wrapped_smokebox',
-		'#railways:palettes/dye_groups/copper_wrapped_smokebox',
-		'#railways:palettes/dye_groups/iron_wrapped_smokebox',
-		'#railways:palettes/dye_groups/round_pane_window',
-		'#railways:palettes/dye_groups/single_pane_window',
-		'#railways:palettes/dye_groups/two_pane_window',
-		'#railways:palettes/dye_groups/four_pane_window',
-		'#railways:palettes/dye_groups/hazard_striped_diagonal_black',
-		'#railways:palettes/dye_groups/hazard_striped_chevron_black',
-		'#railways:palettes/dye_groups/hazard_striped_diagonal_white',
-		'#railways:palettes/dye_groups/hazard_striped_chevron_white',
+		// create snr colorless blocks
+		'railways:riveted_locometal',
+		'railways:slashed_locometal',
+		'railways:brass_wrapped_locometal',
+		'railways:copper_wrapped_locometal',
+		'railways:iron_wrapped_locometal',
+		'railways:locometal_vent',
+		'railways:flat_riveted_locometal',
+		'railways:flat_slashed_locometal',
+		'railways:plated_locometal',
+		'railways:plated_locometal',
+		'railways:locometal_pillar',
+		'railways:locometal_smokebox',
+		'railways:wrapped_locometal_smokebox',
+		'railways:copper_wrapped_locometal_smokebox',
+		'railways:iron_wrapped_locometal_smokebox',
+		'railways:round_pane_locometal_window',
+		'railways:single_pane_locometal_window',
+		'railways:two_pane_locometal_window',
+		'railways:four_pane_locometal_window',
 	];
 	
 	const createdeco_bricks_fm = 
@@ -239,6 +236,65 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		'asurine',
 		'crimsite',
 	]
+
+	const create_snr_colors = 
+	[
+		'brown',
+		'maroon',
+		'red',
+		'vermilion',
+		'orange',
+		'granite',
+		'dripstone',
+		'ochrum',
+		'yellow',
+		'chartreuse',
+		'olive_green',
+		'lime',
+		'green',
+		'pine_green',
+		'cyan',
+		'sea_green',
+		'turquoise',
+		'light_blue',
+		'blue',
+		'royal_blue',
+		'purple',
+		'magenta',
+		'pink',
+		'white',
+		'diorite',
+		'limestone',
+		'light_gray',
+		'tuff',
+		'gray',
+		'scorchia',
+		'dripstone',
+		'black'
+	]
+	
+	//create snr blocks
+	create_snr_colors.forEach(color => {
+		event.add('tfg:whitelisted/facades', `railways:${color}_riveted_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_slashed_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_brass_wrapped_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_copper_wrapped_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_iron_wrapped_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_locometal_vent`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_flat_riveted_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_flat_slashed_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_plated_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_plated_locometal`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_locometal_pillar`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_locometal_smokebox`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_wrapped_locometal_smokebox`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_copper_wrapped_locometal_smokebox`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_iron_wrapped_locometal_smokebox`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_round_pane_locometal_window`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_single_pane_locometal_window`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_two_pane_locometal_window`)
+		event.add('tfg:whitelisted/facades', `railways:${color}_four_pane_locometal_window`)
+	});
 	
 	//misc blocks
 	facade_materials.forEach(facade_material => {
@@ -267,17 +323,13 @@ function registerTFGFacadeWhitelistItemTags(event) {
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_windmill_b`)
 	});
 	
-	//gtceu misc colored blocks + locometal
+	//gtceu misc colored blocks
 	global.MINECRAFT_DYE_NAMES.forEach(facade_material => {
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_metal_sheet`)
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_large_metal_sheet`)
 		event.add('tfg:whitelisted/facades', `gtceu:${  facade_material  }_studs`)
 	});
 
-	event.add('tfg:whitelisted/facades', '#railways:palettes/dye_groups/brass_wrapped_slashed')
-	event.add('tfg:whitelisted/facades', '#railways:palettes/dye_groups/copper_wrapped_slashed')
-	event.add('tfg:whitelisted/facades', '#railways:palettes/dye_groups/iron_wrapped_slashed')
-	
 	//create copper
 	create_copper_fm.forEach(facade_material => {
 		event.add('tfg:whitelisted/facades', `create:${  facade_material  }_shingles`)
