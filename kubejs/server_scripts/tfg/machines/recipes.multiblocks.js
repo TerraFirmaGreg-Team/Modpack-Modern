@@ -574,5 +574,35 @@ function registerTFGMultiblockRecipes(event) {
 				D: `gtceu:${tier}_electric_motor`
 			}).addMaterialInfo().id(`tfg:shaped/casings/gas_exhaust_${tier}`)
 		})
+
+	// Dynamic Tank
+
+	event.recipes.gtceu.shaped(Item.of('tfg:dynamic_tank'), [
+		' A ',
+		'BCD',
+		' A '
+	], {
+		A: '#forge:rings/copper',
+		B: '#forge:tools/mallets',
+		C: Item.of('gtceu:wood_wall'),
+		D: '#forge:tools/saws'
+	}).addMaterialInfo().id('tfg:shaped/dynamic_tank')
+
+	event.recipes.gtceu.shaped(Item.of('tfg:casings/dynamic_tank_wall', 2), [
+		'A A',
+		'BCB',
+		'A A'
+	], {
+		A: '#forge:treated_wood',
+		B: Item.of('gtceu:copper_foil'),
+		C: '#forge:tools/hammers'
+	}).addMaterialInfo().id('tfg:shaped/casings/dynamic_tank_wall')
+
+	event.recipes.gtceu.welder('tfg:welder/dynamic_tank_wall')
+		.itemInputs(Item.of('tfc:wooden'))
+		.itemOutputs('2x tfg:casings/dynamic_tank_wall')
+		.circuit(4)
+		.duration(20*5)
+		.EUt(GTValues.VA[GTValues.ULV])
 	
 }

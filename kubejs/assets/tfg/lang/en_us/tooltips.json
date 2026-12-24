@@ -350,9 +350,11 @@
     "tooltip.tfg.chameleon_spray_can.features.discount": "   §aEnjoys a %1$d%% fluid discount during bulk operations.",
 
     "tfg.predicate_error.dynamic_tank.too_large": "The tank interior can't be larger than %s blocks on any side",
-    "tfg.tooltip.machine.dynamic_tank": "Stores %s mB per block of interior space, up to %s blocks on each side",
+    "tfg.tooltip.machine.dynamic_tank": "Fill and drain through the controller or Fluid Hatches/Valves",
+    "tfg.tooltip.machine.dynamic_tank.structure": "§7Edges must all be the same tier casing. Faces can be Dynamic Tank Walls, Glass or Fluid Hatches/Valves§r",
     "tfg.tooltip.machine.dynamic_tank.size": "Interior up to %sx%sx%s, any size works",
     "tfg.tooltip.machine.dynamic_tank.tier": "%s: %s per block of interior space",
+    "tfg.tooltip.dynamic_tank_wall": "§7Used on the faces of a §fDynamic Tank§7 and takes the look of its casing once formed",
 
     "tfg.tooltip.machine.wireless_charger.short_range": "§7Super Charged mode: §f%s§7 block radius, 8A",
     "tfg.tooltip.machine.wireless_charger.long_range": "§7Long Range mode: §f%s§7 block radius, 1A",
