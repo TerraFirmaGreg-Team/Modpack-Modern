@@ -97,10 +97,10 @@ function registerTFGVenusMaterials(event) {
 		.iconSet(GTMaterialIconSet.getByName('steam'))
 
 	event.create('tfg:heated_vadose_slurry')
-        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(1203))
-		.color(0x9F9624)
+		.liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).temperature(573))
+		.color(0xE3D800)
 		//.components('1x hydrogen', '1x iodine')
-		.iconSet(GTMaterialIconSet.getByName('steam'))
+		.iconSet(GTMaterialIconSet.getByName('volatile'))
 
 	event.create('tfg:super_heated_phreatic_brine')
         .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(403))
@@ -109,10 +109,10 @@ function registerTFGVenusMaterials(event) {
 		.iconSet(GTMaterialIconSet.getByName('steam'))
 
 	event.create('tfg:heated_phreatic_brine')
-        .gas(new GTFluidBuilder().state(GTFluidState.GAS).temperature(403))
+        .liquid(new GTFluidBuilder().state(GTFluidState.LIQUID).temperature(573))
 		.color(0x6B0D73)
 		//.components('1x hydrogen', '1x iodine')
-		.iconSet(GTMaterialIconSet.getByName('steam'))
+		.iconSet(GTMaterialIconSet.getByName('volatile'))
 
 	event.create('tfg:geothermal_silica_brine')
         .liquid(172)
