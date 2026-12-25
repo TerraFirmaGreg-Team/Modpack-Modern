@@ -172,6 +172,8 @@
     "tfg.multiblock.pattern.error.mixed_casing_tiers": "All generator Exhaust must be the same tier",
     "tfg.multiblock.pattern.error.battery_dynamo_tier": "The Battery Dynamo Hatch must be %s",
 
+    "tfg.multiblock.pattern.error.dynamic_tank.mixed_casing_tiers": "All tank casings must be the same tier",
+
     "tfg.machine.pastoral_engine.animals_total": "Animals in zone: %s",
     "tfg.machine.pastoral_engine.animals_ready": "Ready to harvest: %s",
     "tfg.machine.pastoral_engine.animals_old": "Old animals: %s",

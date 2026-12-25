@@ -489,4 +489,8 @@ const registerTooltips = (event) => {
 	})
 
 	//#endregion
+
+	event.addAdvanced(['tfg:casings/dynamic_tank_wall'], (item, advanced, text) => {
+		text.add(1, Text.translate('tfg.tooltip.dynamic_tank_wall'))
+	})
 }

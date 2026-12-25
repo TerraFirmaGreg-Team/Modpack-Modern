@@ -2813,9 +2813,13 @@
 		}
 		{
 			dependencies: ["0D0D461AE3A3F7BF"]
-			description: ["{quests.steam_age.multiblock_tank.desc}"]
+			description: [
+				"{quests.steam_age.multiblock_tank.desc.1}"
+				"{@pagebreak}"
+				"{quests.steam_age.multiblock_tank.desc.2}"
+			]
 			guide_page: "tfg:field_guide tfg:logistics/storage 20"
-			icon: "gtceu:wooden_multiblock_tank"
+			icon: "tfg:dynamic_tank"
 			id: "636B13A7B9755F2A"
 			optional: true
 			shape: "heart"
@@ -2823,18 +2827,25 @@
 			tasks: [
 				{
 					id: "0522DC5B9C4560B3"
-					item: "gtceu:wooden_multiblock_tank"
+					item: "tfg:dynamic_tank"
 					type: "item"
 				}
 				{
-					count: 24L
+					count: 20L
 					id: "6AE2B07A7FEA130F"
-					item: { Count: 24, id: "gtceu:wood_wall" }
+					item: "gtceu:wood_wall"
 					type: "item"
 				}
 				{
 					id: "1580633542EB6DFB"
-					item: "gtceu:wooden_tank_valve"
+					item: "tfg:dynamic_tank_valve"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2FC11D3A79D470B9"
+					item: "tfg:casings/dynamic_tank_wall"
+					optional_task: true
 					type: "item"
 				}
 			]

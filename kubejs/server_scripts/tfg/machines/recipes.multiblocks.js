@@ -574,5 +574,74 @@ function registerTFGMultiblockRecipes(event) {
 				D: `gtceu:${tier}_electric_motor`
 			}).addMaterialInfo().id(`tfg:shaped/casings/gas_exhaust_${tier}`)
 		})
+
+	// Dynamic Tank Controller
+
+	event.recipes.gtceu.shaped(Item.of('tfg:dynamic_tank'), [
+		' A ',
+		'BCD',
+		' A '
+	], {
+		A: '#forge:rings/copper',
+		B: '#forge:tools/mallets',
+		C: Item.of('tfg:casings/dynamic_tank_wall'),
+		D: '#forge:tools/saws'
+	}).addMaterialInfo().id('tfg:shaped/dynamic_tank')
+
+	event.recipes.gtceu.assembler('tfg:dynamic_tank')
+		.itemInputs(Item.of('tfg:casings/dynamic_tank_wall', 1), Ingredient.of('#forge:rings/copper', 2))
+		.itemOutputs(Item.of('tfg:dynamic_tank', 1))
+		.circuit(2)
+		.duration(20*2)
+		.EUt(GTValues.VA[GTValues.ULV])
+
+	// Dynamic Tank Wall
+
+	event.recipes.tfc.barrel_sealed(12000)
+		.inputs('minecraft:hay_block', TFC.fluidStackIngredient('gtceu:concrete', 100))
+		.outputItem('2x tfg:casings/dynamic_tank_wall')
+		.id('tfg:barrel/dynamic_tank_wall_hay')
+
+	event.recipes.gtceu.welder('tfg:dynamic_tank_wall_hay')
+		.itemInputs(Item.of('minecraft:hay_block'))
+		.inputFluids(Fluid.of('gtceu:concrete', 100))
+		.itemOutputs(Item.of('tfg:casings/dynamic_tank_wall', 2))
+		.circuit(4)
+		.duration(20*5)
+		.EUt(GTValues.VA[GTValues.ULV])
+
+	event.recipes.tfc.barrel_sealed(12000)
+		.inputs('rnr:roof_frame', TFC.fluidStackIngredient('gtceu:concrete', 100))
+		.outputItem('1x tfg:casings/dynamic_tank_wall')
+		.id('tfg:barrel/dynamic_tank_wall_frame')
+
+	event.recipes.gtceu.welder('tfg:dynamic_tank_wall_frame')
+		.itemInputs(Item.of('rnr:roof_frame'))
+		.inputFluids(Fluid.of('gtceu:concrete', 100))
+		.itemOutputs(Item.of('tfg:casings/dynamic_tank_wall', 1))
+		.circuit(4)
+		.duration(20*5)
+		.EUt(GTValues.VA[GTValues.ULV])
+
+	// Dynamic Tank Valve
+
+	event.recipes.gtceu.shaped(Item.of('tfg:dynamic_tank_valve'), [
+		' A ',
+		'BCD',
+		' E '
+	], {
+		A: '#forge:rings/copper',
+		B: '#forge:tools/mallets',
+		C: Item.of('tfg:casings/dynamic_tank_wall'),
+		D: '#forge:tools/saws',
+		E: '#forge:rotors/copper'
+	}).addMaterialInfo().id('tfg:shaped/dynamic_tank_valve')
+
+	event.recipes.gtceu.assembler('tfg:dynamic_tank_valve')
+		.itemInputs(Item.of('tfg:casings/dynamic_tank_wall', 1), Ingredient.of('#forge:rings/copper', 1), Ingredient.of('#forge:rotors/copper', 1))
+		.itemOutputs(Item.of('tfg:dynamic_tank_valve', 1))
+		.circuit(3)
+		.duration(20*2)
+		.EUt(GTValues.VA[GTValues.ULV])
 	
 }

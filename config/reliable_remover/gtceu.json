@@ -262,7 +262,14 @@
 			"gtceu:small_iridium_chloride_dust",
 			"gtceu:tiny_iridium_chloride_dust",
 			"gtceu:rhodium_sulfate_bucket",
-			"gtceu:acidic_osmium_solution_bucket"
+			"gtceu:acidic_osmium_solution_bucket",
+			
+			"gtceu:wooden_multiblock_tank",
+			"gtceu:wooden_tank_valve",
+			"gtceu:bronze_multiblock_tank",
+			"gtceu:bronze_tank_valve",
+			"gtceu:steel_multiblock_tank",
+			"gtceu:steel_tank_valve"
 		]
 	}
 ]

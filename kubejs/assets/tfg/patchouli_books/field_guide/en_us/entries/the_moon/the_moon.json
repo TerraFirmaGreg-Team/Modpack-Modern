@@ -394,9 +394,9 @@
                     "E": "ad_astra:iron_plateblock",
                     "G": "ae2:quartz_glass",
                     "K": "tfg:reflector",
-                    "H": "gtceu:large_solar_panel[facing=east]",
+                    "H": "tfg:large_solar_panel[facing=east]",
                     "1": "gtceu:auto_maintenance_hatch[facing=north]",
-                    "2": "gtceu:hv_energy_output_hatch_4a[facing=south]",
+                    "2": "tfg:hv_energy_output_hatch_4a[facing=south]",
                     "3": "gtceu:mv_input_hatch[facing=west]"
                 }
             }
