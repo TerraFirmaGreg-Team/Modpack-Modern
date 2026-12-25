@@ -68,7 +68,7 @@
         },
         {
             "type": "patchouli:spotlight",
-            "item": "gtceu:terminal,gtceuterminal:schematic_interface,gtceuterminal:dismantler",
+            "item": "minecraft:dirt",
             "title": "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.terminals.title",
             "anchor": "terminals",
             "text": "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.terminals.text"

@@ -417,12 +417,16 @@
                 }
             ]
         },
-        {
+                {
             "type": "patchouli:spotlight",
             "title": "guide.tfg.field_guide.entries.logistics.storage.pages.multiblock_tanks.title",
             "anchor": "multiblock_tanks",
-            "item": "gtceu:wooden_multiblock_tank,gtceu:bronze_multiblock_tank,gtceu:steel_multiblock_tank",
+            "item": "tfg:dynamic_tank,tfg:casings/dynamic_tank_wall,tfg:dynamic_tank_valve",
             "text": "guide.tfg.field_guide.entries.logistics.storage.pages.multiblock_tanks.text"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "guide.tfg.field_guide.entries.logistics.storage.pages.dynamic_tank_tiers.text"
         },
         {
             "type": "tfg:multimultiblock",
@@ -431,106 +435,94 @@
                 {
                     "pattern": [
                         [
-                            "   ",
-                            "   ",
-                            "   "
+                            "     ",
+                            "     ",
+                            "     ",
+                            "     ",
+                            "     "
                         ],
                         [
-                            "CCC",
-                            "CVC",
-                            "CCC"
+                            "     ",
+                            " CCC ",
+                            " CWC ",
+                            " CCC ",
+                            "     "
                         ],
                         [
-                            "CCC",
-                            "T C",
-                            "CCC"
+                            "     ",
+                            " CWC ",
+                            " T0G ",
+                            " CIC ",
+                            "     "
                         ],
                         [
-                            "CCC",
-                            "C0C",
-                            "CCC"
+                            "     ",
+                            " CCC ",
+                            " CWC ",
+                            " CCC ",
+                            "     "
                         ],
                         [
-                            "   ",
-                            "   ",
-                            "   "
+                            "     ",
+                            "     ",
+                            "     ",
+                            "     ",
+                            "     "
                         ]
                     ],
                     "mapping": {
-                        "0": "gtceu:wooden_tank_valve[facing=down]",
                         "C": "gtceu:wood_wall",
-                        "T": "gtceu:wooden_multiblock_tank[facing=north,upwards_facing=north]",
-                        "V": "gtceu:wooden_tank_valve[facing=up]"
+                        "W": "tfg:casings/dynamic_tank_wall",
+                        "G": "#forge:glass",
+                        "T": "tfg:dynamic_tank[facing=north,upwards_facing=north]",
+                        "I": "gtceu:ulv_input_hatch[facing=east]"
                     }
                 },
                 {
                     "pattern": [
                         [
-                            "   ",
-                            "   ",
-                            "   "
+                            "CCCCC",
+                            "CWGWC",
+                            "CGGGC",
+                            "CWGWC",
+                            "CCCCC"
                         ],
                         [
-                            "CCC",
-                            "CVC",
-                            "CCC"
+                            "CWWWC",
+                            "W   W",
+                            "W   W",
+                            "W   W",
+                            "CWWWC"
                         ],
                         [
-                            "CCC",
-                            "T C",
-                            "CCC"
+                            "CGGGC",
+                            "W   W",
+                            "T 0 I",
+                            "W   W",
+                            "CWWWC"
                         ],
                         [
-                            "CCC",
-                            "C0C",
-                            "CCC"
+                            "CWWWC",
+                            "W   W",
+                            "W   W",
+                            "W   W",
+                            "CWOWC"
                         ],
                         [
-                            "   ",
-                            "   ",
-                            "   "
+                            "CCCCC",
+                            "CWWWC",
+                            "CWWWC",
+                            "CWWWC",
+                            "CCCCC"
                         ]
                     ],
                     "mapping": {
-                        "0": "gtceu:bronze_tank_valve[facing=down]",
-                        "C": "gtceu:steam_machine_casing",
-                        "T": "gtceu:bronze_multiblock_tank[facing=north,upwards_facing=north]",
-                        "V": "gtceu:bronze_tank_valve[facing=up]"
-                    }
-                },
-                {
-                    "pattern": [
-                        [
-                            "   ",
-                            "   ",
-                            "   "
-                        ],
-                        [
-                            "CCC",
-                            "CVC",
-                            "CCC"
-                        ],
-                        [
-                            "CCC",
-                            "T C",
-                            "CCC"
-                        ],
-                        [
-                            "CCC",
-                            "C0C",
-                            "CCC"
-                        ],
-                        [
-                            "   ",
-                            "   ",
-                            "   "
-                        ]
-                    ],
-                    "mapping": {
-                        "0": "gtceu:steel_tank_valve[facing=down]",
                         "C": "gtceu:solid_machine_casing",
-                        "T": "gtceu:steel_multiblock_tank[facing=north,upwards_facing=north]",
-                        "V": "gtceu:steel_tank_valve[facing=up]"
+                        "W": "tfg:casings/dynamic_tank_wall",
+                        "G": "#forge:glass",
+                        "T": "tfg:dynamic_tank[facing=north,upwards_facing=north]",
+                        "I": "gtceu:lv_input_hatch[facing=south]",
+                        "O": "gtceu:lv_output_hatch[facing=east]"
                     }
                 }
             ]
@@ -584,12 +576,9 @@
         "tag:gtceu:drums": 16,
         "create:fluid_tank": 18,
         "fluidlogistics:multi_fluid_tank": 18,
-        "gtceu:wooden_multiblock_tank": 20,
-        "gtceu:wooden_tank_valve": 20,
-        "gtceu:bronze_multiblock_tank": 20,
-        "gtceu:bronze_tank_valve": 20,
-        "gtceu:steel_multiblock_tank": 20,
-        "gtceu:steel_tank_valve": 20,
-        "tag:gtceu:super_tanks": 22
+        "tfg:dynamic_tank": 20,
+        "tfg:dynamic_tank_valve": 20,
+        "tfg:casings/dynamic_tank_wall": 20,
+        "tag:gtceu:super_tanks": 23
     }
 }

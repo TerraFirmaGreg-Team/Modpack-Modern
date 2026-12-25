@@ -349,6 +349,14 @@
     "tooltip.tfg.chameleon_spray_can.features.mass_paint_line2": "   §7chain-paint connected surfaces of the same type.",
     "tooltip.tfg.chameleon_spray_can.features.discount": "   §aEnjoys a %1$d%% fluid discount during bulk operations.",
 
+    "tfg.predicate_error.dynamic_tank.too_large": "The tank interior can't be larger than %s blocks on any side",
+    "tfg.tooltip.machine.dynamic_tank": "§7Fill and drain through the controller, §fFluid Hatches§7 or §fValves",
+    "tfg.tooltip.machine.dynamic_tank.structure": "§7Edges must all be the same casing tier, faces can be §fDynamic Tank Walls§7, §fGlass§7, §fFluid Hatches§7 or §fValves",
+    "tfg.tooltip.machine.dynamic_tank.size": "§7Interior up to §f%sx%sx%s§7, any size works",
+    "tfg.tooltip.machine.dynamic_tank.hold_shift": "§7Hold §fSHIFT§7 to show the capacity of each casing tier",
+    "tfg.tooltip.machine.dynamic_tank.tier": "%s§7: %s§7 per block of interior space",
+    "tfg.tooltip.dynamic_tank_wall": "§7Used on the faces of a §fDynamic Tank§7 and takes the look of its casing once formed",
+
     "tfg.tooltip.machine.wireless_charger.short_range": "§7Super Charged mode: §f%s§7 block radius, 8A",
     "tfg.tooltip.machine.wireless_charger.long_range": "§7Long Range mode: §f%s§7 block radius, 1A",
     "tfg.tooltip.machine.wireless_charger.usage": "§7Use a §bScrewdriver§7 to switch modes",

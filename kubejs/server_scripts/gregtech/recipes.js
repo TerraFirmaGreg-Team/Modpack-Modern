@@ -402,43 +402,6 @@ const registerGTCEURecipes = (event) => {
 		.duration(200)
 		.EUt(GTValues.VA[GTValues.MV])
 
-	//#region Multiblock Tanks
-
-	event.recipes.gtceu.assembler('tfg:assembler/wood_wall')
-		.itemInputs('4x #forge:treated_wood', ChemicalHelper.get(TagPrefix.plate, GTMaterials.Copper, 1))
-		.itemOutputs('gtceu:wood_wall')
-		.circuit(4)
-		.duration(100)
-		.EUt(GTValues.VA[GTValues.ULV])
-
-	event.recipes.gtceu.assembler('tfg:assembler/wooden_multiblock_tank')
-		.itemInputs('gtceu:wood_wall', ChemicalHelper.get(TagPrefix.ring, GTMaterials.Copper, 2))
-		.itemOutputs('gtceu:wooden_multiblock_tank')
-		.circuit(4)
-		.duration(200)
-		.EUt(GTValues.VA[GTValues.ULV])
-
-	event.recipes.gtceu.assembler('tfg:assembler/wooden_tank_valve')
-		.itemInputs('gtceu:wood_wall', ChemicalHelper.get(TagPrefix.ring, GTMaterials.Copper, 1), ChemicalHelper.get(TagPrefix.rotor, GTMaterials.Copper, 1))
-		.itemOutputs('gtceu:wooden_tank_valve')
-		.duration(200)
-		.EUt(GTValues.VA[GTValues.ULV])
-
-	event.recipes.gtceu.assembler('tfg:assembler/steel_multiblock_tank')
-		.itemInputs('gtceu:solid_machine_casing', ChemicalHelper.get(TagPrefix.ring, GTMaterials.Steel, 2))
-		.itemOutputs('gtceu:steel_multiblock_tank')
-		.circuit(4)
-		.duration(200)
-		.EUt(GTValues.VA[GTValues.ULV])
-
-	event.recipes.gtceu.assembler('tfg:assembler/steel_tank_valve')
-		.itemInputs('gtceu:solid_machine_casing', ChemicalHelper.get(TagPrefix.ring, GTMaterials.Steel, 1), ChemicalHelper.get(TagPrefix.rotor, GTMaterials.Steel, 1))
-		.itemOutputs('gtceu:steel_tank_valve')
-		.duration(200)
-		.EUt(GTValues.VA[GTValues.ULV])
-
-	//#endregion
-
 	//#region Circuit Fixes
 
 	global.ADD_CIRCUIT.forEach(item => {
@@ -921,4 +884,8 @@ const registerGTCEURecipes = (event) => {
 		F: '#forge:rotors/lead',
 		G: '#forge:small_fluid_pipes/potin'
 	}).id('tfg:shaped/fluid_jetpack_greate')
+
+	// Lower the cost of the Wooden Tank casing due to its nerf on size
+
+	event.replaceInput({ id: 'gtceu:shaped/wood_wall' }, 'create:copper_sheet', Item.of('gtceu:copper_foil'))
 }

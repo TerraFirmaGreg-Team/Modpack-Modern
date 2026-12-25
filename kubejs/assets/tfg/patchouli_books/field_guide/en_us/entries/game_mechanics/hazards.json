@@ -29,7 +29,7 @@
             "title": "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.title",
             "anchor": "containers",
             "text": "guide.tfg.field_guide.entries.game_mechanics.hazards.pages.containers.text",
-            "item": "gregpacks:primitive_omnipack,tfc:ceramic/vessel,tfc:ceramic/large_vessel"
+            "item": "minecraft:dirt,tfc:ceramic/vessel,tfc:ceramic/large_vessel"
         },
         {
             "type": "patchouli:crafting",

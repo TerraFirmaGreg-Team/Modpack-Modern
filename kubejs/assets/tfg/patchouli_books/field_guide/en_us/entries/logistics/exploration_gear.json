@@ -105,7 +105,7 @@
         {
             "type": "patchouli:spotlight",
             "anchor": "jetpacks",
-            "item": "tfg:liquid_fuel_jetpack,gtceu:electric_jetpack,gtceu:advanced_electric_jetpack",
+            "item": "tfg:liquid_fuel_jetpack",
             "title": "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.jetpacks.title",
             "text": "guide.tfg.field_guide.entries.logistics.exploration_gear.pages.jetpacks.text"
         },
