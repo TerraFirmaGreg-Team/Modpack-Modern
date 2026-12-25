@@ -28,8 +28,10 @@
   "tfg.ponder.tag.tfg_ponders": "Rozważania TFG",
   "tfg.ponder.tag.tfg_ponders.description": "TerraFirmaRozmyślania...",
   "kubejs.ponder.fan_processing.header": "Przetwarzanie przedmiotów za pomocą obudowanych wiatraków",
+  "kubejs.ponder.fan_processing.text_1": "W §l§5TF§8G§r, aby umyć przedmioty za pomocą obudowanego wiatraka, musisz najpierw wpompować do niego wodę.",
   "kubejs.ponder.fan_processing.text_2": "Możesz uzyskać lepsze wyniki używając wody destylowanej.",
+  "kubejs.ponder.fan_processing.text_3": "Należy również ustawić odpowiedni numer układu wentylatora w zależności od użytej cieczy.",
   "kubejs.ponder.fan_processing.text_4": "Przetwarzanie przedmiotów wymaga umieszczenia go na składnicy...",
-  "kubejs.ponder.fan_processing.text_5": "...lub pas.",
-  "kubejs.ponder.fan_processing.text_6": "Prędkość wentylatora wpływa na ODLEGŁOŚĆ i ZASIĘG przetwarzania."
+  "kubejs.ponder.fan_processing.text_5": "...lub na pasie.",
+  "kubejs.ponder.fan_processing.text_6": "Prędkość wentylatora wpływa na ZASIĘG i SZYBKOŚĆ przetwarzania."
 }
