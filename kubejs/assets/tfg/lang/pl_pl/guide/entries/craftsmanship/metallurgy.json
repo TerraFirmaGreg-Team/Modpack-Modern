@@ -10,6 +10,7 @@
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.casting.title": "Odlewanie",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.9.text": "Uważaj, naczynie będzie gorące! Wytwórz $(thing)drewniane szczypce$() z dwóch patyków i noża, a następnie trzymaj je w drugiej ręce, aby bezpiecznie przenosić gorące naczynie.",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.10.text": "Przytrzymaj naczynie i $(item)$(k:key.use)$(), aby otworzyć interfejs $(thing)odlewania$().",
+    "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.13.text": "Do progresji potrzebne będą również inne ważne metalowe narzędzia. $(l:craftsmanship/chisel)Dłuto$() jest przydatne przy budowie do pracy z blokami kamienia oraz jest wymagane w niektórych przepisach.",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.14.text": "Piła pozwala przerabiać pnie na $(l:game_mechanics/mining#supports)podpory$() i $(thing)deski$(), z których można dalej wytworzyć m.in. bloki desek, stół rzemieślniczy, beczki i skrzynie. Przydaje się też do zrobienia $(l:logistics/boats#canoe)kanoe$().",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloying.title": "Tworzenie stopów",
     "guide.tfg.field_guide.entries.craftsmanship.metallurgy.pages.alloy_recipe.text": "Przykładowy przepis na stop brązu: 70-80%% miedzi + 20-30%% cyny = brąz.",
