@@ -2,7 +2,6 @@
 
 function registerTFGGlassBlocks(event) {
     createGlassBlock(event, 'glass', false)
-    createGlassBlock(event, 'tinted_glass', true)
 
     global.MINECRAFT_DYE_NAMES.forEach(color => {
         createGlassBlock(event, `${color}_stained_glass`, false)
