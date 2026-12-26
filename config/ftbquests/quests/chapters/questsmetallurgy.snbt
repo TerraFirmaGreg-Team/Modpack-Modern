@@ -311,7 +311,7 @@
 			y: -9.0d
 		}
 		{
-			dependencies: ["3C48CA0DAB4EE71B"]
+			dependencies: ["0B20235DF34267AF"]
 			description: ["{quests.metal_age.weld_bronze_ingots.desc}"]
 			id: "133DB645B6E0585A"
 			subtitle: "{quests.metal_age.weld_bronze_ingots.subtitle}"
@@ -328,7 +328,7 @@
 				type: "item"
 			}]
 			title: "{quests.metal_age.weld_bronze_ingots.title}"
-			x: -9.5d
+			x: -9.0d
 			y: -9.0d
 		}
 		{
@@ -3667,6 +3667,28 @@
 			title: "{quests.tfg_tips.reinforced_glider.title}"
 			x: 16.5d
 			y: -15.0d
+		}
+		{
+			dependencies: ["3C48CA0DAB4EE71B"]
+			description: ["{quests.metal_age.alloying.desc}"]
+			guide_page: "tfg:field_guide tfg:craftsmanship/metallurgy 15"
+			id: "0B20235DF34267AF"
+			subtitle: "{quests.metal_age.alloying.subtitle}"
+			tasks: [{
+				id: "67ED618A8A366B92"
+				item: {
+					Count: 1
+					id: "ftbfiltersystem:smart_filter"
+					tag: {
+						"ftbfiltersystem:filter": "or(item(gtceu:bronze_ingot)item(gtceu:black_bronze_ingot)item(gtceu:bismuth_bronze_ingot))"
+					}
+				}
+				title: "{quests.tasktype.item.any} #forge:ingots/bronze"
+				type: "item"
+			}]
+			title: "{quests.metal_age.alloying.title}"
+			x: -10.0d
+			y: -9.0d
 		}
 	]
 	subtitle: ["{quests.metal_age.subtitle}"]
