@@ -1,0 +1,15 @@
+{
+	"item.toolbelt.belt": "Cintura porta-attrezzi",
+	"item.toolbelt.pouch": "Tasca per cintura",
+	"key.toolbelt.category": "Cintura porta-attrezzi",
+	"key.toolbelt.cycle.left": "Scorri attrezzo a sinistra",
+	"key.toolbelt.cycle.right": "Scorri attrezzo a destra",
+	"key.toolbelt.open": "Scambia attrezzo",
+	"key.toolbelt.slot": "Apri inventario slot cintura",
+	"text.toolbelt": "Cintura porta-attrezzi",
+	"text.toolbelt.empty": "SVUOTA",
+	"text.toolbelt.extract": "ESTRAI",
+	"text.toolbelt.insert": "INSERISCI",
+	"text.toolbelt.swap": "SCAMBIA",
+	"text.toolbelt.tooltip": "Migliora: %s (%s slot)"
+}

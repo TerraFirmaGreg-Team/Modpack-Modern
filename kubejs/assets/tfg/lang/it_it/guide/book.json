@@ -1,4 +1,5 @@
 {
-    "tfg.field_guide.name": "Guide di campo",
-    "guide.tfg.field_guide.book.name": "Guide di campo"
+    "tfg.field_guide.name": "Guida di campo",
+    "guide.tfg.field_guide.book.name": "Guida di campo",
+    "guide.tfg.field_guide.book.landing_text": "Benvenuto nella\n$(bold)$(#ff0fb7)TerraFirma$(#595959)Greg$()!\n$(br)Questa guida sarà una delle tue fonti d'informazione principale mentre giochi, ti preghiamo di prenderti tempo a leggere.\n$(br)$(bold)Versione Web$():$(li)$(l:https://wiki.terrafirmagreg.team/modern/field-guide/en_us/)Guida di campo online$().$(br2)$(bold)CONSIGLI$(): clicca sull'$(italic)Indice delle voci$() e $(d)inizia a scrivere per fare una ricerca$().\n"
 }

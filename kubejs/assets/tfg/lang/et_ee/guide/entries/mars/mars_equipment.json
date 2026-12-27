@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_equipment.name": "Marsi varustus",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.0.text": "$(li)$(bold)Külmrelvad$()$(li2)$(l:mars/mars_equipment#nano_saber)Nanomõõk$()$(li)$(bold)$(l:mars/mars_equipment#ev_guns)Tulirelvad$()$(li2)$(l:mars/mars_equipment#cannon)Õlalt lastav välikahur$()$(li2)$(l:mars/mars_equipment#rifles)Täiustatud vintpüssid$()$(li2)$(l:mars/mars_equipment#grenades)Granaadiheitja$()$(li2)$(l:mars/mars_equipment#shotguns)Täiustatud haavlipüssid$()$(li2)$(l:mars/mars_equipment#pistols)Täiustatud püstolid ja püstolkuulipildujad$()$(li)$(bold)Rüüd$()$(li2)$(l:mars/mars_equipment#space_suit)Volframterasest skafander$()$(li)$(bold)Kilbid$()$(li2)$(l:mars/mars_equipment#reinforced_shield)Tugevdatud kilp$()$(li2)$(l:mars/mars_equipment#corrupted_shield)Rikutud kilp$()$(li2)$(l:mars/mars_equipment#ricoshield)Rikošettkilp$()",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.nano_saber.text": "$(item)Nanomõõk$() on võimas külmrelv, mille saad avada hilisel $(5)EV$()-tasemel. Vajuta lihtsalt klahve $(item)$(k:key.sneak) + $(k:key.use)$(), et aktiveerida $(thing)bzzzzz-režiim$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ev_guns.text": "$(item)Certuse mehhanismi$() kasutatakse $(5)EV$()-taseme relvade meisterdamiseks. Paljud neist relvadest kasutavad laskemoona, mis nõuab Certuse kvartsi. Kuul on tohutud maagisooned, kuid saad luua ka lõputu varu $(l:the_moon/moon_biomes#harvester)Kuu regoliidi$() kaudu.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.title": "Õlalt lastav välikahur",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.cannon.text": "Soovid ringi kõndida tankikahuriga? See relv on aeglane ja raske, kuid annab võimsa löögi.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.title": "Täiustatud vintpüssid",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.rifles.text": "Need on head tasakaalustatud relvad, kui sa ei tea, mida valida.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.title": "Granaadiheitja",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.grenades.text": "Kui satud kunagi võitlema suurte vaenlaste rühmadega korraga, võib see olla sinu pääsetee.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.title": "Täiustatud haavlipüssid",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.shotguns.text": "Suurepärased lähisihtmärkide purustamiseks.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.title": "Täiustatud püstolid ja püstolkuulipildujad",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.pistols.text": "Soovid kiiresti tulistada? Need relvad sobivad selleks ideaalselt.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.title": "Volframterasest skafander",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.space_suit.text": "Selle järgmise skafandriga suudad ellu jääda nii kõige $(b)külmemates$() kui ka kõige $(c)kuumemates$() keskkondades, mida kosmos sulle ette visata suudab! See on hädavajalik, et sa ei süttiks põlema niipea, kui astud $(6)Veenusele$() või $(5)Merkuurile$().$(br)Lisaboonusena pakub see ka täiendavat rüükaitset ja suuremat õhuvaru!",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.reinforced_shield.text": "$(item)Tugevdatud kilp$() teeb ründajatele kahju tagasi, sarnaselt tavalise Minecrafti okaste loitsule. Selle meisterdamismaterjale saab $(l:mars/mars_fauna#cruncher)purustajatelt$() ja $(l:mars/mars_fauna#eater)õgijatelt$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.corrupted_shield.text": "$(item)Rikutud kilp$() teleporteerib ründajaid juhuslikult, mis võib olla hea nende eemale hoidmiseks... kuid võib neid teleporteerida ka sinu selja taha. Hambaid saad $(l:mars/mars_fauna#endermen)koopa-endermanidelt$() Marsi pinna all.",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.ricoshield.text": "$(item)Rikošettkilp$() neelab teatud hulga kahju, enne kui vabastab lööklaine, mis vigastab kõike lähedalasuvat. $(item)Kineetilise tuuma$() võid leida haruldase saagina Marsi koobastes elavatelt $(l:mars/mars_fauna#quake)vaenulikelt golemidelt$().",
+    "guide.tfg.field_guide.entries.mars.mars_equipment.pages.relations.title": "Lisalugemist"
+}

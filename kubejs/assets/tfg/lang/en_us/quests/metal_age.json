@@ -2,6 +2,10 @@
     "quests.metal_age": "Metallurgy Age",
     "quests.metal_age.subtitle": "Your First Technological Advancements.",
 
+    "quests.metal_age.alloying.title": "Alloying",
+    "quests.metal_age.alloying.subtitle": "Time to mix things up",
+    "quests.metal_age.alloying.desc": "An alloy is made by combining metals to create a new one. At this stage, you can make alloys by heating mixed metals in a vessel.\n\nBronze is the first alloy you’ll need for progression. Depending on which ores you have available, you can choose from Bronze, Black Bronze, and Bismuth Bronze.",
+
     "quests.metal_age.weld_bronze_ingots.title": "Welding Bronze",
     "quests.metal_age.weld_bronze_ingots.subtitle": "I told you to get used to it",
     "quests.metal_age.weld_bronze_ingots.desc": "Obtain at least 14 Ingots of any Bronze type, then weld them together in the Copper Anvil.\n\nThe Tier 2 Anvil can be made from Bismuth Bronze, Bronze or Black Bronze, but not a mixture of the three.",
