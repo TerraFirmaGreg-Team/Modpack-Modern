@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.logistics.vehicles.name": "乗り物",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.0.text": "馬に乗って平原を駆け、帆船でいくつもの大海を渡り、グライダーで大空を滑空してきました…いよいよ本格的な動力付きの乗り物の出番です！$(br2)この項目では、$(italic)$(9)Immersive Vehicles$()の仕組みと使い方を解説します。$(br2)$(bold)目次$(li)$(bold)$(l:logistics/vehicles#tools)はじめに$()$(li)$(bold)$(l:logistics/vehicles#fuel)燃料$()と$(bold)$(l:logistics/vehicles#refueling)給油$()",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.index.text": "$(li)$(bold)$(l:logistics/vehicles#repairing)修理$()$(li2)$(l:logistics/vehicles#engines)エンジンの整備$()$(li)$(bold)$(l:logistics/vehicles#recharging)充電$()$(li)$(bold)$(l:logistics/vehicles#instruments)計器類$()$(li)$(bold)$(l:logistics/vehicles#paintgun)再塗装$()$(li)$(bold)$(l:logistics/vehicles#key)乗り物の施錠$()$(li)$(bold)$(l:logistics/vehicles#ticket)乗客の乗車$()$(li)$(bold)$(l:logistics/vehicles#automation)乗り物の自動化$()$(li)$(bold)$(l:logistics/vehicles#controls)操作方法$()$(li2)$(l:logistics/vehicles#joystick)ジョイスティックでの操作$()$(li)$(bold)航空機$()$(li2)$(l:logistics/vehicles#piloting)いざ大空へ！$()$(li2)$(l:logistics/vehicles#in_flight)飛行中の操作$()と$(l:logistics/vehicles#trim)トリム調整$()$(li2)$(l:logistics/vehicles#landing)着陸$()$(li2)$(l:logistics/vehicles#beacons)ビーコンの使い方$()$(li)$(bold)$(l:logistics/vehicles#notes)最後に$()",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.title": "整備用工具",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.text": "乗り物の製造を始める前に、欠かせない2つの工具を用意する必要があります。1つ目は、このModにおける「レンチ」としての役割を持つ$(item)ラチェット$()で、乗り物の改造や回収に使用します。2つ目は$(item)パーツスキャナー$()で、乗り物を構成するさまざまなパーツの情報や、どのパーツを追加・取り外しできるかを確認できます。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.3.text": "$(item)パーツスキャナー$()を手に持つと、乗り物の上に複数のマーカーが浮かんで表示されます。$(br2)これらのマーカーに近づいて視線を合わせると、その位置に取り付け可能な$(thing)パーツ$()を示すインターフェースが表示されます。例えば、$(thing)座席$()と表示されている位置には、座席しか取り付けることができません。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.title": "パーツスキャナー",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.text": "$(item)パーツスキャナー$()で内装を表示する様子。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.5.text": "乗り物は必ずしも完全に組み立てられた状態で手に入るわけではありません！ほとんどの乗り物はシャーシとエンジンだけの状態なので、車輪や座席などのパーツは自分で取り付ける必要があります。$(br2)乗り物に取り付けた$(thing)パーツ$()は、$(item)ラチェット$()を手に持って$(item)$(k:key.attack)$()を押すことで取り外せます。また、乗り物に対して$(item)$(k:key.sneak) + $(k:key.attack)$()を押すと、乗り物自体を「破壊」してアイテム化し、回収することもできます。",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.fuel.title": "乗り物の燃料",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.title": "給油",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.refueling.text": "乗り物にバケツで直接給油することはできません！$(item)燃料ポンプ$()を設置し、流体容器を手に持って$(item)$(k:key.use)$()を押すか、底面から燃料を搬入してください。その後、何も持っていない手で燃料ポンプに対して$(item)$(k:key.use)$()を押すと、近くにある乗り物に給油できます。$(item)燃料缶$()を使って乗り物に給油することもできますが、燃料缶への燃料補給は、燃料ポンプに対して$(item)$(k:key.use)$()を押す方法でしか行えません。"
+}

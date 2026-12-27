@@ -1,0 +1,7 @@
+{
+  "config.jade.plugin_tfc_support_indicator.support_indicator": "Indicatore supporti TFC",
+  "tfc_support_indicator.might_trigger_collapse": "Potrebbe causare un crollo",
+  "tfc_support_indicator.self_supported": "Supportato",
+  "tfc_support_indicator.self_unsupported": "Non supportato",
+  "tfc_support_indicator.wont_trigger_collapse": "Nessun rischio di crollo"
+}

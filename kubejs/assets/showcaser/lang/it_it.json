@@ -1,0 +1,18 @@
+{
+	"key.showcaser.category": "Showcaser",
+	"key.showcaser.share_item_in_chat": "Condividi risorse",
+	"showcaser.chat.banned": "Il server ha limitato la condivisione di risorse per te",
+	"showcaser.chat.share_message": "%s ha condiviso %s",
+	"showcaser.chat.share_message.patchouli_book": "%s ha condiviso il libro %s",
+	"showcaser.chat.share_message.patchouli_book_entry": "%s ha condiviso la voce %s",
+	"showcaser.chat.share_message.quest": "%s ha condiviso la quest %s",
+	"showcaser.chat.share_message.quest.not_visible": "La quest non può essere aperta in quanto non è visibile a te",
+	"showcaser.chat.share_message.recipe": "%s ha condiviso una ricetta %s",
+	"showcaser.chat.share_message.tooltip.unverified": "Non verificato dal server",
+	"showcaser.chat.share_message.tooltip.verified": "Verificato dal server",
+	"showcaser.commands.reload": "L'inventario e configurazione Showcaser sono state ripristinate con successo",
+	"showcaser.commands.sharing.ban.player_already_banned": "Il giocatore %s è già bannato",
+	"showcaser.commands.sharing.ban.success": "Il giocatore %s è ora bannato dal condividere cose",
+	"showcaser.commands.sharing.unban.player_not_banned": "Il giocatore %s non è bannato",
+	"showcaser.commands.sharing.unban.success": "Il giocatore %s può ora condividere le cose"
+}
