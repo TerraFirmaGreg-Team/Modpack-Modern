@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.mars.fission.name": "Energia jądrowa",
+    "guide.tfg.field_guide.entries.mars.fission.pages.0.text": "$(li)$(bold)$(l:mars/fission#mechanics)Rozszczepienie atomu$()$(li)$(bold)$(l:mars/fission#components)Komponenty$()$(li)$(bold)$(l:mars/fission#damage)Uszkodzenia prętów paliwowych$()$(li)$(bold)$(l:mars/fission#frames)Izolacja$()$(li)$(bold)$(l:mars/fission#holder)Pojemnik na materiały$()$(li)$(bold)$(l:mars/fission#math)Przykład$()$(li)$(bold)Pręty paliwowe$()$(li2)$(l:mars/fission#thorium)Tor$()$(li2)$(l:mars/fission#uranium)Uran$()$(li2)$(l:mars/fission#plutonium)Pluton$()$(li2)$(l:mars/fission#depleted)Zubożone pręty paliwowe$()$(li)$(bold)$(l:mars/fission#heat_exchanger)Wymiennik ciepła$()$(li)$(bold)$(l:mars/fission#earth)Rozszczepienie na Ziemi$()$(li)$(bold)$(l:mars/fission#tips)Wskazówki$()",
     "guide.tfg.field_guide.entries.mars.fission.pages.fission_reactor.title": "Reaktor jądrowy",
     "guide.tfg.field_guide.entries.mars.fission.pages.fission_reactor.text": "Zwróć uwagę na centralną kolumnę $(thing)pojemników na paliwo$() oraz wolną przestrzeń na $(l:mars/fission#components)komponenty$() i $(l:mars/fission#holder)pojemniki na materiały$().",
     "guide.tfg.field_guide.entries.mars.fission.pages.mechanics.title": "Rozszczepienie atomu",

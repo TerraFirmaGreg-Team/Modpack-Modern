@@ -1,0 +1,8 @@
+{
+	"text.crafting_station.clear": "Pulisci la griglia da crafting\n(Tieni premuto shift per preferire\ngli inventari laterali)",
+	"text.crafting_station.connected_resources.false": "Usa le risorse connesse: Falso",
+	"text.crafting_station.connected_resources.true": "Usa le risorse connesse: Vero",
+	"text.crafting_station.error": "Ricetta errata %s trovata, guarda il log per dettagli",
+	"text.crafting_station.jei_nopull_output": "Slot bloccati in questo contenitore!\nJEI non può più prendere risorse da slot di solo output, e.s. lo slot output di una fornace.\n\nSi prega di spostare questi oggetti negli slot di storage normali!",
+	"title.crafting_station": "Stazione da crafting"
+}

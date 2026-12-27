@@ -1,0 +1,22 @@
+{
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.name": "Marsi seente register",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.0.text": "See on loend kõigist Marsil kasvavatest hiidseentest ja sellest, millises kliimas need kasvavad.$(br2)Otsid oma baasi kaunistamiseks kindlat tüüpi seenejalga? See juhend aitab sul selle üles leida. Loend on järjestatud tähestikuliselt jala tüübi järgi.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.title": "Sisukord",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.index.text": "$(li)$(bold)Hiidseened$()$(li2)$(l:mars/mars_tree_index#aeronos)Aeronos$()$(li2)$(l:mars/mars_tree_index#alphacene)Alphacene$()$(li2)$(l:mars/mars_tree_index#crimson)Karmiinseen$()$(li2)$(l:mars/mars_tree_index#glacian)Glatsiaanseen$()$(li2)$(l:mars/mars_tree_index#strophar)Strophar$()$(li2)$(l:mars/mars_tree_index#warped)Kõverseen$()$(li)$(bold)$(l:mars/mars_tree_index#iodine)Joodiseen$()",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.title": "Aeronos",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.aeronos.text": "$(bold)Aeronos-seen$()$(br)$(thing)Temperatuur$(): -100 °C ja rohkem$(br)Esineb sagedamini idas.$(br)$(thing)Kasvupäevad$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.title": "Alphacene",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.alphacene.text": "$(bold)Alphacene-seen$()$(br)$(thing)Temperatuur$(): -85 °C ja rohkem$(br)Esineb nii idas kui ka läänes.$(br)$(thing)Kasvupäevad$(): 3$(br2)Alphacene-seene plokke saab ühendada $(l:mars/mars_crops#bulbkin)mugulkõrvitsa tükkidega$(), et saada $(item)hõõgkivipulbrit$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.title": "Karmiinseen",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.crimson.text": "$(bold)Karmiinseen$()$(br)$(thing)Temperatuur$(): -109 – -13 °C$(br)Esineb sagedamini idas.$(br)$(thing)Kasvupäevad$(): 6$(br2)$(bold)Nõuanne:$() Soovid uhkustada? Saad meisterdada karmiinvarrest $(l:logistics/boats#canoe)kanuu$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.title": "Glatsiaanseen",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.glacian.text": "$(bold)Glatsiaanseen$()$(br)$(thing)Temperatuur$(): -107 °C ja vähem$(br)Esineb nii idas kui ka läänes.$(br)$(thing)Kasvupäevad$(): 9",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.title": "Strophar",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.strophar.text": "$(bold)Strophar-seen$()$(br)$(thing)Temperatuur$(): -100 °C ja rohkem$(br)Esineb sagedamini läänes.$(br)$(thing)Kasvupäevad$(): 7",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.title": "Kõverseen",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.warped.text": "$(bold)Kõverseen$()$(br)$(thing)Temperatuur$(): -109 – -13 °C$(br)Esineb sagedamini läänes.$(br)$(thing)Kasvupäevad$(): 6$(br2)$(bold)Nõuanne:$() Soovid uhkustada? Saad meisterdada kõvervarrest $(l:logistics/boats#rowboat)sõudepaadi$() või $(l:logistics/boats#sloop)luubi$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.title": "Jood",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.iodine.text": "$(l:mars/mars_tree_index#crimson)Karmiin-$() ja $(l:mars/mars_tree_index#warped)kõverseeni$() saab mahlakogujaga kurnata, et saada vastavalt $(4)krimiini$() ja $(3)kõveraanet$().$(br2)$(thing)Joodi$() tootmise alustamiseks vajad mõlemat, kuid need ei kasva sageli samas kohas, nii et pead võib-olla veidi ringi rändama. Istikuid saab hankida ka vastavatelt $(l:mars/mars_fauna#endermen)endermanidelt$().",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.9.text": "Sega kokku krimiin ja kõveraane koos Marsi õhu destilleerimisest saadud krüptooniga (see ringleb süsteemis) ning lisa soojust oma $(l:mars/fission)lõhustumisreaktorist$(), et saada $(item)joodi$()!$(br2)See protsess on aeglane, kuid praegu ei tohiks sul seda palju vaja minna, ja kaugematel planeetidel leidub joodi saamiseks paremaid viise.",
+    "guide.tfg.field_guide.entries.mars.mars_tree_index.pages.relations.title": "Lisalugemist"
+}

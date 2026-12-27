@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.mars.mars.name": "Życie na Marsie",
+    "guide.tfg.field_guide.entries.mars.mars.pages.index.text": "$(li)$(bold)$(l:mars/mars#intro)Wprowadzenie$()$(li)$(bold)$(l:mars/mars#semiheavy_water)Hydrologia$()$(li2)$(l:mars/mars#semiheavy_water)Półciężka woda amoniakalna$()$(li2)$(l:mars/mars#heavy_water)Ciężka woda amoniakalna$()$(li)$(bold)$(l:mars/mars#desert)Marsjańska pustynia$()$(li2)$(l:mars/mars#ostrum)Złoża ostru$()$(li2)$(l:mars/mars#ostrum_harvester)Żniwiarka ostru$()$(li)$(bold)$(l:mars/mars#jungles)Marsjańskie dżungle$()$(li)$(bold)$(l:mars/mars#poles)Marsjańskie bieguny$()$(li2)$(l:mars/mars#glacian_wool)Lodowcowa wełna$()$(li)$(bold)$(l:mars/mars#food)Marsjańska kuchnia$()",
     "guide.tfg.field_guide.entries.mars.mars.pages.semiheavy_water.title": "Chcesz się napić?",
     "guide.tfg.field_guide.entries.mars.mars.pages.heavy_water.title": "Ciężka woda",
     "guide.tfg.field_guide.entries.mars.mars.pages.heavy_water.text": "$(item)Ciężka woda amoniakalna$() to kolejny płyn, który można znaleźć tylko głęboko pod ziemią za pomocą zaawansowanej wiertnicy. Występuje wyłącznie na $(l:mars/mars#jungles)bujnych obszarach$() Marsa, nie na pustyni!$(br2)Można z niej oddzielić ciężką wodę, istotną dla energetyki jądrowej.",

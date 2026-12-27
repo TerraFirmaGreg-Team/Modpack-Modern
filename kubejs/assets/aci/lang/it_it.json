@@ -1,0 +1,16 @@
+{
+	"aci.number.target.killer_player": "killer_player",
+	"aci.number.target.this": "questo",
+	"aci.number.var.level": "LVL",
+	"aci.number.var.score": "punteggio (%s; %s)",
+	"aci.number.var.score.desc": "punteggio \"%2$s\" (%1$s)",
+	"aci.spawn.category": "Categoria %s",
+	"aci.spawn.dimension": "Dimensione: %s",
+	"aci.spawn.group_size": "Dimensione gruppo: %s",
+	"aci.spawn.spawn_cost": "Costo spawn: carica%s, budget%s",
+	"aci.spawn.spawns": "Spawns: ",
+	"aci.spawn.structure": "Struttura: %s",
+	"aci.spawn.weight": "Peso: %s",
+	"aci.util.false": "Falso",
+	"aci.util.true": "Vero"
+}
