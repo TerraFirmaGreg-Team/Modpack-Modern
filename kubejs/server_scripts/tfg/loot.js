@@ -318,4 +318,12 @@ function registerTFGLoots(event) {
 	event.addEntityLootModifier('tfg:fox')
 		.matchMainHand('#forge:tools/butchery_knives')
 		.addWeightedLoot([2, 4], ['tfc:food/fox'])
+
+	// Tamped Venus sand loot tables
+	global.FLUORAPATITE_COLORS.forEach(color => {
+    event.addBlockLootModifier(`tfg:tamped/sand/fluorapatite/${color}`)
+        .removeLoot(Ingredient.all)
+        .addLoot(`tfg:sand/fluorapatite/${color}`)
+	})
+
 };
