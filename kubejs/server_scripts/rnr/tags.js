@@ -98,6 +98,7 @@ const registerRnrItemTags = (event) => {
     event.add('rnr:concrete_roads', 'rnr:wet_concrete_road_sett')
     event.add('rnr:concrete_roads', 'rnr:wet_concrete_road_flagstones')
 	
+	event.add('rnr:base_course_filler', ['#tfc:dirt', '#forge:sand', 'tfg:grass/mars_dirt'])
 };
 
 function registerRnrBlockTags(event) {

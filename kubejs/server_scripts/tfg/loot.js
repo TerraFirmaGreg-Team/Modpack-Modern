@@ -318,4 +318,5 @@ function registerTFGLoots(event) {
 	event.addEntityLootModifier('tfg:fox')
 		.matchMainHand('#forge:tools/butchery_knives')
 		.addWeightedLoot([2, 4], ['tfc:food/fox'])
+
 };

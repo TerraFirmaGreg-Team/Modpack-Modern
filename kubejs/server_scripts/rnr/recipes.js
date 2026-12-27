@@ -9,7 +9,7 @@ const registerRnrRecipes = (event) => {
 		.id('rnr:crafting/hoggin_mix')
 
 	event.recipes.gtceu.assembler('rnr:assembler/base_course')
-		.itemInputs('1x rnr:crushed_base_course', '1x #tfc:dirt')
+		.itemInputs('1x rnr:crushed_base_course', '1x #rnr:base_course_filler')
 		.itemOutputs('2x rnr:base_course')
 		.circuit(7)
 		.duration(20)
@@ -509,6 +509,23 @@ const registerRnrRecipes = (event) => {
 		})
 	})
 
+	// mars dirt
+	event.custom({
+		type: `rnr:mattock`,
+		ingredient: `tfg:grass/mars_dirt`,
+		result: `tfg:tamped/dirt/mars_dirt`,
+		mode: `smooth`
+	})
+
+	event.custom({
+		type: `rnr:block_mod`,
+		input_item: {
+			item: `rnr:crushed_base_course`
+		},
+		input_block: `tfg:tamped/dirt/mars_dirt`,
+		output_block: `rnr:base_course`
+	})
+
 	// Asphalt road shaping: same pattern as RNR concrete (`rnr/recipes/mattock/slab/concrete_road_slab.json` etc.).
 	event.custom({
 		type: 'rnr:mattock',
@@ -522,6 +539,79 @@ const registerRnrRecipes = (event) => {
 		ingredient: 'tfg:asphalt_road',
 		result: 'tfg:asphalt_road_stairs',
 		mode: 'stair'
+	})
+
+	global.FLUORAPATITE_COLORS.forEach(color => {
+		event.custom({
+			type: 'rnr:mattock',
+			ingredient: `tfg:sand/fluorapatite/${color}`,
+			result: `tfg:tamped/sand/fluorapatite/${color}`,
+			mode: 'smooth'
+		})
+
+		event.custom({
+			type: `rnr:block_mod`,
+			input_item: {
+				item: `rnr:crushed_base_course`
+			},
+			input_block: `tfg:tamped/sand/fluorapatite/${color}`,
+			output_block: `rnr:base_course`
+		})
+	})
+
+	global.SAND_COLORS.forEach(color => {
+		event.custom({
+			type: 'rnr:mattock',
+			ingredient: `tfc:sand/${color}`,
+			result: `tfg:tamped/sand/${color}`,
+			mode: 'smooth'
+		})
+
+		event.custom({
+			type: `rnr:block_mod`,
+			input_item: {
+				item: `rnr:crushed_base_course`
+			},
+			input_block: `tfg:tamped/sand/${color}`,
+			output_block: `rnr:base_course`
+		})
+	})
+
+	global.AD_ASTRA_SANDS = ['moon_sand', 'mars_sand', 'venus_sand'];
+
+	global.AD_ASTRA_SANDS.forEach(sand => {
+		event.custom({
+			type: 'rnr:mattock',
+			ingredient: `ad_astra:${sand}`,
+			result: `tfg:tamped/sand/${sand}`,
+			mode: 'smooth'
+		})
+
+		event.custom({
+			type: `rnr:block_mod`,
+			input_item: {
+				item: `rnr:crushed_base_course`
+			},
+			input_block: `tfg:tamped/sand/${sand}`,
+			output_block: `rnr:base_course`
+		})
+	})
+
+	// hematitic sand
+	event.custom({
+		type: 'rnr:mattock',
+		ingredient: `minecraft:red_sand`,
+		result: `tfg:tamped/sand/red_sand`,
+		mode: 'smooth'
+	})
+
+	event.custom({
+		type: `rnr:block_mod`,
+		input_item: {
+			item: `rnr:crushed_base_course`
+		},
+		input_block: `tfg:tamped/sand/red_sand`,
+		output_block: `rnr:base_course`
 	})
 
 };
