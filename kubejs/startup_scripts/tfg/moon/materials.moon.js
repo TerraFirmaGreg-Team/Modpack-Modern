@@ -88,7 +88,7 @@ function registerTFGMoonMaterials(event) {
 		.washedIn(GTMaterials.SodiumPersulfate)
 		.ingot()
 		.liquid()
-		.blastTemp(2212, $BlastProperty.GasTier.MID, GTValues.VA[GTValues.HV])
+		.blastTemp(2000, $BlastProperty.GasTier.MID, GTValues.VA[GTValues.HV])
 		.flags(
 			GTMaterialFlags.FORCE_GENERATE_BLOCK, 
 			GTMaterialFlags.GENERATE_PLATE,
