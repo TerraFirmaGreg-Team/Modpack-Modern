@@ -274,5 +274,11 @@
     "tfg.machine.geyser_harvester.eruption_size": "Eruption: %s",
     "tfg.machine.geyser_harvester.eruption_size.short": "Short",
     "tfg.machine.geyser_harvester.eruption_size.long": "Long",
-    "tfg.machine.geyser_harvester.eruption_size.tooltip": "After a short eruption, the geyser usually wakes up sooner"
+    "tfg.machine.geyser_harvester.eruption_size.tooltip": "After a short eruption, the geyser usually wakes up sooner",
+
+    "tfg.machine.geyser_intake_hatch.tooltip": "Takes in the geyser fluid for the Geyser Harvester Mk2 to store in the Tank",
+	"tfg.machine.geyser_harvester.reserve_not_formed": "Reserve tank not formed",
+	"tfg.machine.geyser_harvester.reserve_not_formed.tooltip": "Build the tank in the middle of the structure with Titanium or Tungstensteel casings on the edges and Dynamic Tank Walls or glasses on the faces",
+	"tfg.machine.geyser_harvester.reserve_tank": "Reserve tank: %s",
+	"tfg.multiblock.pattern.error.geyser_harvester.mixed_reserve_tiers": "Every edge of the reserve tank has to be the same casing"
 }
