@@ -14,6 +14,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.key.title": "Zamykanie pojazdu",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.ticket.title": "Ładowanie pasażerów",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.automation.title": "Automatyzacja pojazdów",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.automation.text": "Aby zautomatyzować załadunek i rozładunek pojazdów, użyj tych $(item)ładowarek$() i $(item)rozładowarek$() przedmiotów oraz płynów. Automatycznie napełniają lub opróżniają różne $(thing)części$(): skrzynie i beczki, zamontowane w pojeździe.",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.controls.title": "Sterowanie klawiaturą",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.joystick.title": "Sterowanie joystickiem",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.joystick.text": "Drugi schemat sterowania to hybryda joysticka i klawiatury. Kontroler $(italic)musi$() być podłączony w chwili uruchamiania Minecrafta. Konfiguruje się go w sekcji JOYSTICK menu $(l:logistics/vehicles#controls)konfiguracji klawiszy$().",

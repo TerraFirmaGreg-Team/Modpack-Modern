@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.storage.name": "Magazyn",
+    "guide.tfg.field_guide.entries.logistics.storage.pages.index.text": "$(li)$(bold)Przechowywanie przedmiotów$()$(li2)$(l:logistics/storage#chests)Skrzynie$()$(li2)$(l:logistics/storage#crates)Skrzynki$()$(li2)$(l:logistics/storage#vaults)Kontenery$()$(li2)$(l:logistics/storage#super_chests)Super skrzynie$()$(li)$(bold)Przechowywanie przedmiotów i płynów$()$(li2)$(l:logistics/storage#ae2)Magazyn ME$()$(li2)$(l:logistics/storage#kegs)Kegi$()$(li)$(bold)Przechowywanie płynów$()$(li2)$(l:logistics/storage#barrels)Beczki$()$(li2)$(l:logistics/storage#drums)Baryłki$()$(li2)$(l:logistics/storage#fluid_tanks)Zbiorniki$()$(li2)$(l:logistics/storage#multiblock_tanks)Zbiorniki multiblokowe$()$(li2)$(l:logistics/storage#super_tanks)Super zbiorniki$()",
     "guide.tfg.field_guide.entries.logistics.storage.pages.index.title": "Indeks",
     "guide.tfg.field_guide.entries.logistics.storage.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.logistics.storage.pages.chests.title": "Skrzynie",

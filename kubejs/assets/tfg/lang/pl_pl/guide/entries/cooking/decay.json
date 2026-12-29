@@ -20,7 +20,7 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.table.strings.22.text": "Powieszone",
     "guide.tfg.field_guide.entries.cooking.decay.pages.table.strings.24.text": "Schłodzone",
     "guide.tfg.field_guide.entries.cooking.decay.pages.table.strings.26.text": "Zakonserwowane w occie",
-    "guide.tfg.field_guide.entries.cooking.decay.pages.table.strings.28.text": "Liofilizacja",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.table.strings.28.text": "Liofilizowane",
     "guide.tfg.field_guide.entries.cooking.decay.pages.table.title": "Cechy konserwacji: od najgorszych do najlepszych",
     "guide.tfg.field_guide.entries.cooking.decay.pages.vessels.title": "Naczynia",
     "guide.tfg.field_guide.entries.cooking.decay.pages.large_vessels.text": "Zamknięta duża waza.",
@@ -43,9 +43,11 @@
     "guide.tfg.field_guide.entries.cooking.decay.pages.shelf.title": "Magazyn w piwnicy",
     "guide.tfg.field_guide.entries.cooking.decay.pages.lunch_box.title": "Śniadaniówki",
     "guide.tfg.field_guide.entries.cooking.decay.pages.refrigerator.title": "Lodówki",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.refrigerator.text": "Lodówki z $(tfg_short) zużywają $(2)EU$() i nadają żywności cechę $(3)$(bold)schłodzone$() z modyfikatorem 0.125.$(br)Wyższe poziomy lodówki nie wzmacniają konserwacji, a jedynie zwiększają pojemność. Lodówki potrafią też łączyć stosy żywności, scalając ich daty przydatności.",
     "guide.tfg.field_guide.entries.cooking.decay.pages.freeze_dry.title": "Liofilizacja",
     "guide.tfg.field_guide.entries.cooking.decay.pages.freeze_dry.text": "$(tfg_short) umożliwia liofilizowanie wybranych produktów spożywczych w $(item)robotach kuchennych$(), co znacznie wydłuża ich trwałość. Liofilizacja nadaje cechę $(7)$(bold)liofilizowane$() z modyfikatorem 0.02.",
     "guide.tfg.field_guide.entries.cooking.decay.pages.pest.title": "Szkodniki",
     "guide.tfg.field_guide.entries.cooking.decay.pages.cutting.title": "Odcinanie",
+    "guide.tfg.field_guide.entries.cooking.decay.pages.cutting.text": "Na koniec możesz odciąć zepsutą część jedzenia: weź $(item)nóż$() kursorem i kliknij $(item)PPM$() na częściowo zepsuty stos jedzenia w ekwipunku.$(br2)Zresetuje to psucie się, ale stracisz część stosu, proporcjonalnie do tego, jak bardzo był zepsuty.",
     "guide.tfg.field_guide.entries.cooking.decay.pages.relations.title": "Czytaj dalej"
 }

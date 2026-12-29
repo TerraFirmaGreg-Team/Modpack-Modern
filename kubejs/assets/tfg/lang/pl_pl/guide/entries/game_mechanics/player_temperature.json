@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.name": "Temperatura gracza",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.contents.title": "Zawartość",
+    "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.contents.text": "$(li)$(bold)$(l:game_mechanics/player_temperature#hud)Jak sprawdzić swoją temperaturę$()$(li)$(bold)$(l:game_mechanics/player_temperature#what_affects_it)Co ma na to wpływ?$()$(li2)$(l:game_mechanics/player_temperature#what_affects_it)Klimat i pory roku$()$(li2)$(l:game_mechanics/player_temperature#wetness)Przemoknięcie$()$(li2)$(l:game_mechanics/player_temperature#wetness)Bezpośrednie słońce$()$(li2)$(l:game_mechanics/player_temperature#wetness)Bieganie$()$(li2)$(l:game_mechanics/player_temperature#blocks)Bloki$()$(li2)$(l:game_mechanics/player_temperature#food)Efekty jedzenia$()$(li2)$(l:game_mechanics/player_temperature#clothing)Ubrania$()$(li)$(bold)$(l:game_mechanics/player_temperature#house_tester)Zamknięte przestrzenie$()$(li)$(bold)$(l:game_mechanics/player_temperature#heat_pump)Pompa ciepła$()",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.text": "Strzałka w środku wskazuje, czy twoja temperatura wzrasta czy spada.",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.hud.title": "HUD paska skrótów",
     "guide.tfg.field_guide.entries.game_mechanics.player_temperature.pages.what_affects_it.title": "Co ma na to wpływ?",

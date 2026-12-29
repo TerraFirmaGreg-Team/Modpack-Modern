@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.name": "Kuu põllukultuurid",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.title": "Koorusvili",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.chorus_fruit.text": "$(bold)Bioomid$(): $(l:the_moon/moon_biomes#forest)Koorusemets$(), $(l:the_moon/moon_biomes#thicket)Koorusetihnik$()$(br2)Koorustaimed kasvavad kõrgete kogumikena. Varre lõhkumine ei anna midagi, samas kui tipus olevate õite lõhkumine annab koorusvilju või õie.$(br)Koorusvilju saab süüa $(thing)puuviljana$(), küpsetada ja süüa $(item)paugutatud koorusviljana$() või destilleerida $(thing)lämmastikuks$().$(br)",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.1.text": "$(thing)Koorusõisi$() saab kasvatada ka käsitsi, istutades need mistahes kruusale või liivale.",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.title": "Koorustooted",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.nitrogen.text": "Taastuva $(item)koorusvilja$() allika loomine on pikemaajaliseks Kuul ellujäämiseks hädavajalik. Need on ainus tõeline $(item)lämmastiku$() allikas ning neid saab destilleerida ka biomassiks, et saada $(item)süsinikku$().",
+    "guide.tfg.field_guide.entries.the_moon.moon_crops.pages.relations.title": "Lisalugemist"
+}
