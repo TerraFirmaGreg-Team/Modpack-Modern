@@ -1,7 +1,7 @@
 {
     "name": "guide.tfg.field_guide.entries.logistics.personal_storage.name",
     "category": "tfg:logistics",
-    "icon": "gregpacks:primitive_omnipack",
+    "icon": "minecraft:dirt",
     "pages": [
         {
             "type": "patchouli:text",
@@ -79,14 +79,14 @@
             "type": "patchouli:spotlight",
             "anchor": "backpack",
             "title": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.title",
-            "item": "gregpacks:primitive_omnipack,gregpacks:basic_omnipack,gregpacks:advanced_omnipack,gregpacks:elite_omnipack",
+            "item": "minecraft:dirt",
             "text": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.backpack.text"
         },
         {
             "type": "patchouli:spotlight",
             "anchor": "tool_belt",
             "title": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.title",
-            "item": "gregpacks:toolbelt_module",
+            "item": "minecraft:dirt",
             "text": "guide.tfg.field_guide.entries.logistics.personal_storage.pages.tool_belt.text"
         },
         {
@@ -110,11 +110,6 @@
         "sns:ore_sack": 7,
         "sns:seed_pouch": 8,
         "sns:frame_pack": 9,
-        "sns:quiver": 10,
-        "gregpacks:primitive_omnipack": 11,
-        "gregpacks:basic_omnipack": 11,
-        "gregpacks:advanced_omnipack": 11,
-        "gregpacks:elite_omnipack": 11,
-        "gregpacks:toolbelt_module": 12
+        "sns:quiver": 10
     }
 }
