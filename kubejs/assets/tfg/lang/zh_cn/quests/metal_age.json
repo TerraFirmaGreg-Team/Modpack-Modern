@@ -1,6 +1,9 @@
 {
     "quests.metal_age": "冶金时代",
     "quests.metal_age.subtitle": "你的第一次技术进步。",
+    "quests.metal_age.alloying.title": "合金",
+    "quests.metal_age.alloying.subtitle": "是时候搞点新东西了",
+    "quests.metal_age.alloying.desc": "合金是通过将金属混合在一起制成的新金属。在这个阶段，你可以通过在小缸中加热混合金属来制造合金。\n\n青铜是你进步所需的第一种合金。根据你手头的矿石种类，你可以选择青铜、黑青铜和铋青铜。",
     "quests.metal_age.weld_bronze_ingots.title": "焊接青铜",
     "quests.metal_age.weld_bronze_ingots.subtitle": "我告诉过你要习惯它",
     "quests.metal_age.weld_bronze_ingots.desc": "获取至少14个任何类型的青铜锭，然后在铜砧上将它们焊接在一起。\n\n二级砧可以用铋青铜、青铜或黑青铜制作，但不能混合使用这三种。",

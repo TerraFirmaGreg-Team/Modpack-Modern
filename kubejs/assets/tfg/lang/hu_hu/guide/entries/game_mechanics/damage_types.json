@@ -1,0 +1,14 @@
+{
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.name": "Sebzés típusok",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.intro.text": "A $(thing)fizikális sebzés típusok$() le írják a milyen fajta sebzést képes okozni a játékos és a mobok. Három típus van: $(bold)szúró$(), $(bold)vágó$(), és $(bold)zúzó$(). Néhány entitás képes ellen állni bizonyos sebzés típusoknak, ami megnehezíti vagy lehetetlenné teszi megölésüket bizonyos módszerekkel.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.text": "A $(thing)szúró$()sebzést hegyes fegyverek okozzák mint a $(thing)kések$(), lövedékek mint a $(thing)nyilak$() és $(thing)dárdák$(), agyaras szörnyek mint a $(thing)pók$(), és $(thing)kaktuszok$(). A $(thing)csontvázak$() sérthetetlenek szúró fegyverekkel, és a $(thing)zombik$() enyhén sebezhetőek vele.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.piercing.title": "Szúró",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.text": "A $(thing)vágó$()sebzést hosszú és éles fegyverek okozzák mint a $(thing)balták$() és $()kardok$(), meg a nagy $(l:the_world/wild_animals#predators)ragadozók$() mint a medve vagy puma. A $(thing)creeperek$() gyengék a vágósebzéssel szemben.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.slashing.title": "Vágó",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.text": "A $(thing)zúzó$()sebzést a tompa fegyverek okozzák mint a $(thing)kalapácsok$() és $(thing)buzogányok$(). A $(thing)zombik$() zúzósebzést okoznak és valamennyire ellen állnak neki. A $(thing)creeperek$() is ellen álnak valamennyire$(). A $(thing)csontvázak$() gyengék vele szembe.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.crushing.title": "Zúzó",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.title": "Páncél",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.armor.text": "A $(thing)páncélzatnak$() megvan a maga sebzésellenállása. Ezeknek a mértéke függ a páncélzat minőségétől, de különbözhet ugyan azon szintű páncélzatoknál. A bronzok közözött a $(thing)bizmutbronz$() páncél a legjobb a $(thing)zúzó$()sebzés ellenállásában, a $(thing)fekete bronz$() a $(thing)szúró$()sebzés ellenállásában és a sima $(thing)bronz$() mindegyik típusnak viszonylag jól ellen áll.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.5.text": "A $(thing)színes acéloknál$(), a $(thing)kék acél$() jobban ellen áll a $(thing)zúzó$()sebzésnek, míg a $(thing)vörös acél$() a $(thing)szúró$()sebzésnek.",
+    "guide.tfg.field_guide.entries.game_mechanics.damage_types.pages.relations.title": "További olvasnivalók"
+}

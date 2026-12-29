@@ -12,8 +12,8 @@
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.1.text": "Dojrzałe",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.2.text": "Klasyczne",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.3.text": "Piwo",
-    "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.4.text": "Absorbcja II (5:20)",
-    "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.5.text": "Absorbcja III (8:00)",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.4.text": "Absorpcja II (5:20)",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.5.text": "Absorpcja III (8:00)",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.6.text": "Cydr",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.7.text": "Prędkość (5:20)",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.table.strings.8.text": "Prędkość II (8:00)",
@@ -53,6 +53,6 @@
     "guide.tfg.field_guide.entries.cooking.drinks.pages.yogurt.text": "$(thing)Jogurt$() dostarcza nabiału podobnie jak mleko. Można go też wymieszać z owocami, aby uzyskać $(item)jogurt owocowy$().$(br2)Jogurt z czasem się psuje.$()",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.smoothie.title": "Owocowe smoothie",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.ice_slush.title": "Płynny lód",
-    "guide.tfg.field_guide.entries.cooking.drinks.pages.ice_slush.text": "Wypicie $(thing)płynnego lodu$() obniża twoją temperaturę o 4°C. Idealne na lato oraz do eksplorowania $(l:beneath/beneath)Głębin$().",
+    "guide.tfg.field_guide.entries.cooking.drinks.pages.ice_slush.text": "Wypicie $(thing)płynnego lodu$() obniża twoją temperaturę o 4°C. Idealne na lato oraz do eksplorowania $(l:beneath/beneath)Głębin$().",
     "guide.tfg.field_guide.entries.cooking.drinks.pages.relations.title": "Czytaj dalej"
 }

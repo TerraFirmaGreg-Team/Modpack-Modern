@@ -85,6 +85,7 @@
 	"gui.computercraft.config.execution.max_main_computer_time": "Limit czasu komputera na tick serwera",
 	"gui.computercraft.config.execution.max_main_computer_time.tooltip": "Idealny maksymalny czas, przez jaki komputer może wykonywać kod w jednym ticku,\nw milisekundach. Ten limit może zostać przekroczony, bo nie da się przewidzieć,\nile potrwa zadanie – ma on być górną granicą średniego czasu.",
 	"gui.computercraft.config.execution.max_main_global_time": "Globalny limit czasu na tick serwera",
+	"gui.computercraft.config.execution.max_main_global_time.tooltip": "Maksymalny czas, jaki można poświęcić na wykonywanie zadań\nprzez jeden tick, w milisekundach.\nTen limit może zostać przekroczony, bo nie da się przewidzieć,\nile potrwa zadanie – ma on być górną granicą średniego czasu.",
 	"gui.computercraft.config.execution.tooltip": "Określa sposób wykonywania programów przez komputery. Ustawienia te służą głównie do\nprecyzyjnego dostrajania serwerów i zazwyczaj nie trzeba ich zmieniać.",
 	"gui.computercraft.config.floppy_space_limit": "Limit przestrzeni dyskietki (bajty)",
 	"gui.computercraft.config.floppy_space_limit.tooltip": "Limit przestrzeni dyskowej dla dyskietek w bajtach.",

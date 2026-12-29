@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.logistics.navigation.name": "Nawigacja",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.title": "Mini-mapa",
+    "guide.tfg.field_guide.entries.logistics.navigation.pages.minimap.text": "W górnym rogu ekranu pojawi się mini-mapa. Domyślnie wyświetla:$(li)twoje współrzędne,$(li)porę dnia,$(li)porę roku i datę,$(li)punkty nawigacyjne,$(li)byty.$(br)Ustawienia mini-mapy możesz zmienić, naciskając $(item)$(k:gui.xaero_open_settings)$().",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.map.title": "Pełna mapa",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.navigation.title": "Nawigacja",
     "guide.tfg.field_guide.entries.logistics.navigation.pages.longitude.title": "Długość geograficzna",

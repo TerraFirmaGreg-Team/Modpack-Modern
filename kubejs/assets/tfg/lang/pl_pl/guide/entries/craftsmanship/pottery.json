@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.pottery.name": "Glina i ceramika",
+    "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.index.text": "$(li)$(bold)$(l:craftsmanship/pottery#clay)Glina$()$(li2)$(l:craftsmanship/pottery#vessel)Wazy$()$(li2)$(l:craftsmanship/pottery#jug)Dzbany$()$(li2)$(l:craftsmanship/pottery#mold)Formy odlewnicze$()$(li)$(bold)$(l:craftsmanship/pottery#kaolin_clay)Glina kaolinowa$()$(li2)$(l:craftsmanship/pottery#kaolinite_powder)Sproszkowany kaolinit$()$(li)$(bold)$(l:craftsmanship/pottery#fire_clay)Glina ogniotrwała$()",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.clay.title": "Glina",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.name": "Wskaźniki powierzchniowe gliny",
     "guide.tfg.field_guide.entries.craftsmanship.pottery.pages.2.text": "Glina wraz z roślinami, które mogą wskazywać na jej obecność.",

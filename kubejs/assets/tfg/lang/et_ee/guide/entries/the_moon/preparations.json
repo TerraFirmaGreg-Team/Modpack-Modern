@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.the_moon.preparations.name": "Stardieelsed ettevalmistused",
+    "guide.tfg.field_guide.entries.the_moon.preparations.pages.0.text": "Kipud juba viimasele piirile startima? Mõistame sinu entusiasmi täielikult, kuid sa ei saa end lihtsalt kosmosesse heita ja loota, et jääd ellu! $(thing)Ettevalmistus$() on ellujäämise võti, muidu lõpetad taas kiviajas, tagudes mõned sekundid kive kokku, enne kui lämbud.",
+    "guide.tfg.field_guide.entries.the_moon.preparations.pages.1.text": "Veendu, et sul oleks kaasas vähemalt järgmine varustus:$(li)$(item)Skafander$() ja vaaditäis hingatavat gaasi$(li)$(item)Rakett$() koos veel ühe vaaditäie varu$(thing)kütusega$()$(li)Teine $(item)stardiplatvorm$(), et saaksid tagasi pöörduda$(li)Piisavalt toitu ja vett$(li)Relv ja kilp juhuks, kui Kuul kummitab...",
+    "guide.tfg.field_guide.entries.the_moon.preparations.pages.food.text": "Kaalu eelseisvaks teekonnaks veidi $(thing)kosmosetoidu$() kaasavõtmist! Seda on lihtne valmistada ja sel on pikk säilivusaeg.",
+    "guide.tfg.field_guide.entries.the_moon.preparations.pages.3.text": "$(l:cooking/decay#freeze_dry)Külmkuivatatud puuviljad$() on maitsev vahepala, $(item)toidukotid$() mahutavad mistahes tavalist toitu, mida saaksid süüa Maal, ning olemas on ka $(item)kaloripasta$(), mis on toitaineliselt täisväärtuslik, kuid jälk eine. Pärast lõpetamist saad $(item)fooliumpakendeid$() ka uuesti kasutada!",
+    "guide.tfg.field_guide.entries.the_moon.preparations.pages.relations.title": "Lisalugemist"
+}

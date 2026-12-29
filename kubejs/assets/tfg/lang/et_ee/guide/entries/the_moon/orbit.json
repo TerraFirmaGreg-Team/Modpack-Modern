@@ -1,3 +1,9 @@
 {
-    "guide.tfg.field_guide.entries.the_moon.orbit.pages.0.text": "Hoides järgmisi esemeid oma inventaris (või raketi inventaris), saad pärast starti ehitada orbiidile $(item)Kosmosejaama$()!$(br)$(li)43x Alumiiniumraam$(li)24x Klaasplaat$(li)4x Hõõgkivipulber$(li)1x Stardiplatvorm"
+    "guide.tfg.field_guide.entries.the_moon.orbit.name": "Kosmosejaamad",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.0.text": "Hoides oma inventaris (või oma raketi inventaris) järgmisi esemeid, saad pärast starti ehitada orbiidile $(item)kosmosejaama$()!$(br)$(li)43x Alumiiniumraam$(li)24x Klaasplaat$(li)4x Hõõgkivipulber$(li)1x Stardiplatvorm",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.1.text": "Seal üleval pole tegelikult suurt midagi teha ja need on täiesti valikulised, kuid kui soovid mingil põhjusel tühjusdimensiooni või sulle lihtsalt $(italic)väga$() meeldib langevarjuhüppeid teha, on see üks võimalus.$(br2)Võta kindlasti kaasa midagi, millest kinni hoida, sest orbiitidel $(thing)puudub gravitatsioon$().$(br2)$(bold)Nõuanne:$() Orbiidid loetakse retseptitingimuste mõttes $(item)puhasruumiks$().",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.name": "Kosmoseplatvorm",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.space_station.text": "Sinu raketi maandumiseks ehitatakse platvorm.",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.zip_gun.text": "Suruõhupüstolit saab täita mistahes hingatava $(l:the_moon/the_moon#gases)surugaasiga$(), et tulistada välja õhku, mis sind madala gravitatsiooniga keskkonnas edasi tõukab. See on hädavajalik, kui soovid orbiidil midagi ehitada!",
+    "guide.tfg.field_guide.entries.the_moon.orbit.pages.relations.title": "Lisalugemist"
 }

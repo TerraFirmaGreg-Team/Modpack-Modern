@@ -2,6 +2,7 @@
     "guide.tfg.field_guide.entries.mars.mars_fauna.name": "Fauna Marsa",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.mars_fauna.title": "Fauna Marsa",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.mars.mars_fauna.pages.2.text": "$(li)$(bold)Dzikie$()$(li2)$(l:mars/mars_fauna#eater)Pożeracz$()$(li2)$(l:mars/mars_fauna#cruncher)Chrupacz$()$(li2)$(l:mars/mars_fauna#glider)Szybowiec$()$(li2)$(l:mars/mars_fauna#crusher)Łamacz$()$(li2)$(l:mars/mars_fauna#springling)Skoczek$()$(li2)$(l:mars/mars_fauna#goober)Głupol$()$(li2)$(l:mars/mars_fauna#walker)Piechur$()$(li2)$(l:mars/mars_fauna#raider)Łupieżca$()$(li2)$(l:mars/mars_fauna#toxlacanth)Tokslakant$()$(li2)$(l:mars/mars_fauna#stackatick)Tragarz$()$(li)$(bold)Potwory$()$(li2)$(l:mars/mars_fauna#quake)Wstrząsacz$()$(li2)$(l:mars/mars_fauna#endermen)Endermany$()$(li2)$(l:mars/mars_fauna#skeletal_raptor)Szkieletowy raptor$()",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sandworm.title": "Czerw piaskowy",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.sandworm.text": "$(thing)Czerwie piaskowe$() wykrywają kroki graczy. Są powodem, dla którego na pustyni prawie nie ma życia.$(br)",
     "guide.tfg.field_guide.entries.mars.mars_fauna.pages.shai_hulud.title": "SHAI-HULUD",
