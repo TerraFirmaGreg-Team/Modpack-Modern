@@ -259,6 +259,7 @@
     "tfg.machine.cleanroom.target_gas": "Target gas:",
     "tfg.machine.cleanroom.target_gas.tooltip": "Leave empty to keep the ambient air. Changing it cleans the room again from 0%",
 
-    "tfg.recipe.circuit_manufacturer.gas_bonus": "§a%sx§r Parallel"
+    "tfg.recipe.circuit_manufacturer.gas_bonus": "§a%sx§r",
+    "tfg.recipe.circuit_manufacturer.gas_bonus.tooltip": "§a%sx§r Parallel per Amp only inside a clean §6Cleanroom§r filled with this gas."
     
 }

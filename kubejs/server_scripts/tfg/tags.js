@@ -475,6 +475,10 @@ const registerTFGFluidTags = (event) => {
 	event.add('tfg:compressed_air', 'tfg:compressed_anaerobic_mix')
 	event.add('tfg:anoxic_air', 'tfg:compressed_anaerobic_mix')
 
+	event.add('tfg:circuit_gas_1', 'tfg:compressed_argonite')
+	event.add('tfg:circuit_gas_2', 'tfg:compressed_microaerobic_mix')
+	event.add('tfg:circuit_gas_3', 'tfg:compressed_anaerobic_mix')
+
 	// Platline tags
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_copper_solution')
 	event.add('tfg:sulfuric_metal_solution', 'gtceu:sulfuric_nickel_solution')

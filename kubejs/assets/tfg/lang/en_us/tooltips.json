@@ -366,6 +366,10 @@
     "tfg.tooltip.machine.wireless_charger.long_range": "§7Long Range mode: §f%s§7 block radius, 1A",
     "tfg.tooltip.machine.wireless_charger.usage": "§7Use a §bScrewdriver§7 to switch modes",
 
+    "tfg.tooltip.machine.circuit_manufacturer_1": "§7Through the use of specific Atmosphere in your Cleanroom, you can boost your Circuit production.§r",
+    "tfg.tooltip.machine.circuit_manufacturer_2": "Depending on the gas it runs §6One§r, §6Two§r or §6Four§r recipes at once per Amp.",
+    "tfg.tooltip.machine.circuit_manufacturer_3": "The EU/t cost stays the same independantly of the gas you use.",
+
     "tfg.tooltip.lifecycle.fruiting": "§l§6Fruiting",
     "tfg.tooltip.lifecycle.flowering": "§l§dFlowering",
     "tfg.tooltip.lifecycle.healthy": "§l§bHealthy",
