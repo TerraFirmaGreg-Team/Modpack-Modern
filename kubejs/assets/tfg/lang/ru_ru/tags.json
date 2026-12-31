@@ -5,5 +5,6 @@
 	"tag.fluid.tfg.filtered_garnet_slurry": "Любая фильтрованная гранатовая суспензия",
 	"tag.fluid.tfg.clean_garnet_slurry": "Любая чистая гранатовая суспензия",
 	"tag.fluid.tfg.breathable_compressed_air": "Сжатый искусственный воздух",
-	"fluid.tag.tfg.water_boiler_t2": "Дистиллированная вода"
+	"fluid.tag.tfg.water_boiler_t2": "Дистиллированная вода",
+	"tag.item.tfg.backpack_converting": "§e⚠ §c Действие уничтожит всё содержимое рюкзака/пояса с инструментами. Сначала опустошите их! §e⚠§r"
 }

@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.name": "Narzędzia budowlane",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.index.title": "Zawartość",
+    "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.index.text": "$(li)$(bold)$(l:craftsmanship/building_tools#trowel)Kielnia$()$(li)$(bold)$(l:craftsmanship/building_tools#stonecutter)Przecinarka$()$(li)$(bold)$(l:craftsmanship/building_tools#copycats)Naśladowcy$()$(li)$(bold)$(l:craftsmanship/building_tools#framing_saw)Piła konstrukcyjna$()$(li)$(bold)$(l:craftsmanship/building_tools#architects_cutter)Krajalnica architekta$()$(li)$(bold)$(l:craftsmanship/building_tools#wands)Różdżki konstrukcyjne$()$(li)$(bold)$(l:craftsmanship/building_tools#schematicannon)Schematoarmata$()$(li)$(bold)$(l:craftsmanship/building_tools#terminals)Terminale GregTech$()$(li)$(bold)$(l:craftsmanship/building_tools#gadgets)Gadżety do budowania$()",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.trowel.title": "Kielnia",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.title": "Dostosowywalne bloki",
     "guide.tfg.field_guide.entries.craftsmanship.building_tools.pages.stonecutter.text": "$(tfg_short) zawiera kilka modów dodających bloki o konfigurowalnym wyglądzie, które pozwalają tworzyć niezwykle szczegółowe budowle.$(br2)",

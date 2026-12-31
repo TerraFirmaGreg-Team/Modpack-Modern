@@ -50,6 +50,8 @@
 	"config.tacz.client.render.laser_fadeout.desc": "Whether or not apply fadeout effect on the laser beam. Close this may improve laser performance under some shaders.",
 	"config.tacz.client.render.target_render_distance": "Distância de renderização de Alvos",
 	"config.tacz.client.render.target_render_distance.desc": "A maior distância a que um alvo se renderiza, incluindo os em carrinhos de mina",
+	"config.tacz.client.resource": "Recurso",
+	"config.tacz.client.sound": "Som",
 	"config.tacz.client.zoom": "Zoom",
 	"config.tacz.client.zoom.screen_distance_coefficient": "Coeficiente de distância da tela",
 	"config.tacz.client.zoom.screen_distance_coefficient.desc": "Coeficiente de distância de tela para zoom, usando o padrão MDV, o padrão é MDV133",

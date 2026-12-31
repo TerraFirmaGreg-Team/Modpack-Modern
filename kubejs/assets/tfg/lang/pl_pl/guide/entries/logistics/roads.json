@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.roads.name": "Drogi",
+    "guide.tfg.field_guide.entries.logistics.roads.pages.index.text": "$(li)$(bold)$(l:logistics/roads#intro)Budowa dróg$()$(li)$(bold)$(l:logistics/roads#mattock)Oskardy$()$(li)$(bold)$(l:logistics/roads#base_course)Podstawa drogi$()$(li)$(bold)$(l:logistics/roads#pavers)Nawierzchnie$()$(li2)$(l:logistics/roads#hoggin)Mieszanka żwirowo-gliniasta$()$(li2)$(l:logistics/roads#gravel_fill)Wypełnienie żwirowe$()$(li2)$(l:logistics/roads#stone)Bruk, kostka i chodniki$()$(li2)$(l:logistics/roads#concrete)Beton$()$(li2)$(l:logistics/roads#asphalt)Asfalt$()$(li)$(bold)$(l:logistics/roads#paving_cart)Wóz brukarski$()",
     "guide.tfg.field_guide.entries.logistics.roads.pages.index.title": "Indeks",
     "guide.tfg.field_guide.entries.logistics.roads.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.logistics.roads.pages.mattock.title": "Oskardy",

@@ -34,7 +34,7 @@
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.hyena.text": "平均$(l:the_world/climate#temperature)気温$() 15°C以上、$(l:the_world/climate#rainfall)降水量$()80～380mmの環境に生息。群れで狩りをし、飼い慣らせません。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.crocodile.text": "$(l:the_world/climate#rainfall)降水量$()に関係なく$(l:the_world/climate#temperature)平均気温$()15℃以上の川、湖、湿地に生息。夜行性で水中では特に危険。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.ramming_prey.text": "$(thing)突進$()する動物は時折、プレイヤーを含む近くの生物に突撃します。攻撃は強力ですが、回避可能です。攻撃されると突進する頻度が増します。",
-    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.ramming_prey.title": "突進",
+    "guide.tfg.field_guide.entries.the_world.wild_animals.pages.ramming_prey.title": "突進する動物",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.boar.text": "$(l:the_world/climate#temperature)気温$() -5°C～25°C、$(l:the_world/climate#rainfall)降水量$()130～400mmの環境に生息。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.moose.text": "$(l:the_world/climate#temperature)気温$() -15°C～10°C、$(l:the_world/climate#rainfall)降水量$()150～300mmの環境に生息。",
     "guide.tfg.field_guide.entries.the_world.wild_animals.pages.wildebeest.text": "平均$(l:the_world/climate#temperature)気温$() 13°C以上、$(l:the_world/climate#rainfall)降水量$()90～380mmの平原に生息。",

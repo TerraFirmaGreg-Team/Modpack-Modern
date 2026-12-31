@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.name": "Obróbka szkła",
+    "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.index.text": "$(li)$(bold)$(l:craftsmanship/glassworking#intro)Partie szkła$()$(li2)$(l:craftsmanship/glassworking#lime_and_potash)Wapno palone i potaż$()$(li)$(bold)$(l:craftsmanship/glassworking#tools)Narzędzia szklarskie$()$(li2)$(l:craftsmanship/glassworking#blowpipe)Dmuchawa$()$(li2)$(l:craftsmanship/glassworking#paddle)Łopatka$()$(li2)$(l:craftsmanship/glassworking#jacks)Zacisk$()$(li2)$(l:craftsmanship/glassworking#saw)Piła do klejnotów$()$(li)$(bold)$(l:craftsmanship/glassworking#glassworking_steps)Etapy obróbki szkła$()$(li2)$(l:craftsmanship/glassworking#table_pour)Wylewanie szkła na stół$()$(li2)$(l:craftsmanship/glassworking#basin_pour)Wylewanie szkła do misy$()$(li)$(bold)$(l:craftsmanship/glassworking#coloring)Barwienie szkła$()$(li2)$(l:craftsmanship/glassworking#dyes)Lista barwników$()",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.silica_glass_batch.title": "Partia szkła krzemion.",
     "guide.tfg.field_guide.entries.craftsmanship.glassworking.pages.lime_and_potash.title": "Wapno palone i potaż",

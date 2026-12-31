@@ -1,6 +1,7 @@
 {
     "guide.tfg.field_guide.entries.agriculture.fertilizers.name": "Nawozy",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.index.title": "Indeks",
+    "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.index.text": "$(li)$(bold)$(l:agriculture/fertilizers#compost)Kompost$()$(li)$(bold)$(l:agriculture/fertilizers#bone_meal)Mączka kostna$()$(li)$(bold)$(l:agriculture/fertilizers#saltpeter)Saletra potasowa$()$(li)$(bold)$(l:agriculture/fertilizers#guano)Guano$()$(li)$(bold)$(l:agriculture/fertilizers#wood_ash)Popiół drzewny$()$(li)$(bold)$(l:agriculture/fertilizers#sylvite)Sylwin$()$(li)$(bold)$(l:agriculture/fertilizers#pure_fertilizers)Czyste nawozy$()$(li)$(bold)$(l:agriculture/fertilizers#fertilizer)Nawóz$()",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.intro.title": "Nawożenie",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.compost.title": "Kompost",
     "guide.tfg.field_guide.entries.agriculture.fertilizers.pages.compost.text": "Kompost powstaje w $(l:agriculture/composting)kompostowniku$(). $(br)$(li)$(b)Azot: 40$()$(li)$(6)Fosfor: 20$()$(li)$(d)Potas: 40$()",
