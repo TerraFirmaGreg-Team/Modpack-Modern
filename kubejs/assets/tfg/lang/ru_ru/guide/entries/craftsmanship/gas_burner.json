@@ -1,3 +1,9 @@
 {
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.name": "Газовая горелка",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.intro.title": "Газовая горелка",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.1.name": "Газовая горелка",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.5.text": "$(thing)Газовая горелка$() с тиглем",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.6.text": "$(thing)Газовая горелка$() с кухонной утварью.",
+    "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.7.text": "$(thing)Газовая горелка$() с механическими машинами.",
     "guide.tfg.field_guide.entries.craftsmanship.gas_burner.pages.relations.title": "Читать далее"
 }

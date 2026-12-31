@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.name": "Słownik efektów mobów",
+    "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.index.text": "$(li)$(bold)$(2)Efekty pozytywne$()$(li2)$(l:game_mechanics/mob_effects#cooling)Chłodzenie$()$(li2)$(l:game_mechanics/mob_effects#warming)Ogrzewanie$()$(li2)$(l:game_mechanics/mob_effects#quenched)Ugaszone pragnienie$()$(li2)$(l:game_mechanics/mob_effects#cure_parasites)Zwalczanie pasożytów$()$(li2)$(l:game_mechanics/mob_effects#cure_toxins)Detoks$()$(li2)$(l:game_mechanics/mob_effects#cure_microplastics)Filtr mikroplastików$()$(li)$(bold)$(4)Efekty negatywne$()$(li2)$(l:game_mechanics/mob_effects#freezing)Zamrożenie$()$(li2)$(l:game_mechanics/mob_effects#blazing)Żar$()$(li2)$(l:game_mechanics/mob_effects#instant_radiation)Natychmiastowe promieniowanie$()$(li2)$(l:game_mechanics/mob_effects#final_moments)U wrót śmierci$()",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.cooling.title": "Chłodzenie",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.cooling.text": "Gdy ten efekt jest aktywny, stale $(thing)chłodzi$() gracza, minimalnie do temperatury $(n)5°C$()",
     "guide.tfg.field_guide.entries.game_mechanics.mob_effects.pages.warming.title": "Ogrzewanie",

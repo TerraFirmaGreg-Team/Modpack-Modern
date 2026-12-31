@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.craftsmanship.anvils.name": "Kowadła",
+    "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.index.text": "$(li)$(bold)$(l:craftsmanship/anvils#stone_anvil)Kamienne kowadła$()$(li2)$(l:craftsmanship/anvils#raw_rock)Otrzymywanie surowych skał$()$(li)$(bold)$(l:craftsmanship/anvils#welding)Spawanie$()$(li)$(bold)$(l:craftsmanship/anvils#metal_anvil)Metalowe kowadła$()$(li2)$(l:craftsmanship/anvils#tiers)Poziomy$()$(li)$(bold)$(l:craftsmanship/anvils#working)Kucie metalu$()$(li2)$(l:craftsmanship/anvils#forging_bonus)Bonus za kucie$()$(li)$(bold)$(l:craftsmanship/anvils#helve_hammer)Młot spadowy$()$(li)$(bold)$(l:craftsmanship/anvils#anvil_helper)Przewodnik po pracy na kowadle$()",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.stone_anvil.title": "Kamienne kowadło",
     "guide.tfg.field_guide.entries.craftsmanship.anvils.pages.4.text": "Zamienianie surowej skały na kowadło.",

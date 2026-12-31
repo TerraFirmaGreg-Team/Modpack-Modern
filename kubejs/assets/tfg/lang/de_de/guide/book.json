@@ -1,3 +1,5 @@
 {
-    "guide.tfg.field_guide.book.landing_text": "Willkommen Wanderer! Diese Buch ist die Quelle für alles was du wissen musst über die Welt von TerraFirmaCraft (TFC)."
+    "tfg.field_guide.name": "Feldführer",
+    "guide.tfg.field_guide.book.name": "Feldführer",
+    "guide.tfg.field_guide.book.landing_text": "Willkommen bei $(bold)$(#ff0fb7)TerraFirma$(#595959)Greg$()!$(br)Dieser Leitfaden wird während des Spiels eine deiner wichtigsten Informationsquellen sein. Bitte nimm dir die Zeit, ihn durchzulesen.$(br)$ (bold)Webversion$():$(li)$(l:https://wiki.terrafirmagreg.team/modern/field-guide/en_us/)Online-Feldführer$().$(br2)$(bold)TIPP$(): Klicken Sie auf den $(italic)Eintragsindex$() und $(d)beginnen mit der Eingabe, um zu suchen$()."
 }

@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.railgun.name": "Międzyplan. działo szynowe",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.index.text": "$(li)$(bold)$(l:logistics/railgun#sender)Nadajnik działa szynowego$()$(li2)$(l:logistics/railgun#ammo)Pociski działa szynowego$()$(li2)$(l:logistics/railgun#input_bus)Magistrala wejściowa działa szynowego$()$(li)$(bold)$(l:logistics/railgun#monitor)Monitor logistyczny$()$(li)$(bold)Reguły sterowania$()$(li2)$(l:logistics/railgun#redstone)Redstone$()$(li2)$(l:logistics/railgun#supply_exact)Dostarczaj dokładnie$()$(li2)$(l:logistics/railgun#delay)Opóźnienie$()$(li)$(bold)$(l:logistics/railgun#receiver)Odbiornik działa szynowego$()$(li2)$(l:logistics/railgun#output_bus)Magistrala wyjściowa odbiornika$()$(li)$(bold)$(l:logistics/railgun#tips)Wskazówki$()",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.sender.title": "Nadajnik działa szynowego",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.sender.text": "$(item)Międzyplanetarne działo szynowe$() pełni rolę $(thing)multibloku nadawczego$().$(br2)To ta struktura wystrzeliwuje przedmioty w stronę odległych $(thing)odbiorników$(), ale sama nie może niczego odbierać.",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.6.text": "Użyj $(l:craftsmanship/building_tools#terminals)terminalu$(), aby łatwo zbudować multiblok.",
@@ -14,7 +15,7 @@
     "guide.tfg.field_guide.entries.logistics.railgun.pages.receiver.title": "Odbiornik działa szynowego",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.24.text": "Użyj $(l:craftsmanship/building_tools#terminals)terminalu$(), aby łatwo zbudować multiblok.",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.output_bus.title": "Magistrala wyjściowa działa szynowego",
-    "guide.tfg.field_guide.entries.logistics.railgun.pages.output_bus.text": "Podobnie jak do $(l:logistics/railgun#input_bus)magistrali wejściowych działa szynowego$(), $(thing)numer układu$() możesz przypisać także do $(item)magistrali wyjściowych$() $(thing)odbiornika$().",
+    "guide.tfg.field_guide.entries.logistics.railgun.pages.output_bus.text": "Podobnie jak w przypadku $(l:logistics/railgun#input_bus)magistrali wejściowych działa szynowego$(), $(thing)numer układu$() możesz przypisać także do $(item)magistrali wyjściowych$() $(thing)odbiornika$().",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.tips.title": "Wskazówki dotyczące działa szynowego",
     "guide.tfg.field_guide.entries.logistics.railgun.pages.relations.title": "Czytaj dalej"
 }

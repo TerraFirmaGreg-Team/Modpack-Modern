@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.boats.name": "Łodzie",
+    "guide.tfg.field_guide.entries.logistics.boats.pages.index.text": "$(li)$(bold)$(l:logistics/boats#intro)Informacje o żegludze$()$(li2)$(l:logistics/boats#customization)Personalizacja$()$(li2)$(l:logistics/boats#boat_items)Łodzie jako przedmioty$()$(li2)$(l:logistics/boats#animals)Transportowanie zwierząt$()$(li2)$(l:logistics/boats#paddles)Pagaje jako wiosła$()$(li2)$(l:logistics/boats#cleats)Knagi i smycze$()$(li2)$(l:logistics/boats#anchors)Kotwice i kołowroty$()$(li2)$(l:logistics/boats#sails)Żagle$()$(li2)$(l:logistics/boats#sailing)Żeglarstwo$()$(li2)$(l:logistics/boats#painting)Malowanie i barwienie$()$(li2)$(l:logistics/boats#damage)Uszkodzenia i naprawa$()",
     "guide.tfg.field_guide.entries.logistics.boats.pages.index.title": "Indeks",
     "guide.tfg.field_guide.entries.logistics.boats.pages.1.text": "$(li)$(bold)$(l:logistics/boats#watercraft)Łodzie$()$(li2)$(l:logistics/boats#kayak)Kajak$()$(li2)$(l:logistics/boats#canoe)Kanoe$()$(li2)$(l:logistics/boats#rowboat)Łódź wiosłowa$()$(li2)$(l:logistics/boats#sloop)Slup$()$(li2)$(l:logistics/boats#vehicles)Motorówki$()",
     "guide.tfg.field_guide.entries.logistics.boats.pages.intro.title": "Wprowadzenie",

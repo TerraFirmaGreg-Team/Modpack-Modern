@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.trains.name": "Pociągi",
+    "guide.tfg.field_guide.entries.logistics.trains.pages.index.text": "$(li)$(bold)$(l:logistics/trains#tracks)Tory i stacje$()$(li2)$(l:logistics/trains#station)Twój pierwszy pociąg$()$(li2)$(l:logistics/trains#handcar)Drezyna$()$(li)$(bold)$(l:logistics/trains#cargo)Ładunek pociągu$()$(li2)$(l:logistics/trains#loading)Załadunek i rozładunek$()$(li2)$(l:logistics/trains#detecting)Wykrywanie ładunku$()$(li)$(bold)$(l:logistics/trains#conductors)Konduktorzy$()$(li2)$(l:logistics/trains#schedule)Zautomatyzowane dostawy$()$(li2)$(l:logistics/trains#whistle)Gwizdek konduktora$()$(li2)$(l:logistics/trains#remote_lens)Zdalna soczewka$()",
     "guide.tfg.field_guide.entries.logistics.trains.pages.tracks.title": "Tory kolejowe",
     "guide.tfg.field_guide.entries.logistics.trains.pages.station.title": "Twój pierwszy pociąg",
     "guide.tfg.field_guide.entries.logistics.trains.pages.cargo.title": "Ładunek pociągu",

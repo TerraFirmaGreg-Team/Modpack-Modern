@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.mining.name": "Górnictwo i zawały",
+    "guide.tfg.field_guide.entries.game_mechanics.mining.pages.index.text": "$(li)$(bold)$(l:game_mechanics/mining#tools)Narzędzia$()$(li)$(bold)$(l:game_mechanics/mining#collapses)Zawały$()$(li2)$(l:game_mechanics/mining#gravity)Grawitacja$()$(li)$(bold)$(l:game_mechanics/mining#supports)Podpory$()$(li2)$(l:game_mechanics/mining#higher_tiers)Lepsze podpory$()$(li)$(bold)$(l:game_mechanics/mining#explosives)Materiały wybuchowe$()$(li)$(bold)$(l:game_mechanics/mining#processing)Przetwarzanie rudy$()",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.tools.title": "Narzędzia",
     "guide.tfg.field_guide.entries.game_mechanics.mining.pages.collapses.title": "Zawały",

@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.logistics.vehicles.name": "Pojazdy",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.index.text": "$(li)$(bold)$(l:logistics/vehicles#repairing)Naprawianie$()$(li2)$(l:logistics/vehicles#engines)Konserwacja silnika$()$(li)$(bold)$(l:logistics/vehicles#recharging)Ładowanie$()$(li)$(bold)$(l:logistics/vehicles#instruments)Wskaźniki$()$(li)$(bold)$(l:logistics/vehicles#paintgun)Malowanie$()$(li)$(bold)$(l:logistics/vehicles#key)Zamykanie pojazdu$()$(li)$(bold)$(l:logistics/vehicles#ticket)Ładowanie pasażerów$()$(li)$(bold)$(l:logistics/vehicles#automation)Automatyzacja pojazdów$()$(li)$(bold)$(l:logistics/vehicles#controls)Sterowanie$()$(li2)$(l:logistics/vehicles#joystick)Sterowanie joystickiem$()$(li)$(bold)Samoloty$()$(li2)$(l:logistics/vehicles#piloting)Czas polatać!$()$(li2)$(l:logistics/vehicles#in_flight)W locie$() i $(l:logistics/vehicles#trim)trymowanie$()$(li2)$(l:logistics/vehicles#landing)Lądowanie$()$(li2)$(l:logistics/vehicles#beacons)Używanie latarni$()$(li)$(bold)$(l:logistics/vehicles#notes)Uwagi końcowe$()",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.tools.title": "Narzędzia pracy",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.title": "Skaner części",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.part_scanner.text": "Przykładowe wnętrze samochodu, gdy trzymasz w ręce $(item)skaner części$().",
@@ -9,7 +10,7 @@
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.9.text": "Jeśli pojazd nie jest całkiem rozbity, ale wymaga naprawy, $(item)palnik$() przywróci mu 200 HP, lecz nie odratuje zniszczonego pojazdu.$(br2)Oba przedmioty zużywają się po użyciu.",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.engines.title": "Konserwacja silnika",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.recharging.title": "Ładowanie",
-    "guide.tfg.field_guide.entries.logistics.vehicles.pages.instruments.title": "Instrumenty",
+    "guide.tfg.field_guide.entries.logistics.vehicles.pages.instruments.title": "Wskaźniki",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.paintgun.title": "Malowanie",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.key.title": "Zamykanie pojazdu",
     "guide.tfg.field_guide.entries.logistics.vehicles.pages.ticket.title": "Ładowanie pasażerów",

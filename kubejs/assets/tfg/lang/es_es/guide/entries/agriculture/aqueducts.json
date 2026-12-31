@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.name": "Acueductos",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.0.text": "$(thing)Los acueductos$() son una herramienta utilizada para transportar $(thing)fluidos$(). Dado que los $(item)cubos de madera$() no pueden transportar bloques fuente de agua, los $(thing)acueductos$() permiten transportar fluidos horizontalmente a cualquier distancia hasta su destino. Pueden utilizarse para transportar cualquier tipo de agua —incluyendo $(thing)agua dulce$(), $(thing)agua salada$() y $(thing)agua termal$()—, así como $(thing)lava$().$(br)Los acueductos que contienen agua normal pueden $(l:agriculture/growing_crops#hydration)hidratar las tierras de cultivo$().",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.1.text": "Para utilizar un $(thing)acueducto$(), simplemente debes conectar varios de ellos horizontalmente y colocar uno de sus extremos junto a un $(thing)bloque fuente de agua$() o a una $(thing)corriente de agua descendente$(). Después de un breve tiempo, el agua comenzará a fluir a través de la red de acueductos y saldrá por el otro extremo.$(br2)$(bold)Nota:$() Si se retiran los acueductos, el agua dejará de fluir. Los $(thing)acueductos$() no crean bloques fuente permanentes, por lo que toda el agua transportada desaparecerá al retirarlos.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.name": "Red de acueductos",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.2.text": "Una red de acueductos con agua o lava.",
+    "guide.tfg.field_guide.entries.agriculture.aqueducts.pages.relations.title": "Lectura adicional"
+}

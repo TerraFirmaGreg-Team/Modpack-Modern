@@ -1,5 +1,6 @@
 {
     "guide.tfg.field_guide.entries.game_mechanics.pets.name": "Zwierzęta domowe",
+    "guide.tfg.field_guide.entries.game_mechanics.pets.pages.index.text": "$(li)$(bold)$(l:game_mechanics/pets#dogs)Psy$()$(li)$(bold)$(l:game_mechanics/pets#cats)Koty$()$(li)$(bold)$(l:game_mechanics/pets#foxes)Lisy$()$(li)$(bold)$(l:game_mechanics/pets#pigeons)Gołębie$()$(li)$(bold)$(l:game_mechanics/pets#commands)Polecenia$()$(li2)$(l:game_mechanics/pets#relax)Odpocznij$()$(li2)$(l:game_mechanics/pets#home)Dom$()$(li2)$(l:game_mechanics/pets#hunt)Poluj$()$(li)$(bold)$(l:game_mechanics/pets#treat)Smaczek$()$(li)$(bold)$(l:game_mechanics/pets#name_tag)Znacznik$()$(li)$(bold)$(l:game_mechanics/pets#lead)Smycz$()",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.intro.title": "Wprowadzenie",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.title": "Psy",
     "guide.tfg.field_guide.entries.game_mechanics.pets.pages.dogs.text": "Psy to zwierzęta domowe, które jedzą zboża, warzywa i mięso, także zepsute. Pomagają polować na niemal każdego lądowego drapieżnika i zwierzynę łowną.$(br)Psy występują w kilku wariantach, zależnie od tego, z jakiego $(l:the_world/wild_animals#wolf)wilka$() je udomowiono.",

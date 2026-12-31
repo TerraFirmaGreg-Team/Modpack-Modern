@@ -281,5 +281,6 @@
 	"key.sophisticatedcore.transfer_to_storage": "Transferir para o armazenamento",
 	"upgrade_group.sophisticatedcore.cooking_upgrades": "Módulos de Fornalha",
 	"upgrade_group.sophisticatedcore.jukebox_upgrades": "Módulos de Toca-discos",
-	"upgrade_group.sophisticatedcore.stack_upgrades": "Módulos de Empilhamento"
+	"upgrade_group.sophisticatedcore.stack_upgrades": "Módulos de Empilhamento",
+	"gui.sophisticatedcore.status.ender_linker.endpoint_has_contents": "O armazenamento tem conteúdos"
 }
