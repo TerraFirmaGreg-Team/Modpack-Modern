@@ -58,6 +58,8 @@ function registerTFGHeatData(event) {
 	event.itemHeat('gtceu:tiny_wax_dust', 0.25, null, null)
 	event.itemHeat('gtceu:wax_ingot', 0.25, null, null)
 	event.itemHeat('gtceu:wax_nugget', 0.25, null, null)
+
+	event.itemHeat('place_mats:key', 2.85, 648, 864);
 }
 
 //#endregion
