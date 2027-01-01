@@ -1,0 +1,10 @@
+[
+	{
+		"action": "remove_recipe",
+		"type": [
+			"firmalife:bowl_pot",
+			"firmalife:vat",
+			"firmalife:mixing_bowl"
+		]
+	}
+]
