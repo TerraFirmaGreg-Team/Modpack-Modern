@@ -1,5 +1,7 @@
 {
     "tfg.tooltip.food_trait.refrigerating": "§bHűtés",
+    "tfg.tooltip.food_trait.freeze_dried": "Liofilizált",
+    "tfg.tooltip.food_trait.cellared": "Pincében tárolt",
     "tfg.tooltip.extraterrestrial_farming": "§4Hőmérséklet:§r Egy oxigéndús környezet 15°C-ot biztosít",
     "tfg.tooltip.moon_rabbit_variant.pink": "Rózsaszín szőrme",
     "tfg.tooltip.moon_rabbit_variant.white": "Fehér szőrű",
@@ -127,6 +129,8 @@
     "tfg.tooltip.machine.heat_pump_2": "§7Minél nagyobb a terület annál több áramra van szüksége. Eléggé engedékeny abban, hogy mi számít lezártnak.",
     "tfg.tooltip.machine.heat_pump_3": "§7Az az oldal ahol a vezérlő van annak bent kell lennie, míg a kivezető oldalnak kint kell lennie és egy turbinalapátot kell belehelyezni.",
     "tfg.tooltip.machine.rotor_vent": "Szüksége van egy turbinalapát, de nem koptassa. A hatékonysága csökkenti a bemeneti mB/t-et és az ereje csökkenti a EU/t-et.",
+    "tfg.tooltip.machine.automotive_workshop_1": "§7Gépjárműgarázs§r",
+    "tfg.tooltip.machine.automotive_workshop_2": "§7Multiblokk-szerkezet hajók, autók, kamionok, repülőgépek, és még űrrakéták készítéséhez is§r",
     "tfg.tooltip.rotor_vent.header": "A szellőzőnyílásban csökken ennyivel:",
     "tfg.tooltip.rotor_vent.energy": "%s-kal az energia használatot",
     "tfg.tooltip.rotor_vent.consumption": "%s-kal az erőforrás használatot",

@@ -1,0 +1,9 @@
+{
+    "guide.tfg.field_guide.entries.cooking.sandwiches.name": "Elaboración de Bocadillo",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich.text": "Los $(thing)Sándwiches$() son comidas que permiten combinar dos piezas de $(thing)$(n)$(t:Bread, Flat Bread, or Bread Slice)Pan$() y tres $(n)$(thing)$(t:tfc:#usable_in_sandwich)Ingredientes para sándwiches$().$(br2)Los ingredientes del sándwich no deben estar descompuestos, pero una vez preparado, el sándwich se considera fresco y su proceso de descomposición comienza desde cero.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.title": "Bocadillo",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.sandwich_2.text": "Los bocadillos son comidas de composición variable. Los ingredientes utilizados determinan los $(l:cooking/food_and_water#nutrients)Nutrientes$() que contienen.$(br2)$(t:§70.8§r§l∑§r§7Ingredients §r+ §70.5§r§l∑§r§7Bread§r)Para calcular el valor nutricional, suma los valores nutricionales de los ingredientes y multiplícalos por 0.8, excepto los del pan, que se multiplican por 0.5$().",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.title": "Bocadillo de mermelada",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.jam_sandwich.text": "Los bocadillos de mermelada también son comidas de composición variable que utilizan el mismo cálculo nutricional que los sándwiches normales.$(br)Al elaborar un sándwich de mermelada, quedará un frasco vacío.$(br2)La mermelada solo puede combinarse con $(thing)carne y pescado cocidos$() o $(thing)queso$() para elaborar un sándwich de mermelada.",
+    "guide.tfg.field_guide.entries.cooking.sandwiches.pages.relations.title": "Lectura adicional"
+}

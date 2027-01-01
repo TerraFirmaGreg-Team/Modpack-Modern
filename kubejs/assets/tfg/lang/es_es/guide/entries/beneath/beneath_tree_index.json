@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.name": "Índice de árboles de Las profundidades",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.0.text": "A pesar de la falta de luz solar, varias especies de árboles crecen en Las profundidades, ¡la mayoría de las cuales solo se pueden encontrar aquí!$(br2)Los árboles crecen en Las profundidades de la misma manera que en el mundo principal, pero requieren un nivel de luz de 12, el cual no se alcanza con la iluminación natural de este lugar. Para solucionar este problema, puedes utilizar $(l:agriculture/aqueducts)acueductos de lava$() o cualquier otra fuente de luz disponible.",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.title": "Araucaria",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.araucaria.text": "$(bold)Araucaria$()$(br)Se encuentra únicamente en el bioma de $(thing)Guarida de telarañas$().$(br)$(thing)Días de crecimiento$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.title": "Haya",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.beech.text": "$(bold)Haya$()$(br)Se encuentra en los biomas de $(thing)Arboleda espinosa$() y $(thing)Gruta exuberante$().$(br)$(thing)Días de crecimiento$(): 6",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.title": "Ginkgo",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.ginkgo.text": "$(bold)Ginkgo$()$(br)Se encuentra únicamente en el bioma de $(thing)Gruta exuberante$().$(br)$(thing)Días de crecimiento$(): 7",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.title": "Mahoe",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mahoe.text": "$(bold)Majagua$()$(br)Se encuentra únicamente en el bioma de $(thing)Arboleda espinosa$().$(br)$(thing)Días de crecimiento$(): 5",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.title": "Manglar",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.mangrove.text": "$(bold)Manglar$()$(br)Se encuentra únicamente en el bioma de $(thing)Pantano bochornoso$().$(br)$(thing)Días de crecimiento$(): 7$(br2)También se puede encontrar $(l:the_world/earth_tree_index#mangrove)en el mundo principal$().",
+    "guide.tfg.field_guide.entries.beneath.beneath_tree_index.pages.relations.title": "Lectura adicional"
+}

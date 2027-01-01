@@ -1,0 +1,16 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.weaving.name": "Tejido",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.0.text": "El $(thing)tejido$() es el proceso de entrelazar distintos tipos de hilo para obtener $(thing)tela$(). Aunque la última etapa del tejido se realiza en un $(thing)telar$(), algunos materiales, como la $(thing)lana$() obtenida de los $(l:agriculture/animal_husbandry#wooly_animals)animales lanudos$(), requieren el uso de un $(thing)huso$() para obtener $(thing)hilo de lana$() antes de poder tejerse.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spindle.text": "La $(thing)cabeza de huso sin cocer$() se moldea con arcilla. Después, puede $(l:game_mechanics/heating)cocerse$() para obtener una $(thing)cabeza de huso$(). Para completar el huso, combínala con un $(thing)palo$() en la cuadrícula de fabricación. Los husos también pueden fabricarse de $(l:craftsmanship/metallurgy)metal$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.title": "Hilado",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.spinning.text": "Al combinar $(thing)lana$() con un huso en la cuadrícula de fabricación, se obtiene $(thing)hilo de lana$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.title": "El telar",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.loom.text": "El telar se fabrica únicamente con $(thing)madera aserrada$() y un $(thing)palo$().",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.title": "Tela",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.wool_cloth.text": "La receta de $(thing)tela de lana$() requiere 16 unidades de $(thing)hilo de lana$(). Para añadir el hilo al telar, utiliza $(item)$(k:key.use)$(). Después, mantén presionado $(item)$(k:key.use)$() para comenzar a tejer. Una vez terminado el proceso, presiona $(item)$(k:key.use)$() para recoger el objeto.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.5.text": "Las etapas del proceso de tejido en el telar.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.title": "Telar mecánico ",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.power_loom.text": "El $(thing)telar mecánico$() es un telar que puede automatizarse suministrando $(thing)potencia mecánica$() por su lado derecho.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.7.text": "Llena el telar mecánico como lo harías con un telar normal y este tejerá la tela por ti. A 16 $(thing)RPM$(), su velocidad máxima, teje tan rápido como un telar manual; a 8 RPM, funciona a la mitad de esa velocidad y, a 4 RPM, a una cuarta parte. Las tolvas pueden introducir materiales por los laterales y extraer la tela por la parte inferior. Los telares mecánicos no pueden utilizarse manualmente.",
+    "guide.tfg.field_guide.entries.agriculture.weaving.pages.relations.title": "Lectura adicional"
+}

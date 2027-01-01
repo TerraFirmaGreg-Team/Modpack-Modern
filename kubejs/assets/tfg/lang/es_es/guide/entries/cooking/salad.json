@@ -1,0 +1,7 @@
+{
+    "guide.tfg.field_guide.entries.cooking.salad.name": "Elaboración de ensaladas",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salad.text": "Las $(thing)Ensaladas$() son comidas que se preparan en un $(thing)Tazón$() utilizando hasta cinco $(thing)$(n)$(t:#tfc:usable_in_salad)Ingredientes$().$(br2)Las ensaladas son una de las comidas más sencillas de preparar y solo requieren un $(l:cooking/bowls)Tazón$(). Primero, sostén el $(thing)Tazón$() y presiona $(item)$(k:key.use)$() mientras mantienes presionada la tecla $(item)$(k:key.sneak)$(). Esto abrirá la interfaz de preparación de ensaladas.$(br)Coloca los ingredientes en las ranuras superiores y, cuando hayas terminado, retira la ensalada de la ranura inferior.",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.title": "Ensaladas",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.salads.text": "Las ensaladas son comidas de composición variable. Los ingredientes utilizados determinan el tipo de ensalada que se prepara y los $(l:cooking/food_and_water#nutrients)Nutrientes$() que contiene.$(br2)$(t:§70.75§r§l∑§r§7Ingredients§r)Para calcular el valor nutricional, suma el valor nutricional de todos los ingredientes y multiplica el resultado por 0.75",
+    "guide.tfg.field_guide.entries.cooking.salad.pages.relations.title": "Lectura adicional"
+}

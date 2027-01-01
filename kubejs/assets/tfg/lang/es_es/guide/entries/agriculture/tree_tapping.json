@@ -1,0 +1,12 @@
+{
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.name": "Extracción de savia de árboles",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.0.text": "De algunos tipos de árboles se pueden extraer fluidos útiles. Estos árboles pueden producir savia azucarada, que puede concentrarse para obtener jarabe y utilizarse como endulzante; látex, que puede procesarse para obtener caucho; o brea, que puede procesarse para obtener colofonia, un sustituto de la cera.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tapping_a_maple_tree.title": "Extracción de savia de un árbol de arce",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.2.text": "Se necesitan tres cosas para extraer savia de un árbol: el propio árbol, un extractor de savia, que debe forjarse a partir de un lingote de cobre y colocarse en la parte central de un tronco de al menos tres bloques de altura, y un barril, que debe colocarse directamente debajo del extractor con la abertura hacia arriba. Si las condiciones son adecuadas, el barril comenzará a llenarse de savia inmediatamente.$(br2)$(o)$(3)Se requieren al menos tres bloques de tronco crecidos de forma natural para extraer savia.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.3.text": "Un montaje adecuado para extraer látex de una ceiba",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.text": "La extracción de savia puede optimizarse permitiendo que esta fluya directamente hacia una conexión abierta de una tubería de fluidos.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.let_it_flow.title": "¡Dejemos que fluya!",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.title": "Consejos para la extracción de savia",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.tips.text": "$(li)¿El clima no es adecuado para extraer savia? ¡Prueba a colocar tu árbol en un $(l:agriculture/greenhouse)invernadero$()! El ambiente controlado de su interior permite que el extractor de savia siga funcionando sin importar lo frío que esté el exterior.",
+    "guide.tfg.field_guide.entries.agriculture.tree_tapping.pages.relations.title": "Lectura adicional"
+}
