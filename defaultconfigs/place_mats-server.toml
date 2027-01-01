@@ -1,0 +1,116 @@
+
+["Cabinetmaker's Table"]
+	#
+	#Whether the cabinetmaker's table consumes actual material items instead of using ghost items. (Default: false)
+	"Consume Cabinetmaker's Table Materials" = false
+
+["Storage Limits"]
+	#
+	#
+	#How many individual item stacks can be placed in a storage rack. (Default: 18)
+	#Range: 1 ~ 64
+	"Storage Rack Slots" = 18
+	#
+	#Max stack size allowed in a storage rack slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Storage Rack Stack Size" = 64
+	#
+	#
+	#How many individual item stacks can be placed in a large shelf. (Default: 18)
+	#Range: 1 ~ 64
+	"Large Shelf Slots" = 18
+	#
+	#nMax stack size allowed in a large shelf slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Large Shelf Stack Size" = 64
+	#
+	#
+	#How many individual item stacks can be placed in a double shelf. (Default: 18)
+	#Range: 1 ~ 64
+	"Double Shelf Slots" = 18
+	#
+	#Max stack size allowed in a double shelf slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Double Shelf Stack Size" = 64
+	#
+	#
+	#How many individual item stacks can be placed in a coffee table. (Default: 18)
+	#Range: 1 ~ 64
+	"Coffee Table Slots" = 18
+	#
+	#Max stack size allowed in a coffee table slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Coffee Table Stack Size" = 64
+	#
+	#
+	#How many individual item stacks can be placed in a dining table. (Default: 18)
+	#Range: 1 ~ 64
+	"Dining Table Slots" = 18
+	#
+	#Max stack size allowed in a dining table slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Dining Table Stack Size" = 64
+	#
+	#How many individual item stacks can be placed in a basic place mat. (Default: 18)
+	#Range: 1 ~ 64
+	"Place Mat Slots" = 18
+	#
+	#Max stack size allowed in a basic place mat slot. (Default: 64)
+	#Range: 1 ~ 64
+	"Place Mat Stack Size" = 64
+
+["TFC Size & Weight Limits (If TerraFirmaCraft is installed)"]
+	#
+	#
+	#Maximum TFC item size allowed in a storage rack. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Storage Rack Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed in a storage rack. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Storage Rack Max Weight" = "VERY_HEAVY"
+	#
+	#
+	#Maximum TFC item size allowed in a large shelf. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Large Shelf Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed in a large shelf. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Large Shelf Max Weight" = "VERY_HEAVY"
+	#
+	#
+	#Maximum TFC item size allowed in a double shelf. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Double Shelf Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed in a double shelf. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Double Shelf Max Weight" = "VERY_HEAVY"
+	#
+	#
+	#Maximum TFC item size allowed on a coffee table. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Coffee Table Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed on a coffee table. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Coffee Table Max Weight" = "VERY_HEAVY"
+	#
+	#
+	#Maximum TFC item size allowed on a dining table. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Dining Table Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed on a dining table. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Dining Table Max Weight" = "VERY_HEAVY"
+	#
+	#Maximum TFC item size allowed in a basic place mat. (Default: HUGE)
+	#Allowed Values: TINY, VERY_SMALL, SMALL, NORMAL, LARGE, VERY_LARGE, HUGE
+	"Place Mat Max Size" = "VERY_LARGE"
+	#
+	#Maximum TFC item weight allowed in a basic place mat. (Default: VERY_HEAVY)
+	#Allowed Values: VERY_LIGHT, LIGHT, MEDIUM, HEAVY, VERY_HEAVY
+	"Place Mat Max Weight" = "VERY_HEAVY"
+
