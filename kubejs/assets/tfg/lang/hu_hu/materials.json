@@ -262,6 +262,7 @@
 	"material.tfg.chloroplasts": "Kloroplasztisz",
 	"material.tfg.nitrate_rich_water": "Nitrátban gazdag víz",
 	"material.tfg.nitrate_rich_semiheavy_ammoniacal_water": "Nitrátban gazdag félnehéz ammóniás víz",
+	"material.tfg.weak_steel": "Gyenge acél",
 	"material.tfg.weak_red_steel": "Gyenge vörös acél",
 	"material.tfg.weak_blue_steel": "Gyenge kék acél",
 	"material.tfg.refractory_clay": "Tűzálló agyag",
@@ -435,5 +436,10 @@
 	"material.tfg.inert_slag": "inert salak",
 	"material.tfg.garnet_residual_slag": "gránáthomok-maradvány",
 	"material.tfg.enriched_cr_y_residue": "Dúsított króm-ittrium maradék ",
-	"material.tfg.cr_y_residue": "Króm-ittrium maradék "
+	"material.tfg.cr_y_residue": "Króm-ittrium maradék ",
+	"material.tfg.diethylhexyl_phthalate": "Bisz(2-etil-hexil)-ftalát",
+	"material.tfg.rdx": "Hexogén",
+	"material.tfg.methylene_dinitrate": "Metilén-dinitrát",
+	"material.tfg.ammonium_nitrate": "Ammónium-nitrát",
+	"material.tfg.hexamine": "Hexamin "
 }

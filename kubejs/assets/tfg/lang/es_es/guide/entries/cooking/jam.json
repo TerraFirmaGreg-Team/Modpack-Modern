@@ -1,0 +1,15 @@
+{
+    "guide.tfg.field_guide.entries.cooking.jam.name": "Elaboración de mermelada",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.index.text": "$(li)$(bold)$(l:cooking/jam#jarring_station)Estación de envasado$()$(li)$(bold)$(l:cooking/jam#shelves)Estantes para frascos$()$(li)$(bold)$(l:cooking/jam#jarbnets)Armarios para frascos$()",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.title": "Envasado de mermelada",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jam.text": "Los $(thing)Frascos$() se utilizan para conservar frutas durante períodos más prolongados mediante la elaboración de mermelada. Los frascos comienzan como $(thing)Frascos vacíos$(), que se obtienen mediante el $(thing)Trabajo del vidrio$(). Después, se añade una $(thing)Tapa de frasco$() para obtener un $(thing)Frasco vacío con tapa$().$(br)En una olla, hierve $(thing)Azúcar$() con 2-4 piezas de $(thing)Fruta$(). Cuando la preparación esté lista, utiliza $(item)$(k:key.use)$() con el frasco vacío con tapa para obtener un $(thing)Frasco sellado de mermelada$().",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.title": "Automatización de la elaboración de mermelada",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarring_station.text": "La mermelada también puede producirse en grandes cantidades en una $(l:cooking/cooking_methods#vat)Olla grande$() utilizando una $(l:cooking/cooking_methods#jarring_station)Estación de envasado$(). Introduce los ingredientes en la olla grande mediante embudos, utiliza redstone para cerrarla y después extrae los productos de la estación de envasado.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.title": "Destapado",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.unsealing.text": "Primero, destapa el frasco en una mesa de trabajo para poder utilizarlo en recetas. La tapa no se puede recuperar. ¡Un frasco destapado solo se conserva durante unos días!",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.title": "Estantes para frascos",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.shelves.text": "Los $(thing)Estantes para frascos$() pueden fijarse a paredes sólidas. Pueden colocarse directamente o haciendo clic sobre un bloque que ya contenga frascos. La parte superior del estante cuenta como una superficie sólida sobre la que se pueden colocar objetos, más frascos u otros bloques.$(br)Los frascos pueden colocarse sobre cualquier superficie sólida mediante $(item)$(k:key.use)$(). Cada bloque puede contener hasta cuatro frascos de cualquier tipo.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.title": "Armarios para frascos",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.jarbnet.text": "El armario para frascos es un bloque de almacenamiento decorativo para $(item)Frascos$(), $(item)Velas$() y $(item)Jarras$(). Puede abrirse y cerrarse haciendo clic con la mano vacía mientras mantienes presionada la tecla $(item)$(k:key.sneak)$(). Si contiene velas, pueden encenderse para proporcionar una pequeña cantidad de luz.",
+    "guide.tfg.field_guide.entries.cooking.jam.pages.relations.title": "Lectura adicional"
+}

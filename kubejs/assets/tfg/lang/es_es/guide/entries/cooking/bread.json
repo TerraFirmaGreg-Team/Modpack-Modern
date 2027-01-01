@@ -1,3 +1,6 @@
 {
-    "guide.tfg.field_guide.entries.cooking.bread.name": "Pan horneado"
+    "guide.tfg.field_guide.entries.cooking.bread.name": "Pan horneado",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.0.text": "Para elaborar $(thing)pan$(), primero debes obtener $(thing)levadura$(). Para conseguir tu primera levadura, sella $(l:cooking/decay#drying)fruta deshidratada$() en un barril con $(thing)agua$(). Después de tres días, se formará un $(thing)cultivo iniciador de levadura$().$(br)A partir de entonces, puedes alimentar la levadura sellando el cultivo iniciador en un barril con $(thing)harina$(). Esto hará que se multiplique. Una unidad de harina por cada 100 mB de levadura produce 600 mB de levadura. ¡Es un buen trato!",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.1.text": "La levadura madre, el endulzante y la harina pueden combinarse para elaborar $(thing)masa$(). ¡La masa puede cocinarse normalmente para obtener $(thing)pan$()!$(br)Una vez horneado, puedes utilizar un $(thing)cuchillo$() para cortar el pan en $(thing)rebanadas$(). Estas pueden utilizarse para $(l:cooking/sandwiches)preparar sándwiches$() o tostarse para obtener $(thing)pan tostado$(), sobre el que puedes untar $(thing)mermelada$() o condimentos.",
+    "guide.tfg.field_guide.entries.cooking.bread.pages.relations.title": "Lectura adicional"
 }

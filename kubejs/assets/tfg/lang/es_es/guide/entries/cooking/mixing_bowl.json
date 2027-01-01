@@ -1,0 +1,6 @@
+{
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.name": "Tazón de mezclar",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.0.text": "\nEl tazón para mezclar permite combinar objetos y fluidos de manera sencilla. Para utilizarlo, interactúa con él mediante $(item)$(k:key.use)$() mientras sostienes una $(thing)Cuchara$() para incorporarla al tazón. La cuchara permanecerá dentro del tazón y no perderá durabilidad.",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.1.text": "Para utilizar un tazón para mezclar, añade los ingredientes e interactúa con él mediante $(item)$(k:key.use)$() para comenzar a mezclar. Los tazones para mezclar admiten hasta $(6)5 entradas de objetos$() y $(3)1 entrada de fluido$(). Las recetas requieren $(n)cantidades exactas$() de objetos para realizarse. Si una receta produce un fluido, cualquier exceso del fluido introducido se perderá, ¡así que ten cuidado!",
+    "guide.tfg.field_guide.entries.cooking.mixing_bowl.pages.relations.title": "Lectura adicional"
+}

@@ -1,0 +1,8 @@
+{
+    "guide.tfg.field_guide.entries.cooking.bowls.name": "Cuencos",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.0.text": "Los $(thing)cuencos$() son utensilios versátiles que pueden utilizarse para preparar $(l:cooking/salad)ensaladas$() y $(l:cooking/cooking_methods#pot)sopas$(), $(l:cooking/decay#salting)salar$() carne o aplicar $(thing)polvo$() al $(l:craftsmanship/glassworking#coloring)vidrio$() para cambiar su color.$(br2)Los cuencos pueden fabricarse tanto de $(thing)cerámica$(), moldeando un cuenco de arcilla y cociéndolo posteriormente, como de madera.",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.1.text": "Para preparar una $(item)ensalada$(), abre la interfaz sosteniendo un cuenco y presionando $(item)$(k:key.sneak) + $(k:key.use)$() en el aire.$(br2)Los cuencos también pueden colocarse en el suelo como bloques. Una vez colocados, pueden llenarse con cualquier tipo de $(thing)polvo$() obtenido al moler menas, minerales o gemas en el $(l:craftsmanship/quern)molino de mano$().",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.title": "Polvos",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.powder_bowl.text": "El cuenco para polvos puede contener hasta 16 unidades de un mismo tipo de polvo. Para introducir el polvo, presiona $(item)$(k:key.use)$() mientras lo sostienes en la mano. Para extraerlo, presiona $(item)$(k:key.use)$() con la mano vacía.$(br2)$(item)$(k:key.sneak)$() permite extraer todo el contenido del cuenco.",
+    "guide.tfg.field_guide.entries.cooking.bowls.pages.3.text": "Si el cuenco contiene sal, hacer clic con carne cruda sin salar permitirá salarla. Esto equivale a combinar la carne con sal en la cuadrícula de fabricación de tu inventario."
+}
