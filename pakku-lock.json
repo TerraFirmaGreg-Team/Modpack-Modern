@@ -13012,6 +13012,42 @@
             ]
         },
         {
+            "pakku_id": "XUbZquvRQercnhpY",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "placemats"
+            },
+            "name": {
+                "curseforge": "PlaceMats"
+            },
+            "id": {
+                "curseforge": "1910947"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "PlaceMats-1.20.1-1.1.1-alpha.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10790/464/PlaceMats-1.20.1-1.1.1-alpha.jar",
+                    "id": "10790464",
+                    "parent_id": "1910947",
+                    "hashes": {
+                        "sha1": "52b50ccf33739d8770ae23e7f63ccabfac837a3e",
+                        "md5": "81a53ed5bca793146ccbe4bd641b515c"
+                    },
+                    "required_dependencies": [],
+                    "size": 1291216,
+                    "date_published": "2027-01-01T06:39:56.743Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "65w2fJEd83KAQpHz",
             "type": "MOD",
             "slug": {
