@@ -483,7 +483,9 @@ function registerTFGFoodItemTags(event) {
 	const applianceCatalysts = [
 		'#tfc:glass_bottles',
 		'#firmalife:wine_bottles',
-		'#tfc:unsealed_jars',
+		'tfc:empty_jar',
+		'tfc:empty_jar_with_lid',
+		'firmalife:empty_jar_with_stainless_steel_lid',
 		'#tfc:bowls',
 		'#firmalife:pie_pans',
 		'tfg:foil_pack',
