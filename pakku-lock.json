@@ -13026,7 +13026,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "PlaceMats-1.20.1-1.1.1-alpha.jar",
+                    "file_name": "PlaceMats-1.20.1-1.1.2-alpha.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -13034,16 +13034,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10790/464/PlaceMats-1.20.1-1.1.1-alpha.jar",
-                    "id": "10790464",
+                    "url": "https://edge.forgecdn.net/files/10823/502/PlaceMats-1.20.1-1.1.2-alpha.jar",
+                    "id": "10823502",
                     "parent_id": "1910947",
                     "hashes": {
-                        "sha1": "52b50ccf33739d8770ae23e7f63ccabfac837a3e",
-                        "md5": "81a53ed5bca793146ccbe4bd641b515c"
+                        "sha1": "e5ea0ca22ec33a81ab74a4202ea2e560f72bb7a8",
+                        "md5": "040f30e42c59f626bcb3d78bf5c44509"
                     },
                     "required_dependencies": [],
-                    "size": 1291216,
-                    "date_published": "2027-01-01T06:39:56.743Z"
+                    "size": 1297123,
+                    "date_published": "2027-01-02T08:07:19.170Z"
                 }
             ]
         },
