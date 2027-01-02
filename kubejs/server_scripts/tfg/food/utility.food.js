@@ -325,11 +325,34 @@ global.generateJamRecipes = function(event, fruitId, fruitName, jar, unsealedJar
 		itemOutputProvider: TFC.isp.of(unsealedJar).resetFood()
 	});
 
-	global.TFGPotRecipes(event, `jam/${fruitName}`)
+	global.TFGPotRecipes(event, `jam/${fruitName}/jar_with_lid`)
 		.itemInputs(fruitId)
 		.fluidInputs('firmalife:sugar_water 500')
 		.itemOutputs(TFC.isp.of(jar).resetFood())
 		.catalyst('#tfc:empty_jar_with_lid', 1)
+		.duration(100)
+		.temperature(200);
+
+	global.TFGPotRecipes(event, `jam/${fruitName}/jar_and_lid`)
+		.itemInputs(fruitId, ['tfc:jar_lid', 'firmalife:stainless_steel_jar_lid'])
+		.fluidInputs('firmalife:sugar_water 500')
+		.itemOutputs(TFC.isp.of(jar).resetFood())
+		.catalyst('tfc:empty_jar', 1)
+		.duration(100)
+		.temperature(200);
+
+	global.TFGPotRecipes(event, `jam/${fruitName}/unsealed_jar`)
+		.itemInputs(fruitId)
+		.fluidInputs('firmalife:sugar_water 500')
+		.itemOutputs(TFC.isp.of(unsealedJar).resetFood())
+		.catalyst('tfc:empty_jar', 1)
+		.duration(100)
+		.temperature(200);
+
+	global.TFGPotRecipes(event, `jam/${fruitName}/sealing_jar`)
+		.itemInputs(unsealedJar, ['tfc:jar_lid', 'firmalife:stainless_steel_jar_lid'])
+		.fluidInputs('#tfg:clean_water 100')
+		.itemOutputs(TFC.isp.of(jar).copyFood())
 		.duration(100)
 		.temperature(200);
 };
