@@ -442,13 +442,6 @@ function registerTFGBakingAndDessertFoodRecipes(event) {
 
 	global.FOOD_FRUIT.forEach(fruit => {
 
-		// Smoothie from yogurt.
-    	global.generateMixingFoodRecipes(event, [`2x ${fruit.id}`, 'tfg:food/yogurt', 'firmalife:ice_shavings'], null, null, 'tfg:food/smoothie', false, true, true, 4,
-			TFC.isp.of('tfg:food/smoothie').mergeTag({"dynamic_color": fruit.color.toString(), "dynamic_name": [fruit.id, 'item.tfg.food.fruit_smoothie.dynamic']}).meal(
-				(food) => food.hunger(4).decayModifier(1.8).water(20).quenching(2).cooling(8),
-				[(portion) => portion.nutrientModifier(1.2).saturationModifier(2.5)]
-			), `smoothie/${fruit.name}`);
-
 		// Smoothie from fruit yogurt.
 		let fruitYogurt = Ingredient.of(Item.of('tfg:food/fruit_yogurt', {
 			dynamic_color: fruit.color.toString(),
